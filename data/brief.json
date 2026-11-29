@@ -23,8 +23,8 @@
   },
   {
    "name": "USD/INR",
-   "value": "92.99",
-   "change": 0.6
+   "value": "92.98",
+   "change": 0.59
   },
   {
    "name": "S&P 500",
@@ -44,68 +44,84 @@
  ],
  "items": [
   {
+   "category": "Economy",
+   "title": "Strong U.S. labor market puts Fed’s inflation fight to the test",
+   "summary": "Strong U.S. labor market puts Fed’s inflation fight to the test  سانا",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "سانا",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qcnV5T2tkN1FxcHIySmV6bEFxM2hteWM0LW83c21sMEpXUjNsZTQtVUpyZ2E5eUJjamJ2OG11UUpIMWx5WXotcF93aUk?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+   "summary": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation  Bloomberg.com",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5"
+  },
+  {
+   "category": "Commodity",
+   "title": "Gold's global sell-off meets China's 174% buying surge: What it could mean",
+   "summary": "China's gold imports jumped 174% in October despite falling prices. What does this mean for Indian gold buyers?",
+   "why": "Energy and metal prices move first, and the rest follows.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/golds-global-sell-off-meets-chinas-174-buying-surge-what-it-could-mean-for-indian-gold-rates-11795956414632.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Gold, silver rates crash: Silver prices dip more than gold | What",
+   "summary": "MCX silver plunged about 64% from its January peak, while gold dropped 31%, before both recovered late in the week. Analysts say silver’s volatility and industrial exposure warrant caution. The…",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-crash-silver-prices-dip-more-than-gold-what-should-investors-do-amid-rebound-from-15-month-low-11795941232517.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "Nasdaq 23/5 trading: What it is? How it works? New schedule, 1-hour",
+   "summary": "Nasdaq 23/5 trading: Alongside the existing premarket and after-hours sessions, US stock markets will have just a one-hour daily trading break, between 8 pm and 9 pm ET.",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/nasdaq-23-5-trading-what-it-is-how-it-works-new-schedule-1-hour-pause-what-does-it-mean-for-indian-and-us-investor-11795948404645.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap",
+   "summary": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout?  StoneX",
+   "why": "US trading often leads the next morning in India.",
+   "source": "StoneX",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdklPRnp5aF8zbVJaTnU0QUJXNWpVUnJPUjRxUzNoUjNCVjFsVW5mQWpLbWFJMUo2SXo3empTdkl3S253eUZiZzIxXzhwVzlEa1NNNl94X2J1V0lVRDNrTjVncGhNTnlRYktqeXZUbjg5QzF0bFJlRXo1WlBFWnExWEJXTllQRDlRQmZmb20tMjFrX0hnQllORXN4azdVcmFXMnhIVG9EN2lnNWFzNzJhdGZTMGZVUFNQWkplTW40UFJQc1c3NW16WHFpejlBLTVyclN2ZUduSU95UQ?oc=5"
+  },
+  {
    "category": "Equity",
-   "title": "Foreign Investors Record Massive Monthly Equity Inflow",
-   "summary": "Foreign portfolio investors injected a record Rs 1.54 lakh crore into Indian equities during November. This massive capital return followed a significant turnaround from previous months of heavy capital outflows. The strong liquidity influx helped stabilize the local market despite ongoing global economic uncertainties.",
-   "why": "FPI flows heavily influence market direction and currency strength in India, reflecting global confidence in local equities.",
+   "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to",
+   "summary": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Options show scepticism in world’s best stock market this month",
+   "summary": "Indian equities have staged a strong recovery in November, recording their biggest monthly rally among major global markets. However, rising options activity and increased demand for downside…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up",
+   "summary": "Jefferies sees opportunities across India's banking, oil refining, hospitality, textile and real estate sectors. Its stock recommendations include BPCL, Indian Oil, IDFC First Bank, Chalet Hotels and…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in",
+   "summary": "November witnessed a remarkable rebound in foreign portfolio investments, with FPIs injecting a staggering Rs 1.54 lakh crore into Indian equities. This influx comes on the heels of previous months'…",
+   "why": "Share prices move on news like this.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Benchmark Nifty Faces Strong Resistance Near 26,000",
-   "summary": "The Nifty declined by 0.75% over the past week while struggling to push past the key 26,000 mark. Market analysts anticipate that the index will undergo further consolidation as it approaches the 26,000 to 26,300 resistance zone. Investors remain cautious as the broader market searches for a clear directional breakout.",
-   "why": "Technical resistance levels indicate price points where selling pressure often outweighs buying interest, halting upward rallies.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-nifty-faces-crucial-2600026300-hurdle-eyes-further-consolidation/articleshow/136244642.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Precious Metal Decline Shrinks India's Gold Reserve Value",
-   "summary": "A sharp crash in global gold prices wiped out over $4 billion from the value of India's sovereign gold reserves within a single week. The correction in bullion markets also dragged down the nation's overall foreign exchange reserves. Retail buyers and institutional holders alike reacted to the sudden drop in precious metal valuations.",
-   "why": "Sovereign gold reserves act as a crucial cushion for the country's balance of payments and macroeconomic stability.",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNaTlaTGl4a0diMzdtT01mUi1NTzBvTUQwTF94WkJySHRUN3hoQzZzYm9KMDg2N05ZbDkzTUNzSmtSOXRjbjUweFdxckxFcHRSR0g4NkRGUzBlQUdycG84OUl5aEVHZ0pPX2Z1MUNlZTNZZlVyOTE3MnlfVkMwR0dEVEhCTmE5ZnZ2cUZzbFFNQk1oNm9HZXRqNTBTWHZBVDNFOUlYU01lcUl2Q1lGaEtWMzVsN3JFWDNsRzRFY3Q4aHlnUjlpcHpPdDdOWTJ1bTlmYW16Ny1nY2YzakFjNGxBNGhJS2JWUjBLYnFnUGhHQlJQaER5M3RzVERsNVNDc1lRbDJOa1ZPNXJQV1JvMVkycVJrNDdBdjduYTc2RU45aE8wcWpoVkIzbnowRmdTZmVxTGlBVDBmbmhhRGVJVjFocnV2cUR1TENGVjBhUHVYM2VTZ9IB1wJBVV95cUxOZVRNWnFOZGh1OXJNdEp1WFFmTmg4U3BxNjgxMGxER1BVWTJadG0xeERiclFwcHIzc2xQRzZaTFRoSXdtdVBYVXFnMTQzZXRhVUkyenRUVm0yTllOR2M3QUtRNHdlYlctc3p6MkFlN2YwUVlsM1JfNWlaWDZUdE1UakVUWnE4RXF1bEE4MktseW9Jcmh0akFjWTJCcFlWcmN0Yk50MFpEQnNUbDdXVU91YnJCOXlYaHY5ZlpEMmp2ZnRIalVPalEwdHBScGcyNkM5b0Z4MEUya19mTi03WlpHaTIyLTdLYmdSRzlXZnhtb2lSU2R1dTBfWTR5OTFLVk8tQmtPRURJWU4tNG5CQUxGNkFuNS04elVpSTVBWjVIb0xQTktyWEFUZTVtTE5Kc0RxTUhqTXZZb3NsdE5PenpaajJHWDc1Y3pmaGhzaGp6WjI2UEluRmdz?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "RBI Monetary Policy Committee Convenes Amid Inflation Focus",
-   "summary": "The Reserve Bank of India initiated its latest monetary policy committee meeting with inflation and economic growth trajectories at the forefront. Officials are reviewing domestic consumer price pressures alongside broader global financial conditions. The outcomes of these deliberations will determine the path of domestic interest rates.",
-   "why": "Central bank rate decisions dictate borrowing costs for consumers and businesses, directly impacting economic expansion.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU1neUtNdVUzUmE0LVdFb0VSbTk2dlduNy1Gdkg3WklLaHotNnN2NktLdUFUak0wemVTaS1Xby1KNThNaHJEVHdBNkNLV2t2WUxkcnR1SkJuOU9ZRDY4VTBsS3B5djlDbmxwbVdjalFMRGFOdU9MX0ZhTmNqa0cwZExUcGJMSVRJLUE?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Retail Inflation Surpasses Central Bank Upper Tolerance Band",
-   "summary": "India's retail inflation rate breached the Reserve Bank of India's upper comfort limit of 6 percent. The Finance Ministry highlighted emerging upside risks to price stability driven by festive demand and commodity pressures. Policymakers are closely monitoring these metrics to prevent sustained cost-of-living increases.",
-   "why": "Inflation erodes consumer purchasing power and forces central banks to adjust monetary policy to cool down prices.",
-   "source": "BW Businessworld",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGFTX3lxSXAtc1RzbUJ6WjBhZk5fVmVDOUMwVW5sUnlGYUhxZF9GdlBFVDl3VG5EUjRxbnk5R1hkZlo5cUlTWEthQjYtYXFhSHBvbkFzZlpVVkRySnhUeFFSc1JqQy1hU2J1cWIxOTVSRkprMDNNQVQ2dEhzOWFlWEFfYjBDelNsLVBOWmV4cmV2eDVFc0VIQVd6UkdGbEtZTTJ0THh1dGdyWnpJUEFxdkZTWEYtZGx3Vm1V?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street Rallies Strongly as AI Sector Boosts S&P 500",
-   "summary": "United States equity markets finished the week sharply higher, with the S&P 500 gaining 5.6 percent. Artificial intelligence-related shares drove the broader Wall Street recovery following an earlier period of sector volatility. Investor enthusiasm returned as major indices rebounded from recent technical corrections.",
-   "why": "US market movements and technology sector trends heavily influence global risk sentiment and foreign capital flows into emerging markets.",
-   "source": "BusinessToday Malaysia",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYkRkTlNuemVSS000OTdPNDVWRERLTUZLNkY1QlVoNDRJZWp5cGUyOTd4ZjM3dnh6N0NCMm9GR1oycGxmTUtGQWVJSm1pbndiUnRjRExrQUVidmhDNE1KRGZma2RMSnMzTkNHU2tPaFk2TlN0d19yNnVTUWJzU3B5VkNQSk1ZV2FxYWtUUmNESGFoak5kUG5GZFZycklzMngxczV2bXkwQy0?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Implied Probability of US Federal Reserve Rate Hike Surges",
-   "summary": "Financial markets adjusted expectations as the probability of a United States Federal Reserve interest rate hike reached near certainty. Traders responded to persistent economic data and employment figures pointing toward sticky inflationary pressures. The upcoming central bank meeting remains a primary focus for global asset allocators.",
-   "why": "US interest rate shifts alter global capital flows, affecting currency exchange rates and equity valuations worldwide.",
-   "source": "www.tmgm.com",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVDlXRUZ5ZmtKb1FZN3RlMEphTGVRUUR2bnAzeUIzTDg2SG9CYk1RR2cwM0drMmpoT1JRQk0tUHBjNjdwd1h4MjNwS0dzd1RUSC1wS09FM1VrRXU4M2ltUDJaZFIwRGlBTHJEX3hNaTVKeUlLbHFkaFJmUTk4NmpPYw?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "Finance Ministry Flags Energy Import Vulnerabilities",
-   "summary": "The Indian Finance Ministry cautioned that ongoing geopolitical tensions around key shipping passages like the Strait of Hormuz pose fresh risks to energy imports. Potential disruptions threaten to inflate freight charges and worsen domestic petroleum import costs. These supply chain threats add complications to the country's macroeconomic outlook.",
-   "why": "As a major net importer of crude oil, India's fiscal health and domestic fuel prices are highly sensitive to Middle Eastern trade routes.",
-   "source": "Free Press Journal",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNnp3MV9aWTJ2amZqOWhkNFZ1RjBKNS1qTVgzQndlRlgzaEp5LVVRNnNRU0VVNzRLeU5jQTBTb3Nja0hUekVXeVNyLTh2UlVUUDluUEZHV0FaakhQZjlNaTFwZXNsX3djSTRBaDk1ejFWT0o3Wkk0Q002QXhyZ05kUmZSV0lKN0VFTTMwR1FDUW1BR1NXbE5vaWtSalhYX0ppT1RYd3Nfam90NWVoM1doa3Y3bWxBcmtab0hkWmFvWnI4bERFbkVNTG94b2lCYVcwNnhldzY3RVNBejjSAeABQVVfeXFMUC1FcjgxdWdoVVhVSUl3eFpVWjUzc0twSGV3a0xRdEpjTjBYWGpqTk1YSzNzS3dPUGdVbkp3SEV3bVpZMXRFakdmdDBGTjZMdDZ6UTJHT0VNeU9hQ0d1RHlTM0lVc0l1VmFIQ24weEVpcG5LeWJ3Z1NEcVpqRnkzTG5tVE5XWWdYRGx1X291cEJkelNJOTU1UEJxanlNVGxUWGJlMzdnSm9NTXNDc0FjTlBEN0FJSno3OTVkWVFmTWR3OHd3Tm9PcUIwMGVUUGpZeUNmVnhfYjhTakRQSmRWal8?oc=5"
   }
  ]
 }
