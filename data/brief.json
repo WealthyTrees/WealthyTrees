@@ -1,5 +1,5 @@
 {
- "date": "Sunday, 29 November 2026",
+ "date": "Monday, 30 November 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -14,12 +14,12 @@
   {
    "name": "GOLD $/oz",
    "value": "3,668",
-   "change": 2.91
+   "change": 0.0
   },
   {
    "name": "CRUDE WTI",
    "value": "$83.1",
-   "change": -0.72
+   "change": 0.0
   },
   {
    "name": "USD/INR",
@@ -45,83 +45,67 @@
  "items": [
   {
    "category": "Economy",
-   "title": "Strong U.S. labor market puts Fed’s inflation fight to the test",
-   "summary": "Strong U.S. labor market puts Fed’s inflation fight to the test  سانا",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "سانا",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qcnV5T2tkN1FxcHIySmV6bEFxM2hteWM0LW83c21sMEpXUjNsZTQtVUpyZ2E5eUJjamJ2OG11UUpIMWx5WXotcF93aUk?oc=5"
+   "title": "SBI Research Forecasts Major Rate Hike by Central Bank",
+   "summary": "Financial analysts anticipate that the central bank will implement a substantial interest rate increase during its upcoming December meeting. This projection follows recent data showing consumer price inflation crossing the upper tolerance threshold to reach six percent. Consequently, smaller adjustment expectations have become outliers as researchers factor in mounting price pressures.",
+   "why": "Higher benchmark interest rates make borrowing costlier for commercial banks, which eventually transmits to corporate loans and consumer EMIs, impacting overall economic demand.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms"
   },
   {
-   "category": "Economy",
-   "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
-   "summary": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation  Bloomberg.com",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "Gold's global sell-off meets China's 174% buying surge: What it could mean",
-   "summary": "China's gold imports jumped 174% in October despite falling prices. What does this mean for Indian gold buyers?",
-   "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/golds-global-sell-off-meets-chinas-174-buying-surge-what-it-could-mean-for-indian-gold-rates-11795956414632.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Gold, silver rates crash: Silver prices dip more than gold | What",
-   "summary": "MCX silver plunged about 64% from its January peak, while gold dropped 31%, before both recovered late in the week. Analysts say silver’s volatility and industrial exposure warrant caution. The…",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-crash-silver-prices-dip-more-than-gold-what-should-investors-do-amid-rebound-from-15-month-low-11795941232517.html"
+   "category": "Equity",
+   "title": "Foreign Portfolio Investors Inject Record Sums in Domestic Equities",
+   "summary": "Overseas institutional investors reversed previous months of capital outflows by pumping a massive amount into local shares during November. This unprecedented capital infusion coincides with a major monthly recovery across primary stock indexes, marking one of the strongest rebound phases in recent market history. Market participants closely track these international flows as a primary driver of large-cap movement.",
+   "why": "Heavy foreign institutional buying provides substantial market liquidity, directly supporting rising equity valuations and strengthening domestic currency exchange rates.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms"
   },
   {
    "category": "US Markets",
-   "title": "Nasdaq 23/5 trading: What it is? How it works? New schedule, 1-hour",
-   "summary": "Nasdaq 23/5 trading: Alongside the existing premarket and after-hours sessions, US stock markets will have just a one-hour daily trading break, between 8 pm and 9 pm ET.",
-   "why": "When Wall Street moves, world markets notice.",
+   "title": "US Exchange Introduces Expanded Operating Schedule and Pause",
+   "summary": "Major American equity trading venues are rolling out a continuous operational format spanning nearly the entire day. Alongside standard pre-market and extended-hours sessions, these rules introduce a brief daily trading pause lasting just one hour during evening hours. This shift alters how cross-border market participants and institutional desks manage overnight risk.",
+   "why": "Extended trading windows allow global participants to react to breaking geopolitical or macroeconomic developments outside traditional market hours.",
    "source": "Mint",
    "url": "https://www.livemint.com/market/stock-market-news/nasdaq-23-5-trading-what-it-is-how-it-works-new-schedule-1-hour-pause-what-does-it-mean-for-indian-and-us-investor-11795948404645.html"
   },
   {
    "category": "US Markets",
-   "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap",
-   "summary": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Faces Major Resistance—Bull Trap or Breakout?  StoneX",
-   "why": "US trading often leads the next morning in India.",
-   "source": "StoneX",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdklPRnp5aF8zbVJaTnU0QUJXNWpVUnJPUjRxUzNoUjNCVjFsVW5mQWpLbWFJMUo2SXo3empTdkl3S253eUZiZzIxXzhwVzlEa1NNNl94X2J1V0lVRDNrTjVncGhNTnlRYktqeXZUbjg5QzF0bFJlRXo1WlBFWnExWEJXTllQRDlRQmZmb20tMjFrX0hnQllORXN4azdVcmFXMnhIVG9EN2lnNWFzNzJhdGZTMGZVUFNQWkplTW40UFJQc1c3NW16WHFpejlBLTVyclN2ZUduSU95UQ?oc=5"
+   "title": "Wall Street Benchmarks Record Strongest Weekly Surge in Year",
+   "summary": "Major United States stock indexes wrapped up the weekly trading session with significant gains, marking the most robust weekly advance recorded over a twelve-month period. This upward momentum was heavily influenced by enthusiasm surrounding technology and artificial intelligence equities. Despite the strong rebound, financial commentators remain divided regarding the sustainability of this rally.",
+   "why": "Movements in major American indices heavily influence global risk sentiment, frequently setting the directional tone for Asian and Indian markets.",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5"
   },
   {
    "category": "Equity",
-   "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to",
-   "summary": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms"
+   "title": "Entertainment Firm Announces Upcoming Share Buyback Schedule",
+   "summary": "A prominent media company has finalized the operational dates and pricing parameters for its upcoming stock repurchase program. The scheduled buyback window opens at the beginning of December and remains active for a duration of one week. Shareholders evaluate such corporate actions based on the spread between the prevailing market rate and the proposed buyback price.",
+   "why": "A share buyback reduces the total number of publicly traded shares, which can alter a company's financial ratios and capital structure.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/zee-entertainment-share-buyback-heres-the-date-buyback-price-and-other-details-should-you-participate-or-not-11795961510625.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Precious Metals Experience Sharp Volatility and Late Recovery",
+   "summary": "Domestic commodity exchanges witnessed severe downward pressure on precious metals, with silver dropping drastically from its earlier peak before staging a late-week rebound. Gold prices also experienced significant corrective dips from multi-month highs before stabilizing. Market specialists attribute this sharp turbulence to shifting expectations surrounding global monetary policy and industrial demand.",
+   "why": "Precious metals serve as traditional hedges against currency depreciation, while industrial metals like silver reflect broader manufacturing demand trends.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-crash-silver-prices-dip-more-than-gold-what-should-investors-do-amid-rebound-from-15-month-low-11795941232517.html"
   },
   {
    "category": "Equity",
-   "title": "Options show scepticism in world’s best stock market this month",
-   "summary": "Indian equities have staged a strong recovery in November, recording their biggest monthly rally among major global markets. However, rising options activity and increased demand for downside…",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms"
+   "title": "Conglomerate Shares Under Observation Ahead of Board Decisions",
+   "summary": "Several prominent operating companies belonging to a major salt-to-software industrial group drew heavy trading interest ahead of a scheduled corporate board meeting. Directors gathered to deliberate on strategic group restructuring, potential subsidiary public listings, and leadership continuity. Investors monitor these corporate governance updates closely due to the high weightage of group firms in benchmark indexes.",
+   "why": "Group-level strategic decisions and potential public offerings of subsidiary firms directly influence the capital allocation and market value of holding companies.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html"
   },
   {
-   "category": "Equity",
-   "title": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up",
-   "summary": "Jefferies sees opportunities across India's banking, oil refining, hospitality, textile and real estate sectors. Its stock recommendations include BPCL, Indian Oil, IDFC First Bank, Chalet Hotels and…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in",
-   "summary": "November witnessed a remarkable rebound in foreign portfolio investments, with FPIs injecting a staggering Rs 1.54 lakh crore into Indian equities. This influx comes on the heels of previous months'…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms"
+   "category": "Economy",
+   "title": "Labor Statistics Keep Central Bankers Focused on Price Stability",
+   "summary": "Recent employment data from the United States indicated steady job creation, keeping economic growth resilient despite tighter monetary conditions. This persistent labor market strength suggests that policymakers will likely maintain their primary focus on suppressing lingering inflationary pressures. Observers note that robust employment figures reduce the urgency for aggressive monetary easing.",
+   "why": "Employment figures are vital indicators of economic health that directly dictate whether central banks will cut, hold, or raise interest rates.",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5"
   }
  ]
 }
