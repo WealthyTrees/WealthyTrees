@@ -196,10 +196,11 @@ document.addEventListener("click",function(e){var d=document.querySelector(".dd[
 (function(){var dd=document.querySelector(".dd");if(!dd)return;var menu=$("inds"),timer=null;
  function close(){dd.removeAttribute("open")}
  function arm(){clearTimeout(timer);timer=setTimeout(close,5000)}
+ function fit(){if(!dd.open)return;var r=menu.getBoundingClientRect();
+  if(r.top<8)window.scrollBy({top:r.top-8,left:0,behavior:"instant"});
+  else if(r.bottom>innerHeight-8)window.scrollBy({top:r.bottom-innerHeight+8,left:0,behavior:"instant"})}
  dd.addEventListener("toggle",function(){if(!dd.open){clearTimeout(timer);return}
-  var r=menu.getBoundingClientRect();
-  if(r.top<8)window.scrollBy(0,r.top-8);
-  arm()});
+  arm();fit();setTimeout(fit,700)});
  menu.addEventListener("pointerdown",arm);menu.addEventListener("click",arm);menu.addEventListener("change",arm)})();
 var SCR={screen:"most_capitalized",col:"valuation",mkt:"india"};window.WTscreener=screener;function screener(o){if(o)for(var k in o)SCR[k]=o[k];var b=$("scrbox");b.innerHTML='<div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div></div>';var s=document.createElement("script");s.src="https://s3.tradingview.com/external-embedding/embed-widget-screener.js";s.async=true;s.text=JSON.stringify({width:"100%",height:560,defaultColumn:SCR.col,defaultScreen:SCR.screen,market:SCR.mkt,showToolbar:false,colorTheme:document.documentElement.getAttribute("data-theme")==="dark"?"dark":"light",locale:"en"});b.firstChild.appendChild(s)}
 window.addEventListener("themechange",function(){build();screener()});
@@ -214,7 +215,7 @@ function live(){if(document.hidden)return;fetch("/api/quotes").then(function(r){
   if(z.prev&&Math.abs(lc/z.prev-1)<.35){delete liveQ[k];return}
   delete data[k];if(k===key){mainSeries=null;lastBar=null;build()}});
  var q=Q[LIVE[key]];if(q&&q.price&&mainSeries&&lastBar&&liveQ[key]){var day=liveQ[key].day;
-  if(day===lastBar.time){lastBar.close=q.price;lastBar.high=Math.max(lastBar.high,q.high||q.price);lastBar.low=Math.min(lastBar.low,q.low||q.price);mainSeries.update(type==="Candles"?{time:lastBar.time,open:lastBar.open,high:lastBar.high,low:lastBar.low,close:lastBar.close}:{time:lastBar.time,value:lastBar.close})}}
+  if(day===lastBar.time){lastBar.close=q.price;lastBar.high=Math.max(lastBar.high,q.high||q.price);lastBar.low=Math.min(lastBar.low,q.low||q.price);mainSeries.update(type==="Candles"?{time:lastBar.time,open:lastBar.open,high:lastBar.high,low:lastBar.low,close:lastBar.close}:{time:lastBar.time,value:lastBar.close})}  else if(day>lastBar.time){/* new trading day: start today's live candle so the chart tracks the live price instead of showing the last close */var nb={time:day,open:q.price,high:q.high||q.price,low:q.low||q.price,close:q.price};data[key].push(nb);lastBar=nb;mainSeries.update(type==="Candles"?{time:nb.time,open:nb.open,high:nb.high,low:nb.low,close:nb.close}:{time:nb.time,value:nb.close})}}
  drawTiles();drawHead()}).catch(function(){})}
 setInterval(live,60000);setTimeout(live,200);document.addEventListener("visibilitychange",function(){if(!document.hidden)live()});window.addEventListener("online",live);
 /* ---------- start ---------- */
