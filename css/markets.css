@@ -35,7 +35,7 @@
 .seg svg{width:16px;height:16px;display:block}
 .dd{position:relative}.dd summary{list-style:none;cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:.35rem .7rem;font-size:.82rem;font-weight:700;color:var(--ink)}
 .dd summary::-webkit-details-marker{display:none}
-.dd-menu{position:absolute;right:0;top:calc(100% + 4px);z-index:5;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.4rem;min-width:150px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.dd-menu{position:absolute;right:0;bottom:calc(100% + 4px);top:auto;z-index:60;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.4rem;min-width:150px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
 .dd-menu label{display:flex;align-items:center;gap:.5rem;padding:.3rem .45rem;font-size:.88rem;cursor:pointer;border-radius:5px}
 .dd-menu label:hover{background:var(--bg)}
 .mk-body{display:flex}
@@ -52,7 +52,14 @@
 .mk-rsi{height:150px;border-top:1px solid var(--line)}
 .mk-about{display:flex;gap:.8rem;align-items:flex-start;margin-top:1rem;padding:1rem 1.2rem;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;background:var(--paper)}
 .mk-about h3{margin:0 0 .3rem;font-size:1rem}.mk-about p{margin:.2rem 0}.mk-about .big{font-size:1.8rem;line-height:1}
-@media(max-width:640px){.mk-bar{margin-left:0}.mk-stage{height:360px}.mk-tiles{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.mk-bar{margin-left:0;position:relative}.mk-stage{height:360px}.mk-tiles{grid-template-columns:repeat(2,1fr)}
+/* Indicators menu on phones: open upward, centred in the header bar so it is
+   fully on screen (right-aligned it ran off the left edge). The details itself
+   is static so the menu positions against the full-width bar. The in-menu tip
+   is hidden on phones (the explanation appears below the chart after ticking),
+   which keeps the menu short and its height stable. */
+.dd{position:static}.dd-menu{left:0;right:0;margin-left:auto;margin-right:auto;width:270px;max-width:86vw}
+.dd-menu .ind-tip{display:none}.dd-menu{padding:.3rem}.dd-menu label{padding:.22rem .4rem;font-size:.85rem}}
 @media(prefers-reduced-motion:reduce){.mk-tile{transition:none}.mk-tile:hover{transform:none}}
 
 /* v2: pill tabs, CSS flags, tooltips, labelled tools, indicator explanations */

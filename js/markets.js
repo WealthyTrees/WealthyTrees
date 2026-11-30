@@ -41,7 +41,7 @@ var A={ // about: [flag, country, one-line meaning]
 var INFO={SMA20:"SMA 20 is the average close of the last 20 days. It smooths daily noise.",SMA50:"SMA 50 averages the last 50 days, a medium-term view.",SMA200:"SMA 200 averages roughly the last 10 months. The classic long-term trend line.",EMA20:"EMA 20 is a 20-day average that gives more weight to recent days, so it reacts faster.",BB:"Bollinger Bands sit 2 standard deviations around a 20-day average. Wide means volatile, narrow means calm.",RSI:"RSI (0 to 100) measures the speed of recent moves. Above 70 is often called overbought, below 30 oversold.",VOL:"Volume shows how much traded each day."};
 var COL={SMA20:"#2a7de1",SMA50:"#e08a00",SMA200:"#8e44ad",EMA20:"#00a3a3",BB:"#7f8c8d"};
 var COUNT={"1M":22,"3M":66,"6M":126,"1Y":252,"2Y":9999};
-var TOOLHINT={cursor:"Drag to move the chart, scroll or pinch to zoom.",h:"Horizontal line: click once to mark a support or resistance level.",t:"Trend line: press, drag and release to connect two points.",r:"Zone: press and drag to shade a box, for example a support area.",x:"Eraser: click a drawing to remove it."};
+var TOOLHINT={cursor:"Drag to move the chart, scroll or pinch to zoom.",h:"Horizontal line: click once to mark a support or resistance level.",t:"Trend line: hold and drag to connect two points.",r:"Zone: hold and drag to shade a box, for example a support area.",x:"Eraser: click a drawing to remove it."};
 var data=null,key="Nifty 50",group="India",range="1Y",type="Candles",on={SMA50:true,VOL:true},main=null,rsiC=null,mainSeries=null,lastBar=null,guard=false,tried={},liveQ={},tool="cursor",D={},prev=null,sig="";
 (function(){var q=new URLSearchParams(location.search).get("i");if(q&&LIVE[q]){key=q;for(var g in GROUPS)GROUPS[g].forEach(function(s){if(s[1].indexOf(q)>-1)group=g})}})();
 function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
@@ -167,13 +167,22 @@ function initDraw(){cv=$("draw");ctx=cv.getContext("2d");var start=null;
   start=p;cv.setPointerCapture(e.pointerId)});
  cv.addEventListener("pointermove",function(e){if(!start)return;var m=xy(e),p=pt(m.x,m.y);if(!p)return;prev={t:tool,a:start,b:p};redraw()});
  cv.addEventListener("pointerup",function(e){if(!start)return;var m=xy(e),p=pt(m.x,m.y),a=start;start=null;prev=null;
-  if(p){var A1=px(a),B1=px(p);if(A1&&B1&&Math.hypot(A1.x-B1.x,A1.y-B1.y)>6)(D[key]=D[key]||[]).push({t:tool,a:a,b:p})}setTool("cursor")});
+  /* A tap too short to draw a line must NOT disarm the tool: the tool stays
+     armed so the user can try again. Only a real drag switches back to cursor. */
+  if(p){var A1=px(a),B1=px(p);if(A1&&B1&&Math.hypot(A1.x-B1.x,A1.y-B1.y)>6){(D[key]=D[key]||[]).push({t:tool,a:a,b:p});setTool("cursor")}else redraw()}});
  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&tool!=="cursor"){start=null;setTool("cursor")}});
  /* keep drawings glued to the chart when the price scale moves */
  (function loop(){if(main&&mainSeries&&(D[key]||[]).length){var s2=[mainSeries.priceToCoordinate(1000),mainSeries.priceToCoordinate(1001),main.timeScale().logicalToCoordinate(0)].join("|");if(s2!==sig){sig=s2;redraw()}}requestAnimationFrame(loop)})()}
 /* ---------- events ---------- */
 function seg(id,cb){$(id).addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;this.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});cb(b.dataset.v)})}
 seg("rng",function(v){range=v;build()});seg("typ",function(v){type=v;build()});
+/* Double-click the chart (cursor tool) to reset the view, like TradingView:
+   back to the default range and a refitted price scale. */
+function resetView(){if(!main||!data||!data[key])return;var n=data[key].length;
+ main.timeScale().setVisibleLogicalRange({from:Math.max(0,n-COUNT[range]),to:n+3});
+ main.priceScale("right").applyOptions({autoScale:true});
+ if(rsiC)rsiC.timeScale().setVisibleLogicalRange({from:Math.max(0,n-COUNT[range]),to:n+3})}
+$("chartbox").addEventListener("dblclick",function(){if(tool==="cursor")resetView()});
 $("tabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;group=b.dataset.g;drawTabs();drawTiles()});
 $("tiles").addEventListener("click",function(e){var f=e.target.closest(".mk-tile.fill");if(f){if(e.target.closest("a"))return;cycleTip(f);return}
 var b=e.target.closest(".mk-tile");if(!b)return;key=b.dataset.k;setTool("cursor");drawTiles();build();var c=$("chartcard");if(c.getBoundingClientRect().top>innerHeight*.6)c.scrollIntoView({behavior:"smooth",block:"start"})});
@@ -181,6 +190,17 @@ $("tiles").addEventListener("keydown",function(e){if((e.key==="Enter"||e.key==="
 $("tools").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.id==="clr"){D[key]=[];redraw();return}setTool(b.dataset.t)});
 $("inds").addEventListener("change",function(e){var i=e.target;on[i.value]=i.checked;$("ihelp").innerHTML="<h3>"+esc(i.parentNode.textContent.trim())+"</h3><p>"+INFO[i.value]+"</p><p class=\"note\">Indicators describe the past. They are not buy or sell signals.</p>";build()});
 document.addEventListener("click",function(e){var d=document.querySelector(".dd[open]");if(d&&!d.contains(e.target))d.removeAttribute("open")});
+/* Indicators menu: opens upward (CSS) so the chart stays visible; closes by
+   itself after 5 seconds of no use. If the menu's top would sit above the
+   viewport, the page scrolls down just enough to bring it fully into view. */
+(function(){var dd=document.querySelector(".dd");if(!dd)return;var menu=$("inds"),timer=null;
+ function close(){dd.removeAttribute("open")}
+ function arm(){clearTimeout(timer);timer=setTimeout(close,5000)}
+ dd.addEventListener("toggle",function(){if(!dd.open){clearTimeout(timer);return}
+  var r=menu.getBoundingClientRect();
+  if(r.top<8)window.scrollBy(0,r.top-8);
+  arm()});
+ menu.addEventListener("pointerdown",arm);menu.addEventListener("click",arm);menu.addEventListener("change",arm)})();
 var SCR={screen:"most_capitalized",col:"valuation",mkt:"india"};window.WTscreener=screener;function screener(o){if(o)for(var k in o)SCR[k]=o[k];var b=$("scrbox");b.innerHTML='<div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div></div>';var s=document.createElement("script");s.src="https://s3.tradingview.com/external-embedding/embed-widget-screener.js";s.async=true;s.text=JSON.stringify({width:"100%",height:560,defaultColumn:SCR.col,defaultScreen:SCR.screen,market:SCR.mkt,showToolbar:false,colorTheme:document.documentElement.getAttribute("data-theme")==="dark"?"dark":"light",locale:"en"});b.firstChild.appendChild(s)}
 window.addEventListener("themechange",function(){build();screener()});
 window.addEventListener("resize",function(){if(main)main.applyOptions({width:Math.max(200,$("chartbox").clientWidth)});if(rsiC)rsiC.applyOptions({width:Math.max(200,$("rsibox").clientWidth)});redraw()});
@@ -202,7 +222,7 @@ drawTabs();initDraw();initTouchPan();
 fetch("/data/charts.json?t="+Date.now()).then(function(r){return r.json()}).then(function(j){data=j;Object.keys(data).forEach(function(k){data[k]=clean(data[k],k)})}).catch(function(){data={}}).then(function(){drawTiles();build()});
 /* ---------- tooltips and indicator explanations ---------- */
 (function(){
- var TIPS={cursor:"Cursor: move and zoom the chart.",h:"Horizontal line: marks support (below the price) or resistance (above it). Click once on the chart.",t:"Trend line: click a start point, then an end point.",r:"Zone: click two corners to shade a price area.",x:"Eraser: click a drawing to delete it."},LAB={cursor:"Cursor",h:"Line",t:"Trend",r:"Zone",x:"Erase",clr:"Clear"};
+ var TIPS={cursor:"Cursor: move and zoom the chart.",h:"Horizontal line: marks support (below the price) or resistance (above it). Click once on the chart.",t:"Trend line: hold and drag to draw.",r:"Zone: hold and drag to shade a price area.",x:"Eraser: click a drawing to delete it."},LAB={cursor:"Cursor",h:"Line",t:"Trend",r:"Zone",x:"Erase",clr:"Clear"};
  document.querySelectorAll("#tools button").forEach(function(b){var k=b.dataset.t||b.id;b.dataset.tip=TIPS[k]||"Clear all drawings on this chart.";b.removeAttribute("title");b.insertAdjacentHTML("beforeend",'<span class="tl">'+(LAB[k]||"Clear")+"</span>")});
  document.querySelectorAll("#chartcard .mk-bar [title]").forEach(function(b){b.dataset.tip=b.getAttribute("title");b.removeAttribute("title")});
  var m=$("inds");m.insertAdjacentHTML("beforeend",'<div class="ind-tip" id="indtip">Hover or tap an indicator to see what it means.</div>');
