@@ -1,4 +1,4 @@
-/* WealthyTrees site.js v28: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
+/* WealthyTrees site.js v29: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
 (function () {
   "use strict";
   var BD = "arorapriyansh";
@@ -197,28 +197,25 @@
   sync();
 })();
 
-/* Push notifications (OneSignal) — SINGLE popup only: the browser's
-   own permission prompt. No branded card, no second popup.
-   IMPORTANT: the OneSignal SDK is loaded and initialised on EVERY
-   mobile page load, whatever the permission state — because if the
-   permission was already granted earlier, init is what creates the
-   subscription silently (no popup needed, and none appears). Only
-   the first-tap prompt is gated on the permission still being
-   undecided ("default").
-   The prompt appears on the user's first tap anywhere on the page
-   (a tap is required — Chrome only shows the permission popup from
-   a user gesture). OneSignal first (it registers the subscription in
-   the same step); if its SDK is not ready right now, the browser's
-   own prompt instead — the subscription is then created on the next
-   app open, when the SDK init sees the permission granted. */
+/* Push notifications (OneSignal) — SIMPLE flow, one popup only:
+   App opens -> if not subscribed, the browser's own permission popup
+   appears right away -> Allow -> notifications start. Once subscribed,
+   the popup never appears again.
+   How it works: the OneSignal SDK is loaded and initialised on EVERY
+   mobile page load (whatever the permission state), so a subscription
+   is created whenever the permission is granted — silently, with no
+   popup. The popup itself is asked for only when the browser
+   permission is still undecided ("default"): we ask right after load,
+   and also on the first tap as a backup (Chrome only shows the popup
+   from a tap in some cases, so the tap guarantees it appears).
+   One service worker (sw.js) does both PWA caching and push. */
 (function () {
   var APP_ID = "852dcf6d-472f-45bf-8aae-c86c4478acde";
-  // Mobile only (same as the Install pill); desktop keeps the quiet default.
+  // Mobile only; desktop keeps the quiet default.
   var isMobile = false;
   try { isMobile = window.matchMedia("(max-width: 640px)").matches; } catch (e) {}
   if (!isMobile || !("Notification" in window)) return;
-  // iPhone, not yet installed as an app: web push cannot work here,
-  // so do not load anything or ask at all.
+  // iPhone, not yet installed as an app: web push cannot work here.
   var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent || "") && !window.MSStream;
   var installed = false;
   try {
@@ -226,9 +223,8 @@
       window.navigator.standalone === true;
   } catch (e) {}
   if (isIOS && !installed) return;
-  // Load the OneSignal SDK in the background and initialise it on
-  // every load — this creates the subscription whenever the browser
-  // permission is already granted, with no popup at all.
+  // Load the OneSignal SDK and initialise it on every load. This is
+  // what creates the subscription whenever the permission is granted.
   var s = document.createElement("script");
   s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
   s.defer = true;
@@ -238,24 +234,29 @@
     try {
       await OneSignal.init({
         appId: APP_ID,
-        serviceWorkerPath: "push/onesignal/OneSignalSDKWorker.js",
-        serviceWorkerParam: { scope: "/push/onesignal/" }
+        serviceWorkerPath: "sw.js",
+        serviceWorkerParam: { scope: "/" }
       });
     } catch (e) {}
   });
-  // Only ask if the browser has not been asked yet. If the permission
-  // is already granted (or denied), there is nothing to ask — init
-  // above handles the subscription on its own.
+  // Only ask when not subscribed yet (permission still undecided).
+  // Once allowed or denied, this never runs again — no more popups.
   if (Notification.permission !== "default") return;
-  // Ask once, on the first tap anywhere. Remove the listener right
-  // away so it never asks twice.
-  function onFirstTap() {
-    document.removeEventListener("click", onFirstTap, true);
+  // Ask for the permission: first try right after load (a short delay
+  // so the SDK has a moment to get ready), and also on the first tap
+  // as a backup. Asking happens once — whichever fires first wins,
+  // and the listener is removed right away so it never asks twice.
+  var asked = false;
+  function ask() {
+    if (asked) return;
+    asked = true;
+    document.removeEventListener("click", ask, true);
     var OS = window.OneSignal;
     if (OS && OS.Notifications && OS.Notifications.requestPermission) {
       try { OS.Notifications.requestPermission(); return; } catch (e) {}
     }
     try { Notification.requestPermission(); } catch (e) {}
   }
-  document.addEventListener("click", onFirstTap, true);
+  setTimeout(ask, 2000);
+  document.addEventListener("click", ask, true);
 })();

@@ -1,21 +1,24 @@
 /* WealthyTrees service worker — makes the site installable and fast.
    Phase 2: the key pages (paper, Markets, Learn) and their data are
    saved on the phone, so they open without internet too.
-   Push notifications live in a SEPARATE worker
-   (push/onesignal/OneSignalSDKWorker.js) so OneSignal manages its own
-   push subscription without any interference from this caching logic.
+   Push notifications (OneSignal) live in THIS one worker: OneSignal's
+   push code is loaded at the top, so a single service worker does
+   both PWA caching and push. One worker, one scope — simple. If the
+   OneSignal CDN is unreachable the PWA still works (push just stays
+   off) — hence the try/catch.
    CORE is cached on install (must succeed). EXTRA is best-effort, so
    one slow file never blocks the install.
    Pages and live data are network-first, so they stay fresh; the cache
    is only the fallback when the network fails. /data files are matched
    ignoring the ?t= cache-buster, so a saved brief/charts file is found.
    Bump CACHE whenever the precached shell files change (their ?v=). */
-var CACHE = "wealthytrees-v4";
+try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) {}
+var CACHE = "wealthytrees-v5";
 var CORE = [
   "/",
   "/css/style.css?v=25",
   "/css/design.css?v=9",
-  "/js/site.js?v=54",
+  "/js/site.js?v=55",
   "/assets/logo.svg",
   "/manifest.webmanifest",
   "/assets/icons/icon-192.png",
