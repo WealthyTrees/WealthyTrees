@@ -1,4 +1,4 @@
-/* WealthyTrees site.js v22: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
+/* WealthyTrees site.js v23: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
 (function () {
   "use strict";
   var BD = "arorapriyansh";
@@ -199,13 +199,28 @@
 
 /* Push notifications (OneSignal) — a branded prompt card on first app
    open (mobile only). Allow triggers the browser permission; Not now
-   hides it for 7 days. Nothing is sent until the user allows. */
+   hides it for 7 days. Nothing is sent until the user allows.
+   The card is shown from the browser's own permission state, NOT from
+   OneSignal's init — so it appears even if the OneSignal SDK is slow
+   or fails to load. On iPhone, web push only works inside the installed
+   app, so a not-yet-installed iPhone gets install steps instead. */
 (function () {
   var APP_ID = "852dcf6d-472f-45bf-8aae-c86c4478acde";
   // Mobile only (same as the Install pill); desktop keeps the quiet default.
   var isMobile = false;
   try { isMobile = window.matchMedia("(max-width: 640px)").matches; } catch (e) {}
   if (!isMobile || !("Notification" in window)) return;
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent || "") && !window.MSStream;
+  var installed = false;
+  try {
+    installed = window.matchMedia("(display-mode: standalone)").matches ||
+      window.navigator.standalone === true;
+  } catch (e) {}
+  // Respect a recent "Not now" (7 days).
+  var snoozed = 0;
+  try { snoozed = +localStorage.getItem("wt-notif-snooze") || 0; } catch (e) {}
+  if (Date.now() - snoozed < 7 * 86400000) return;
+  // Load the OneSignal SDK in the background (for the actual subscription).
   var s = document.createElement("script");
   s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
   s.defer = true;
@@ -218,36 +233,62 @@
         serviceWorkerPath: "sw.js",
         serviceWorkerParam: { scope: "/" }
       });
-    } catch (e) { return; }
-    // Only ask if the browser has not been asked yet.
-    var perm = "default";
-    try { perm = OneSignal.Notifications.permission; } catch (e) {}
-    if (perm !== "default") return;
-    // Respect a recent "Not now" (7 days).
-    var snoozed = 0;
-    try { snoozed = +localStorage.getItem("wt-notif-snooze") || 0; } catch (e) {}
-    if (Date.now() - snoozed < 7 * 86400000) return;
-    // Show the card a few seconds after load, so it never blocks the first paint.
-    setTimeout(showCard, 3000);
-    function showCard() {
-      try { if (OneSignal.Notifications.permission !== "default") return; } catch (e) { return; }
-      var card = document.createElement("div");
-      card.className = "wt-notif";
-      card.innerHTML = '<div class="wt-notif-top"><img src="/assets/logo.svg" alt="" width="44" height="44">' +
-        '<div><b>Market updates on your phone?</b>' +
-        '<span>THE 9:15, market opens &amp; closes, and one small lesson a day — catchy, in 2 minutes.</span></div></div>' +
-        '<div class="wt-notif-btns"><button type="button" class="wt-notif-allow">Allow</button>' +
-        '<button type="button" class="wt-notif-later">Not now</button></div>';
-      card.querySelector(".wt-notif-allow").onclick = function () {
-        try { OneSignal.Notifications.requestPermission(); } catch (e) {}
-        remove();
-      };
-      card.querySelector(".wt-notif-later").onclick = function () {
-        try { localStorage.setItem("wt-notif-snooze", String(Date.now())); } catch (e) {}
-        remove();
-      };
-      function remove() { if (card.parentNode) card.parentNode.removeChild(card); }
-      document.body.appendChild(card);
-    }
+    } catch (e) {}
   });
+  // Show the card a few seconds after load — do NOT wait for OneSignal.
+  setTimeout(showCard, 3000);
+  function showCard() {
+    // iPhone, not yet installed as an app: web push cannot work here.
+    // Show the install steps instead of an Allow button that would do nothing.
+    if (isIOS && !installed) {
+      showInstallCard();
+      return;
+    }
+    // Only ask if the browser has not been asked yet.
+    if (Notification.permission !== "default") return;
+    var card = document.createElement("div");
+    card.className = "wt-notif";
+    card.innerHTML = '<div class="wt-notif-top"><img src="/assets/logo.svg" alt="" width="44" height="44">' +
+      '<div><b>Market updates on your phone?</b>' +
+      '<span>THE 9:15, market opens &amp; closes, and one small lesson a day — catchy, in 2 minutes.</span></div></div>' +
+      '<div class="wt-notif-btns"><button type="button" class="wt-notif-allow">Allow</button>' +
+      '<button type="button" class="wt-notif-later">Not now</button></div>';
+    card.querySelector(".wt-notif-allow").onclick = function () {
+      remove();
+      // Trigger the browser permission prompt via OneSignal.
+      // If the SDK is not ready yet, retry briefly.
+      requestPerm(0);
+      function requestPerm(attempt) {
+        var OS = window.OneSignal;
+        if (OS && OS.Notifications && OS.Notifications.requestPermission) {
+          try { OS.Notifications.requestPermission(); } catch (e) {}
+          return;
+        }
+        if (attempt < 10) setTimeout(function () { requestPerm(attempt + 1); }, 500);
+      }
+    };
+    card.querySelector(".wt-notif-later").onclick = function () {
+      try { localStorage.setItem("wt-notif-snooze", String(Date.now())); } catch (e) {}
+      remove();
+    };
+    function remove() { if (card.parentNode) card.parentNode.removeChild(card); }
+    document.body.appendChild(card);
+  }
+  function showInstallCard() {
+    var card = document.createElement("div");
+    card.className = "wt-notif";
+    card.innerHTML = '<div class="wt-notif-top"><img src="/assets/logo.svg" alt="" width="44" height="44">' +
+      '<div><b>Notifications on your iPhone?</b>' +
+      '<span>First install the app: tap Share below, then <b>Add to Home Screen</b>. Then open the app and allow notifications there.</span></div></div>' +
+      '<div class="wt-notif-btns"><button type="button" class="wt-notif-allow">Got it</button>' +
+      '<button type="button" class="wt-notif-later">Not now</button></div>';
+    card.querySelector(".wt-notif-allow").onclick = function () {
+      if (card.parentNode) card.parentNode.removeChild(card);
+    };
+    card.querySelector(".wt-notif-later").onclick = function () {
+      try { localStorage.setItem("wt-notif-snooze", String(Date.now())); } catch (e) {}
+      if (card.parentNode) card.parentNode.removeChild(card);
+    };
+    document.body.appendChild(card);
+  }
 })();
