@@ -53,7 +53,7 @@ function sma(a,n){var o=[],s=0;for(var i=0;i<a.length;i++){s+=a[i].close;if(i>=n
 function ema(a,n){var k=2/(n+1),o=[],e=null;for(var i=0;i<a.length;i++){e=e===null?a[i].close:a[i].close*k+e*(1-k);if(i>=n-1)o.push({time:a[i].time,value:e})}return o}
 function bb(a,n,m){var u=[],l=[];for(var i=n-1;i<a.length;i++){var s=0,q=0,j;for(j=i-n+1;j<=i;j++)s+=a[j].close;var mean=s/n;for(j=i-n+1;j<=i;j++)q+=Math.pow(a[j].close-mean,2);var sd=Math.sqrt(q/n);u.push({time:a[i].time,value:mean+m*sd});l.push({time:a[i].time,value:mean-m*sd})}return[u,l]}
 function rsi(a,n){var o=[],g=0,l=0;for(var i=1;i<a.length;i++){var d=a[i].close-a[i-1].close,up=d>0?d:0,dn=d<0?-d:0;if(i<=n){g+=up;l+=dn;if(i===n){g/=n;l/=n;o.push({time:a[i].time,value:l===0?100:100-100/(1+g/l)})}}else{g=(g*(n-1)+up)/n;l=(l*(n-1)+dn)/n;o.push({time:a[i].time,value:l===0?100:100-100/(1+g/l)})}}return o}
-function base(el,h){return{width:Math.max(200,el.clientWidth),height:h,layout:{background:{color:"transparent"},textColor:css("--mute")},grid:{vertLines:{color:css("--line")},horzLines:{color:css("--line")}},rightPriceScale:{borderColor:css("--line")},timeScale:{borderColor:css("--line")},handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:false,vertTouchDrag:false},handleScale:{mouseWheel:true,pinch:true,axisPressedMouseMove:true,axisDoubleClickReset:true}}}
+function base(el,h){return{width:Math.max(200,el.clientWidth),height:h,layout:{background:{color:"transparent"},textColor:css("--mute")},grid:{vertLines:{color:css("--line")},horzLines:{color:css("--line")}},rightPriceScale:{borderColor:css("--line")},timeScale:{borderColor:css("--line")},handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:false,vertTouchDrag:true},handleScale:{mouseWheel:true,pinch:true,axisPressedMouseMove:true,axisDoubleClickReset:true}}}
 /* numbers for a key: last price and change % (uses live quote when present) */
 function stat(k){var d=data&&data[k];if(!d||d.length<2){var z=liveQ[k];return z&&z.price&&z.prev?{price:z.price,chg:(z.price-z.prev)/z.prev*100}:null}var n=d.length,l=d[n-1],p=d[n-2],price=l.close,pc=p.close,q=liveQ[k];
  if(q&&q.price){price=q.price;if(q.day>l.time)pc=l.close}
@@ -139,12 +139,15 @@ function dist(s,x,y){if(s.t==="h"){var py=mainSeries.priceToCoordinate(s.p);retu
  if(s.t==="r"){var x1=Math.min(a.x,b.x),x2=Math.max(a.x,b.x),y1=Math.min(a.y,b.y),y2=Math.max(a.y,b.y);return(x>=x1&&x<=x2&&y>=y1&&y<=y2)?0:1e9}
  var dx=b.x-a.x,dy=b.y-a.y,L=dx*dx+dy*dy,t=L?Math.max(0,Math.min(1,((x-a.x)*dx+(y-a.y)*dy)/L)):0;return Math.hypot(x-(a.x+t*dx),y-(a.y+t*dy))}
 function setTool(t){tool=t;prev=null;document.querySelectorAll("#tools [data-t]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.t===t)});cv.style.pointerEvents=t==="cursor"?"none":"auto";cv.style.cursor=t==="x"?"pointer":"crosshair";$("hint").textContent=TOOLHINT[t];redraw()}
-/* Touch-drag pan (phones/tablets): the library's own touch drag does not move the
-   visible range on this page, so pan manually with one finger. The draw canvas sits
-   above #chartbox when a drawing tool is active, so drawing still captures the touch. */
+/* Touch-drag pan (phones/tablets): one finger moves the chart. The library's own
+   horizontal touch drag is off (it drops slow drags), so pan time left/right here.
+   Vertical drags are left to the library (vertTouchDrag), which moves the price
+   scale — but only once autoScale is off, so switch it off on first touch. A new
+   symbol/range rebuilds the chart, which turns autoScale back on and refits. */
 function initTouchPan(){var bx=$("chartbox");if(!bx||bx.__wtTouch)return;bx.__wtTouch=1;
  var sx=null, sf=null, st=null;
  bx.addEventListener("touchstart",function(e){if(e.touches.length!==1||!main)return;
+  try{main.priceScale("right").applyOptions({autoScale:false})}catch(_){}
   var r=main.timeScale().getVisibleLogicalRange();if(!r)return;
   sx=e.touches[0].clientX;sf=r.from;st=r.to;},{passive:true});
  bx.addEventListener("touchmove",function(e){if(sx===null||e.touches.length!==1||!main)return;
