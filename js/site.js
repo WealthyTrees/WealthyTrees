@@ -1,4 +1,4 @@
-/* WealthyTrees site.js v23: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
+/* WealthyTrees site.js v24: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
 (function () {
   "use strict";
   var BD = "arorapriyansh";
@@ -230,8 +230,8 @@
     try {
       await OneSignal.init({
         appId: APP_ID,
-        serviceWorkerPath: "sw.js",
-        serviceWorkerParam: { scope: "/" }
+        serviceWorkerPath: "push/onesignal/OneSignalSDKWorker.js",
+        serviceWorkerParam: { scope: "/push/onesignal/" }
       });
     } catch (e) {}
   });
