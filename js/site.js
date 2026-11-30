@@ -1,4 +1,4 @@
-/* WealthyTrees site.js v21: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator */
+/* WealthyTrees site.js v22: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
 (function () {
   "use strict";
   var BD = "arorapriyansh";
@@ -64,7 +64,7 @@
 })();
 
 (function () {
-  var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/css/design.css?v=8"; document.head.appendChild(l);
+  var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/css/design.css?v=9"; document.head.appendChild(l);
   var s = document.createElement("script"); s.src = "/js/design.js?v=2"; s.defer = true; document.body.appendChild(s);
   var m = document.createElement("link"); m.rel = "stylesheet"; m.href = "/css/motion.css?v=9"; document.head.appendChild(m);
   var ms = document.createElement("script"); ms.src = "/js/motion.js?v=10"; ms.defer = true; document.body.appendChild(ms);
@@ -195,4 +195,59 @@
   window.addEventListener("online", sync);
   window.addEventListener("offline", sync);
   sync();
+})();
+
+/* Push notifications (OneSignal) — a branded prompt card on first app
+   open (mobile only). Allow triggers the browser permission; Not now
+   hides it for 7 days. Nothing is sent until the user allows. */
+(function () {
+  var APP_ID = "852dcf6d-472f-45bf-8aae-c86c4478acde";
+  // Mobile only (same as the Install pill); desktop keeps the quiet default.
+  var isMobile = false;
+  try { isMobile = window.matchMedia("(max-width: 640px)").matches; } catch (e) {}
+  if (!isMobile || !("Notification" in window)) return;
+  var s = document.createElement("script");
+  s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+  s.defer = true;
+  document.head.appendChild(s);
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  window.OneSignalDeferred.push(async function (OneSignal) {
+    try {
+      await OneSignal.init({
+        appId: APP_ID,
+        serviceWorkerPath: "sw.js",
+        serviceWorkerParam: { scope: "/" }
+      });
+    } catch (e) { return; }
+    // Only ask if the browser has not been asked yet.
+    var perm = "default";
+    try { perm = OneSignal.Notifications.permission; } catch (e) {}
+    if (perm !== "default") return;
+    // Respect a recent "Not now" (7 days).
+    var snoozed = 0;
+    try { snoozed = +localStorage.getItem("wt-notif-snooze") || 0; } catch (e) {}
+    if (Date.now() - snoozed < 7 * 86400000) return;
+    // Show the card a few seconds after load, so it never blocks the first paint.
+    setTimeout(showCard, 3000);
+    function showCard() {
+      try { if (OneSignal.Notifications.permission !== "default") return; } catch (e) { return; }
+      var card = document.createElement("div");
+      card.className = "wt-notif";
+      card.innerHTML = '<div class="wt-notif-top"><img src="/assets/logo.svg" alt="" width="44" height="44">' +
+        '<div><b>Market updates on your phone?</b>' +
+        '<span>THE 9:15, market opens &amp; closes, and one small lesson a day — catchy, in 2 minutes.</span></div></div>' +
+        '<div class="wt-notif-btns"><button type="button" class="wt-notif-allow">Allow</button>' +
+        '<button type="button" class="wt-notif-later">Not now</button></div>';
+      card.querySelector(".wt-notif-allow").onclick = function () {
+        try { OneSignal.Notifications.requestPermission(); } catch (e) {}
+        remove();
+      };
+      card.querySelector(".wt-notif-later").onclick = function () {
+        try { localStorage.setItem("wt-notif-snooze", String(Date.now())); } catch (e) {}
+        remove();
+      };
+      function remove() { if (card.parentNode) card.parentNode.removeChild(card); }
+      document.body.appendChild(card);
+    }
+  });
 })();
