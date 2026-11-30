@@ -45,7 +45,7 @@
 .mk-tools button[aria-pressed=true]{background:var(--btn);color:var(--btn-fg)}
 .mk-tools svg{width:20px;height:20px}.mk-tools hr{width:100%;border:0;border-top:1px solid var(--line);margin:.2rem 0}
 .mk-stage{position:relative;flex:1;min-width:0;height:440px}
-#draw{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#draw{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
 #chartbox,#rsibox{touch-action:none}
 .mk-sub{padding:.5rem 1rem;border-top:1px solid var(--line);font-size:.84rem;color:var(--mute)}
 .mk-rsi{height:150px;border-top:1px solid var(--line)}
