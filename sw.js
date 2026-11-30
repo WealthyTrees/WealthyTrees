@@ -1,36 +1,49 @@
 /* WealthyTrees service worker — makes the site installable and fast.
-   App shell is cached on install, so repeat visits open instantly.
-   Pages and live data (prices, news) are network-first, so they stay
-   fresh; the cache is only the fallback when the network fails.
+   Phase 2: the key pages (paper, Markets, Learn) and their data are
+   saved on the phone, so they open without internet too.
+   CORE is cached on install (must succeed). EXTRA is best-effort, so
+   one slow file never blocks the install.
+   Pages and live data are network-first, so they stay fresh; the cache
+   is only the fallback when the network fails. /data files are matched
+   ignoring the ?t= cache-buster, so a saved brief/charts file is found.
    Bump CACHE whenever the precached shell files change (their ?v=). */
-var CACHE = "wealthytrees-v1";
-var SHELL = [
+var CACHE = "wealthytrees-v2";
+var CORE = [
   "/",
   "/css/style.css?v=25",
-  "/css/design.css?v=7",
-  "/js/site.js?v=46",
+  "/css/design.css?v=8",
+  "/js/site.js?v=47",
   "/assets/logo.svg",
   "/manifest.webmanifest",
   "/assets/icons/icon-192.png",
-  "/assets/icons/icon-512.png"
+  "/assets/icons/icon-512.png",
+  "/offline.html"
 ];
-
-var OFFLINE_HTML = "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\">" +
-  "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">" +
-  "<title>WealthyTrees — you are offline</title><style>" +
-  "body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;" +
-  "background:#0e1f1a;color:#e8f0eb;font:17px/1.6 Inter,system-ui,sans-serif;text-align:center}" +
-  "main{max-width:26rem;padding:2rem}h1{font-family:Georgia,serif;font-size:1.6rem;margin:.2rem 0}" +
-  "p{color:#b8c8bf}a{color:#3ecf8e}</style></head><body><main>" +
-  "<h1>WealthyTrees</h1><p>You are offline right now.</p>" +
-  "<p>Pages you have already opened will still work. For fresh news and " +
-  "live prices, check your connection and try again.</p>" +
-  "<p><a href=\"/\">Try the homepage again</a></p></main></body></html>";
+var EXTRA = [
+  "/pages/the-915.html",
+  "/pages/markets.html",
+  "/pages/learn.html",
+  "/assets/logo-dark.svg",
+  "/data/brief.json",
+  "/data/charts.json",
+  "/css/markets.css?v=15",
+  "/css/notebook.css?v=18",
+  "/css/edition.css?v=12",
+  "/js/markets.js?v=16",
+  "/js/notebook.js?v=14",
+  "/js/lightweight-charts.standalone.production.js?v=1",
+  "/js/edition.js?v=18"
+];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(
-    caches.open(CACHE).then(function (c) { return c.addAll(SHELL); })
-      .then(function () { return self.skipWaiting(); })
+    caches.open(CACHE).then(function (c) {
+      return c.addAll(CORE).then(function () {
+        return Promise.all(EXTRA.map(function (u) {
+          return c.add(u).catch(function () {});
+        }));
+      });
+    }).then(function () { return self.skipWaiting(); })
   );
 });
 
@@ -64,9 +77,11 @@ self.addEventListener("fetch", function (e) {
       }).catch(function () {
         return caches.match(req).then(function (hit) {
           if (hit) return hit;
-          return caches.match("/").then(function (home) {
-            return home || new Response(OFFLINE_HTML,
-              { headers: { "Content-Type": "text/html" } });
+          return caches.match("/offline.html").then(function (off) {
+            return off || caches.match("/").then(function (home) {
+              return home || new Response("You are offline.",
+                { headers: { "Content-Type": "text/plain" } });
+            });
           });
         });
       })
@@ -74,8 +89,10 @@ self.addEventListener("fetch", function (e) {
     return;
   }
 
-  /* Live data (prices, charts, brief): fresh first, stale cache if offline. */
+  /* Live data (prices, charts, brief): fresh first, saved copy if offline.
+     /data files ignore the ?t= cache-buster when matching the cache. */
   if (isLiveData(url)) {
+    var ignoreSearch = url.pathname.indexOf("/data/") === 0;
     e.respondWith(
       fetch(req).then(function (res) {
         if (res && res.ok) {
@@ -83,7 +100,9 @@ self.addEventListener("fetch", function (e) {
           caches.open(CACHE).then(function (c) { c.put(req, copy); });
         }
         return res;
-      }).catch(function () { return caches.match(req); })
+      }).catch(function () {
+        return caches.match(req, { ignoreSearch: ignoreSearch });
+      })
     );
     return;
   }

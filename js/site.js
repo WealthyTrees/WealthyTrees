@@ -1,4 +1,4 @@
-/* WealthyTrees site.js v20: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install */
+/* WealthyTrees site.js v21: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator */
 (function () {
   "use strict";
   var BD = "arorapriyansh";
@@ -64,7 +64,7 @@
 })();
 
 (function () {
-  var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/css/design.css?v=7"; document.head.appendChild(l);
+  var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/css/design.css?v=8"; document.head.appendChild(l);
   var s = document.createElement("script"); s.src = "/js/design.js?v=2"; s.defer = true; document.body.appendChild(s);
   var m = document.createElement("link"); m.rel = "stylesheet"; m.href = "/css/motion.css?v=9"; document.head.appendChild(m);
   var ms = document.createElement("script"); ms.src = "/js/motion.js?v=10"; ms.defer = true; document.body.appendChild(ms);
@@ -178,4 +178,21 @@
 
   /* iOS Safari never fires beforeinstallprompt — offer the hint instead. */
   if (isIOS && !installed) showPill();
+})();
+
+/* Offline indicator — a slim strip under the header while the phone
+   has no connection, so saved (possibly stale) data is not mistaken
+   for live data. */
+(function () {
+  var header = document.querySelector("header");
+  if (!header) return;
+  var bar = document.createElement("div");
+  bar.className = "wt-offline";
+  bar.textContent = "You're offline — showing saved pages and prices.";
+  bar.hidden = true;
+  header.after(bar);
+  function sync() { bar.hidden = navigator.onLine; }
+  window.addEventListener("online", sync);
+  window.addEventListener("offline", sync);
+  sync();
 })();

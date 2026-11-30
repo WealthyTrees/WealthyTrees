@@ -105,3 +105,7 @@ header.sm .clock{height:34px;padding:0 .8rem}
 .wt-ios-hint .wt-ios-ok{margin-top:.7rem;padding:.5rem 1.1rem;font-size:.9rem}
 @media(min-width:641px){.wt-install,.wt-ios-hint{display:none}}
 @media(prefers-reduced-motion:reduce){.wt-install{transition:none}}
+
+/* v23: offline indicator strip under the header (shown only when offline) */
+.wt-offline{background:#fdf6dd;color:#0f3d2e;font-size:.85rem;font-weight:600;text-align:center;padding:.45rem 1rem;border-bottom:1px solid #e0b04f}
+.wt-offline[hidden]{display:none}
