@@ -1,4 +1,4 @@
-/* WealthyTrees site.js v29: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
+/* WealthyTrees site.js v30: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
 (function () {
   "use strict";
   var BD = "arorapriyansh";
@@ -212,8 +212,11 @@
 (function () {
   var APP_ID = "852dcf6d-472f-45bf-8aae-c86c4478acde";
   // Mobile only; desktop keeps the quiet default.
+  // Test hook: ?testpush=1 enables the flow on desktop too, so the
+  // whole subscription can be verified in a desktop browser.
   var isMobile = false;
   try { isMobile = window.matchMedia("(max-width: 640px)").matches; } catch (e) {}
+  try { if (/[?&]testpush=1/.test(location.search)) isMobile = true; } catch (e) {}
   if (!isMobile || !("Notification" in window)) return;
   // iPhone, not yet installed as an app: web push cannot work here.
   var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent || "") && !window.MSStream;

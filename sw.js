@@ -18,7 +18,7 @@ var CORE = [
   "/",
   "/css/style.css?v=25",
   "/css/design.css?v=9",
-  "/js/site.js?v=55",
+  "/js/site.js?v=56",
   "/assets/logo.svg",
   "/manifest.webmanifest",
   "/assets/icons/icon-192.png",
