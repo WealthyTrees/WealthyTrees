@@ -1,4 +1,4 @@
-/* WealthyTrees site.js v19: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders */
+/* WealthyTrees site.js v20: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install */
 (function () {
   "use strict";
   var BD = "arorapriyansh";
@@ -64,7 +64,7 @@
 })();
 
 (function () {
-  var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/css/design.css?v=6"; document.head.appendChild(l);
+  var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/css/design.css?v=7"; document.head.appendChild(l);
   var s = document.createElement("script"); s.src = "/js/design.js?v=2"; s.defer = true; document.body.appendChild(s);
   var m = document.createElement("link"); m.rel = "stylesheet"; m.href = "/css/motion.css?v=9"; document.head.appendChild(m);
   var ms = document.createElement("script"); ms.src = "/js/motion.js?v=10"; ms.defer = true; document.body.appendChild(ms);
@@ -89,4 +89,93 @@
 (function () {
   var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/css/sprout-ai.css?v=7"; document.head.appendChild(l);
   var s = document.createElement("script"); s.src = "/js/sprout-ai.js?v=6"; s.defer = true; document.body.appendChild(s);
+})();
+
+/* PWA — installable app: manifest + theme colour, service worker,
+   Install pill in the theme bar (mobile only) + iOS hint. */
+(function () {
+  function mkLink(rel, href) {
+    var l = document.createElement("link");
+    l.rel = rel; l.href = href;
+    document.head.appendChild(l);
+  }
+  mkLink("manifest", "/manifest.webmanifest");
+  mkLink("apple-touch-icon", "/assets/icons/apple-touch-icon.png");
+  if (!document.querySelector('meta[name="theme-color"]')) {
+    var tc = document.createElement("meta");
+    tc.name = "theme-color"; tc.content = "#0f3d2e";
+    document.head.appendChild(tc);
+  }
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
+  }
+
+  var deferredPrompt = null;
+  var installed = false;
+  try {
+    installed = window.matchMedia("(display-mode: standalone)").matches ||
+      window.navigator.standalone === true;
+  } catch (e) {}
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent || "") && !window.MSStream;
+  var pill = null, hint = null;
+
+  function showPill() {
+    if (pill || installed) return;
+    var bar = document.querySelector(".themebar .wrap");
+    if (!bar) return;
+    pill = document.createElement("button");
+    pill.type = "button";
+    pill.className = "wt-install";
+    pill.textContent = "\u2193 Install app";
+    pill.setAttribute("aria-label", "Install the WealthyTrees app");
+    pill.onclick = onInstallTap;
+    bar.insertBefore(pill, bar.firstChild);
+  }
+
+  function hidePill() {
+    if (pill && pill.parentNode) pill.parentNode.removeChild(pill);
+    pill = null;
+  }
+
+  function onInstallTap() {
+    if (deferredPrompt) {
+      var p = deferredPrompt;
+      deferredPrompt = null;
+      p.prompt();
+      if (p.userChoice) p.userChoice.then(function () { hidePill(); });
+      else hidePill();
+      return;
+    }
+    if (isIOS) showIOSHint();
+  }
+
+  function showIOSHint() {
+    if (hint) return;
+    hint = document.createElement("div");
+    hint.className = "wt-ios-hint";
+    hint.innerHTML = '<b>Install WealthyTrees on your iPhone</b>' +
+      'Tap the Share button below, then choose <b>Add to Home Screen</b>. ' +
+      'The app will open full-screen, like a real app.' +
+      '<br><button type="button" class="btn wt-ios-ok">Got it</button>';
+    hint.querySelector(".wt-ios-ok").onclick = function () {
+      if (hint && hint.parentNode) hint.parentNode.removeChild(hint);
+      hint = null;
+    };
+    document.body.appendChild(hint);
+  }
+
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    if (!installed) showPill();
+  });
+  window.addEventListener("appinstalled", function () {
+    installed = true; deferredPrompt = null; hidePill();
+  });
+
+  /* iOS Safari never fires beforeinstallprompt — offer the hint instead. */
+  if (isIOS && !installed) showPill();
 })();
