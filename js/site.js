@@ -1,4 +1,4 @@
-/* WealthyTrees site.js v25: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
+/* WealthyTrees site.js v26: theme bar (under header), IST clock + market status, newsletter box, design + Daily Edition loaders, PWA install, offline indicator, push notification prompt */
 (function () {
   "use strict";
   var BD = "arorapriyansh";
@@ -255,23 +255,20 @@
       '<button type="button" class="wt-notif-later">Not now</button></div>';
     card.querySelector(".wt-notif-allow").onclick = function () {
       remove();
-      // Trigger the browser permission prompt via OneSignal (which also
-      // registers the subscription in the same step). If the SDK is not
-      // ready yet, retry briefly; if it never becomes ready (slow or
-      // blocked), fall back to the browser's own permission prompt, so
-      // the tap always does something. With the native prompt the
-      // subscription is then created on the next app open, when the
-      // SDK init runs and sees the permission already granted.
-      requestPerm(0);
-      function requestPerm(attempt) {
-        var OS = window.OneSignal;
-        if (OS && OS.Notifications && OS.Notifications.requestPermission) {
-          try { OS.Notifications.requestPermission(); } catch (e) {}
-          return;
-        }
-        if (attempt < 10) { setTimeout(function () { requestPerm(attempt + 1); }, 500); return; }
-        try { Notification.requestPermission(); } catch (e) {}
+      // Ask for the permission NOW, inside this tap. Chrome only shows
+      // the permission popup when it is asked from a tap (a user
+      // gesture) — asking later, after a retry delay, is silently
+      // ignored, which is why the browser popup never appeared even
+      // though the card's Allow was tapped many times.
+      // OneSignal first (it registers the subscription in the same
+      // step); if its SDK is not ready right now, use the browser's
+      // own prompt instead — the subscription is then created on the
+      // next app open, when the SDK init sees the permission granted.
+      var OS = window.OneSignal;
+      if (OS && OS.Notifications && OS.Notifications.requestPermission) {
+        try { OS.Notifications.requestPermission(); return; } catch (e) {}
       }
+      try { Notification.requestPermission(); } catch (e) {}
     };
     card.querySelector(".wt-notif-later").onclick = function () {
       try { localStorage.setItem("wt-notif-snooze", String(Date.now())); } catch (e) {}
