@@ -1,111 +1,111 @@
 {
- "date": "Monday, 30 November 2026",
+ "date": "Tuesday, 01 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,951",
-   "change": 1.34
+   "value": "26,151",
+   "change": 2.12
   },
   {
    "name": "SENSEX",
-   "value": "84,581",
-   "change": 1.49
+   "value": "85,021",
+   "change": 2.02
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,675",
-   "change": 0.17
+   "value": "3,658",
+   "change": -0.29
   },
   {
    "name": "CRUDE WTI",
-   "value": "$83.9",
-   "change": 1.02
+   "value": "$82.4",
+   "change": -0.85
   },
   {
    "name": "USD/INR",
-   "value": "92.45",
-   "change": -0.57
+   "value": "92.29",
+   "change": -0.74
   },
   {
    "name": "S&P 500",
-   "value": "7,297",
-   "change": 1.6
+   "value": "7,347",
+   "change": 0.68
   },
   {
    "name": "NASDAQ",
-   "value": "24,130",
-   "change": 2.31
+   "value": "24,434",
+   "change": 1.26
   },
   {
    "name": "DOW",
-   "value": "50,775",
-   "change": 1.18
+   "value": "50,899",
+   "change": 0.24
   }
  ],
  "items": [
   {
    "category": "Equity",
-   "title": "Indian Equities Register Historic Monthly Gains in November",
-   "summary": "Indian stock markets concluded November with their largest monthly gains since the COVID recovery period, driven by record foreign institutional investor inflows. The BSE Sensex advanced 13 percent and the Nifty climbed 12 percent over the month. This surge propelled the total market capitalization of Indian equities to $5.55 trillion, making local markets a notable global outperformer compared to several international indices.",
-   "why": "Tracking broad market returns helps investors understand momentum, market breadth, and the impact of institutional capital inflows on overall equity valuations.",
-   "source": "LinkedIn",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFVhcEtvcDUzRFZtdlZWcHA5R2t3ZlRNNzB2TEd5LTNMbHJ5aTA0b1gxZDF0dlNIVE1HanNEeE1uVzdQaFhMSm5VWllqRUF4QVVDNzVhWVBRaW4tYTE3UnJnUXlDa2FKbXRvQnlpMlhYMndUQjZsX3pUOUZNQUcyTklGSGpic051MHMtaUlMUnVQSzdKTjA0cEZEbUliSE81?oc=5"
+   "title": "India Tops Global IPO Activity with 46 Listings in October",
+   "summary": "India recorded 46 initial public offerings in October, making it the largest market globally for fresh stock listings. During the month, companies collectively raised approximately USD 4.9 billion through these primary market offerings. This surge highlights robust capital-raising activity and high investor participation in newly listed domestic enterprises.",
+   "why": "Tracking primary market volumes helps investors gauge corporate appetite for expansion and overall liquidity in the financial system.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms"
   },
   {
    "category": "Economy",
-   "title": "RBI Faces Tough Policy Choice Amid Rising Inflation Pressures",
-   "summary": "The Reserve Bank of India faces a central policy dilemma as food and fuel inflation figures exceed the mandated tolerance band, largely pressured by festive-season demand. Analysts and major banking research teams are debating whether the central bank will raise the benchmark repo rate by 25 or 50 basis points during its upcoming monetary policy meeting. Higher interest rates are expected to directly increase borrowing costs and consumer equated monthly installments for home and auto loans.",
-   "why": "Central bank interest rate decisions directly influence borrowing costs, corporate profitability, bond yields, and overall stock market liquidity.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeVhRRktlV1JnOURGTHlYUmVoSWdOVExDWW13R2tYQ2g1TzZhN0hWSjhIOVVxTGpDVlBVZ0JoLXJJbUExa0J6cGs3bjcwaUFDb3FtbWtBd1k3T19PelFZOUV6aWhlcExOUmh6cjBYMzZCbkJxcXVLZmxxTlBPVEFFYnJZSHBsQWRyeXpXX0M0Q1lPb3lfeW5xZEYwcFJVaXZyWUVWNnhqcDAxd3d4V29QLTZzNlVpaUxuazBvMi1zQXlUb3VBeFROVjBUYVFteXfSAdQBQVVfeXFMTThCcnpLSDhOaEFqaU5wVk1IVExZa3JqT04yblRJTHFSTlpXX3Zxejh1ZUYtWTJHYmprU2xRX3ZhcTB3SHdJNzJCQkNXRjRmVUtSSHlKSzktcF95Tm04aFlmeGs5QWNEZVlXYm8zTVZGYk5jbE5feWZPVTdHamZnSHhXSTFRYlpFRkxkd0JIZUMxUnNTblFXeFpKazBOWGxxcks1cHJjQU45VWZWcXVocGdnejlhbTYyajJGVG1SdVU3SmtyT0xXMGlwTGZxbG1UYktldHA?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street Prepares for 23-Hour Trading Starting December",
-   "summary": "Major US stock exchanges, including Nasdaq and NYSE Arca, are finalizing preparations to introduce 23-hour trading sessions, operating five days a week starting December 6, 2026. This significant extension in trading windows will give international participants, including investors based in India, greater flexibility to react to corporate earnings and economic releases outside traditional US hours. The move reflects a growing demand for continuous global market access.",
-   "why": "Extended trading hours alter how global news is priced in real time, affecting overnight sentiment and cross-border portfolio management.",
+   "title": "Rupee Logs Strongest Monthly Performance in Eight Years",
+   "summary": "The Indian rupee recorded its best monthly gain in eight years during November, aided by strong overseas investments and lower crude oil import bills. Foreign institutional investors poured over USD 16 billion into domestic equities during the period. Currency stability is further supported by central bank interventions to manage excessive volatility.",
+   "why": "A stable or strengthening currency affects import costs, inflation levels, and foreign portfolio returns in local markets.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms"
-  },
-  {
-   "category": "US Markets",
-   "title": "Global Artificial Intelligence Stocks Experience Significant Corrections",
-   "summary": "Major technology companies and semiconductor manufacturers heavily tied to the artificial intelligence boom have suffered steep pullbacks from their recent peaks. High-profile names such as CoreWeave have seen share prices fall by up to 69 percent, while other industry leaders like Advanced Micro Devices, Broadcom, Nvidia, and Alphabet experienced double-digit declines. These sharp retracements have prompted heightened scrutiny from financial institutions regarding valuation sustainability.",
-   "why": "A correction in global tech bellwethers often shifts investor sentiment and triggers risk-off behavior across international equity markets, including India.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Seven Initial Public Offerings Launch to Raise Rs 5,122 Crore",
-   "summary": "The domestic primary market is witnessing a busy week with seven initial public offerings opening for public subscription across mainboard and small-and-medium enterprise segments. Companies such as Encube Ethicals, Swara Baby Products, and Integris Medtech are collectively looking to mobilize Rs 5,122 crore from investors. This influx of public offers provides new investment avenues across diverse business sectors.",
-   "why": "IPOs absorb market liquidity and offer insight into investor appetite for fresh equity issuances across different business verticals.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms"
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"
   },
   {
    "category": "Commodity",
-   "title": "Precious Metals Mixed as Gold Slips and Silver Gains",
-   "summary": "Domestic bullion trading on the Multi Commodity Exchange showed mixed movement, with gold prices slipping marginally while silver registered a 0.5 percent gain. Market participants continue to closely monitor key technical support levels alongside broader macroeconomic indicators such as upcoming US jobs data. Precious metals remain a primary defensive asset class for retail portfolios.",
-   "why": "Commodity price trends reflect shifting safe-haven demand, currency movements, and investor hedging strategies against inflation.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-30th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise-title/liveblog/136281557.cms"
+   "title": "Copper Records Steepest Monthly Drop Since September 2011",
+   "summary": "Copper prices suffered their largest monthly decline in over a decade, ending a prolonged rally driven by supply tightness and anticipated demand growth. A strengthening US dollar added downward pressure on dollar-denominated metal prices globally. This pullback tests previous investor optimism regarding industrial consumption.",
+   "why": "Industrial metals serve as key economic health indicators, reflecting real-world manufacturing demand and global trade trends.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/copper-posts-worst-month-since-2011-as-dollar-adds-to-pressure-11796064827820.html"
   },
   {
    "category": "Equity",
-   "title": "Apparel Stocks Rally on Shift of Export Orders to India",
-   "summary": "Kitex Garments and other related textile shares surged sharply, hitting upper circuit limits following reports of increased order flows. Ongoing labor unrest and rising operational costs in Bangladesh have led international fashion retailers to redirect their sourcing requirements toward alternative Asian hubs. India's textile manufacturers have emerged as major beneficiaries of this sudden shift in global supply chains.",
-   "why": "Geopolitical and labor disruptions in competing nations can create sudden operational windfalls for specific domestic manufacturing sectors.",
+   "title": "Nifty Reclaims 26,000 Mark on Heavy Foreign Buying",
+   "summary": "The Nifty index surged 13.4 percent in November, marking its strongest monthly performance since April 2020. Foreign institutional investors injected nearly USD 16 billion into Indian equities, pushing the benchmark index back above the 26,000 threshold. This rally reflected strong portfolio rebalancing toward domestic markets.",
+   "why": "Benchmark indices provide students with a clear snapshot of broader stock market sentiment and institutional fund flows.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/why-kitex-garments-shares-hit-20-upper-circuit-gains-34-in-a-month-whats-driving-the-rally-key-levels-to-watch-11796019398839.html"
+   "url": "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html"
   },
   {
    "category": "Economy",
-   "title": "RBI Issues New Compliance Rules to Curb Financial Fraud",
-   "summary": "The Reserve Bank of India has formally released amendment directions aimed at identifying suspected money mule accounts and preventing cyber-enabled financial fraud. Following an earlier round of draft proposals and stakeholder consultations, the updated Know Your Customer norms enforce stricter monitoring protocols for banking intermediaries. These measures are designed to safeguard digital payment channels from illicit transactions.",
-   "why": "Regulatory compliance updates affect the operational framework, digital security spending, and risk management practices of financial institutions.",
+   "title": "RBI Releases Quarterly All-India House Price Index Data",
+   "summary": "The central bank published transaction-level housing price data collected from official registration authorities across major urban centers. This quarterly index tracks real estate price movements and property valuation trends nationwide. Real sector data helps economists monitor consumer spending power and urban borrowing habits.",
+   "why": "Property price tracking is essential for understanding household wealth distribution, construction activity, and collateral values.",
    "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062"
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64079"
+  },
+  {
+   "category": "US Markets",
+   "title": "Nasdaq Rises as Technology and AI Shares Rebound",
+   "summary": "Wall Street finished the month with a tech-led recovery as the Nasdaq gained over one percent in recent trading sessions. Artificial intelligence and major software shares bounced back from earlier dips, helping pare monthly losses. Despite this late rebound, major US indices faced broader downward pressure over the entire month.",
+   "why": "US technology sector movements frequently influence investor risk appetite and sentiment across global equity markets, including India.",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNWtSLVBJUTVIdG5SWWo3WWdIMFFaNmJXbnFDRFl3djZsNV9VbS1XNF9IZWQ1SC1MNHN4cFdxVlZncVpURjNjSGdBZFlmdmozcExrX19qWmlacW5UN2w5VlI4WGlxcHRtUmhqaHA0VkpNT2JFRnpaMVVGbjRzLTFCZUFSMmFpdkx4M19VV2VtY29SSllDMVNUbkxNSDNfRzJOcU5EOTB3aDZkZ283RUExTkNKMzYtMEFwVEhNbGFuT3JCOVBRcnAzNTJBNHVpZU8wRXI4TQ?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Gold Pulls Back as US Dollar Reaches 20-Month High",
+   "summary": "Gold prices retreated from earlier highs near USD 3,700 per ounce as the broader US dollar index strengthened to a 20-month peak. Rising Treasury yields and shifting expectations around central bank monetary policy dampened demand for non-yielding bullion. Currency fluctuations remain a primary driver of precious metal valuations.",
+   "why": "The inverse relationship between the US dollar and safe-haven commodities helps investors understand global asset allocation shifts.",
+   "source": "www.tmgm.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNamxUUFFZWEgtS0tycGdIMzlObVk2MkxubXVtaUctcmMyQzhvXzZNeS1uSE96RWJEX2swbGdtcWY2clhkQmhDVnZQM3dFZmZnVGNMeVZLc2pFVnl3a3BLVlRiVEpYenBnRmdLT1dDWjhfeVRleHJzemRPZWxPdFBHRlBpb0NvV2Q3Ni1kdHpCdW9xYUI4bWZNQV95c2RVZkJQSVJIeGhIU3dfUkl4MVNya2FobkFqcUlvaVo3QWNxWjVhYkE?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "India GDP Beats Estimates While Inflation Risks Remain",
+   "summary": "India's gross domestic product expanded by 7.9 percent for the July-September quarter, exceeding initial central bank expectations. Strong domestic consumption and investment drove this economic resilience despite global macroeconomic uncertainties. Meanwhile, policymakers continue to monitor food and fuel inflation risks closely.",
+   "why": "Gross domestic product growth figures provide the fundamental baseline for corporate earnings potential and national economic health.",
+   "source": "Jagran Josh",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVhPSWJLblJBWV9MVTB3bjlvU0NHc2JlaTFhTm5fSGEta1c3VXZYOWZ2MDZfQ0FrRXlWczRTOWhSbmllNUJfc21LSlNJWXd3NU5JdXBHdVpEZE0yblRnX041TnNCSXNIMTBWUUd1RUt3bXU5bGpiSTdYUUZpTlA1djIzdE5PUU9SRVJNRXVUNTVGMU5yMUprMlZzSzE5VS0xbXhrbXhJZC1JQTRFWTdHYXF3WkJhY0R1U2trWnV4allHVVZuUTJ1LXVPM3BMbmFnbC1meFdkTlJGZ9IB4AFBVV95cUxOdlB0QmRIQm5uTnBSUGRqRlJEcHRLaWp4V2hyUzltYmlILW9GZTlWUTBMUzhJM2liNXplMEZJSnBqdTRuVVdVZzlyT2VIWmJDV3FrN01rYzFhSjctcWQyZTZuTk1KMm5HN3FvaEx3eDRSNVMzXzFDUFpDdjlZUDJaLWFvUDNTVGZPR1NlSkVpOGdpTnQwQkZaTXhjMjB3UWJjbFVYSHlWZHFCdGk2QVI5ajRYQUk0SmJHTnlOLTVWTndPTF9HRWY2SEx0bkdQTGJpeHBhaGczYWVQX3lzTFVlZg?oc=5"
   }
  ]
 }
