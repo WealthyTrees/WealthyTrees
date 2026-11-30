@@ -3,28 +3,28 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,607",
-   "change": -1.07
+   "value": "25,951",
+   "change": 1.34
   },
   {
    "name": "SENSEX",
-   "value": "83,339",
-   "change": -1.17
+   "value": "84,581",
+   "change": 1.49
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,668",
-   "change": 0.0
+   "value": "3,675",
+   "change": 0.17
   },
   {
    "name": "CRUDE WTI",
-   "value": "$83.1",
-   "change": 0.0
+   "value": "$83.9",
+   "change": 1.02
   },
   {
    "name": "USD/INR",
-   "value": "92.98",
-   "change": 0.59
+   "value": "92.45",
+   "change": -0.57
   },
   {
    "name": "S&P 500",
@@ -44,68 +44,68 @@
  ],
  "items": [
   {
+   "category": "Equity",
+   "title": "Indian Equities Register Historic Monthly Gains in November",
+   "summary": "Indian stock markets concluded November with their largest monthly gains since the COVID recovery period, driven by record foreign institutional investor inflows. The BSE Sensex advanced 13 percent and the Nifty climbed 12 percent over the month. This surge propelled the total market capitalization of Indian equities to $5.55 trillion, making local markets a notable global outperformer compared to several international indices.",
+   "why": "Tracking broad market returns helps investors understand momentum, market breadth, and the impact of institutional capital inflows on overall equity valuations.",
+   "source": "LinkedIn",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFVhcEtvcDUzRFZtdlZWcHA5R2t3ZlRNNzB2TEd5LTNMbHJ5aTA0b1gxZDF0dlNIVE1HanNEeE1uVzdQaFhMSm5VWllqRUF4QVVDNzVhWVBRaW4tYTE3UnJnUXlDa2FKbXRvQnlpMlhYMndUQjZsX3pUOUZNQUcyTklGSGpic051MHMtaUlMUnVQSzdKTjA0cEZEbUliSE81?oc=5"
+  },
+  {
    "category": "Economy",
-   "title": "SBI Research Forecasts Major Rate Hike by Central Bank",
-   "summary": "Financial analysts anticipate that the central bank will implement a substantial interest rate increase during its upcoming December meeting. This projection follows recent data showing consumer price inflation crossing the upper tolerance threshold to reach six percent. Consequently, smaller adjustment expectations have become outliers as researchers factor in mounting price pressures.",
-   "why": "Higher benchmark interest rates make borrowing costlier for commercial banks, which eventually transmits to corporate loans and consumer EMIs, impacting overall economic demand.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Foreign Portfolio Investors Inject Record Sums in Domestic Equities",
-   "summary": "Overseas institutional investors reversed previous months of capital outflows by pumping a massive amount into local shares during November. This unprecedented capital infusion coincides with a major monthly recovery across primary stock indexes, marking one of the strongest rebound phases in recent market history. Market participants closely track these international flows as a primary driver of large-cap movement.",
-   "why": "Heavy foreign institutional buying provides substantial market liquidity, directly supporting rising equity valuations and strengthening domestic currency exchange rates.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms"
+   "title": "RBI Faces Tough Policy Choice Amid Rising Inflation Pressures",
+   "summary": "The Reserve Bank of India faces a central policy dilemma as food and fuel inflation figures exceed the mandated tolerance band, largely pressured by festive-season demand. Analysts and major banking research teams are debating whether the central bank will raise the benchmark repo rate by 25 or 50 basis points during its upcoming monetary policy meeting. Higher interest rates are expected to directly increase borrowing costs and consumer equated monthly installments for home and auto loans.",
+   "why": "Central bank interest rate decisions directly influence borrowing costs, corporate profitability, bond yields, and overall stock market liquidity.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeVhRRktlV1JnOURGTHlYUmVoSWdOVExDWW13R2tYQ2g1TzZhN0hWSjhIOVVxTGpDVlBVZ0JoLXJJbUExa0J6cGs3bjcwaUFDb3FtbWtBd1k3T19PelFZOUV6aWhlcExOUmh6cjBYMzZCbkJxcXVLZmxxTlBPVEFFYnJZSHBsQWRyeXpXX0M0Q1lPb3lfeW5xZEYwcFJVaXZyWUVWNnhqcDAxd3d4V29QLTZzNlVpaUxuazBvMi1zQXlUb3VBeFROVjBUYVFteXfSAdQBQVVfeXFMTThCcnpLSDhOaEFqaU5wVk1IVExZa3JqT04yblRJTHFSTlpXX3Zxejh1ZUYtWTJHYmprU2xRX3ZhcTB3SHdJNzJCQkNXRjRmVUtSSHlKSzktcF95Tm04aFlmeGs5QWNEZVlXYm8zTVZGYk5jbE5feWZPVTdHamZnSHhXSTFRYlpFRkxkd0JIZUMxUnNTblFXeFpKazBOWGxxcks1cHJjQU45VWZWcXVocGdnejlhbTYyajJGVG1SdVU3SmtyT0xXMGlwTGZxbG1UYktldHA?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "US Exchange Introduces Expanded Operating Schedule and Pause",
-   "summary": "Major American equity trading venues are rolling out a continuous operational format spanning nearly the entire day. Alongside standard pre-market and extended-hours sessions, these rules introduce a brief daily trading pause lasting just one hour during evening hours. This shift alters how cross-border market participants and institutional desks manage overnight risk.",
-   "why": "Extended trading windows allow global participants to react to breaking geopolitical or macroeconomic developments outside traditional market hours.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/nasdaq-23-5-trading-what-it-is-how-it-works-new-schedule-1-hour-pause-what-does-it-mean-for-indian-and-us-investor-11795948404645.html"
+   "title": "Wall Street Prepares for 23-Hour Trading Starting December",
+   "summary": "Major US stock exchanges, including Nasdaq and NYSE Arca, are finalizing preparations to introduce 23-hour trading sessions, operating five days a week starting December 6, 2026. This significant extension in trading windows will give international participants, including investors based in India, greater flexibility to react to corporate earnings and economic releases outside traditional US hours. The move reflects a growing demand for continuous global market access.",
+   "why": "Extended trading hours alter how global news is priced in real time, affecting overnight sentiment and cross-border portfolio management.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Benchmarks Record Strongest Weekly Surge in Year",
-   "summary": "Major United States stock indexes wrapped up the weekly trading session with significant gains, marking the most robust weekly advance recorded over a twelve-month period. This upward momentum was heavily influenced by enthusiasm surrounding technology and artificial intelligence equities. Despite the strong rebound, financial commentators remain divided regarding the sustainability of this rally.",
-   "why": "Movements in major American indices heavily influence global risk sentiment, frequently setting the directional tone for Asian and Indian markets.",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5"
+   "title": "Global Artificial Intelligence Stocks Experience Significant Corrections",
+   "summary": "Major technology companies and semiconductor manufacturers heavily tied to the artificial intelligence boom have suffered steep pullbacks from their recent peaks. High-profile names such as CoreWeave have seen share prices fall by up to 69 percent, while other industry leaders like Advanced Micro Devices, Broadcom, Nvidia, and Alphabet experienced double-digit declines. These sharp retracements have prompted heightened scrutiny from financial institutions regarding valuation sustainability.",
+   "why": "A correction in global tech bellwethers often shifts investor sentiment and triggers risk-off behavior across international equity markets, including India.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms"
   },
   {
    "category": "Equity",
-   "title": "Entertainment Firm Announces Upcoming Share Buyback Schedule",
-   "summary": "A prominent media company has finalized the operational dates and pricing parameters for its upcoming stock repurchase program. The scheduled buyback window opens at the beginning of December and remains active for a duration of one week. Shareholders evaluate such corporate actions based on the spread between the prevailing market rate and the proposed buyback price.",
-   "why": "A share buyback reduces the total number of publicly traded shares, which can alter a company's financial ratios and capital structure.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/zee-entertainment-share-buyback-heres-the-date-buyback-price-and-other-details-should-you-participate-or-not-11795961510625.html"
+   "title": "Seven Initial Public Offerings Launch to Raise Rs 5,122 Crore",
+   "summary": "The domestic primary market is witnessing a busy week with seven initial public offerings opening for public subscription across mainboard and small-and-medium enterprise segments. Companies such as Encube Ethicals, Swara Baby Products, and Integris Medtech are collectively looking to mobilize Rs 5,122 crore from investors. This influx of public offers provides new investment avenues across diverse business sectors.",
+   "why": "IPOs absorb market liquidity and offer insight into investor appetite for fresh equity issuances across different business verticals.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms"
   },
   {
    "category": "Commodity",
-   "title": "Precious Metals Experience Sharp Volatility and Late Recovery",
-   "summary": "Domestic commodity exchanges witnessed severe downward pressure on precious metals, with silver dropping drastically from its earlier peak before staging a late-week rebound. Gold prices also experienced significant corrective dips from multi-month highs before stabilizing. Market specialists attribute this sharp turbulence to shifting expectations surrounding global monetary policy and industrial demand.",
-   "why": "Precious metals serve as traditional hedges against currency depreciation, while industrial metals like silver reflect broader manufacturing demand trends.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-crash-silver-prices-dip-more-than-gold-what-should-investors-do-amid-rebound-from-15-month-low-11795941232517.html"
+   "title": "Precious Metals Mixed as Gold Slips and Silver Gains",
+   "summary": "Domestic bullion trading on the Multi Commodity Exchange showed mixed movement, with gold prices slipping marginally while silver registered a 0.5 percent gain. Market participants continue to closely monitor key technical support levels alongside broader macroeconomic indicators such as upcoming US jobs data. Precious metals remain a primary defensive asset class for retail portfolios.",
+   "why": "Commodity price trends reflect shifting safe-haven demand, currency movements, and investor hedging strategies against inflation.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-30th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise-title/liveblog/136281557.cms"
   },
   {
    "category": "Equity",
-   "title": "Conglomerate Shares Under Observation Ahead of Board Decisions",
-   "summary": "Several prominent operating companies belonging to a major salt-to-software industrial group drew heavy trading interest ahead of a scheduled corporate board meeting. Directors gathered to deliberate on strategic group restructuring, potential subsidiary public listings, and leadership continuity. Investors monitor these corporate governance updates closely due to the high weightage of group firms in benchmark indexes.",
-   "why": "Group-level strategic decisions and potential public offerings of subsidiary firms directly influence the capital allocation and market value of holding companies.",
+   "title": "Apparel Stocks Rally on Shift of Export Orders to India",
+   "summary": "Kitex Garments and other related textile shares surged sharply, hitting upper circuit limits following reports of increased order flows. Ongoing labor unrest and rising operational costs in Bangladesh have led international fashion retailers to redirect their sourcing requirements toward alternative Asian hubs. India's textile manufacturers have emerged as major beneficiaries of this sudden shift in global supply chains.",
+   "why": "Geopolitical and labor disruptions in competing nations can create sudden operational windfalls for specific domestic manufacturing sectors.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html"
+   "url": "https://www.livemint.com/market/stock-market-news/why-kitex-garments-shares-hit-20-upper-circuit-gains-34-in-a-month-whats-driving-the-rally-key-levels-to-watch-11796019398839.html"
   },
   {
    "category": "Economy",
-   "title": "Labor Statistics Keep Central Bankers Focused on Price Stability",
-   "summary": "Recent employment data from the United States indicated steady job creation, keeping economic growth resilient despite tighter monetary conditions. This persistent labor market strength suggests that policymakers will likely maintain their primary focus on suppressing lingering inflationary pressures. Observers note that robust employment figures reduce the urgency for aggressive monetary easing.",
-   "why": "Employment figures are vital indicators of economic health that directly dictate whether central banks will cut, hold, or raise interest rates.",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5"
+   "title": "RBI Issues New Compliance Rules to Curb Financial Fraud",
+   "summary": "The Reserve Bank of India has formally released amendment directions aimed at identifying suspected money mule accounts and preventing cyber-enabled financial fraud. Following an earlier round of draft proposals and stakeholder consultations, the updated Know Your Customer norms enforce stricter monitoring protocols for banking intermediaries. These measures are designed to safeguard digital payment channels from illicit transactions.",
+   "why": "Regulatory compliance updates affect the operational framework, digital security spending, and risk management practices of financial institutions.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062"
   }
  ]
 }

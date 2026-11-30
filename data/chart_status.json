@@ -1,37 +1,37 @@
 {
- "updated": "2026-11-29T20:46:37+00:00",
+ "updated": "2026-11-30T08:50:50+00:00",
  "charts": {
   "Nifty 50": {
    "yahoo": "ok",
-   "rows": 495
+   "rows": 493
   },
   "Sensex": {
    "yahoo": "ok",
-   "rows": 494
+   "rows": 492
   },
   "Bank Nifty": {
    "yahoo": "ok",
-   "rows": 494
+   "rows": 492
   },
   "Nifty IT": {
    "yahoo": "ok",
-   "rows": 494
+   "rows": 492
   },
   "Nifty Pharma": {
    "yahoo": "ok",
-   "rows": 493
+   "rows": 491
   },
   "Nifty Auto": {
    "yahoo": "ok",
-   "rows": 492
+   "rows": 490
   },
   "Nifty Metal": {
    "yahoo": "ok",
-   "rows": 492
+   "rows": 490
   },
   "India VIX": {
    "yahoo": "ok",
-   "rows": 492
+   "rows": 490
   },
   "S&P 500": {
    "yahoo": "ok",
@@ -71,7 +71,7 @@
   },
   "USD/INR": {
    "yahoo": "ok",
-   "rows": 519
+   "rows": 516
   }
  }
 }
