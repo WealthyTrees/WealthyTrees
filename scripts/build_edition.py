@@ -128,7 +128,7 @@ lvl("Nifty 50", "Nifty 50 closed at {v} ({c:+.2f}%).")
 lvl("Sensex", "Sensex closed at {v} ({c:+.2f}%).")
 lvl("Crude WTI", "Crude (WTI) settled at {v} ({c:+.2f}%).")
 lvl("S&P 500", "Wall Street’s S&P 500 ended {c:+.2f}%.")
-btm = ('<div class="btm dx"><a class="bx" href="#p5" data-go="4"><small>SPROUT’S LESSON</small><h4>'+e(ex['title'])+'</h4><p>'+e(ex['intro'])+'</p><i>Page 5 →</i></a>'
+btm = ('<div class="btm dx"><a class="bx" href="#p6" data-go="5"><small>SPROUT’S LESSON</small><h4>'+e(ex['title'])+'</h4><p>'+e(ex['intro'])+'</p><i>Page 6 →</i></a>'
        '<div class="bx"><small>LATEST CLOSE</small>'+closetbl()+'</div>'
        '<a class="bx bg" href="#" data-wt-sub><small>GET IT FREE</small><h4>THE 9:15, every weekday morning</h4><p>Get it in your inbox every weekday morning. Free, learning only, no tips.</p><i>Subscribe free →</i></a></div>')
 LEARN_STRIP = """<a class="learn9" href="/pages/learn.html"><small>NEW TO MARKETS? · LEARN, FREE</small><h4>Start with Learn — 6 beginner modules, 23 short lessons, about 35 minutes</h4><p>Market basics, reading a company, key ratios, charts, RBI to portfolio, risk &amp; behaviour. Plain English, no tips, no predictions.</p><i>Start learning →</i></a>"""
@@ -139,8 +139,8 @@ p1 = (f'<div class="strip">{card("Nifty 50","NIFTY 50")}{card("Sensex","SENSEX")
       f'<p class="src">{(f'<a href="{e(lead["url"])}" rel="noopener">Source: {e(lead["source"])} →</a>' if lead.get("url") else f"Source: {e(lead.get('source', ''))}")}</p></div>'
       f'<aside class="fside"><div class="ins"><b>INSIDE TODAY</b>'
       + "".join(f'<a href="#p{p}" data-go="{p-1}"><i>PAGE {p}</i> {e(i["title"])}</a>' for p, t, i in inside)
-      + f'<a class="ex m-only" href="#p5" data-go="4"><i>PAGE 5 · SPROUT’S LESSON</i> {e(ex["title"])}</a>'
-      + f'<a href="#p6" data-go="5"><i>PAGE 6</i> The Delimitation Bill, Explained Simply</a></div></aside></div>'
+      + f'<a href="#p5" data-go="4"><i>PAGE 5</i> The Delimitation Bill, Explained Simply</a>'
+      + f'<a class="ex m-only" href="#p6" data-go="5"><i>PAGE 6 · SPROUT’S LESSON</i> {e(ex["title"])}</a></div></aside></div>'
       + btm + (LEARN_STRIP if TODAY == DW_DATE else ""))
 DH_CSS = """.wt-dh-ep-mast{border-top:3px double #c9a227;padding:6px 12px 4px;text-align:center;background:linear-gradient(90deg,rgba(250,247,240,0) 0%,rgba(255,241,207,0.65) 50%,rgba(250,247,240,0) 100%);font-variant-numeric:lining-nums;opacity:0;animation:wt-dh-ep-fade 0.8s ease-out 0.05s 1 forwards;}
 .wt-dh-ep-badge{display:inline-flex;align-items:center;gap:8px;padding:3px 14px;border:1px solid #c9a227;border-radius:999px;background:linear-gradient(90deg,#fff6dc 0%,#ffe3a3 50%,#fff6dc 100%);color:#16241d;}
@@ -223,9 +223,7 @@ pages.append(page(4, "COMMODITIES &amp; WORLD", "Commodities &amp; World",
     + stories((cm[:2] + us[:2]), 2, False) + quiz(2), "Commodities & World"))
 wa = "https://wa.me/?text=" + urllib.parse.quote("THE 9:15 — The Morning Paper. Markets, simplified. In 2 minutes. https://wealthytrees.online/the915", safe="")
 steps = "".join(f'<div class="st"><span>{k+1}</span><div><h3>{e(s[0])}</h3><p>{e(s[1])}</p></div></div>' for k, s in enumerate(ex["steps"]))
-pages.append(page(5, "SPROUT’S LESSON", e(ex["title"]),
-    f'<div class="xwrap"><div class="xl"><p class="lead">{e(ex["intro"])}</p><p class="why one"><b>THE ONE-LINE VERSION</b> {e(ex["oneline"])}</p><a class="share cta9" href="{e(ex.get("learn", "/pages/learn.html"))}">Learn this properly, free →</a> <a class="share" style="margin-top:.9rem" href="{wa}" rel="noopener">Share this paper on WhatsApp</a></div><div class="xr">{steps}</div></div>', "Sprout’s Lesson"))
-# ---- PAGE 6 · PEOPLE AND PARLIAMENT (new section) ----
+# ---- PAGE 5 · PEOPLE AND PARLIAMENT (new section) ----
 # The Delimitation Bill feature. Update PP_* when the featured story changes
 # (next bill, next explainer) — the full explainer lives on its own page.
 PP_URL = "/pages/delimitation-bill-2026.html"
@@ -244,9 +242,12 @@ PP_BODY = (
     '<p class="src"><a href="' + PP_URL + '">Open the explainer and tap Ask Sprout →</a></p></article>'
     '</div>'
 )
-pages.append(page(6, "PEOPLE AND PARLIAMENT", "The Delimitation Bill, Explained Simply", PP_BODY, "People and Parliament"))
+pages.append(page(5, "PEOPLE AND PARLIAMENT", "The Delimitation Bill, Explained Simply", PP_BODY, "People and Parliament"))
+pages.append(page(6, "SPROUT’S LESSON", e(ex["title"]),
+    f'<div class="xwrap"><div class="xl"><p class="lead">{e(ex["intro"])}</p><p class="why one"><b>THE ONE-LINE VERSION</b> {e(ex["oneline"])}</p><a class="share cta9" href="{e(ex.get("learn", "/pages/learn.html"))}">Learn this properly, free →</a> <a class="share" style="margin-top:.9rem" href="{wa}" rel="noopener">Share this paper on WhatsApp</a></div><div class="xr">{steps}</div></div>', "Sprout’s Lesson"))
+
 CSS = open(f"{R}/scripts/edition.css").read() + open(f"{R}/scripts/edition-desk.css").read() + open(f"{R}/scripts/tools.css").read() + open(f"{R}/scripts/mobile.css").read() + open(f"{R}/scripts/quiz.css").read() + (DH_CSS if TODAY == DH_DATE else "") + (DW_CSS if TODAY == DW_DATE else "")
-titles = ["Front Page", "Markets", "India & Economy", "Commodities & World", "Sprout’s Lesson", "People and Parliament"]
+titles = ["Front Page", "Markets", "India & Economy", "Commodities & World", "People and Parliament", "Sprout’s Lesson"]
 util = ('<div class="util"><a href="/" aria-label="WealthyTrees home">←<span class="ut"> WealthyTrees</span></a><nav class="tabs9">'
         + "".join(f'<button data-go="{k}">{e(t)}</button>' for k, t in enumerate(titles))
         + '</nav><span class="arr"><button id="pv" aria-label="Previous page">←</button><button id="nx" aria-label="Next page">→</button></span></div>')

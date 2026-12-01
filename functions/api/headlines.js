@@ -29,6 +29,8 @@ const FEEDS = [
   { cat: "Economy", url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", name: "PIB Press Releases" },
   // Google News last and only twice: it often answers "busy" to servers, and slow answers must not block the rest.
   gn("Economy", "RBI+repo+rate+inflation+India+economy"), gn("Global", "Federal+Reserve+US+tariffs+crude+oil+markets"),
+  // People and Parliament: the Delimitation Bill is the big story till it fully passes (till 5 Dec).
+  gn("Economy", "Delimitation+Bill+Lok+Sabha+Parliament+India"),
 ];
 
 // Only these publishers are shown. Edit this list to add or remove an outlet.
@@ -176,6 +178,20 @@ export async function getHeadlines(report, env) {
       const fallback = Array.isArray(saved) ? saved.filter((x) => x && x.t > cutoff) : [];
       if (fallback.length > list.length) { list = fallback; usedSaved = true; }
     } catch (e) {}
+  }
+  // Featured (till 5 Dec 2026, while the bill is before Parliament): pin our explainer at the
+  // top of Live Wire, and drop any duplicate delimitation headline from the feeds so it shows once.
+  const now = new Date();
+  const billLive = now.getFullYear() === 2026 && now.getMonth() === 11 && now.getDate() <= 5;
+  if (billLive) {
+    const featured = {
+      id: "delimitation-bill-explainer",
+      title: "The Delimitation Bill, Explained Simply — Parliament grows 543 to 824 seats",
+      url: "https://wealthytrees.online/pages/delimitation-bill-2026.html",
+      t: Date.now(), source: "WealthyTrees", host: "wealthytrees.online",
+      cat: "People and Parliament", score: 3,
+    };
+    list = [featured, ...list.filter((x) => !/delimit/i.test(x.title))].slice(0, 45);
   }
   if (report) {
     report.feeds = done.map((p) => p.rep); report.feedsNotFinished = missing; report.readFromFeeds = all.length;
