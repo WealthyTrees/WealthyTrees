@@ -197,27 +197,29 @@
   sync();
 })();
 
-/* Push notifications (OneSignal) — SIMPLE flow, one popup only:
+/* Push notifications — raw Web Push (VAPID), NO third-party SDK.
    App opens -> if not subscribed, the browser's own permission popup
    appears right away -> Allow -> notifications start. Once subscribed,
    the popup never appears again.
-   How it works: the OneSignal SDK is loaded and initialised on EVERY
-   mobile page load (whatever the permission state), so a subscription
-   is created whenever the permission is granted — silently, with no
-   popup. The popup itself is asked for only when the browser
-   permission is still undecided ("default"): we ask right after load,
-   and also on the first tap as a backup (Chrome only shows the popup
-   from a tap in some cases, so the tap guarantees it appears).
+   How it works: the browser's own Push API subscribes this phone
+   (pushManager.subscribe with our VAPID public key) and the
+   subscription is saved on our server (/api/subscribe). No SDK to
+   load, no outside company in the middle — so nothing can fail to
+   load the way OneSignal's SDK did. The popup is asked for only
+   when the browser permission is still undecided ("default"): we
+   ask right after load, and also on the first tap as a backup
+   (Chrome only shows the popup from a tap in some cases, so the
+   tap guarantees it appears).
    One service worker (sw.js) does both PWA caching and push. */
 (function () {
-  var APP_ID = "852dcf6d-472f-45bf-8aae-c86c4478acde";
+  var VAPID_PUBLIC_KEY = "BACTKceTvlhWNP66X4wFksxZOGWA9NsAXT86kKafWXeqa8nWjUiEfhin-avopLcwVxHG50_kTdQ66RQh-0pI7Zw";
   // Mobile only; desktop keeps the quiet default.
   // Test hook: ?testpush=1 enables the flow on desktop too, so the
   // whole subscription can be verified in a desktop browser.
   var isMobile = false;
   try { isMobile = window.matchMedia("(max-width: 640px)").matches; } catch (e) {}
   try { if (/[?&]testpush=1/.test(location.search)) isMobile = true; } catch (e) {}
-  if (!isMobile || !("Notification" in window)) return;
+  if (!isMobile || !("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) return;
   // iPhone, not yet installed as an app: web push cannot work here.
   var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent || "") && !window.MSStream;
   var installed = false;
@@ -226,39 +228,78 @@
       window.navigator.standalone === true;
   } catch (e) {}
   if (isIOS && !installed) return;
-  // Load the OneSignal SDK and initialise it on every load. This is
-  // what creates the subscription whenever the permission is granted.
-  var s = document.createElement("script");
-  s.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
-  s.defer = true;
-  document.head.appendChild(s);
-  window.OneSignalDeferred = window.OneSignalDeferred || [];
-  window.OneSignalDeferred.push(async function (OneSignal) {
-    try {
-      await OneSignal.init({
-        appId: APP_ID,
-        serviceWorkerPath: "sw.js",
-        serviceWorkerParam: { scope: "/" }
+
+  function urlBase64ToUint8Array(base64String) {
+    var padding = "=".repeat((4 - base64String.length % 4) % 4);
+    var base64 = (base64String + padding).replace(/-/g, "+").replace(/_/g, "/");
+    var rawData = window.atob(base64);
+    var outputArray = new Uint8Array(rawData.length);
+    for (var i = 0; i < rawData.length; ++i) outputArray[i] = rawData.charCodeAt(i);
+    return outputArray;
+  }
+
+  var subscribed = false;
+  function doSubscribe() {
+    if (subscribed) return;
+    subscribed = true;
+    navigator.serviceWorker.ready.then(function (reg) {
+      return reg.pushManager.getSubscription().then(function (existing) {
+        if (existing) return existing;
+        return reg.pushManager.subscribe({
+          userVisibleOnly: true,
+          applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY)
+        });
       });
-    } catch (e) {}
-  });
-  // Only ask when not subscribed yet (permission still undecided).
-  // Once allowed or denied, this never runs again — no more popups.
+    }).then(function (sub) {
+      window.__wtPushSub = "ok";
+      return fetch("/api/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(sub)
+      });
+    }).then(function (r) {
+      window.__wtPushSaved = r && r.ok ? "ok" : "http " + (r && r.status);
+    }).catch(function (e) {
+      window.__wtPushSub = "error: " + (e && e.message ? e.message : e);
+      subscribed = false;
+    });
+  }
+
+  // If permission is already granted, subscribe silently on every load.
+  if (Notification.permission === "granted") { doSubscribe(); return; }
   if (Notification.permission !== "default") return;
-  // Ask for the permission: first try right after load (a short delay
-  // so the SDK has a moment to get ready), and also on the first tap
-  // as a backup. Asking happens once — whichever fires first wins,
-  // and the listener is removed right away so it never asks twice.
+  // Debug readout, only with ?testpush=1: permission + subscription state.
+  if (/[?&]testpush=1/.test(location.search)) {
+    var dbg = document.createElement("div");
+    dbg.id = "wt-push-debug";
+    dbg.style.cssText = "position:fixed;top:0;left:0;right:0;z-index:99999;background:#0f3d2e;color:#fff;font:14px/1.5 monospace;padding:10px;white-space:pre-wrap;";
+    dbg.textContent = "push debug: starting...";
+    document.addEventListener("DOMContentLoaded", function () {
+      document.body.appendChild(dbg);
+      var t = 0;
+      var iv = setInterval(function () {
+        t += 1;
+        var perm = "Notification" in window ? Notification.permission : "n/a";
+        dbg.textContent = "push debug t=" + t + "s | permission: " + perm +
+          " | subscribed: " + (window.__wtPushSub || "pending") +
+          " | saved: " + (window.__wtPushSaved || "pending");
+        if (t >= 20) clearInterval(iv);
+      }, 1000);
+    });
+  }
+  // Ask for the permission: first try right after load (a short delay),
+  // and also on the first tap as a backup. Asking happens once —
+  // whichever fires first wins, and the listener is removed right away.
   var asked = false;
   function ask() {
     if (asked) return;
     asked = true;
     document.removeEventListener("click", ask, true);
-    var OS = window.OneSignal;
-    if (OS && OS.Notifications && OS.Notifications.requestPermission) {
-      try { OS.Notifications.requestPermission(); return; } catch (e) {}
-    }
-    try { Notification.requestPermission(); } catch (e) {}
+    try {
+      var p = Notification.requestPermission();
+      if (p && p.then) p.then(function (perm) { if (perm === "granted") doSubscribe(); });
+      else if (Notification.permission === "granted") doSubscribe();
+    } catch (e) {}
   }
   setTimeout(ask, 2000);
   document.addEventListener("click", ask, true);

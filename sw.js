@@ -1,24 +1,21 @@
 /* WealthyTrees service worker — makes the site installable and fast.
    Phase 2: the key pages (paper, Markets, Learn) and their data are
    saved on the phone, so they open without internet too.
-   Push notifications (OneSignal) live in THIS one worker: OneSignal's
-   push code is loaded at the top, so a single service worker does
-   both PWA caching and push. One worker, one scope — simple. If the
-   OneSignal CDN is unreachable the PWA still works (push just stays
-   off) — hence the try/catch.
+   Push notifications (raw Web Push, VAPID) live in THIS one worker:
+   a "push" event shows the notification, a tap opens the link. One
+   worker, one scope — simple. No third-party SDK is loaded here.
    CORE is cached on install (must succeed). EXTRA is best-effort, so
    one slow file never blocks the install.
    Pages and live data are network-first, so they stay fresh; the cache
    is only the fallback when the network fails. /data files are matched
    ignoring the ?t= cache-buster, so a saved brief/charts file is found.
    Bump CACHE whenever the precached shell files change (their ?v=). */
-try { importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); } catch (e) {}
-var CACHE = "wealthytrees-v5";
+var CACHE = "wealthytrees-v6";
 var CORE = [
   "/",
   "/css/style.css?v=25",
   "/css/design.css?v=9",
-  "/js/site.js?v=56",
+  "/js/site.js?v=57",
   "/assets/logo.svg",
   "/manifest.webmanifest",
   "/assets/icons/icon-192.png",
@@ -124,6 +121,38 @@ self.addEventListener("fetch", function (e) {
         }
         return res;
       });
+    })
+  );
+});
+
+/* Push notifications (raw Web Push): a push event carries
+   { title, body, url, icon } as JSON; show it, and open the
+   link when the user taps it. */
+self.addEventListener("push", function (e) {
+  var data = {};
+  try { data = e.data ? e.data.json() : {}; } catch (err) {}
+  var title = data.title || "WealthyTrees";
+  var options = {
+    body: data.body || "",
+    icon: data.icon || "/assets/icons/icon-192.png",
+    badge: "/assets/icons/icon-192.png",
+    data: { url: data.url || "/" }
+  };
+  e.waitUntil(self.registration.showNotification(title, options));
+});
+
+self.addEventListener("notificationclick", function (e) {
+  e.notification.close();
+  var url = (e.notification.data && e.notification.data.url) || "/";
+  e.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(function (list) {
+      for (var i = 0; i < list.length; i++) {
+        if (list[i].url.indexOf(self.location.origin) === 0) {
+          list[i].navigate(url);
+          return list[i].focus();
+        }
+      }
+      return self.clients.openWindow(url);
     })
   );
 });

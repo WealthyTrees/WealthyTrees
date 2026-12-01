@@ -1,13 +1,23 @@
 // WealthyTrees push notifications — composes one notification per slot
-// and sends it via the OneSignal REST API. Run by .github/workflows/notify.yml
-// on cron (Mon-Fri, IST). No dependencies (Node 18+ global fetch).
-// Env: ONESIGNAL_APP_ID, ONESIGNAL_API_KEY (GitHub secret, never logged).
+// and sends it via raw Web Push (VAPID) to every stored subscription.
+// Run by .github/workflows/notify.yml on cron (Mon-Fri, IST).
+// Depends on the "web-push" npm package (installed by the workflow).
+// Env: VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY (GitHub secrets),
+//   CF_ACCOUNT_ID, CF_KV_NAMESPACE_ID, CF_API_TOKEN (Cloudflare KV read/delete).
+// Subscriptions live in KV (namespace WT_PUSH_SUBS) under keys "sub:*",
+// written by functions/api/subscribe.js. A 410/404 from a push endpoint
+// means that subscription is gone — it is deleted from KV.
 // Slot is found from the current IST time (nearest of the 9, within 45 min),
 // so a late cron run still sends the right message — or nothing at all.
 
-const APP_ID = process.env.ONESIGNAL_APP_ID || "852dcf6d-472f-45bf-8aae-c86c4478acde";
-const API_KEY = process.env.ONESIGNAL_API_KEY;
+const webpush = require("web-push");
 const SITE = "https://wealthytrees.online";
+
+const VAPID_PUBLIC_KEY = process.env.VAPID_PUBLIC_KEY;
+const VAPID_PRIVATE_KEY = process.env.VAPID_PRIVATE_KEY;
+const CF_ACCOUNT_ID = process.env.CF_ACCOUNT_ID;
+const CF_KV_NAMESPACE_ID = process.env.CF_KV_NAMESPACE_ID;
+const CF_API_TOKEN = process.env.CF_API_TOKEN;
 
 // Educational pool — Zomato/Swiggy style: short, catchy, curious.
 // Educational, never tips. No buy/sell, no predictions, no stock names.
@@ -17,7 +27,6 @@ const EDU = [
   {t:"Have you ever wondered…", b:"…why gold and the rupee move opposite? 2-minute answer inside."},
   {t:"Aaj ka Market Word: Bull", b:"Bull matlab market upar ja raha hai. Bear matlab neeche. 1 line mein samjho."},
   {t:"Aaj ka Market Word: P/E ratio", b:"Price divided by earnings. Low P/E = cheap? Not always. 1-minute lesson."},
-  {t:"Aaj ka Market Word: Dividend", b:"Company apne profit ka ek hissa shareholders ko deti hai. Yehi dividend hai."},
   {t:"Have you ever wondered…", b:"…Sensex aur Nifty mein kya fark hai? 30 stocks vs 50 stocks. 2-minute answer."},
   {t:"Sprout says: Emergency fund first.", b:"Market mein paisa daalne se pehle 3–6 months ka kharcha alag rakho. Kyun? Padho."},
   {t:"Aaj ka Market Word: IPO", b:"Jab company pehli baar public ko shares bechti hai, use IPO kehte hain. 1-minute lesson."},
@@ -125,8 +134,41 @@ async function compose(slot, ist) {
   return { title: e.t, body: e.b, url: SITE + "/pages/learn.html" };
 }
 
+function cfHeaders() {
+  return { "Authorization": "Bearer " + CF_API_TOKEN, "Content-Type": "application/json" };
+}
+function kvBase() {
+  return "https://api.cloudflare.com/client/v4/accounts/" + CF_ACCOUNT_ID +
+    "/storage/kv/namespaces/" + CF_KV_NAMESPACE_ID;
+}
+
+async function listSubscriptions() {
+  const out = [];
+  let cursor = null;
+  do {
+    let url = kvBase() + "/keys?prefix=sub:&limit=1000" + (cursor ? "&cursor=" + encodeURIComponent(cursor) : "");
+    const r = await fetch(url, { headers: cfHeaders() });
+    if (!r.ok) throw new Error("KV list -> " + r.status);
+    const j = await r.json();
+    for (const k of (j.result || [])) {
+      const v = await fetch(kvBase() + "/values/" + encodeURIComponent(k.name), { headers: cfHeaders() });
+      if (!v.ok) { console.log("KV get", k.name, "->", v.status); continue; }
+      try { out.push({ key: k.name, sub: JSON.parse(await v.text()) }); }
+      catch (e) { console.log("KV bad JSON", k.name); }
+    }
+    cursor = (j.result_info && j.result_info.cursor) || null;
+  } while (cursor);
+  return out;
+}
+
+async function deleteSubscription(key) {
+  const r = await fetch(kvBase() + "/values/" + encodeURIComponent(key), { method: "DELETE", headers: cfHeaders() });
+  console.log("Deleted expired subscription", key, "->", r.status);
+}
+
 async function main() {
-  if (!API_KEY) { console.log("ONESIGNAL_API_KEY is not set — nothing sent."); process.exit(1); }
+  if (!VAPID_PUBLIC_KEY || !VAPID_PRIVATE_KEY) { console.log("VAPID keys are not set — nothing sent."); process.exit(1); }
+  if (!CF_ACCOUNT_ID || !CF_KV_NAMESPACE_ID || !CF_API_TOKEN) { console.log("Cloudflare KV credentials are not set — nothing sent."); process.exit(1); }
   const ist = istNow();
   const nowMin = ist.getHours() * 60 + ist.getMinutes();
   // Skip weekends: the market is shut and there is no paper.
@@ -143,20 +185,25 @@ async function main() {
   }
   const msg = await compose(best, ist);
   console.log("Slot:", best.id, "| Title:", msg.title);
-  const res = await fetch("https://onesignal.com/api/v1/notifications", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "Authorization": "Basic " + API_KEY },
-    body: JSON.stringify({
-      app_id: APP_ID,
-      included_segments: ["Subscribed Users"],
-      headings: { en: msg.title },
-      contents: { en: msg.body },
-      url: msg.url
-    })
-  });
-  const out = await res.json();
-  console.log("OneSignal:", res.status, JSON.stringify(out).slice(0, 300));
-  if (!res.ok) process.exit(1);
+  const subs = await listSubscriptions();
+  console.log("Subscriptions:", subs.length);
+  if (subs.length === 0) { console.log("No subscribers yet — nothing sent."); return; }
+  webpush.setVapidDetails("mailto:hello@wealthytrees.online", VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY);
+  const payload = JSON.stringify({ title: msg.title, body: msg.body, url: SITE + msg.url.replace(SITE, ""), icon: SITE + "/assets/icons/icon-192.png" });
+  let sent = 0, failed = 0;
+  for (const { key, sub } of subs) {
+    try {
+      await webpush.sendNotification(sub, payload);
+      sent++;
+    } catch (e) {
+      failed++;
+      const code = e && e.statusCode;
+      console.log("Send failed", sub.endpoint.slice(0, 60), "->", code, (e && e.body || "").toString().slice(0, 120));
+      if (code === 410 || code === 404) { await deleteSubscription(key); }
+    }
+  }
+  console.log("Sent:", sent, "Failed:", failed);
+  if (sent === 0 && failed > 0) process.exit(1);
 }
 
 main().catch(function (e) { console.error(e); process.exit(1); });
