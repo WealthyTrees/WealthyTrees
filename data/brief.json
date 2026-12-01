@@ -13,99 +13,99 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,658",
-   "change": -0.29
+   "value": "3,642",
+   "change": -0.66
   },
   {
    "name": "CRUDE WTI",
-   "value": "$82.4",
-   "change": -0.85
+   "value": "$82.9",
+   "change": 0.58
   },
   {
    "name": "USD/INR",
    "value": "92.29",
-   "change": -0.74
+   "change": 0.0
   },
   {
    "name": "S&P 500",
-   "value": "7,347",
-   "change": 0.68
+   "value": "7,345",
+   "change": 0.65
   },
   {
    "name": "NASDAQ",
-   "value": "24,434",
-   "change": 1.26
+   "value": "24,479",
+   "change": 1.45
   },
   {
    "name": "DOW",
-   "value": "50,899",
-   "change": 0.24
+   "value": "50,824",
+   "change": 0.1
   }
  ],
  "items": [
   {
    "category": "Equity",
-   "title": "India Tops Global IPO Activity with 46 Listings in October",
-   "summary": "India recorded 46 initial public offerings in October, making it the largest market globally for fresh stock listings. During the month, companies collectively raised approximately USD 4.9 billion through these primary market offerings. This surge highlights robust capital-raising activity and high investor participation in newly listed domestic enterprises.",
-   "why": "Tracking primary market volumes helps investors gauge corporate appetite for expansion and overall liquidity in the financial system.",
+   "title": "Indian benchmark indices hit 11-month highs following broad rally",
+   "summary": "Domestic equity benchmarks Sensex and Nifty closed significantly higher, advancing over two percent to reach their strongest levels in eleven months. This sharp upward movement was powered by strong participation across major sectors, particularly information technology. Market participants responded enthusiastically to positive macroeconomic numbers despite a mixed global backdrop.",
+   "why": "A strong push in headline indices reflects robust investor confidence and can broaden retail participation in the domestic capital market.",
+   "source": "News On AIR",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNkdQYzdqS09fLVpMdWUzajR5MkpWQzhwTS1FQWpOVHp2T2UtcXRnVWJfOVAwbExud0Q4Qmo2S29JNklMU3dHdzhMb0RQcElLQ25UWDdDM2xHd25Ub0dHRzdwRnhfeTY3RXdCUWN2MnpEaHlZblFtOHZRRTlXMXZxTzVrVXFyS0FuRGhv?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "India ranks as top global initial public offering destination in October",
+   "summary": "India secured its position as the premier initial public offering market worldwide during October. The primary market witnessed a total of forty-six listings, which collectively mobilized approximately USD 4.9 billion. This surge highlights the active participation of companies seeking capital through public listings.",
+   "why": "A vibrant primary market indicates high corporate confidence and strong domestic capital availability for expanding enterprises.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms"
   },
   {
    "category": "Economy",
-   "title": "Rupee Logs Strongest Monthly Performance in Eight Years",
-   "summary": "The Indian rupee recorded its best monthly gain in eight years during November, aided by strong overseas investments and lower crude oil import bills. Foreign institutional investors poured over USD 16 billion into domestic equities during the period. Currency stability is further supported by central bank interventions to manage excessive volatility.",
-   "why": "A stable or strengthening currency affects import costs, inflation levels, and foreign portfolio returns in local markets.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Copper Records Steepest Monthly Drop Since September 2011",
-   "summary": "Copper prices suffered their largest monthly decline in over a decade, ending a prolonged rally driven by supply tightness and anticipated demand growth. A strengthening US dollar added downward pressure on dollar-denominated metal prices globally. This pullback tests previous investor optimism regarding industrial consumption.",
-   "why": "Industrial metals serve as key economic health indicators, reflecting real-world manufacturing demand and global trade trends.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/copper-posts-worst-month-since-2011-as-dollar-adds-to-pressure-11796064827820.html"
+   "title": "Quarterly GDP growth surpasses projections as economic activity remains resilient",
+   "summary": "India's gross domestic product expansion for the July through September period came in at 7.9 percent, beating central bank estimates. The robust performance persisted despite ongoing global financial challenges and external uncertainties. Analysts note that this sustained economic momentum keeps the possibility of future monetary policy tightening alive.",
+   "why": "Strong GDP numbers demonstrate underlying economic strength, which directly influences central bank interest rate decisions and corporate earnings.",
+   "source": "Jagran Josh",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVhPSWJLblJBWV9MVTB3bjlvU0NHc2JlaTFhTm5fSGEta1c3VXZYOWZ2MDZfQ0FrRXlWczRTOWhSbmllNUJfc21LSlNJWXd3NU5JdXBHdVpEZE0yblRnX041TnNCSXNIMTBWUUd1RUt3bXU5bGpiSTdYUUZpTlA1djIzdE5PUU9SRVJNRXVUNTVGMU5yMUprMlZzSzE5VS0xbXhrbXhJZC1JQTRFWTdHYXF3WkJhY0R1U2trWnV4allHVVZuUTJ1LXVPM3BMbmFnbC1meFdkTlJGZ9IB4AFBVV95cUxOdlB0QmRIQm5uTnBSUGRqRlJEcHRLaWp4V2hyUzltYmlILW9GZTlWUTBMUzhJM2liNXplMEZJSnBqdTRuVVdVZzlyT2VIWmJDV3FrN01rYzFhSjctcWQyZTZuTk1KMm5HN3FvaEx3eDRSNVMzXzFDUFpDdjlZUDJaLWFvUDNTVGZPR1NlSkVpOGdpTnQwQkZaTXhjMjB3UWJjbFVYSHlWZHFCdGk2QVI5ajRYQUk0SmJHTnlOLTVWTndPTF9HRWY2SEx0bkdQTGJpeHBhaGczYWVQX3lzTFVlZg?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Nifty Reclaims 26,000 Mark on Heavy Foreign Buying",
-   "summary": "The Nifty index surged 13.4 percent in November, marking its strongest monthly performance since April 2020. Foreign institutional investors injected nearly USD 16 billion into Indian equities, pushing the benchmark index back above the 26,000 threshold. This rally reflected strong portfolio rebalancing toward domestic markets.",
-   "why": "Benchmark indices provide students with a clear snapshot of broader stock market sentiment and institutional fund flows.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html"
+   "title": "British American Tobacco completely divests entire shareholding in ITC Hotels",
+   "summary": "British American Tobacco finalized its exit from ITC Hotels by offloading its entire 6.3 percent shareholding. The transaction involved selling 13.07 crore shares through an accelerated book-building route. The total deal value amounted to Rs 2,340 crore, attracting notable institutional buyers.",
+   "why": "Large block deals by major foreign promoters impact stock liquidity and signal shifting investment strategies by global parent companies.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms"
   },
   {
-   "category": "Economy",
-   "title": "RBI Releases Quarterly All-India House Price Index Data",
-   "summary": "The central bank published transaction-level housing price data collected from official registration authorities across major urban centers. This quarterly index tracks real estate price movements and property valuation trends nationwide. Real sector data helps economists monitor consumer spending power and urban borrowing habits.",
-   "why": "Property price tracking is essential for understanding household wealth distribution, construction activity, and collateral values.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64079"
+   "category": "Commodity",
+   "title": "Crude oil benchmarks tick upward amid persistent Middle East supply worries",
+   "summary": "International petroleum prices posted modest gains as ongoing conflicts and disruptions in the Strait of Hormuz kept traders on edge. Brent crude futures advanced by 22 cents to settle at $90.66 per barrel. These geopolitical tensions continue to offset earlier worries regarding potential global supply gluts.",
+   "why": "Crude oil is a critical import for India, and rising energy prices directly impact domestic inflation, trade deficits, and fiscal health.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Gold prices soften as stronger US currency and rate hike expectations weigh",
+   "summary": "Precious metal prices drifted lower as spot gold and futures recorded declines of 0.4 percent and 0.8 percent respectively. The pullback occurred as the US dollar strengthened and traders priced in potential monetary tightening. These precious metal adjustments coincided with global equities wrapping up the month of November.",
+   "why": "Gold prices often move inversely to the US dollar and interest rate expectations, acting as a key barometer of safe-haven demand.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms"
   },
   {
    "category": "US Markets",
-   "title": "Nasdaq Rises as Technology and AI Shares Rebound",
-   "summary": "Wall Street finished the month with a tech-led recovery as the Nasdaq gained over one percent in recent trading sessions. Artificial intelligence and major software shares bounced back from earlier dips, helping pare monthly losses. Despite this late rebound, major US indices faced broader downward pressure over the entire month.",
-   "why": "US technology sector movements frequently influence investor risk appetite and sentiment across global equity markets, including India.",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNWtSLVBJUTVIdG5SWWo3WWdIMFFaNmJXbnFDRFl3djZsNV9VbS1XNF9IZWQ1SC1MNHN4cFdxVlZncVpURjNjSGdBZFlmdmozcExrX19qWmlacW5UN2w5VlI4WGlxcHRtUmhqaHA0VkpNT2JFRnpaMVVGbjRzLTFCZUFSMmFpdkx4M19VV2VtY29SSllDMVNUbkxNSDNfRzJOcU5EOTB3aDZkZ283RUExTkNKMzYtMEFwVEhNbGFuT3JCOVBRcnAzNTJBNHVpZU8wRXI4TQ?oc=5"
+   "title": "Wall Street closes higher driven by recovery in artificial intelligence equities",
+   "summary": "US benchmark indices finished the session in positive territory, propelled by a strong rebound in Alphabet and other artificial intelligence related shares. Despite the single-day recovery, broader US stock indexes finished the month of November with overall losses. Investors continue to balance tech sector enthusiasm against upcoming Federal Reserve policy choices.",
+   "why": "Movements in major US technology stocks frequently set the tone for Asian equity openings and global risk sentiment.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Gold Pulls Back as US Dollar Reaches 20-Month High",
-   "summary": "Gold prices retreated from earlier highs near USD 3,700 per ounce as the broader US dollar index strengthened to a 20-month peak. Rising Treasury yields and shifting expectations around central bank monetary policy dampened demand for non-yielding bullion. Currency fluctuations remain a primary driver of precious metal valuations.",
-   "why": "The inverse relationship between the US dollar and safe-haven commodities helps investors understand global asset allocation shifts.",
-   "source": "www.tmgm.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNamxUUFFZWEgtS0tycGdIMzlObVk2MkxubXVtaUctcmMyQzhvXzZNeS1uSE96RWJEX2swbGdtcWY2clhkQmhDVnZQM3dFZmZnVGNMeVZLc2pFVnl3a3BLVlRiVEpYenBnRmdLT1dDWjhfeVRleHJzemRPZWxPdFBHRlBpb0NvV2Q3Ni1kdHpCdW9xYUI4bWZNQV95c2RVZkJQSVJIeGhIU3dfUkl4MVNya2FobkFqcUlvaVo3QWNxWjVhYkE?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "India GDP Beats Estimates While Inflation Risks Remain",
-   "summary": "India's gross domestic product expanded by 7.9 percent for the July-September quarter, exceeding initial central bank expectations. Strong domestic consumption and investment drove this economic resilience despite global macroeconomic uncertainties. Meanwhile, policymakers continue to monitor food and fuel inflation risks closely.",
-   "why": "Gross domestic product growth figures provide the fundamental baseline for corporate earnings potential and national economic health.",
-   "source": "Jagran Josh",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVhPSWJLblJBWV9MVTB3bjlvU0NHc2JlaTFhTm5fSGEta1c3VXZYOWZ2MDZfQ0FrRXlWczRTOWhSbmllNUJfc21LSlNJWXd3NU5JdXBHdVpEZE0yblRnX041TnNCSXNIMTBWUUd1RUt3bXU5bGpiSTdYUUZpTlA1djIzdE5PUU9SRVJNRXVUNTVGMU5yMUprMlZzSzE5VS0xbXhrbXhJZC1JQTRFWTdHYXF3WkJhY0R1U2trWnV4allHVVZuUTJ1LXVPM3BMbmFnbC1meFdkTlJGZ9IB4AFBVV95cUxOdlB0QmRIQm5uTnBSUGRqRlJEcHRLaWp4V2hyUzltYmlILW9GZTlWUTBMUzhJM2liNXplMEZJSnBqdTRuVVdVZzlyT2VIWmJDV3FrN01rYzFhSjctcWQyZTZuTk1KMm5HN3FvaEx3eDRSNVMzXzFDUFpDdjlZUDJaLWFvUDNTVGZPR1NlSkVpOGdpTnQwQkZaTXhjMjB3UWJjbFVYSHlWZHFCdGk2QVI5ajRYQUk0SmJHTnlOLTVWTndPTF9HRWY2SEx0bkdQTGJpeHBhaGczYWVQX3lzTFVlZg?oc=5"
+   "title": "US dollar approaches multi-month peak ahead of key labor market updates",
+   "summary": "The greenback traded near a twenty-month high as market participants braced for critical employment data and an impending Federal Reserve policy meeting. Concurrently, the euro weakened to its lowest level since early April. Currency traders remain focused on these indicators to gauge future borrowing cost trajectories.",
+   "why": "A strong US dollar impacts emerging market currency valuations and influences foreign institutional capital flows into Indian equities.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms"
   }
  ]
 }
