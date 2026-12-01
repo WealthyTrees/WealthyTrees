@@ -3,109 +3,109 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "26,151",
-   "change": 2.12
+   "value": "25,893",
+   "change": -0.98
   },
   {
    "name": "SENSEX",
-   "value": "85,021",
-   "change": 2.02
+   "value": "84,483",
+   "change": -0.63
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,642",
-   "change": -0.66
+   "value": "3,625",
+   "change": -1.11
   },
   {
    "name": "CRUDE WTI",
-   "value": "$82.9",
-   "change": 0.58
+   "value": "$86.2",
+   "change": 4.67
   },
   {
    "name": "USD/INR",
-   "value": "92.29",
-   "change": 0.0
+   "value": "92.49",
+   "change": 0.22
   },
   {
    "name": "S&P 500",
-   "value": "7,345",
-   "change": 0.65
+   "value": "7,399",
+   "change": 0.74
   },
   {
    "name": "NASDAQ",
-   "value": "24,479",
-   "change": 1.45
+   "value": "24,727",
+   "change": 1.01
   },
   {
    "name": "DOW",
-   "value": "50,824",
-   "change": 0.1
+   "value": "50,993",
+   "change": 0.33
   }
  ],
  "items": [
   {
    "category": "Equity",
-   "title": "Indian benchmark indices hit 11-month highs following broad rally",
-   "summary": "Domestic equity benchmarks Sensex and Nifty closed significantly higher, advancing over two percent to reach their strongest levels in eleven months. This sharp upward movement was powered by strong participation across major sectors, particularly information technology. Market participants responded enthusiastically to positive macroeconomic numbers despite a mixed global backdrop.",
-   "why": "A strong push in headline indices reflects robust investor confidence and can broaden retail participation in the domestic capital market.",
-   "source": "News On AIR",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNkdQYzdqS09fLVpMdWUzajR5MkpWQzhwTS1FQWpOVHp2T2UtcXRnVWJfOVAwbExud0Q4Qmo2S29JNklMU3dHdzhMb0RQcElLQ25UWDdDM2xHd25Ub0dHRzdwRnhfeTY3RXdCUWN2MnpEaHlZblFtOHZRRTlXMXZxTzVrVXFyS0FuRGhv?oc=5"
+   "title": "Domestic Indices Slip as Profit Booking Weighs on Sentiment",
+   "summary": "Indian benchmark indices experienced a notable pullback, with the Sensex shedding 538 points and the Nifty slipping below the 25,900 mark. This downward movement followed a strong rally in the previous month, as investors engaged in profit-taking across key sectors. Selling pressure was particularly evident in automotive and banking shares, overshadowing positive developments in select counters. Market participants remained cautious as they awaited upcoming monetary policy cues.",
+   "why": "Profit booking occurs when investors sell assets to lock in gains after a sustained upward price movement, frequently causing temporary market corrections.",
+   "source": "LinkedIn",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUG1zUUdOanlvazJjV3Y5Z01QM3lSTUtxUHJ6eHhGNEtxSlY0YWZISWhDcUUweE4xR3ZSNFFNSHh1LUNsdDZZNnNFSV9pUlJ0Z291VVFYQWJwVk1FUHhxcFFLc05iWGVqX2Y3RFBvM1Y5VjlzU3ZfeGxhaTRIbmtCa1pGZ1lyNE53bmhmNDE5elMtRXlxNjB5cy1LbzYtcWZWdnhGcGpIR1FUS0pEbzZQV3NWYk8zRzRF?oc=5"
+  },
+  {
+   "category": "Commodity",
+   "title": "Crude Oil Rebounds Past $91 Amid West Asian Tensions",
+   "summary": "International crude oil prices climbed back above $91 per barrel following a rise in geopolitical tensions and shipping attacks in West Asia. India, which imports approximately 90% of its total crude oil requirements to meet domestic energy demand, is highly sensitive to international price fluctuations. Higher energy import costs can widen the trade deficit and pressure domestic inflation. The recent volatility underscores the country's ongoing exposure to external supply disruptions.",
+   "why": "Higher crude oil prices increase import bills for net importers like India, potentially impacting currency stability and domestic inflation rates.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/brent-trades-around-92-bbl-amid-fresh-escalation-in-west-asia-commercial-lpg-up-rs-20-11796126222181.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Precious Metals Face Correction as Gold and Silver Prices Drop",
+   "summary": "Domestic bullion markets witnessed a downward correction, with retail gold prices falling significantly by over a thousand rupees per gram alongside a dip in silver rates. The decline mirrored shifting global trends and profit-taking after recent highs in precious metal valuations. Retail consumers across major Indian cities observed adjusted city-wise rates for 24K and 22K gold. Precious metals are often tracked closely by local investors as traditional hedges against macroeconomic uncertainties.",
+   "why": "Bullion prices fluctuate based on international spot market movements, currency exchange rates, and shifts in investor safe-haven demand.",
+   "source": "India Infoline",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX291XzAtQnBiM0l5SXl0UmdJNW9UZUdzRXA4WDJLOVlFTkF2TGNtSjRvR0FYYk1TOUVkczJRZllpcWQxNUFJcnZ1SlhmVFhRRTc3OTVXMjBjN3lTWS02bnVwOGdVT0VYR1pHWGRxNVFmZHVTTm5fdW9vNDE5OHVuMDVXRkxPYmVaOG9YcHdpbVlsUDJJbWVRSU1RU1cxczJNdUFoaWZjWGgzTWZXcEsxMDkweURBS0lfSmRv?oc=5"
   },
   {
    "category": "Economy",
-   "title": "India ranks as top global initial public offering destination in October",
-   "summary": "India secured its position as the premier initial public offering market worldwide during October. The primary market witnessed a total of forty-six listings, which collectively mobilized approximately USD 4.9 billion. This surge highlights the active participation of companies seeking capital through public listings.",
-   "why": "A vibrant primary market indicates high corporate confidence and strong domestic capital availability for expanding enterprises.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms"
+   "title": "Central Bank Eases Forex Curbs as Rupee Stabilises",
+   "summary": "The Reserve Bank of India partially rolled back a special dollar window that had previously assisted state-run oil refiners with foreign exchange requirements. With the domestic currency exhibiting stability, the central bank restored half of the oil companies' direct dollar demand back to the open market. This adjustment signifies greater confidence in the local currency's resilience. State refiners must now source a portion of their greenback needs directly through regular market channels.",
+   "why": "Central banks manage special foreign exchange windows during periods of currency stress to prevent sharp depreciation in the domestic currency.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVp2NkdFRDR1aFZTLXBWaTZNUl9NRDNHak5MWkl0c0dCbFFFTDJPT3RNOHp6VFRMZ3B6UzkxWHM0bHNpMG8wUkhIVTlKbUVfcFBNSGY5anBtM1gzSXgyc3Jjc291N1FhcjhsTVA5dXZ2cDI3VVBNTm9QSC1hNGVPYjZLZmlKTWF1am9iQnRrNWIxVGJ5Q29FVHNPeGtBS2g1d080ejdRRHhIcUJwc0tGTmowczZhak96SnhYY0ZLN1BLUEdFQnNIa0JKQQ?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Quarterly GDP growth surpasses projections as economic activity remains resilient",
-   "summary": "India's gross domestic product expansion for the July through September period came in at 7.9 percent, beating central bank estimates. The robust performance persisted despite ongoing global financial challenges and external uncertainties. Analysts note that this sustained economic momentum keeps the possibility of future monetary policy tightening alive.",
-   "why": "Strong GDP numbers demonstrate underlying economic strength, which directly influences central bank interest rate decisions and corporate earnings.",
-   "source": "Jagran Josh",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVhPSWJLblJBWV9MVTB3bjlvU0NHc2JlaTFhTm5fSGEta1c3VXZYOWZ2MDZfQ0FrRXlWczRTOWhSbmllNUJfc21LSlNJWXd3NU5JdXBHdVpEZE0yblRnX041TnNCSXNIMTBWUUd1RUt3bXU5bGpiSTdYUUZpTlA1djIzdE5PUU9SRVJNRXVUNTVGMU5yMUprMlZzSzE5VS0xbXhrbXhJZC1JQTRFWTdHYXF3WkJhY0R1U2trWnV4allHVVZuUTJ1LXVPM3BMbmFnbC1meFdkTlJGZ9IB4AFBVV95cUxOdlB0QmRIQm5uTnBSUGRqRlJEcHRLaWp4V2hyUzltYmlILW9GZTlWUTBMUzhJM2liNXplMEZJSnBqdTRuVVdVZzlyT2VIWmJDV3FrN01rYzFhSjctcWQyZTZuTk1KMm5HN3FvaEx3eDRSNVMzXzFDUFpDdjlZUDJaLWFvUDNTVGZPR1NlSkVpOGdpTnQwQkZaTXhjMjB3UWJjbFVYSHlWZHFCdGk2QVI5ajRYQUk0SmJHTnlOLTVWTndPTF9HRWY2SEx0bkdQTGJpeHBhaGczYWVQX3lzTFVlZg?oc=5"
+   "title": "Rating Agency Crisil Upgrades India Growth Forecast to 7.3%",
+   "summary": "Crisil revised its gross domestic product growth projection for India to 7.3%, citing resilient economic momentum and steady domestic demand. However, the agency cautioned that potential headwinds from inflation and unpredictable weather patterns could pose risks to future output. Sustained investment activity has kept the country positioned as one of the faster-growing major economies. Observers continue to monitor these macroeconomic indicators alongside upcoming central bank policy announcements.",
+   "why": "GDP growth forecasts help investors and policymakers gauge the overall economic expansion rate and health of domestic industries.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc2ZFZjdmdzJMZy1GYWRmV2czR2lKeWljamlZT2Y0eXJwRFRaNEF3cFBFZkVoSWd0ZldvZ1o3clE3XzVYaklZVEhxZGZHZHFEc3gzcVpHZlFXbmZzNmNJWkV2YTd3YkU0RnBzclVUV2duWXYzWVNlakV4MXV1b05ibjdLOGVNcjA3eDJoSENsYlQ3cW5pWGZYR2ZXWmtySl92cHBsaG9DTXdwbVBrdmJHc05uOXFBUkg5ZHdRV1ZGSnFpejZlOTZibFRBQktVNFVUZXBzU3J6MXFHNHhzRnpfdlU2bDAxbmNYY0hrcGdHaUNkbEI4YXF0djQxenhFSmxqODhGbVNB0gH_AUFVX3lxTE1xdnhlWXRGOFJpOFJDNldUZmJUaTdtTmo3SFc5NUFGbmtkWWJKalpPLWlXZnNLU1FRMWozZnVkbEFuVjY4aXVmY1hqNFMyOVYwV2o5alU0d1RxTUtfUFJ3MWo0Mi0weFRGcHpuRzJ1UFFHYVpiMnhRY0UxT0c0MGNYY0IwR2E1SEJYMUhfMDdzNjJiRTJILUlmRTRnNzNXUnhyS25ndzJ5elE5anA4WW0weGdta1ViZ3JLWEZCVGx2QnRZWlhFM3d5UUlTbXA5aDRUSGxvUGZfbFY2N0dRNXBHbXpjRndnMDJ5OUpyRERyenh3SEFxdlY2VnNUNFVpdw?oc=5"
   },
   {
    "category": "Equity",
-   "title": "British American Tobacco completely divests entire shareholding in ITC Hotels",
-   "summary": "British American Tobacco finalized its exit from ITC Hotels by offloading its entire 6.3 percent shareholding. The transaction involved selling 13.07 crore shares through an accelerated book-building route. The total deal value amounted to Rs 2,340 crore, attracting notable institutional buyers.",
-   "why": "Large block deals by major foreign promoters impact stock liquidity and signal shifting investment strategies by global parent companies.",
+   "title": "Singapore Airlines Approves Fresh Capital Infusion Into Air India",
+   "summary": "Singapore Airlines has greenlit a substantial capital injection of up to $936 million to preserve its ownership stake in Air India. The funding is intended to support the carrier's broader financial restructuring and capital-raising initiatives. Strategic investments of this scale highlight ongoing consolidation efforts within the aviation sector. Stakeholders are keeping a close watch on how these funds aid the airline's operational expansion.",
+   "why": "Cross-border capital infusions reflect corporate strategy for maintaining equity ownership and funding long-term business turnarounds.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Crude oil benchmarks tick upward amid persistent Middle East supply worries",
-   "summary": "International petroleum prices posted modest gains as ongoing conflicts and disruptions in the Strait of Hormuz kept traders on edge. Brent crude futures advanced by 22 cents to settle at $90.66 per barrel. These geopolitical tensions continue to offset earlier worries regarding potential global supply gluts.",
-   "why": "Crude oil is a critical import for India, and rising energy prices directly impact domestic inflation, trade deficits, and fiscal health.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Gold prices soften as stronger US currency and rate hike expectations weigh",
-   "summary": "Precious metal prices drifted lower as spot gold and futures recorded declines of 0.4 percent and 0.8 percent respectively. The pullback occurred as the US dollar strengthened and traders priced in potential monetary tightening. These precious metal adjustments coincided with global equities wrapping up the month of November.",
-   "why": "Gold prices often move inversely to the US dollar and interest rate expectations, acting as a key barometer of safe-haven demand.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms"
+   "url": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street closes higher driven by recovery in artificial intelligence equities",
-   "summary": "US benchmark indices finished the session in positive territory, propelled by a strong rebound in Alphabet and other artificial intelligence related shares. Despite the single-day recovery, broader US stock indexes finished the month of November with overall losses. Investors continue to balance tech sector enthusiasm against upcoming Federal Reserve policy choices.",
-   "why": "Movements in major US technology stocks frequently set the tone for Asian equity openings and global risk sentiment.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5"
+   "title": "Wall Street Kicks Off December With AI-Led Market Recovery",
+   "summary": "United States equities started the new month on a positive note as major indices like the S&P 500 and Nasdaq Composite posted solid gains. Technology shares, particularly artificial intelligence leaders, rebounded strongly following a severe selloff observed in the preceding month. Investor sentiment improved as market participants reassessed valuations and awaited upcoming macroeconomic data releases, including crucial employment reports. The bounce demonstrated renewed confidence in high-growth technology sectors.",
+   "why": "Technology and AI stocks carry significant weight in major US indices, meaning their recovery often dictates broader market direction.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms"
   },
   {
    "category": "US Markets",
-   "title": "US dollar approaches multi-month peak ahead of key labor market updates",
-   "summary": "The greenback traded near a twenty-month high as market participants braced for critical employment data and an impending Federal Reserve policy meeting. Concurrently, the euro weakened to its lowest level since early April. Currency traders remain focused on these indicators to gauge future borrowing cost trajectories.",
-   "why": "A strong US dollar impacts emerging market currency valuations and influences foreign institutional capital flows into Indian equities.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms"
+   "title": "Nvidia Shares Rebound Sharply Following Recent Volatility",
+   "summary": "Shares of prominent semiconductor firm Nvidia experienced a notable single-day jump on the NASDAQ exchange following a steep correction over the prior month. The stock opened higher and extended intraday gains as institutional and retail investors re-entered the counter. This recovery coincided with broader optimism across American technology equities at the start of December. Observers continue to track regulatory updates and corporate developments surrounding major chipmakers.",
+   "why": "Individual high-cap tech stocks frequently exhibit high volatility, acting as bellwethers for sector-wide sentiment shifts in global equity markets.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html"
   }
  ]
 }
