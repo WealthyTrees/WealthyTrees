@@ -72,7 +72,7 @@ def story(i, w=True):
 def page(n, tag, head, body, title):
     return (f'<section class="pg" id="p{n}" data-title="{e(title)}"><div class="bar"><b>THE 9:15</b><span>{e(edno)}</span></div>'
             f'<div class="in"><small class="tag">PAGE {n} · {tag}</small><h2>{head}</h2>{body}</div>'
-            f'<footer><span>wealthytrees.online · PAGE {n} OF 5</span><span>EDUCATION ONLY · NOT INVESTMENT ADVICE</span></footer></section>')
+            f'<footer><span>wealthytrees.online · PAGE {n} OF 6</span><span>EDUCATION ONLY · NOT INVESTMENT ADVICE</span></footer></section>')
 
 d0, d, n, x = dt.date(2026, 10, 27), now.date(), 0, dt.date(2026, 10, 27)
 while x <= d:
@@ -139,7 +139,8 @@ p1 = (f'<div class="strip">{card("Nifty 50","NIFTY 50")}{card("Sensex","SENSEX")
       f'<p class="src">{(f'<a href="{e(lead["url"])}" rel="noopener">Source: {e(lead["source"])} →</a>' if lead.get("url") else f"Source: {e(lead.get('source', ''))}")}</p></div>'
       f'<aside class="fside"><div class="ins"><b>INSIDE TODAY</b>'
       + "".join(f'<a href="#p{p}" data-go="{p-1}"><i>PAGE {p}</i> {e(i["title"])}</a>' for p, t, i in inside)
-      + f'<a class="ex m-only" href="#p5" data-go="4"><i>PAGE 5 · SPROUT’S LESSON</i> {e(ex["title"])}</a></div></aside></div>'
+      + f'<a class="ex m-only" href="#p5" data-go="4"><i>PAGE 5 · SPROUT’S LESSON</i> {e(ex["title"])}</a>'
+      + f'<a href="#p6" data-go="5"><i>PAGE 6</i> The Delimitation Bill, Explained Simply</a></div></aside></div>'
       + btm + (LEARN_STRIP if TODAY == DW_DATE else ""))
 DH_CSS = """.wt-dh-ep-mast{border-top:3px double #c9a227;padding:6px 12px 4px;text-align:center;background:linear-gradient(90deg,rgba(250,247,240,0) 0%,rgba(255,241,207,0.65) 50%,rgba(250,247,240,0) 100%);font-variant-numeric:lining-nums;opacity:0;animation:wt-dh-ep-fade 0.8s ease-out 0.05s 1 forwards;}
 .wt-dh-ep-badge{display:inline-flex;align-items:center;gap:8px;padding:3px 14px;border:1px solid #c9a227;border-radius:999px;background:linear-gradient(90deg,#fff6dc 0%,#ffe3a3 50%,#fff6dc 100%);color:#16241d;}
@@ -193,7 +194,7 @@ mast = (f'<header class="mast"><div class="m-l"><img src="/assets/logo-dark.svg"
         + (DW_MAST if TODAY == DW_DATE else "")
         + f'<p class="tagl">The Morning Paper — Markets, simplified. In 2 minutes.</p>')
 pages = [f'<section class="pg first" id="p1" data-title="Front Page">{mast}<div class="in">{p1}</div>'
-         f'<footer><span>wealthytrees.online · PAGE 1 OF 5</span><span>EDUCATION ONLY · NOT INVESTMENT ADVICE</span></footer></section>']
+         f'<footer><span>wealthytrees.online · PAGE 1 OF 6</span><span>EDUCATION ONLY · NOT INVESTMENT ADVICE</span></footer></section>']
 def stories(lst, k_show=2, first_w=True, glance_html=""):
     items = "".join(story(i, first_w and k == 0).replace('class="sty"', 'class="sty%s"' % (" dx" if k >= k_show else ""), 1) for k, i in enumerate(lst))
     total = len(lst) + (1 if glance_html else 0)
@@ -224,14 +225,34 @@ wa = "https://wa.me/?text=" + urllib.parse.quote("THE 9:15 — The Morning Paper
 steps = "".join(f'<div class="st"><span>{k+1}</span><div><h3>{e(s[0])}</h3><p>{e(s[1])}</p></div></div>' for k, s in enumerate(ex["steps"]))
 pages.append(page(5, "SPROUT’S LESSON", e(ex["title"]),
     f'<div class="xwrap"><div class="xl"><p class="lead">{e(ex["intro"])}</p><p class="why one"><b>THE ONE-LINE VERSION</b> {e(ex["oneline"])}</p><a class="share cta9" href="{e(ex.get("learn", "/pages/learn.html"))}">Learn this properly, free →</a> <a class="share" style="margin-top:.9rem" href="{wa}" rel="noopener">Share this paper on WhatsApp</a></div><div class="xr">{steps}</div></div>', "Sprout’s Lesson"))
+# ---- PAGE 6 · PEOPLE AND PARLIAMENT (new section) ----
+# The Delimitation Bill feature. Update PP_* when the featured story changes
+# (next bill, next explainer) — the full explainer lives on its own page.
+PP_URL = "/pages/delimitation-bill-2026.html"
+PP_BODY = (
+    '<div class="stories">'
+    '<article class="sty"><h3>Parliament is about to grow</h3>'
+    '<p>On Monday the Lok Sabha passed the Delimitation Bill (363 for, 166 against), so the House grows from 543 to about 824 seats. Every state gets about 50% more seats — and its share is frozen till 2051, so no state loses out. Women get 33% of the seats (about 275) from the 2029 elections.</p>'
+    '<p class="why"><b>WHY IT MATTERS</b> <span>Each MP will serve about one-third fewer people, and the freeze is what got the southern states to agree — they keep their share even though the north grows faster.</span></p>'
+    '<p class="src"><a href="' + PP_URL + '" rel="noopener">Read the full explainer →</a></p></article>'
+    '<article class="sty"><h3>What happens next</h3>'
+    '<p>The Rajya Sabha debates the bill on 2–3 December and must pass it with a two-thirds majority. The Winter Session runs till 5 December. Then at least half the state assemblies must approve it, and a three-member Commission redraws the seat maps.</p>'
+    '<p class="why"><b>WHY IT MATTERS</b> <span>Until the Rajya Sabha passes it, the bill is not law — and the Commission’s maps decide the 33% women’s quota from 2029.</span></p>'
+    '<p class="src"><a href="' + PP_URL + '" rel="noopener">The Delimitation Bill, Explained Simply →</a></p></article>'
+    '<article class="sty fill"><small class="tag">ASK SPROUT</small><h3>Ask Sprout anything about this bill</h3>'
+    '<p class="s-lg">Sprout knows the whole bill, A to Z — what it is, why 824 seats, why the south agreed, what happens next.</p>'
+    '<p class="src"><a href="' + PP_URL + '">Open the explainer and tap Ask Sprout →</a></p></article>'
+    '</div>'
+)
+pages.append(page(6, "PEOPLE AND PARLIAMENT", "The Delimitation Bill, Explained Simply", PP_BODY, "People and Parliament"))
 CSS = open(f"{R}/scripts/edition.css").read() + open(f"{R}/scripts/edition-desk.css").read() + open(f"{R}/scripts/tools.css").read() + open(f"{R}/scripts/mobile.css").read() + open(f"{R}/scripts/quiz.css").read() + (DH_CSS if TODAY == DH_DATE else "") + (DW_CSS if TODAY == DW_DATE else "")
-titles = ["Front Page", "Markets", "India & Economy", "Commodities & World", "Sprout’s Lesson"]
+titles = ["Front Page", "Markets", "India & Economy", "Commodities & World", "Sprout’s Lesson", "People and Parliament"]
 util = ('<div class="util"><a href="/" aria-label="WealthyTrees home">←<span class="ut"> WealthyTrees</span></a><nav class="tabs9">'
         + "".join(f'<button data-go="{k}">{e(t)}</button>' for k, t in enumerate(titles))
         + '</nav><span class="arr"><button id="pv" aria-label="Previous page">←</button><button id="nx" aria-label="Next page">→</button></span></div>')
 JS = """(function(){var p=[].slice.call(document.querySelectorAll('.pg')),m=document.querySelector('main'),q=matchMedia('(min-width:900px)'),b=[].slice.call(document.querySelectorAll('.tabs9 button')),i=0;
-function show(n,w){i=Math.max(0,Math.min(4,n));p.forEach(function(s,k){s.classList.toggle('on',k===i)});b.forEach(function(x,k){x.classList.toggle('on',k===i)});if(w)history.replaceState(null,'','#p'+(i+1));window.scrollTo(0,0)}
-function init(){m.classList.toggle('flip',q.matches);if(q.matches){var h=/^#p([1-5])$/.exec(location.hash);show(h?h[1]-1:i,0)}}
+function show(n,w){i=Math.max(0,Math.min(5,n));p.forEach(function(s,k){s.classList.toggle('on',k===i)});b.forEach(function(x,k){x.classList.toggle('on',k===i)});if(w)history.replaceState(null,'','#p'+(i+1));window.scrollTo(0,0)}
+function init(){m.classList.toggle('flip',q.matches);if(q.matches){var h=/^#p([1-6])$/.exec(location.hash);show(h?h[1]-1:i,0)}}
 document.addEventListener('click',function(ev){var g=ev.target.closest('[data-go]');if(g&&q.matches){ev.preventDefault();show(+g.getAttribute('data-go'),1)}});
 document.getElementById('pv').onclick=function(){show(i-1,1)};document.getElementById('nx').onclick=function(){show(i+1,1)};
 document.addEventListener('keydown',function(ev){if(!q.matches)return;if(ev.key==='ArrowRight')show(i+1,1);if(ev.key==='ArrowLeft')show(i-1,1)});

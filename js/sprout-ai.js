@@ -6,6 +6,11 @@
   "use strict";
   if (document.getElementById("spFloat")) return; // already here
   var CHIPS = ["What is Nifty?", "What is a SIP?", "What is EMI?", "How does the SIP calculator work?", "Why did gold move today?"];
+  /* On the Delimitation Bill page, the chat opens with bill questions — punchy,
+     preloaded, so tapping one answers at once. (Each maps to a fast-path answer
+     or to the Delimitation knowledge in /api/ask.) */
+  var BILL_CHIPS = ["What is the Delimitation Bill?", "Why 824 seats?", "Why did the southern states agree?", "What happens next?", "What is the 33% women's quota?", "What is the freeze till 2051?"];
+  var ON_BILL_PAGE = /delimitation/i.test(location.pathname);
   /* Preloaded answers, keyed by question — so a visible chip answers at once. */
   var cache = {};
   var preloads = {};
@@ -35,6 +40,7 @@
   function loadChips() {
     if (chipsLoaded) return;
     chipsLoaded = true;
+    if (ON_BILL_PAGE) { renderChips(BILL_CHIPS); return; }
     fetch("/api/ask?suggest=1").then(function (r) { return r.json(); }).then(function (j) {
       if (j.questions && j.questions.length) renderChips(j.questions);
     }).catch(function () { /* keep the fallback chips */ });
@@ -98,7 +104,7 @@
   head.append(logo, tt, x);
   var msgs = el("div", "sp-msgs"); msgs.id = "spMsgs";
   var chips = el("div", "chips");
-  renderChips(CHIPS); // fallback chips first; today's questions replace them when the panel opens
+  renderChips(ON_BILL_PAGE ? BILL_CHIPS : CHIPS); // fallback chips first; today's questions replace them when the panel opens (bill questions on the Delimitation page)
   var form = el("form", "sp-in");
   var inp = el("input"); inp.id = "spInput"; inp.type = "text"; inp.placeholder = "Ask anything about money…"; inp.setAttribute("autocomplete", "off");
   var send = el("button"); send.type = "submit"; send.textContent = "Ask";

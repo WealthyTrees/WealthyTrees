@@ -217,7 +217,7 @@ def tidy_summary(s):
 # next explainer). The link goes to the full explainer page on the site.
 PARLIAMENT_URL = SITE + "/pages/delimitation-bill-2026.html"
 PARLIAMENT_KICKER = "People and Parliament"
-PARLIAMENT_TITLE = "The Seat Bill, Explained"
+PARLIAMENT_TITLE = "The Delimitation Bill, Explained Simply"
 PARLIAMENT_SUMMARY = (
     "Parliament is about to grow. On Monday the Lok Sabha passed the Delimitation "
     "Bill (363 for, 166 against), so seats go from 543 to about 824 — every state "

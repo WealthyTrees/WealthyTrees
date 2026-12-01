@@ -76,7 +76,7 @@ const SITE = [
 // Source: the WealthyTrees explainer at /pages/delimitation-bill-2026.html
 // (facts as of Tue 1 Dec 2026, when the Lok Sabha passed it). Keep this current
 // as the bill moves: Rajya Sabha votes 2-3 Dec, Winter Session runs till 5 Dec.
-const DELIMITATION = `Delimitation Bill 2026 — the Seat Bill. Delimitation means redrawing how many Lok Sabha seats each state gets, as population grows — like re-sharing seats when a class grows. The Lok Sabha has had 543 seats since 1976, frozen by law even as India's population doubled.
+const DELIMITATION = `The Delimitation Bill 2026. Delimitation means redrawing how many Lok Sabha seats each state gets, as population grows — like re-sharing seats when a class grows. The Lok Sabha has had 543 seats since 1976, frozen by law even as India's population doubled.
 WHAT HAPPENED: On Mon 1 Dec 2026 the Lok Sabha passed two bills (the 132nd Amendment + the Delimitation Bill) with 363 votes for, 166 against, 1 abstention (13 members absent). 363 of 529 voting = 68.6%, above the two-thirds bar (~66.7%) a Constitution change needs.
 WHAT IT DOES: Lok Sabha grows 543 to about 824 seats. Every state gets about 50% more seats (each state's seats x1.5, rounded up). But each state's SHARE of seats is frozen at its 2026 share until 2051 (25 years) — so no state loses its share even though the north's population grows faster. People per MP falls from about 2.67 million to about 1.8 million (about one-third fewer). Lok Sabha to Rajya Sabha ratio goes 2.2:1 to 3.4:1 (Rajya Sabha stays at 245). Max ministers rise 81 to 123 (15% cap).
 WHY IT PASSED NOW: In April 2026 an earlier version was rejected — it shared seats by population with no written guarantee, and southern states feared losing up to 26 seats. In December every state got a written promise of 50% more seats with its share frozen, so DMK, YSRCP, BRS and NCP(SP) voted yes.
@@ -298,16 +298,16 @@ function quickAnswer(q, quotes) {
   // "Why / how many / will / what next" questions go to the AI, which has the
   // full DELIMITATION context above — so every bill question is covered.
   if (/women.{0,20}(reservation|quota)|33%/.test(s)) {
-    return "The bill reserves 33% of Lok Sabha seats for women — about 275 of the 824 seats — starting from the 2029 elections, once the Delimitation Commission redraws the seat maps." + MORE + '<a href="/pages/delimitation-bill-2026.html">The Seat Bill, Explained</a>.';
+    return "The bill reserves 33% of Lok Sabha seats for women — about 275 of the 824 seats — starting from the 2029 elections, once the Delimitation Commission redraws the seat maps." + MORE + '<a href="/pages/delimitation-bill-2026.html">The Delimitation Bill, Explained Simply</a>.';
   }
   if (/freeze|frozen/.test(s)) {
-    return "The freeze means each state's SHARE of Lok Sabha seats is locked at its 2026 share until 2051 (25 years). Every state gets about 50% more seats, but no state loses its share — that is what got the southern states to agree." + MORE + '<a href="/pages/delimitation-bill-2026.html">The Seat Bill, Explained</a>.';
+    return "The freeze means each state's SHARE of Lok Sabha seats is locked at its 2026 share until 2051 (25 years). Every state gets about 50% more seats, but no state loses its share — that is what got the southern states to agree." + MORE + '<a href="/pages/delimitation-bill-2026.html">The Delimitation Bill, Explained Simply</a>.';
   }
   if (/what (happens|is) next|next step/.test(s)) {
-    return "Next: the Rajya Sabha debates the bill on 2-3 Dec and must pass it with a two-thirds majority (the Winter Session runs till 5 Dec). Then at least half the state assemblies must approve it. Then a three-member Delimitation Commission redraws the seat maps, so the 33% women's quota can start from the 2029 elections." + MORE + '<a href="/pages/delimitation-bill-2026.html">The Seat Bill, Explained</a>.';
+    return "Next: the Rajya Sabha debates the bill on 2-3 Dec and must pass it with a two-thirds majority (the Winter Session runs till 5 Dec). Then at least half the state assemblies must approve it. Then a three-member Delimitation Commission redraws the seat maps, so the 33% women's quota can start from the 2029 elections." + MORE + '<a href="/pages/delimitation-bill-2026.html">The Delimitation Bill, Explained Simply</a>.';
   }
   if (/delimitation|seat bill|the bill/.test(s)) {
-    return "The Delimitation Bill 2026 is the Seat Bill — it redraws how many Lok Sabha seats each state gets, as population grows. On 1 Dec 2026 the Lok Sabha passed it (363 for, 166 against), so seats grow from 543 to about 824, with every state getting about 50% more seats and its share frozen till 2051. The Rajya Sabha debates it on 2-3 Dec." + MORE + '<a href="/pages/delimitation-bill-2026.html">The Seat Bill, Explained</a>.';
+    return "The Delimitation Bill 2026 redraws how many Lok Sabha seats each state gets, as population grows. On 1 Dec 2026 the Lok Sabha passed it (363 for, 166 against), so seats grow from 543 to about 824, with every state getting about 50% more seats and its share frozen till 2051. The Rajya Sabha debates it on 2-3 Dec." + MORE + '<a href="/pages/delimitation-bill-2026.html">The Delimitation Bill, Explained Simply</a>.';
   }
   return null;
 }
