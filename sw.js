@@ -135,7 +135,7 @@ self.addEventListener("push", function (e) {
   var options = {
     body: data.body || "",
     icon: data.icon || "/assets/icons/icon-192.png",
-    badge: "/assets/icons/icon-192.png",
+    badge: "/assets/icons/icon-badge.png",
     data: { url: data.url || "/" }
   };
   e.waitUntil(self.registration.showNotification(title, options));
