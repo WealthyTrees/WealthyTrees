@@ -40,5 +40,5 @@ setTimeout(()=>{window.__tkDone=1;tkFallback()},4000);
 setInterval(refresh,60000);refresh();window.addEventListener('wt-holidays',()=>{if(Object.keys(QS).length)tkRender()});
 
 /* Newsroom: tabs (Live Wire lives in wire.js) */
-const tabs=[['t-live','p-live'],['t-brief','p-brief']];
+const tabs=[['t-live','p-live'],['t-brief','p-brief'],['t-parliament','p-parliament']];
 tabs.forEach(([t,p])=>$(t).addEventListener('click',()=>{tabs.forEach(([t2,p2])=>{const on=t2===t;$(t2).setAttribute('aria-selected',on);$(p2).hidden=!on})}));
