@@ -243,8 +243,17 @@
     if (subscribed) return;
     subscribed = true;
     navigator.serviceWorker.ready.then(function (reg) {
+      // Always refresh: an old subscription can go stale (410) when the
+      // service worker updates or the app is closed and reopened, and
+      // the browser keeps returning it. Unsubscribe first, then take a
+      // fresh one, so the stored subscription is always current.
       return reg.pushManager.getSubscription().then(function (existing) {
-        if (existing) return existing;
+        if (existing) return existing.unsubscribe().catch(function () {}).then(function () {
+          return reg.pushManager.subscribe({
+            userVisibleOnly: true,
+            applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY)
+          });
+        });
         return reg.pushManager.subscribe({
           userVisibleOnly: true,
           applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY)
