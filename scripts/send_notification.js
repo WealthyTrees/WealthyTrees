@@ -1,6 +1,9 @@
 // WealthyTrees push notifications — composes one notification per slot
 // and sends it via raw Web Push (VAPID) to every stored subscription.
-// Run by .github/workflows/notify.yml on cron (Mon-Fri, IST).
+// Run by .github/workflows/notify.yml on cron (every day, IST).
+// Weekdays: 9 slots (paper, market, edu). Weekends: only the 4 edu
+// (Learn) slots fire, to promote the Learn section while the market
+// is shut — no paper or market messages on Sat/Sun.
 // Depends on the "web-push" npm package (installed by the workflow).
 // Env: VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY (GitHub secrets),
 //   CF_ACCOUNT_ID, CF_KV_NAMESPACE_ID, CF_API_TOKEN (Cloudflare KV read/delete).
@@ -171,11 +174,13 @@ async function main() {
   if (!CF_ACCOUNT_ID || !CF_KV_NAMESPACE_ID || !CF_API_TOKEN) { console.log("Cloudflare KV credentials are not set — nothing sent."); process.exit(1); }
   const ist = istNow();
   const nowMin = ist.getHours() * 60 + ist.getMinutes();
-  // Skip weekends: the market is shut and there is no paper.
+  // Weekends: only the edu (Learn) slots fire — the market is shut,
+  // so no paper or market messages; Learn promotion only.
   const dow = ist.getDay();
-  if (dow === 0 || dow === 6) { console.log("Weekend — no notification."); return; }
+  const isWeekend = (dow === 0 || dow === 6);
   let best = null, bestDiff = 1e9;
   for (const s of SLOTS) {
+    if (isWeekend && s.kind !== "edu") continue;
     const diff = Math.abs(nowMin - s.min);
     if (diff < bestDiff) { bestDiff = diff; best = s; }
   }
