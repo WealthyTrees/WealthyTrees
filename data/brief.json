@@ -3,28 +3,28 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,893",
-   "change": -0.98
+   "value": "25,670",
+   "change": -1.84
   },
   {
    "name": "SENSEX",
-   "value": "84,483",
-   "change": -0.63
+   "value": "83,631",
+   "change": -1.64
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,599",
-   "change": -0.78
+   "value": "3,656",
+   "change": 0.78
   },
   {
    "name": "CRUDE WTI",
-   "value": "$86.6",
-   "change": 0.22
+   "value": "$87.8",
+   "change": 1.61
   },
   {
    "name": "USD/INR",
-   "value": "92.49",
-   "change": 0.0
+   "value": "92.98",
+   "change": 0.53
   },
   {
    "name": "S&P 500",
@@ -45,67 +45,67 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Indian benchmarks slide as profit booking hits interest-sensitive counters",
-   "summary": "Domestic shares fell during the opening days of December, with both major indices ending lower as traders locked in profits from the previous month's strong run. Interest-sensitive segments like banking and automobiles experienced notable pullbacks. This retracement comes after a sharp advance fueled by foreign portfolio inflows and strong corporate earnings.",
-   "why": "Profit-taking is a normal market mechanism where investors cash in gains after strong rallies, often triggering short-term consolidation.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/dec-opens-with-a-correction-some-lock-in-nov-gains/articleshow/136354261.cms"
+   "title": "Domestic Equities Suffer Sharp Losses Amid Global Selling",
+   "summary": "Indian benchmark indices experienced a heavy sell-off, with the BSE Sensex plunging over 1,200 points and the Nifty50 dropping below the 25,600 mark. This sudden downturn erased significant investor wealth within a single trading session. Broader market sentiment turned bearish as multiple macroeconomic headwinds weighed on investor participation.",
+   "why": "A sharp index correction reflects sudden risk-off behavior, where institutional and retail participants rapidly liquidate holdings due to external pressures.",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQcnJ5RlRJUWFZQWhZOVV6NEVEdmxZSmU5UDczNk9YZ25xVkNZYlgtS1RYUkVaMjZUb3R5NVFvX01VU0JjVUtma2NXMGp5ellXOTNUcVh4ZnpVQndicm5mMXhHYjhLNUFCUkdVUjlGVGN2ZWhPQVZ6RTE0MFBodG9wb1ZGQWhKMm50b0o4b0JjclJGdzRQRVdvVWV6TkJadWxjTlNhTmFYcUFmMnpkUk03QnBsZUV2YXpZeGFvc0hUejV4VXRqVXhVbTJ4cko0VnZLNjBUbHlUanIxaF9pTDY2X1FvWi03S3VGYzZlVWJMb243WkRyb1ZBMUs0am1jbW52YVBPMHNLNU9jUktUNEtVcnRHWWNjcUVxeWJtbk1QdVFSam42QlVTQdIBrgJBVV95cUxNQ1ZHYW1OeFhJV2pvTVNiYS1vU0hKSHcxd2ZzUlVOLWRvdEh0clFsdzduQ25MTEt1aVNoSWczTG5TcW5mcVRiRU1lUUVnc0hxSDVWbTBtVG91anMyVlozRXJUVy1RUDU3SThvOEZqemF1WlBUM2lvZk9KTVNnUlI0R2ZuR1gtNlZqcnVraXdHOUJZRUVqTkdmUjc1MTU1aDUwaTNlbDVRVGlycXVyZk5NTFkzVElYOUUxdERwTVRIWGhSMFV1bTBIdkMxYWgwVmtOeFBZVkZtdzFXUGNvbW4za29xRWg0Q1NfdVhLWWNEdVJxbWE4STNfOTU2cFp4LW9CNElCdnBmQ25IbXVFV0s0ejB1cUplY0l2WjZsczZCQi1FQVl5NThhdGgycmx2UQ?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Indian Rupee Slips Toward 93 Against the US Dollar",
+   "summary": "The Indian rupee weakened significantly against the US dollar, shedding 38 paise to trade near the 92.80 level. This depreciation was primarily driven by escalating global crude oil prices, which increased foreign exchange demand from domestic refiners. A stronger greenback globally also added downward pressure on emerging market currencies.",
+   "why": "Currency depreciation increases the import bill for essential commodities like oil, potentially stoking domestic inflation and influencing central bank policies.",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObHVZbmN3dTc4RjI4Z2pKaF9DdEVJYmE3WUpmcEFsSXFlNHlvaWlQVnY5Z1dkUHMzR3I2RmpJOUIyRHN0TVJFTlRVMHl4MlhIMU5hY09CdXpyYkM3UVhYRlRER3hEOG1TN3VybHJkcXBTSlozeFU4aV8wc0VzVTdFanctYV94VDJMdlE4ekN1TnFvSVRHWmdJTnh2NjNMNDVNMmFBei1XOHlRZ3dhMEJkVEo2bFdIVjJVVTUtTThUNC1pS2djMExtaFFCUWc3bWxSc0ZJWnVJdl9MN2loMUM0b2NiNHk3ZXBJdkViSG1ha9IB9AFBVV95cUxPQ1o5QVJ0bHVTRUVEcEhMZUR3UHgxVXIydTZvTmY3TFJsSkE4WkhDWG5sMnVlUVZGUEJEQjlwdERnSHFTWFZ2NThhUHhZMkxqa3pjRG10dnBrZDJGd3BKMnhyT1ItalJPajgzMFg5OHBDdjF1emdMQkZuUE9oWmtmS3VnLUJHeG5RX3RmUndyWEpWSG1rVzM5clU0a3JaUHMxU3VsRHB2T3NsRFhMVWJQRDIwZTlWcnZpZ184aWY2M1lCRGZKSW16b3VMdGRicTUtMS1XTG40V0xIWEVWeTV3YmY3eWczbEs5Q01xNG4ySGdEYkNU?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Precious metals pull back as currency strength and rate anxiety weigh",
-   "summary": "Gold prices moved lower as the dollar index gained momentum, reducing the appeal of non-yielding bullion assets for investors. Additional pressure stemmed from market expectations regarding forthcoming monetary policy adjustments in the US. This inverse relationship between the currency and bullion is a classic driver in global commodity trading.",
-   "why": "A stronger dollar makes commodities priced in that currency more expensive for global buyers, usually dampening demand and lowering prices.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-edges-lower-as-dollar-firms-focus-shifts-to-us-jobs-data/articleshow/136354117.cms"
+   "title": "Crude Oil Prices Spike Amid Geopolitical Tensions",
+   "summary": "Global crude oil prices recorded a sharp upward move following reports of conflict involving Iran, directly impacting energy markets. The surge in energy costs heightened concerns over imported inflation for net-importer economies like India. This commodity rally served as a primary catalyst for domestic equity sell-offs and currency weakness.",
+   "why": "Crude oil is a vital macroeconomic input; rising prices directly expand trade deficits and strain corporate profit margins across various sectors.",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1BCT3dwVkVjQ2QyVU8xQ2VFYkVIV1RhUnUzeDY1R01OUzBJSGd3cmdPZVdsajN2WHRWQ2VKaEtJU1V2Tmd0dklfSXl2QkQ5OGk1dEEzZGo3YUJqRHBiUDl1bENkZHlWbXR4RzRqQ2F2SlM2Sm41SXV5MmtNUUk4WTU3bzg4M1U3TEZRWjBXX0hFMXBZYTUweUxRTXhaVDA?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Central bank scales back special dollar window for state refiners",
-   "summary": "The Reserve Bank of India reduced a specialized foreign exchange arrangement that previously supplied US dollars directly to state-owned petroleum refiners. Refiners must now source half of their foreign currency requirements from the open market. This shift follows a stabilization of the local currency, which recently touched an eight-month high.",
-   "why": "Easing central bank market interventions helps preserve foreign exchange reserves while allowing normal market forces to determine exchange rates.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVp2NkdFRDR1aFZTLXBWaTZNUl9NRDNHak5MWkl0c0dCbFFFTDJPT3RNOHp6VFRMZ3B6UzkxWHM0bHNpMG8wUkhIVTlKbUVfcFBNSGY5anBtM1gzSXgyc3Jjc291N1FhcjhsTVA5dXZ2cDI3VVBNTm9QSC1hNGVPYjZLZmlKTWF1am9iQnRrNWIxVGJ5Q29FVHNPeGtBS2g1d080ejdRRHhIcUJwc0tGTmowczZhak96SnhYY0ZLN1BLUEdFQnNIa0JKQQ?oc=5"
+   "title": "Crisil Upgrades India's Full-Year GDP Growth Forecast",
+   "summary": "Rating agency Crisil revised its gross domestic product growth projection for the current financial year upward to 7.3 percent. The upgraded outlook highlights underlying economic resilience despite broader global uncertainties. Analysts noted that robust domestic demand supported this positive revision, though some risks of moderation remain.",
+   "why": "GDP growth forecasts provide essential context for corporate earnings potential and overall economic health over medium-to-long investment horizons.",
+   "source": "ET Retail",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVZoSTlFTFZIZ2JzaXNYdF9KNWkxZ0hxbWRZdDdHTjVCMzR1c0JaaEFnRWgza2YzbHZxTW5kd2VUcVNTWXZOZmVsQmZucFBsMVFEWko2cy03bWhQbHV2c0JURXY3ZDdiQ3FnSXk3RzFoS2ZJdmVhNGtPWUVubEdqZ2swYmNiMXBXVXdUVXRhd0RLa19PNndmQXViWjZfdEZQS291RjM5QmdKekZoOUw1UjJyMjNEUWhBZ2pERTg2ajHSAcYBQVVfeXFMT19xMWh4UHZYbVJrNnN0X1Ita2tKdlBieldfVG1oVHFEOXdrenFCa1l2bFk2cHZrci1NTXUtRDdWQnJVeEZSUnpDWnltZ3haWWFLZ3RSTVFYbmRDMmo1a2RDR3ZrYXJQZkRYa2xtRVAwRnBqeGNBa2UwaVA1eUd0Rng0NWZlcHlSbEFQTE1HM1NfeWVIaVM3SkN2SGJJTDJTYldKQ3hTVG5iUkJJcGVlZmVyNWlUbDROQkRnUVE1N25tVzM3OHFB?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Rating agency upgrades growth projection for upcoming fiscal year",
-   "summary": "Domestic ratings and research firm Crisil revised its economic growth projection upward for the fiscal year, setting expectations at 7.3 percent. The upgrade comes despite underlying warnings regarding potential weather anomalies and rising input costs. Economists monitor these revised forecasts to gauge overall macroeconomic health and industrial demand.",
-   "why": "GDP growth forecasts provide a baseline for corporate earnings expectations and help policymakers gauge the economy's momentum.",
-   "source": "ET Government",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcldPNXQxRW1BMXpnanE4VnpCeW9zX1MwZ0ppdHVxQjdJejZSMW1jdXotOXR3TkxPZmJrU0V2cHF6UWhIR2pjZ2Rra3JtMHoxMGk5ZVpUanZvSEpTQi1qZ0NIdGlLS0haWlV1NWRCWHZPNGxMVDByVzVHUUJrMVlpUVVCTmpVX3NNb2I5YWxzNkphNUJWOGpKNE1LTkVucVZZbmdtZjM3SUZKMmdqMTVHbDNZMlBmNmJuTTBxbmtiRkR2d3B6VkHSAcYBQVVfeXFMTnJXTzV0MUVtQTF6Z2pxOFZ6Qnlvc19TMGdKaXR1cUI3SXo2UjFtY3V6LTl0d05MT2Zia1NFdnBxelFoSEdqY2dka2tybTB6MTBpOWVaVGp2b0hKU0ItamdDSHRpS0tIWlpVdTVkQlh2TzRsTFQwclc1R1FCazFZaVFVQk5qVV9zTW9iOWFsczZKYTVCVjhqSjRNS05FbnFWWW5nbWYzN0lGSjJnajE1R2wzWTJQZjZibk0wcW5rYkZEdndwelZB?oc=5"
+   "title": "RBI Monetary Policy Committee Convenes Amid Rate Hike Expectations",
+   "summary": "The central bank's rate-setting panel commenced its multi-day review meeting, with market participants widely anticipating a potential repo rate increase. Economists and rating agencies remain divided on whether the hike will be 25 or 50 basis points to counter persistent inflationary pressures. The policy outcome will directly influence borrowing costs, bank lending rates, and consumer EMIs.",
+   "why": "Central bank interest rate decisions form the backbone of monetary policy, dictating the cost of capital throughout the broader financial system.",
+   "source": "Fortune India",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbEZCbVRfcTc1YmVhb3I2MllBLVZHSkxiVDFGcFBfQjYtdW5PVzRCeUxtY2xqZVVjUmxrZmhYbi1oY3hHcUtJOENZcERRM2RDdi1kdm40QTloVmh4NVhhcUROVjZON0w1ejJYWVVpOW5zRkJlT2lqVmIyMFBNOHB6MG9OazZteVItdXhTU1B5NWg5V05vbVlZNGNzRmVFWHJBRE1pVEtwakVhRXJ3WTVSaHl3cWw2b2hXOGdvRE9WbkFWVUk2TDNOd0VQbmZIVVRV0gHeAUFVX3lxTE1MbmctZFJJOVJacTJCTzFKWVBjT1NXT0NwZkhzY1lQbFQza0F1Vk1RSnVwNnJlVVdQcFFVT2RtdDctaHVlaVQ3TGJVcGVna2prWDhLYWZVaFhuWXVSWGtZNU1BR3V6WWtpZVJqVFhWNDZUeHZXSE1wZ2g3SC14Nk14YV9MS2ZVWHNlS3U5RlBUQU5zcHFZSFJPVVprVURiMElsM3R2X05mc1hjRkh6UVM2MFBDV3ZRalBVQnhIVE80V1hGRk5LbVRvNFg5WHVIV2J5dmxKUkVxVk9kalFvdw?oc=5"
+  },
+  {
+   "category": "Commodity",
+   "title": "Precious Metals Face Correction as Gold and Silver Retreat",
+   "summary": "Domestic bullion markets witnessed a downward trend, with gold prices slipping by Rs 420 per 10 grams and silver declining by Rs 1,830 per kilogram. The correction followed recent volatility and global macroeconomic adjustments ahead of major central bank announcements. Silver experienced a notably sharper retracement compared to gold across multiple trading centers.",
+   "why": "Precious metals often trade inversely to currency strength and bond yields, serving as traditional hedges during periods of economic uncertainty.",
+   "source": "India Infoline",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWlFzaURhRUI0N0FQU0RtUGhqZkVfUHhOVFdVSXdiWmFxSjBZYkplWFJ5TEVBWXIyOTZ1ZktKOEdpNFBtRkNablJsdGdadmpGNDlWbncxTEVIRUVmNFRHcWhCWXZDbXNpeE5rR0VkSkZMNHVZQm1ZQ3ptUF8xX2VMU1B3dGFjaUlFdVl5YnNObm9Fbml2ck9HTE1LQzl2YmFhRk1lcV9LbTJxcEtnOG05UFlKMkt1R0k3b0NR?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street stages a recovery led by technology sector gains",
-   "summary": "United States equity markets closed higher as sentiment recovered following a bruising correction in technology shares during November. Major stock indexes advanced as artificial intelligence and semiconductor names found renewed buying interest. This rebound provided a positive cross-current for global exchanges after weeks of volatile trading.",
-   "why": "US market movements heavily influence foreign institutional flows and sentiment across global emerging markets, including India.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NSa1RqZS13R240YVRnWWlXQzVtdDVnVmh0dU5IZ3hfWnpNdk1WdThCU0Y5U0JaY3JxS0xLdl9ZX09oY0tqY0dhb0oxNURPd3B5S2N2c3F0bHg4dWVIZTFUZ29ZRVhQb3I2cXVfMXhSTHNPbWFSZXpqRjRuRXNHWm9TaFZiUnh2UjliS3NKSFVlRW04Umc?oc=5"
+   "title": "Wall Street Recovers Led by AI and Technology Shares",
+   "summary": "US equity benchmarks posted solid gains, with the Nasdaq 100 rising 1.69 percent to 27,523.77. Major technology conglomerates, including Nvidia and Advanced Micro Devices, spearheaded the recovery as artificial intelligence sector sentiment improved. This rebound helped offset earlier jitters surrounding rising bond yields and monetary policy outlooks.",
+   "why": "Performance in US technology indices frequently influences global equity sentiment, particularly in emerging market technology and export-oriented sectors.",
+   "source": "Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFU2aWxBaHFFdjhiY1J2Zm1hN0JOUzFlNWFkNEZqajZkR3V4enNjQWoyZU1ENE90d1hSMU8tZzBqVVJwZ2dWYkc3ekt1akc1aWF3WnZRSENqblJYeGVkbVRYWm1RVmVkRjB3M3Q1X1E1ZzBuckNOQ2xueXNReGdQSGxaMTFTVlpHeDdSOXhwYWRfX3ZHRk1ETVpiaHZuLS1PTWVxRGgtbndpc1M5bUlQeFByYjJBQVpPTXc?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "American labor market displays resilience with higher job openings",
-   "summary": "Recent economic releases showed that available positions in the United States rose to 7.7 million during October, beating expectations. This indicator highlights continued strength in employment demand despite previous monetary tightening cycles. Robust labor data often influences central bank decisions regarding benchmark borrowing costs.",
-   "why": "Job market resilience gives central banks room to keep interest rates elevated to combat lingering inflation pressures.",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQU1qdFhieC1FY3p6ZWtxUTZ4TzhTaUM1Q2hWTkVOS2RCZE9xbk9Xa0J5elNlSkRHMkJ0dndzMFMyTTZqRHFfRXFwb0w0aUhMSFJjOW5STFhkb2dpb2RqRjFld2JBYXJGS2c4c0l4RG01RF9SZy1MWmdfQkR0bVNfX2ZhUGRpUzdXcVo0eUw2T0loSk16ZzhmTXM5RXJDc1RzeXFXM2tKSkpmQW1zUzRyMEFlTkRSX0RZOER6MHRudmZDekgxdUlFM0lOSXo?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Equities face weak opening cues amid rising crude and futures",
-   "summary": "Indian benchmark indices pointed toward a negative opening as crude oil approached significant price thresholds per barrel. Pre-market indicators like Gift Nifty signaled a gap-down start following losses in the prior session. Market participants are also keeping a close watch on upcoming corporate updates from major manufacturing and financial firms.",
-   "why": "Crude oil is a major import for India, and higher prices can impact domestic inflation, corporate margins, and the local currency.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-apl-apollo-tubes-emcure-pharma-paytm-idfc-first-bank-in-focus-on-2-december-11796177658478.html"
-  },
-  {
-   "category": "Economy",
-   "title": "Anticipation builds around upcoming central bank monetary policy",
-   "summary": "Financial analysts and market participants are closely monitoring the upcoming monetary policy committee announcements regarding benchmark lending rates. Potential upward adjustments to borrowing costs could influence consumer loan EMIs and bank deposit yields. Borrowers and savers alike look to these decisions to adjust their personal financial planning.",
-   "why": "Changes in the repo rate directly alter the cost of borrowing for commercial banks, which trickles down to consumer loans and deposit rates.",
-   "source": "Moneycontrol.com",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLXVlV19PVmF5eHBxX082bzRDcDlTUE1wNGJvaFZXdWNySFAyY2Fkd0dZcGppUlZNbFZOejFadDVZZkhkb0xEMWdUZ0p5NzBSWU9NYmMwVXNQUno5d21iNU50YUI5YlgyU3BvQnpWZzByTzBIV2RweDJDeUlCVXpTYS1JaWdmOTBZY01WUjNYaEx4cHpSdkVNNFJzTldYNEIyc0dMdkNMYU9Kc3JPbE5IUkJVV0I4RnpoM3ZhZlk0aUh1QlU4ZS1xNEszYUs1TWdDSDRxTHNhLV9YNzlPZy00eWp0QXJ3RHA3dnJhSXdidjVsVVhfZzZaQ0pmLXNwZG1LZnhZM9IBigJBVV95cUxPckE2bjZqV3Ewa1dxS0pQY0poa0Z1YWxocC1VRGVhWWdpWVI3UGFGZlk2WUdsaUxDem9PWXhJVlJMU3M1aHU3V2xBS2dLWURKSldka0xXYUFLam16X1NTckdybGVlaFZyX2JsNndsbnhudXNpZjhxSU1Hc2ltdS11QkxwX2FNWGUxR0FkUFRUc1BySEJ4UWd3Ym9QMEVYRTFLZ2tvLUh2VGgySGxfRjRGRTVFTlg2UDNMX09CVFVMUFdBREJ6WVd6eUZSclBMZUNXQVYtQnFQNVVKbGZRWTZ4SG40UEhBcWtNZmxRdzluelNrVEN6SVQwWHlpWkwtWlJKOG03QUw4NHRZdw?oc=5"
+   "title": "US Treasury Yields Climb Above Five Percent on Rate Speculation",
+   "summary": "The yield on the benchmark US 10-year Treasury note breached the 5 percent threshold as investors priced in aggressive Federal Reserve monetary tightening. Stronger-than-expected domestic economic data reinforced bets that central bankers will maintain higher interest rates to combat persistent inflation. Higher US yields typically attract global capital flows away from emerging market assets.",
+   "why": "US Treasury yields act as the global risk-free rate, setting the baseline valuation metric for financial assets worldwide.",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5"
   }
  ]
 }
