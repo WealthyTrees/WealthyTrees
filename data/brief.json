@@ -1,5 +1,5 @@
 {
- "date": "Tuesday, 01 December 2026",
+ "date": "Wednesday, 02 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -13,99 +13,99 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,625",
-   "change": -1.11
+   "value": "3,599",
+   "change": -0.78
   },
   {
    "name": "CRUDE WTI",
-   "value": "$86.2",
-   "change": 4.67
+   "value": "$86.6",
+   "change": 0.22
   },
   {
    "name": "USD/INR",
    "value": "92.49",
-   "change": 0.22
+   "change": 0.0
   },
   {
    "name": "S&P 500",
-   "value": "7,399",
-   "change": 0.74
+   "value": "7,404",
+   "change": 0.81
   },
   {
    "name": "NASDAQ",
-   "value": "24,727",
-   "change": 1.01
+   "value": "24,800",
+   "change": 1.31
   },
   {
    "name": "DOW",
-   "value": "50,993",
-   "change": 0.33
+   "value": "50,935",
+   "change": 0.22
   }
  ],
  "items": [
   {
    "category": "Equity",
-   "title": "Domestic Indices Slip as Profit Booking Weighs on Sentiment",
-   "summary": "Indian benchmark indices experienced a notable pullback, with the Sensex shedding 538 points and the Nifty slipping below the 25,900 mark. This downward movement followed a strong rally in the previous month, as investors engaged in profit-taking across key sectors. Selling pressure was particularly evident in automotive and banking shares, overshadowing positive developments in select counters. Market participants remained cautious as they awaited upcoming monetary policy cues.",
-   "why": "Profit booking occurs when investors sell assets to lock in gains after a sustained upward price movement, frequently causing temporary market corrections.",
-   "source": "LinkedIn",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUG1zUUdOanlvazJjV3Y5Z01QM3lSTUtxUHJ6eHhGNEtxSlY0YWZISWhDcUUweE4xR3ZSNFFNSHh1LUNsdDZZNnNFSV9pUlJ0Z291VVFYQWJwVk1FUHhxcFFLc05iWGVqX2Y3RFBvM1Y5VjlzU3ZfeGxhaTRIbmtCa1pGZ1lyNE53bmhmNDE5elMtRXlxNjB5cy1LbzYtcWZWdnhGcGpIR1FUS0pEbzZQV3NWYk8zRzRF?oc=5"
+   "title": "Indian benchmarks slide as profit booking hits interest-sensitive counters",
+   "summary": "Domestic shares fell during the opening days of December, with both major indices ending lower as traders locked in profits from the previous month's strong run. Interest-sensitive segments like banking and automobiles experienced notable pullbacks. This retracement comes after a sharp advance fueled by foreign portfolio inflows and strong corporate earnings.",
+   "why": "Profit-taking is a normal market mechanism where investors cash in gains after strong rallies, often triggering short-term consolidation.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/dec-opens-with-a-correction-some-lock-in-nov-gains/articleshow/136354261.cms"
   },
   {
    "category": "Commodity",
-   "title": "Crude Oil Rebounds Past $91 Amid West Asian Tensions",
-   "summary": "International crude oil prices climbed back above $91 per barrel following a rise in geopolitical tensions and shipping attacks in West Asia. India, which imports approximately 90% of its total crude oil requirements to meet domestic energy demand, is highly sensitive to international price fluctuations. Higher energy import costs can widen the trade deficit and pressure domestic inflation. The recent volatility underscores the country's ongoing exposure to external supply disruptions.",
-   "why": "Higher crude oil prices increase import bills for net importers like India, potentially impacting currency stability and domestic inflation rates.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/brent-trades-around-92-bbl-amid-fresh-escalation-in-west-asia-commercial-lpg-up-rs-20-11796126222181.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Precious Metals Face Correction as Gold and Silver Prices Drop",
-   "summary": "Domestic bullion markets witnessed a downward correction, with retail gold prices falling significantly by over a thousand rupees per gram alongside a dip in silver rates. The decline mirrored shifting global trends and profit-taking after recent highs in precious metal valuations. Retail consumers across major Indian cities observed adjusted city-wise rates for 24K and 22K gold. Precious metals are often tracked closely by local investors as traditional hedges against macroeconomic uncertainties.",
-   "why": "Bullion prices fluctuate based on international spot market movements, currency exchange rates, and shifts in investor safe-haven demand.",
-   "source": "India Infoline",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX291XzAtQnBiM0l5SXl0UmdJNW9UZUdzRXA4WDJLOVlFTkF2TGNtSjRvR0FYYk1TOUVkczJRZllpcWQxNUFJcnZ1SlhmVFhRRTc3OTVXMjBjN3lTWS02bnVwOGdVT0VYR1pHWGRxNVFmZHVTTm5fdW9vNDE5OHVuMDVXRkxPYmVaOG9YcHdpbVlsUDJJbWVRSU1RU1cxczJNdUFoaWZjWGgzTWZXcEsxMDkweURBS0lfSmRv?oc=5"
+   "title": "Precious metals pull back as currency strength and rate anxiety weigh",
+   "summary": "Gold prices moved lower as the dollar index gained momentum, reducing the appeal of non-yielding bullion assets for investors. Additional pressure stemmed from market expectations regarding forthcoming monetary policy adjustments in the US. This inverse relationship between the currency and bullion is a classic driver in global commodity trading.",
+   "why": "A stronger dollar makes commodities priced in that currency more expensive for global buyers, usually dampening demand and lowering prices.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-edges-lower-as-dollar-firms-focus-shifts-to-us-jobs-data/articleshow/136354117.cms"
   },
   {
    "category": "Economy",
-   "title": "Central Bank Eases Forex Curbs as Rupee Stabilises",
-   "summary": "The Reserve Bank of India partially rolled back a special dollar window that had previously assisted state-run oil refiners with foreign exchange requirements. With the domestic currency exhibiting stability, the central bank restored half of the oil companies' direct dollar demand back to the open market. This adjustment signifies greater confidence in the local currency's resilience. State refiners must now source a portion of their greenback needs directly through regular market channels.",
-   "why": "Central banks manage special foreign exchange windows during periods of currency stress to prevent sharp depreciation in the domestic currency.",
+   "title": "Central bank scales back special dollar window for state refiners",
+   "summary": "The Reserve Bank of India reduced a specialized foreign exchange arrangement that previously supplied US dollars directly to state-owned petroleum refiners. Refiners must now source half of their foreign currency requirements from the open market. This shift follows a stabilization of the local currency, which recently touched an eight-month high.",
+   "why": "Easing central bank market interventions helps preserve foreign exchange reserves while allowing normal market forces to determine exchange rates.",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVp2NkdFRDR1aFZTLXBWaTZNUl9NRDNHak5MWkl0c0dCbFFFTDJPT3RNOHp6VFRMZ3B6UzkxWHM0bHNpMG8wUkhIVTlKbUVfcFBNSGY5anBtM1gzSXgyc3Jjc291N1FhcjhsTVA5dXZ2cDI3VVBNTm9QSC1hNGVPYjZLZmlKTWF1am9iQnRrNWIxVGJ5Q29FVHNPeGtBS2g1d080ejdRRHhIcUJwc0tGTmowczZhak96SnhYY0ZLN1BLUEdFQnNIa0JKQQ?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Rating Agency Crisil Upgrades India Growth Forecast to 7.3%",
-   "summary": "Crisil revised its gross domestic product growth projection for India to 7.3%, citing resilient economic momentum and steady domestic demand. However, the agency cautioned that potential headwinds from inflation and unpredictable weather patterns could pose risks to future output. Sustained investment activity has kept the country positioned as one of the faster-growing major economies. Observers continue to monitor these macroeconomic indicators alongside upcoming central bank policy announcements.",
-   "why": "GDP growth forecasts help investors and policymakers gauge the overall economic expansion rate and health of domestic industries.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc2ZFZjdmdzJMZy1GYWRmV2czR2lKeWljamlZT2Y0eXJwRFRaNEF3cFBFZkVoSWd0ZldvZ1o3clE3XzVYaklZVEhxZGZHZHFEc3gzcVpHZlFXbmZzNmNJWkV2YTd3YkU0RnBzclVUV2duWXYzWVNlakV4MXV1b05ibjdLOGVNcjA3eDJoSENsYlQ3cW5pWGZYR2ZXWmtySl92cHBsaG9DTXdwbVBrdmJHc05uOXFBUkg5ZHdRV1ZGSnFpejZlOTZibFRBQktVNFVUZXBzU3J6MXFHNHhzRnpfdlU2bDAxbmNYY0hrcGdHaUNkbEI4YXF0djQxenhFSmxqODhGbVNB0gH_AUFVX3lxTE1xdnhlWXRGOFJpOFJDNldUZmJUaTdtTmo3SFc5NUFGbmtkWWJKalpPLWlXZnNLU1FRMWozZnVkbEFuVjY4aXVmY1hqNFMyOVYwV2o5alU0d1RxTUtfUFJ3MWo0Mi0weFRGcHpuRzJ1UFFHYVpiMnhRY0UxT0c0MGNYY0IwR2E1SEJYMUhfMDdzNjJiRTJILUlmRTRnNzNXUnhyS25ndzJ5elE5anA4WW0weGdta1ViZ3JLWEZCVGx2QnRZWlhFM3d5UUlTbXA5aDRUSGxvUGZfbFY2N0dRNXBHbXpjRndnMDJ5OUpyRERyenh3SEFxdlY2VnNUNFVpdw?oc=5"
+   "title": "Rating agency upgrades growth projection for upcoming fiscal year",
+   "summary": "Domestic ratings and research firm Crisil revised its economic growth projection upward for the fiscal year, setting expectations at 7.3 percent. The upgrade comes despite underlying warnings regarding potential weather anomalies and rising input costs. Economists monitor these revised forecasts to gauge overall macroeconomic health and industrial demand.",
+   "why": "GDP growth forecasts provide a baseline for corporate earnings expectations and help policymakers gauge the economy's momentum.",
+   "source": "ET Government",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcldPNXQxRW1BMXpnanE4VnpCeW9zX1MwZ0ppdHVxQjdJejZSMW1jdXotOXR3TkxPZmJrU0V2cHF6UWhIR2pjZ2Rra3JtMHoxMGk5ZVpUanZvSEpTQi1qZ0NIdGlLS0haWlV1NWRCWHZPNGxMVDByVzVHUUJrMVlpUVVCTmpVX3NNb2I5YWxzNkphNUJWOGpKNE1LTkVucVZZbmdtZjM3SUZKMmdqMTVHbDNZMlBmNmJuTTBxbmtiRkR2d3B6VkHSAcYBQVVfeXFMTnJXTzV0MUVtQTF6Z2pxOFZ6Qnlvc19TMGdKaXR1cUI3SXo2UjFtY3V6LTl0d05MT2Zia1NFdnBxelFoSEdqY2dka2tybTB6MTBpOWVaVGp2b0hKU0ItamdDSHRpS0tIWlpVdTVkQlh2TzRsTFQwclc1R1FCazFZaVFVQk5qVV9zTW9iOWFsczZKYTVCVjhqSjRNS05FbnFWWW5nbWYzN0lGSjJnajE1R2wzWTJQZjZibk0wcW5rYkZEdndwelZB?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street stages a recovery led by technology sector gains",
+   "summary": "United States equity markets closed higher as sentiment recovered following a bruising correction in technology shares during November. Major stock indexes advanced as artificial intelligence and semiconductor names found renewed buying interest. This rebound provided a positive cross-current for global exchanges after weeks of volatile trading.",
+   "why": "US market movements heavily influence foreign institutional flows and sentiment across global emerging markets, including India.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NSa1RqZS13R240YVRnWWlXQzVtdDVnVmh0dU5IZ3hfWnpNdk1WdThCU0Y5U0JaY3JxS0xLdl9ZX09oY0tqY0dhb0oxNURPd3B5S2N2c3F0bHg4dWVIZTFUZ29ZRVhQb3I2cXVfMXhSTHNPbWFSZXpqRjRuRXNHWm9TaFZiUnh2UjliS3NKSFVlRW04Umc?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "American labor market displays resilience with higher job openings",
+   "summary": "Recent economic releases showed that available positions in the United States rose to 7.7 million during October, beating expectations. This indicator highlights continued strength in employment demand despite previous monetary tightening cycles. Robust labor data often influences central bank decisions regarding benchmark borrowing costs.",
+   "why": "Job market resilience gives central banks room to keep interest rates elevated to combat lingering inflation pressures.",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQU1qdFhieC1FY3p6ZWtxUTZ4TzhTaUM1Q2hWTkVOS2RCZE9xbk9Xa0J5elNlSkRHMkJ0dndzMFMyTTZqRHFfRXFwb0w0aUhMSFJjOW5STFhkb2dpb2RqRjFld2JBYXJGS2c4c0l4RG01RF9SZy1MWmdfQkR0bVNfX2ZhUGRpUzdXcVo0eUw2T0loSk16ZzhmTXM5RXJDc1RzeXFXM2tKSkpmQW1zUzRyMEFlTkRSX0RZOER6MHRudmZDekgxdUlFM0lOSXo?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Singapore Airlines Approves Fresh Capital Infusion Into Air India",
-   "summary": "Singapore Airlines has greenlit a substantial capital injection of up to $936 million to preserve its ownership stake in Air India. The funding is intended to support the carrier's broader financial restructuring and capital-raising initiatives. Strategic investments of this scale highlight ongoing consolidation efforts within the aviation sector. Stakeholders are keeping a close watch on how these funds aid the airline's operational expansion.",
-   "why": "Cross-border capital infusions reflect corporate strategy for maintaining equity ownership and funding long-term business turnarounds.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street Kicks Off December With AI-Led Market Recovery",
-   "summary": "United States equities started the new month on a positive note as major indices like the S&P 500 and Nasdaq Composite posted solid gains. Technology shares, particularly artificial intelligence leaders, rebounded strongly following a severe selloff observed in the preceding month. Investor sentiment improved as market participants reassessed valuations and awaited upcoming macroeconomic data releases, including crucial employment reports. The bounce demonstrated renewed confidence in high-growth technology sectors.",
-   "why": "Technology and AI stocks carry significant weight in major US indices, meaning their recovery often dictates broader market direction.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms"
-  },
-  {
-   "category": "US Markets",
-   "title": "Nvidia Shares Rebound Sharply Following Recent Volatility",
-   "summary": "Shares of prominent semiconductor firm Nvidia experienced a notable single-day jump on the NASDAQ exchange following a steep correction over the prior month. The stock opened higher and extended intraday gains as institutional and retail investors re-entered the counter. This recovery coincided with broader optimism across American technology equities at the start of December. Observers continue to track regulatory updates and corporate developments surrounding major chipmakers.",
-   "why": "Individual high-cap tech stocks frequently exhibit high volatility, acting as bellwethers for sector-wide sentiment shifts in global equity markets.",
+   "title": "Equities face weak opening cues amid rising crude and futures",
+   "summary": "Indian benchmark indices pointed toward a negative opening as crude oil approached significant price thresholds per barrel. Pre-market indicators like Gift Nifty signaled a gap-down start following losses in the prior session. Market participants are also keeping a close watch on upcoming corporate updates from major manufacturing and financial firms.",
+   "why": "Crude oil is a major import for India, and higher prices can impact domestic inflation, corporate margins, and the local currency.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html"
+   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-apl-apollo-tubes-emcure-pharma-paytm-idfc-first-bank-in-focus-on-2-december-11796177658478.html"
+  },
+  {
+   "category": "Economy",
+   "title": "Anticipation builds around upcoming central bank monetary policy",
+   "summary": "Financial analysts and market participants are closely monitoring the upcoming monetary policy committee announcements regarding benchmark lending rates. Potential upward adjustments to borrowing costs could influence consumer loan EMIs and bank deposit yields. Borrowers and savers alike look to these decisions to adjust their personal financial planning.",
+   "why": "Changes in the repo rate directly alter the cost of borrowing for commercial banks, which trickles down to consumer loans and deposit rates.",
+   "source": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLXVlV19PVmF5eHBxX082bzRDcDlTUE1wNGJvaFZXdWNySFAyY2Fkd0dZcGppUlZNbFZOejFadDVZZkhkb0xEMWdUZ0p5NzBSWU9NYmMwVXNQUno5d21iNU50YUI5YlgyU3BvQnpWZzByTzBIV2RweDJDeUlCVXpTYS1JaWdmOTBZY01WUjNYaEx4cHpSdkVNNFJzTldYNEIyc0dMdkNMYU9Kc3JPbE5IUkJVV0I4RnpoM3ZhZlk0aUh1QlU4ZS1xNEszYUs1TWdDSDRxTHNhLV9YNzlPZy00eWp0QXJ3RHA3dnJhSXdidjVsVVhfZzZaQ0pmLXNwZG1LZnhZM9IBigJBVV95cUxPckE2bjZqV3Ewa1dxS0pQY0poa0Z1YWxocC1VRGVhWWdpWVI3UGFGZlk2WUdsaUxDem9PWXhJVlJMU3M1aHU3V2xBS2dLWURKSldka0xXYUFLam16X1NTckdybGVlaFZyX2JsNndsbnhudXNpZjhxSU1Hc2ltdS11QkxwX2FNWGUxR0FkUFRUc1BySEJ4UWd3Ym9QMEVYRTFLZ2tvLUh2VGgySGxfRjRGRTVFTlg2UDNMX09CVFVMUFdBREJ6WVd6eUZSclBMZUNXQVYtQnFQNVVKbGZRWTZ4SG40UEhBcWtNZmxRdzluelNrVEN6SVQwWHlpWkwtWlJKOG03QUw4NHRZdw?oc=5"
   }
  ]
 }
