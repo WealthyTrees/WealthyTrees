@@ -40,5 +40,16 @@ setTimeout(()=>{window.__tkDone=1;tkFallback()},4000);
 setInterval(refresh,60000);refresh();window.addEventListener('wt-holidays',()=>{if(Object.keys(QS).length)tkRender()});
 
 /* Newsroom: tabs (Live Wire lives in wire.js) */
-const tabs=[['t-live','p-live'],['t-brief','p-brief'],['t-parliament','p-parliament']];
+/* People and Parliament: shown only while a major policy topic is active.
+   Current topic: the Delimitation Bill — active till the Winter Session ends (5 Dec 2026).
+   After that the tab hides itself automatically. To bring it back for the next
+   major policy event (a new bill, the Budget, a Parliament session), set
+   PARLIAMENT_UNTIL to that event's last date. */
+const PARLIAMENT_UNTIL=new Date('2026-12-05T23:59:59+05:30');
+let tabs=[['t-live','p-live'],['t-brief','p-brief'],['t-parliament','p-parliament']];
+if(new Date()>PARLIAMENT_UNTIL){
+  const pt=$('t-parliament');
+  if(pt) pt.style.display='none';
+  tabs=tabs.filter(([t])=>t!=='t-parliament');
+}
 tabs.forEach(([t,p])=>$(t).addEventListener('click',()=>{tabs.forEach(([t2,p2])=>{const on=t2===t;$(t2).setAttribute('aria-selected',on);$(p2).hidden=!on})}));
