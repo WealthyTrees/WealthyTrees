@@ -3,28 +3,28 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,670",
-   "change": -1.84
+   "value": "25,571",
+   "change": -0.39
   },
   {
    "name": "SENSEX",
-   "value": "83,631",
-   "change": -1.64
+   "value": "83,248",
+   "change": -0.46
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,686",
-   "change": 1.62
+   "value": "3,684",
+   "change": 0.13
   },
   {
    "name": "CRUDE WTI",
-   "value": "$87.5",
-   "change": 1.3
+   "value": "$86.8",
+   "change": -0.16
   },
   {
    "name": "USD/INR",
-   "value": "92.97",
-   "change": 0.52
+   "value": "93.06",
+   "change": 0.09
   },
   {
    "name": "S&P 500",
@@ -44,68 +44,68 @@
  ],
  "items": [
   {
+   "category": "Economy",
+   "title": "Central Bank Prepares for Upcoming Policy Verdict Amid Inflation",
+   "summary": "Financial markets are closely watching the Reserve Bank of India ahead of its scheduled policy verdict. Traders widely anticipate that policymakers will implement a consecutive interest rate increase, potentially pushing the repo rate higher. This anticipated action comes in response to rising retail inflation metrics, which have recently breached preferred tolerance levels. Market participants are evaluating how these monetary tightening measures might influence broader lending rates and economic liquidity.",
+   "why": "Interest rate changes by the central bank directly impact borrowing costs across the economy, influencing everything from consumer loan EMIs to corporate debt pricing.",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HT1BoR0FZNUM1cEtQdmFkTWZ2TGhJcXo5by1neWg2RnJwdkZFNlkzRE5BcTNJaXZXTWYzOVhXVFE5aVdtREN1S2laWGpwRDhKbW90Tm1pSWxMUVV6ODBYbkNqVmVQR1V6bHU5dWpZU3lzZ3FqQUE?oc=5"
+  },
+  {
    "category": "US Markets",
-   "title": "Wall Street Finishes Mixed as Nvidia Declines",
-   "summary": "United States stock indices wrapped up a recent session with varied results across major benchmarks. The tech-focused Nasdaq retreated due to downward pressure on AI-linked equity shares, particularly Nvidia. Meanwhile, other sectors of the broader market managed to record gains, keeping overall movement in check. Investors continue to monitor technology valuations closely amid shifting macroeconomic conditions.",
-   "why": "US market movements, especially in mega-cap tech, often influence global investor sentiment and dictate risk appetite across international equities.",
+   "title": "Wall Street Finishes Mixed as Technology Shares Pull Back",
+   "summary": "United States stock indices closed the trading session with mixed results as benchmark measures pulled in different directions. Losses in major semiconductor and technology firms, particularly Nvidia, exerted downward pressure on the Nasdaq composite. Meanwhile, other sectors managed to record modest gains, helping to balance out the broader market indexes. Investors continue to monitor technology sector valuations and corporate earnings expectations closely.",
+   "why": "Movements in major US technology benchmarks often set the global risk sentiment, influencing equity flows across international markets including India.",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Private Payrolls Expand Ahead of Federal Reserve Meeting",
-   "summary": "The United States private sector added seventy-six thousand jobs during the period leading up to the December Federal Reserve decision. This softer labor data arrived alongside ongoing discussions about future monetary policy paths and inflation persistence. Market participants are actively repricing expectations for interest rates as employment indicators evolve. These figures provide central bankers with critical data on labor market health.",
-   "why": "Employment figures heavily influence central bank interest rate decisions, which directly affect global liquidity and currency valuations.",
-   "source": "Coinpaper",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY19Mem1fSXYzLTlQOVY4S0ctRGhFLXB3T2h6YTVWVW84ZGx4cldXM3B5XzZxUFNPUTRJRGJoT3pUWWViV3NtN2YyS0puQnRSQkdRRWRiQ25TdGU1U2NhdGxpQU11b0laeThmS3k2WFBsRlR3b2tPd3RwMEszRlZ2Q01XUXVKM2Jza29BbHNXZWJWdEM5VGo0VzBiUUZvUkZG?oc=5"
+   "title": "Salesforce Shares Plunge Despite Beating Quarterly Estimates",
+   "summary": "Shares of cloud software giant Salesforce declined sharply following the release of its latest quarterly financial results. Although the company surpassed consensus estimates for both earnings and revenue during the period, investors focused heavily on a softer-than-expected forward outlook. Concerns regarding artificial intelligence monetisation timelines, moderating sales growth rates, and reduced free cash flow generation overshadowed the initial beat. Market participants continue to scrutinize how enterprise software firms will translate AI investments into near-term revenue.",
+   "why": "Large enterprise technology bellwethers serve as a proxy for corporate IT spending trends and the broader commercial adoption of artificial intelligence.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/why-did-salesforce-shares-plunge-11-despite-q3-earnings-beat/slideshow/136403707.cms"
   },
   {
    "category": "Economy",
-   "title": "Crisil Upgrades Indian Gross Domestic Product Growth Projection",
-   "summary": "Rating agency Crisil has revised its gross domestic product growth forecast for India to seven point three percent for the financial year twenty-seven. This upward revision reflects stronger-than-expected economic momentum and resilience across key domestic sectors. Economists track these macroeconomic forecasts to gauge the overall expansion speed of the country. Improved growth metrics generally boost confidence in corporate earnings performance.",
-   "why": "GDP growth forecasts serve as a primary indicator of economic health, guiding institutional investment strategies and fiscal planning.",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMGZKLWFxTjhGWTF6NVdEa2R3THNKUUpTajVQcUNTVjhhSHFKRjhldkhmbXpCZm5SR0t1M0JxUFdDUWpYV3FfeTE3dmY2aGZNc0ZJUlBmUWFUazBVaVh1RnRzWC1DS3pHelhITjg5cC1KZ1YxY2thWlNHbXozMzhIZ2J0ZWhxNXpiM2oyMGdoby05R01UMU8wc0k5aTFJQlB0VVM1NFpuNU45bWVMV3Z5SEZ2MjVtb2ltN0lpWURKc1cta182Nk91UnB6MXVWZjd5M3lVMlI1ZUJlTFQzaWh0c0Q2VTJSTnBLNktFctIBuAFBVV95cUxOZTRQdHdmNlVtZDZvcUNMMWFzb0NyLTl1YXZqY3Zzclg3Ymh6N01wdEhwR1NGQ3ViYVVkSEtsb3JnMi1xMFN5MEJmd2sydnNIcko2OF9lUTJMVXRYOTladE1RUHZxZUt6RElhakVOWjNKS3BRYTR5YWhiYURvOWpadV9VeVRxVk4tVEw4X3c0c21PSTVNSXlyNHV3R2p4TlJ1NUNKMFc3clRlU0hqWV91OWdzU3QtQy05?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Indian Rupee Weakens Against United States Dollar",
-   "summary": "The Indian currency experienced a notable decline, dropping fifty-five paise to settle at ninety-two point ninety-seven against the greenback. This downward movement marks the second consecutive session of losses for the local currency. Factors contributing to the slide include shifting central bank currency controls and corporate demand for foreign exchange. Currency fluctuations impact import costs and foreign portfolio investment flows.",
-   "why": "Exchange rate movements affect import-heavy sectors, inflation levels, and foreign institutional investor returns in domestic markets.",
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTA0OXl1UGxNdlVwMGFXRXk3SVZMT1g4UmpSZ212b2FoUk1mNVdTNTJRdm42RGtrOEtXTldncnpLN2NBM0tOQVY4ejdLNTEwbTlnczZjTnJnOG9NVE9tc2tsZkg2V2tWb2VJZ2pBUlVmOFFKVnFXNVkzVVlQcHp0R3EtT3E5Rjc0U3k2U294R3FCM0lSSFk2TUt3WlpxY3V2b2lvbmZBaEs0dElRbkUw0gG2AUFVX3lxTFBQdklzSmlmN1ZoZGlaZVVLaTI4ZmdDODJ2WFFJTWVmOUNETzZkUlJMOXJSSUs2RDJxVnBTS0RUVzE2RF9zTHlNY2xNUWdncHVtbmFkYlNzdlJuQUlkbXJZaFVfR0tUN2pQNTRiNVpyZW0taUk3NnBGLTFFN0JOMzhvcm9HZGY1M3VRWlpUclk2OVlqZ0E3UVlXdnpiOE14cWUwbFpuNXlCb2tHalNiU3NOVUNJVXJB?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Domestic Benchmark Indices Register Sharp Declines",
-   "summary": "Indian stock exchanges experienced a significant sell-off, with the BSE Sensex dropping over twelve hundred points and the Nifty fifty falling below twenty-five thousand six hundred. The market correction was triggered by a combination of global geopolitical tensions, rising crude oil prices, and local monetary policy anxieties. Investors shed risk assets rapidly, resulting in substantial wealth erosion within a single trading session. Such volatility highlights the sensitivity of domestic equities to external shocks.",
-   "why": "Sudden market corrections remind new investors of equity risk and the importance of diversification during volatile global cycles.",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQcnJ5RlRJUWFZQWhZOVV6NEVEdmxZSmU5UDczNk9YZ25xVkNZYlgtS1RYUkVaMjZUb3R5NVFvX01VU0JjVUtma2NXMGp5ellXOTNUcVh4ZnpVQndicm5mMXhHYjhLNUFCUkdVUjlGVGN2ZWhPQVZ6RTE0MFBodG9wb1ZGQWhKMm50b0o4b0JjclJGdzRQRVdvVWV6TkJadWxjTlNhTmFYcUFmMnpkUk03QnBsZUV2YXpZeGFvc0hUejV4VXRqVXhVbTJ4cko0VnZLNjBUbHlUanIxaF9pTDY2X1FvWi03S3VGYzZlVWJMb243WkRyb1ZBMUs0am1jbW52YVBPMHNLNU9jUktUNEtVcnRHWWNjcUVxeWJtbk1QdVFSam42QlVTQdIBrgJBVV95cUxNQ1ZHYW1OeFhJV2pvTVNiYS1vU0hKSHcxd2ZzUlVOLWRvdEh0clFsdzduQ25MTEt1aVNoSWczTG5TcW5mcVRiRU1lUUVnc0hxSDVWbTBtVG91anMyVlozRXJUVy1RUDU3SThvOEZqemF1WlBUM2lvZk9KTVNnUlI0R2ZuR1gtNlZqcnVraXdHOUJZRUVqTkdmUjc1MTU1aDUwaTNlbDVRVGlycXVyZk5NTFkzVElYOUUxdERwTVRIWGhSMFV1bTBIdkMxYWgwVmtOeFBZVkZtdzFXUGNvbW4za29xRWg0Q1NfdVhLWWNEdVJxbWE4STNfOTU2cFp4LW9CNElCdnBmQ25IbXVFV0s0ejB1cUplY0l2WjZsczZCQi1FQVl5NThhdGgycmx2UQ?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "State Electricity Distributor Files for Public Offering",
-   "summary": "Maharashtra’s state-owned power distribution utility, MSEDCL, has submitted paperwork for an initial public offering valued at up to ten thousand crore rupees. The entire proceeds from this fresh issue are earmarked for reducing corporate debt obligations, with no existing shareholders offloading their current stakes. This listing represents one of the larger state-backed market debuts in the utility sector. Prospective investors examine such filings to evaluate public sector asset valuations.",
-   "why": "Large utility IPOs provide retail investors with opportunities to participate in infrastructure and state-owned enterprise growth.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html"
+   "title": "Indian Rupee Declines Following Partial Currency Market Shifts",
+   "summary": "The domestic currency weakened against the US dollar over consecutive trading sessions, reflecting shifting dynamics in the foreign exchange market. The downward movement occurred as the Reserve Bank of India partially eased certain forex curbs, allowing specific domestic entities more flexibility in dollar purchases. Currency traders also factored in broader macroeconomic pressures, including shifting global interest rate expectations and fluctuating energy costs. The local unit had previously touched multi-month highs before experiencing this recent pullback.",
+   "why": "Currency fluctuations directly impact import bills, domestic inflation levels, and the profit margins of companies heavily reliant on overseas raw materials.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSGl6bUh5UWFxOXo3ZlV2dDRMREpfT2NrZHE3S01BZjZOaTNKS0d2RzBqTWcxVTVDYjNZWVlRb1FuTzZyemtaQXZtUF9ncTVSZ01yeEdrMFc5NEp6b1RoRVlYRlYzUFVPSmFINHpqcGxnV2FCbnRIang4anYzd2oyQlUzd3JwbG5SUWNEVWxzeUdpNXIxeWFnQjdheWQtU0RHY3lMcHAwSmFZV2c0OEEzdU1XM3l0MTlBZjZxcXZLQXhTc3ZKY2JHZVJQaEl2aWdMMUJ6TS1oejnSAd4BQVVfeXFMT2lVUEF2M0xxYnctU01SR2lyclh4SGx3aE5mUDVQSlVvSk9Hc01JVWptUGh2UGxVc1FibC1jTG5FYzBNMEdIZDB2dGhFVXc5cGhsbkt0N2R5TUhDSWhHTGR4RDRUdV9wd0VBY2w2Ty1wVGxvZHdFdk5UaFBsSDhNX3hDXzNWT185RktjZkE0OUFGMHdpSG55Um1OaE1sSVhnTXRIWkdwU01ESUV5cFpOdFRkb0p0U2FoZVA3UEFoTHZVNFlTQ0loWElVcGRETHRKUzJ3VllTRUJCdEthX1Z3?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Precious Metal Advances on Soft Labor Statistics",
-   "summary": "Gold prices recorded gains following softer employment data from the United States, which helped alleviate expectations of aggressive interest rate hikes. Higher interest rates typically create headwinds for non-yielding precious metals by increasing opportunity costs. As rate-cut speculation resurfaces, bullion demand reacts accordingly in international trading hubs. Investors frequently utilize precious metals as a traditional hedge against economic uncertainty.",
-   "why": "Commodity prices are highly sensitive to global interest rate outlooks and currency strength, influencing domestic bullion markets.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/gold-gains-as-soft-us-jobs-data-eases-higher-for-longer-rates-outlook-11796239720859.html"
+   "title": "Crude Oil Surges Amid Geopolitical Tensions in the Middle East",
+   "summary": "Global petroleum benchmarks experienced a notable upward price movement driven by escalating geopolitical tensions involving Iran. The jump in energy commodities introduced fresh supply disruption fears for major importing nations. Domestic equity indices reacted to the crude spike with a downward slide, as higher energy import bills threaten both national fiscal balances and corporate operating margins. Energy analysts continue to track regional developments for any potential impact on maritime trade routes.",
+   "why": "Crude oil is a critical macro input for India, which imports the majority of its energy needs, directly affecting trade deficits and domestic fuel pricing.",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1BCT3dwVkVjQ2QyVU8xQ2VFYkVIV1RhUnUzeDY1R01OUzBJSGd3cmdPZVdsajN2WHRWQ2VKaEtJU1V2Tmd0dklfSXl2QkQ5OGk1dEEzZGo3YUJqRHBiUDl1bENkZHlWbXR4RzRqQ2F2SlM2Sm41SXV5MmtNUUk4WTU3bzg4M1U3TEZRWjBXX0hFMXBZYTUweUxRTXhaVDA?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "London Cocoa Reaches One-Month High While Sugar Declines",
-   "summary": "Soft commodities witnessed diverging trends on international exchanges as London cocoa climbed to a one-month peak. Conversely, sugar prices moved lower during the same trading sessions due to shifting supply and demand fundamentals. Soft commodities are agricultural products that undergo processing before reaching consumer markets. Global weather patterns and regional harvest reports frequently drive short-term price fluctuations in these sectors.",
-   "why": "Agricultural commodity trends offer insights into global food processing input costs and sector-specific supply chain dynamics.",
+   "title": "Precious Metals Consolidate After Experiencing Recent Volatility",
+   "summary": "Domestic bullion markets saw gold and silver prices stabilize following a series of sharp downward corrections over previous sessions. Market participants on the Multi Commodity Exchange adjusted positions as they awaited fresh macroeconomic data releases from the United States, including upcoming employment reports. Retail demand across major metropolitan centers has adjusted in response to the recent price adjustments. Analysts note that bullion continues to navigate shifting expectations regarding global central bank monetary policies.",
+   "why": "Precious metals serve as traditional safe-haven assets and a primary hedge against inflation and currency fluctuations for retail investors.",
+   "source": "Rediff MoneyWiz",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkt6V0U0aUh0ZjlfZklMQUZIOVZ5VzVCWVVBb3FHekU4QUpWaEhCM2lyTl9CR2NZR3ROV1JwclZwSTA1Wm5EZ1RnU25nS3ZjNzJJcUo2WUpVS2p2OWZMb3ZYaExVTkk4WklxVU9SOU9Pa29VM3JMN2VwUmdzTUJ1UDBFMlFPUG5rQzllZG5fcnhzRDJjZDNaSTRhYm9lLUxrVlJacE5TbkhQSnh4bDdR0gG0AUFVX3lxTFBVN1FvbmhqYUlqYzFqNDdXd0UyRUp4bzdROVQxMDE2ZjYzZjBfSFZSZ3JLbFVWYkNYWEx3SkplVHlHQmlTWFFXR19tbTNZOEZkTUlDV1A3WXV2dkRuRzJGaXFudEJMYWUtRUhyMHNRbXRyM2FBZnA3Z1hxbksxNzhOREhfM3p4bjVjRzRyNGIwQmlKaWw2TlY3aUx6WGs2WDcyTkV3ZHRqUzlWc3FxakNNZDVKdA?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "State Power Utility Files Draft Papers for Major Public Offering",
+   "summary": "A major state-run power distribution enterprise in Maharashtra has submitted preliminary documentation to market regulators for an initial public offering. The proposed capital raising exercise consists entirely of a fresh issue of equity shares by the utility. Proceeds generated from the share sale are primarily designated for debt reduction and strengthening the balance sheet. Institutional investors and retail participants are reviewing the draft red herring prospectus to assess the company's financial health and operational metrics.",
+   "why": "Large public sector equity issuances provide insight into state-level infrastructure financing and absorb significant domestic liquidity.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/state-owned-mahavitaran-files-drhp-for-ipo-worth-up-to-rs-10000-crore/slideshow/136403174.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "IT Services Firm Advances Following Regulatory Acquisition Approval",
+   "summary": "Shares of Happiest Minds Technologies registered gains after receiving formal competition clearance for a strategic corporate transaction. The Competition Commission of India approved a substantial stake acquisition by ITC Infotech, advancing plans to integrate operations between the entities. Market observers noted that the combination aims to expand service capabilities within the digital solutions sector. Trading volumes in the stock rose noticeably following the regulatory announcement.",
+   "why": "Consolidation and strategic investments within the information technology sector highlight how mid-tier firms scale operations to compete for large enterprise contracts.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/london-cocoa-climbs-to-one-month-high-while-sugar-falls-11796243597462.html"
+   "url": "https://www.livemint.com/market/stock-market-news/happiest-minds-share-price-jumps-7-on-cci-nod-for-itc-infotech-deal-stock-up-11-in-a-week-what-lies-ahead-11796274768096.html"
   }
  ]
 }
