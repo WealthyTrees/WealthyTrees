@@ -1,10 +1,17 @@
-/* WealthyTrees footer-popup.js v4 (runs after DOM ready, creates footer if missing): new footer (no logo) + once-per-visit subscribe popup */
+/* WealthyTrees footer-popup.js v5 (runs after DOM ready, creates footer if missing): new footer (no logo) + once-per-visit subscribe popup + WhatsApp channel button/link */
 (function () {
   function boot() {
   var BD = "arorapriyansh";
   var css = '' +
   'footer.wt-f{display:block!important;visibility:visible!important;background:var(--deep,#0e2a20);color:#b8c8bf;margin-top:2rem;padding:2.6rem 0 1.4rem;font-size:.92rem}' +
   'footer.wt-f .wt-fg ul a{display:inline-block;padding:.45rem .9rem;border:1.5px solid #4fd1a0;border-radius:999px;font:700 .82rem Inter,sans-serif;color:#4fd1a0;text-decoration:none}footer.wt-f .wt-fg ul a:hover{background:#4fd1a0;color:#0e2a20}' +
+  '.wt-social{display:flex;align-items:center;gap:.9rem;margin-top:1.6rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12)}' +
+  '.wt-social span{font:700 .95rem Fraunces,Georgia,serif;color:#fff;margin-right:.3rem}' +
+  '.wt-soc{width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:0;transition:transform .15s,box-shadow .15s}' +
+  '.wt-soc:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.35)}' +
+  '.wt-soc.ig{background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%)}' +
+  '.wt-soc.wa{background:#25D366}' +
+  '.wt-soc svg{display:block}' +
   'footer.wt-f .wrap{color:#b8c8bf;font-weight:400}' +
   '.wt-fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}' +
   '.wt-fg h4{margin:0 0 .8rem;font:700 1.05rem Fraunces,Georgia,serif;color:#fff}' +
@@ -45,8 +52,11 @@
       '<div class="wt-fn"><em>Built by Priyansh</em>A finance student who got tired of market news that needs a dictionary. WealthyTrees is his attempt to fix that: learn the concept, then read the headline.</div></div>' +
       '<div><h4>Explore</h4><ul><li><a href="/">Newsroom</a></li><li><a href="/pages/markets.html">Markets</a></li><li><a href="/pages/learn.html">Learn</a></li><li><a href="/pages/about.html">About</a></li></ul></div>' +
       '<div><h4>Learn</h4><ul><li><a href="/pages/beginner.html">Beginner path</a></li><li><a href="/pages/intermediate.html">Intermediate path</a></li><li><a href="/pages/tools.html">Tools</a></li><li class="wt-soon">Advanced path, coming soon</li></ul></div>' +
-      '<div><h4>WealthyTrees</h4><ul><li><a href="/pages/about.html">About</a></li><li><a href="/pages/about.html#founder">Founder\u2019s story</a></li><li><a href="/pages/contact.html">Contact</a></li><li><a href="/pages/disclaimer.html">Disclaimer</a></li><li><a href="/pages/terms.html">Terms &amp; Privacy</a></li></ul></div>' +
-      '</div><div class="wt-sf" id="nl"><div><h4>Get the daily brief</h4><p>One short, clear email a day. Learning only, no tips.</p></div>' +
+      '<div><h4>WealthyTrees</h4><ul><li><a href="/pages/about.html">About</a></li><li><a href="/pages/about.html#founder">Founder\u2019s story</a></li><li><a href="/pages/contact.html">Contact</a></li><li><a href="https://whatsapp.com/channel/0029VbESBbl9MF8sTPAF8P11" target="_blank" rel="noopener">WhatsApp channel</a></li><li><a href="/pages/disclaimer.html">Disclaimer</a></li><li><a href="/pages/terms.html">Terms &amp; Privacy</a></li></ul></div>' +
+      '</div><div class="wt-social"><span>Follow us</span>' +
+      '<a class="wt-soc ig" href="https://www.instagram.com/wealthytrees.online" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>' +
+      '<a class="wt-soc wa" href="https://whatsapp.com/channel/0029VbESBbl9MF8sTPAF8P11" target="_blank" rel="noopener" aria-label="WhatsApp channel"><svg viewBox="0 0 24 24" width="24" height="24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></div>' +
+      '<div class="wt-sf" id="nl"><div><h4>Get the daily brief</h4><p>One short, clear email a day. Learning only, no tips.</p></div>' +
       '<form action="https://buttondown.com/api/emails/embed-subscribe/' + encodeURIComponent(BD) + '" method="post" target="popupwindow" onsubmit="window.open(\'https://buttondown.com/' + encodeURIComponent(BD) + '\',\'popupwindow\')"><input type="email" name="email" placeholder="you@example.com" aria-label="Email address" required><button type="submit">Subscribe</button></form></div>' +
       '<div class="wt-fl">For education only. Not investment advice. We are not SEBI-registered advisors. \u00a9 ' + new Date().getFullYear() + ' WealthyTrees</div></div>';
   }
