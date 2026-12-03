@@ -68,6 +68,15 @@
   .b-g{background:var(--green-soft);color:var(--green)} .b-r{background:var(--terra-soft);color:var(--terra)} .b-y{background:var(--gold-soft);color:var(--gold)}
   .src{font-size:12px;color:var(--muted);margin-top:14px}
 
+  /* Vote cards */
+  .votebar{display:flex;height:14px;border-radius:99px;overflow:hidden;margin:14px 0;background:var(--subtle)}
+  .votebar .fill{height:100%;border-radius:0}
+  .votebar .for{background:var(--green)}
+  .votebar .against{background:var(--terra)}
+  .passed{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;font-weight:800;font-size:14px;letter-spacing:1px;padding:9px 18px;border-radius:99px;animation:passedPop .7s cubic-bezier(.2,1.4,.4,1) both}
+  @keyframes passedPop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+  .passed .tick{font-size:16px}
+
   /* Hero */
   .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:.5px}
   .brand svg{width:34px;height:34px;filter:drop-shadow(0 0 8px var(--glow))}
@@ -174,7 +183,9 @@
       THE 9:15 · WEALTHYTREES
     </div>
     <h1 style="margin-top:26px">The Delimitation Bill,<br><span class="green">explained simply</span></h1>
-    <p class="lead">How many seats should the Lok Sabha have, and how should they be shared among states? On 1 December 2026, the Lok Sabha passed a bill on this with <b>363 votes</b> in favour. Here is what that means, in plain English.</p>
+    <div style="margin:6px 0 14px"><span class="passed"><span class="tick">✓</span> PASSED BY BOTH HOUSES</span></div>
+    <p class="lead">How many seats should the Lok Sabha have, and how should they be shared among states? The Lok Sabha passed this bill on 1 December with <b>363 votes</b> in favour — and on 3 December, the Rajya Sabha passed it too, <b>177 to 65</b>. Here is what that means, in plain English.</p>
+    <p class="lead" style="margin-top:10px;font-size:16px"><b>Lok Sabha:</b> 363–166 (1 Dec) &nbsp;·&nbsp; <b>Rajya Sabha:</b> 177–65 (3 Dec) &nbsp;·&nbsp; <b>Next:</b> at least 14 states must say yes.</p>
     <div class="sprout" style="max-width:640px">
       <div class="who"><svg viewBox="0 0 64 64" width="18" height="18" style="vertical-align:-3px;flex:none" aria-hidden="true"><path d="M32 62 C30 52 30 44 32 36" stroke="#58a34a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M32 38 C18 38 8 30 6 14 C18 14 28 24 32 38 Z" fill="#7cc46a"/><path d="M29 34 C24 29 19 23 14 17" stroke="#d9f0b4" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M32 38 C46 38 56 30 58 14 C46 14 36 24 32 38 Z" fill="#8fd07a"/><path d="M35 34 C40 29 45 23 50 17" stroke="#e2f4bd" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg> Sprout says</div>
       Learn the basic idea first, then read the headline. Every section below builds on the one before it.
@@ -216,8 +227,8 @@
   <div class="wrap">
     <div class="reveal">
       <span class="tag">The path to law</span>
-      <h2>Where the bill stands now</h2>
-      <p class="lead">A bill needs four steps to become law. Tap any step to read more.</p>
+      <h2>Both Houses have passed it — one step left</h2>
+      <p class="lead">A bill needs four steps to become law. Two are done. Tap any step to read more.</p>
     </div>
     <div class="card reveal d1" style="margin-top:24px">
       <div class="steps" id="steps"></div>
@@ -226,62 +237,69 @@
   </div>
 </section>
 
-<!-- 4. HURDLES -->
+<!-- 4. THE VOTE -->
 <section id="s4">
-  <div class="wrap grid2">
+  <div class="wrap">
     <div class="reveal">
       <span class="tag">The real test</span>
-      <h2>Passed the Lok Sabha, but not done yet</h2>
-      <p class="lead" style="font-size:17px">Changing the Constitution needs a two-thirds majority. Here is the maths:</p>
-      <div class="card tile" style="margin-top:16px">
-        <div class="muted" style="font-size:14px">Lok Sabha vote: 363 in favour, 166 against</div>
-        <div class="v"><span class="counter" data-to="68.6" data-dec="1">0</span>%</div>
-        <div class="muted" style="font-size:14px">Two-thirds is about 66.7%. The Lok Sabha cleared that bar.</div>
-        <div class="muted" style="font-size:13px;margin-top:6px">363 for, 166 against, 1 abstention — 13 members were absent.</div>
-        <div class="meter"><i data-w="68.6" style="background:var(--green)"></i></div>
+      <h2>Both Houses have passed it</h2>
+      <p class="lead" style="font-size:17px">Changing the Constitution needs a two-thirds majority in each House. Here is how both Houses voted, side by side:</p>
+    </div>
+    <div class="grid2" style="margin-top:22px">
+      <div class="card tile reveal">
+        <div class="muted" style="font-size:12px;font-weight:700;letter-spacing:1px">LOK SABHA · 1 DECEMBER 2026</div>
+        <div class="v" style="margin-top:8px"><span class="counter" data-to="363">0</span> <span style="font-size:20px">for</span> · <span class="counter" data-to="166">0</span> <span style="font-size:20px">against</span></div>
+        <div class="votebar"><div class="fill for" data-w="68.6"></div><div class="fill against" data-w="31.4"></div></div>
+        <div class="muted" style="font-size:14px">68.6% in favour — two-thirds is 66.7%. 1 abstention, 13 members absent.</div>
+        <div class="muted" style="font-size:13px;margin-top:6px">The two companion bills passed by voice vote.</div>
+      </div>
+      <div class="card tile reveal d1">
+        <div class="muted" style="font-size:12px;font-weight:700;letter-spacing:1px">RAJYA SABHA · 3 DECEMBER 2026</div>
+        <div class="v" style="margin-top:8px"><span class="counter" data-to="177">0</span> <span style="font-size:20px">for</span> · <span class="counter" data-to="65">0</span> <span style="font-size:20px">against</span></div>
+        <div class="votebar"><div class="fill for" data-w="73.1"></div><div class="fill against" data-w="26.9"></div></div>
+        <div class="muted" style="font-size:14px">73.1% in favour — two-thirds is 66.7%. All 242 members present voted; no abstentions.</div>
+        <div class="muted" style="font-size:13px;margin-top:6px">Vote at 2:46 PM — electronic 136–48, plus pink-slip ballots. The two companion bills passed by voice vote.</div>
       </div>
     </div>
-    <div class="reveal d2" style="align-self:center">
-      <div class="card">
-        <h3>Two more hurdles ahead</h3>
-        <ul class="clean" style="margin-top:12px">
-          <li><b>Rajya Sabha (2–3 December):</b> it also needs a two-thirds majority.</li>
-          <li><b>Half the states:</b> at least 50% of state assemblies must also approve.</li>
-        </ul>
-        <div class="note"><b>What this means:</b> two gates are still open. If either one stays shut, the map does not change.</div>
-      </div>
+    <div class="card reveal" style="margin-top:18px">
+      <h3>One hurdle left: half the states</h3>
+      <p class="muted" style="font-size:16px;margin-top:8px">Both Houses are done. Now at least <b>14 of India's 28 state assemblies</b> must approve the amendment (a simple majority in each), under Article 368. Then the President signs, and it becomes law.</p>
+      <div class="note"><b>What this means:</b> two gates are closed. One gate is still open — the states.</div>
     </div>
-    <div class="reveal" style="grid-column:1/-1;margin-top:22px">
-      <span class="tag">Live update · 3 December</span>
-      <h3 style="margin-top:10px">The Rajya Sabha debate: what was said</h3>
-      <p class="lead" style="font-size:17px">The Rajya Sabha took up the bill on 2 December for a 16-hour debate. The vote is on the evening of 3 December. Here is what each side said, in short.</p>
+    <div class="reveal" style="margin-top:26px">
+      <span class="tag">Live update · 3 December — RESULT</span>
+      <h3 style="margin-top:10px">The Rajya Sabha debate, ripped apart in simple words</h3>
+      <p class="lead" style="font-size:17px">The Rajya Sabha debated the bill for 16 hours over two days (2–3 December). About 70 MPs spoke. Here is the whole debate — who said what, and where it got heated.</p>
       <div class="grid2" style="margin-top:16px">
         <div class="card">
           <h3>What the government said</h3>
           <ul class="clean" style="margin-top:12px">
-            <li><b>Law Minister Arjun Ram Meghwal</b> moved the bills, calling it a historic step toward political justice and one-third of seats for women.</li>
-            <li><b>Finance Minister Nirmala Sitharaman</b> asked why the Congress opposes the package after backing women's reservation in 2023 — she said the women's quota cannot start without this package.</li>
-            <li><b>PM Modi</b> said the vote is a fresh chance for the Opposition to pass the bills unanimously, and called it the biggest decision since Independence on women's empowerment.</li>
+            <li><b>Law Minister Arjun Ram Meghwal</b> moved the bills, calling it a historic step toward political justice and one-third of seats for women for 15 years. He reminded the House that in 1998, then Law Minister Thambidurai tried to bring this bill and failed — today it is finally happening.</li>
+            <li><b>Finance Minister Nirmala Sitharaman</b> asked why the Congress opposes the package after backing women's reservation in 2023 — the women's quota cannot start without this package. She defended using the 2011 Census to bring the quota by 2029.</li>
+            <li><b>Home Minister Amit Shah</b> said the Congress skipped the talks — minister Kiren Rijiju had invited all parties, and the Congress stayed away. He said the Congress wants to stop the women's reservation bill. He confirmed SC and ST reserved seats will also grow by 50%, and assured the House that Uttar Pradesh will stay undivided.</li>
+            <li><b>PM Modi</b> (speaking at 6:30 PM on 2 December) asked the House to pass the bills unanimously, calling it the biggest decision since Independence on women's empowerment. He recalled the April Lok Sabha defeat as his first setback in 12 years, invoked the Shah Bano case, and asked why families question daughters who come home at midnight but not sons.</li>
           </ul>
         </div>
         <div class="card">
           <h3>What the Opposition said</h3>
           <ul class="clean" style="margin-top:12px">
-            <li><b>Mallikarjun Kharge</b> (Leader of Opposition) asked the government to withdraw the bill. He asked: what is the basis for raising seats to 850? He warned the delimitation could be done the way it was done in Jammu &amp; Kashmir and Assam.</li>
-            <li><b>He said</b> the Congress wrote four letters and got no reply, and the special sitting was called without consulting the Opposition.</li>
-            <li><b>Rahul Gandhi</b> (outside the House) alleged the government now wants "seat chori" after "vote chori". <b>Shashi Tharoor</b> called the Lok Sabha passage a "defeat for democracy".</li>
+            <li><b>Mallikarjun Kharge</b> (Leader of Opposition) said the Congress wrote four letters to the PM and got no reply, and the special sitting was called without consulting the Opposition. He accused the BJP of splitting the TMC, Shiv Sena and NCP-SP to manufacture a two-thirds majority.</li>
+            <li><b>He asked:</b> what is the basis for raising seats to 850? He warned the delimitation could be done the way it was done in Jammu &amp; Kashmir and Assam.</li>
+            <li><b>P. Chidambaram</b> raised the fear of gerrymandering — that the panel's chair could draw boundaries to favour one party. <b>Rahul Gandhi</b> (outside the House) alleged "seat chori" after "vote chori". <b>Shashi Tharoor</b> called the Lok Sabha passage a "defeat for democracy".</li>
+            <li><b>Akhilesh Yadav</b> attacked the BJP after 2 Samajwadi Party MPs voted in favour in the Lok Sabha. The Opposition's motion to send the bill to a select committee was defeated by voice vote.</li>
           </ul>
         </div>
       </div>
       <div class="card" style="margin-top:16px">
         <h3>Where the debate got heated</h3>
         <ul class="clean" style="margin-top:12px">
-          <li><b>Manusmriti vs Sharia:</b> Kharge criticised the Manusmriti; Home Minister <b>Amit Shah</b> asked him to also discuss other religions. A sharp exchange followed.</li>
-          <li><b>"How did 298 become 363?":</b> Shiv Sena (UBT) MP <b>Sanjay Raut</b> questioned how the government's tally rose from April to December, and alleged money played a part. A heated exchange with <b>JP Nadda</b> followed.</li>
-          <li><b>Cross-voting:</b> the Congress named 12 MPs who voted for the bill or abstained — 3 from RJD, 1 from TMC, 1 from AAP, 1 from AIMIM, 1 from Azad Samaj Party, and 5 Independents.</li>
+          <li><b>Manusmriti vs Sharia:</b> Kharge spoke about his own life — a Hindu who faced untouchability, could not drink water at a stepwell, and was not allowed to study Sanskrit (he made sure his four children learned it). "Why should I read the Quran? I will point out the flaws in my own religion." Shah replied that for abusing, only Hindu scriptures are left — and said they stay silent on Sharia's provisions for women because it is their vote bank.</li>
+          <li><b>"How did 298 become 363?":</b> Shiv Sena (UBT) MP <b>Sanjay Raut</b> questioned how the government's tally rose from April to December. A heated exchange with <b>JP Nadda</b> followed.</li>
+          <li><b>Cross-voting:</b> the Congress named 12 MPs in the Lok Sabha who voted for the bill or abstained — 3 from RJD, 1 from TMC, 1 from AAP, 1 from AIMIM, 1 from Azad Samaj Party, and 5 Independents. In the Rajya Sabha, 7 AAP MPs who joined the BJP were allowed to vote after the Supreme Court declined an urgent plea to disqualify them.</li>
           <li><b>Raghav Chadha</b> (AAP) defended the bill: "India is the world's most under-represented democracy — one MP serves 27 lakh people."</li>
+          <li><b>BJD, DMK, BRS and YSRCP</b> backed the bill in the Rajya Sabha, along with the ruling alliance.</li>
         </ul>
-        <div class="note" style="margin-top:12px"><b>The vote:</b> the bill needs 163 of 244 votes in the Rajya Sabha (two-thirds). Reports say the government has around 170–175. The vote is on the evening of 3 December — the result is not out yet.</div>
+        <div class="note" style="margin-top:12px"><b>The result:</b> 3 December, 2:46 PM — 177 in favour, 65 against. All 242 members present voted; no abstentions. The bill cleared the two-thirds majority and passed. All three bills are now passed by both Houses. Only one step is left: at least 14 states must approve.</div>
       </div>
     </div>
   </div>
@@ -334,7 +352,7 @@
         <span class="badge b-r">Concerns</span>
         <ul class="clean warn" style="margin-top:8px">
           <li><b>Northern share frozen for 25 years:</b> the population there is growing faster, but the share is fixed until 2051.</li>
-          <li><b>Rajya Sabha is still open:</b> the bill can still be stopped there.</li>
+          <li><b>Rajya Sabha cleared it on 3 Dec (177–65):</b> the states are now the last gate.</li>
           <li><b>Sitting MPs:</b> new boundaries could change who holds which seat.</li>
         </ul>
       </div>
@@ -410,6 +428,7 @@
         <thead><tr><th>Question</th><th>Calculation</th><th>Result</th></tr></thead>
         <tbody>
           <tr><td>Two-thirds in the Lok Sabha</td><td>363 of 529 voting</td><td class="pos">68.6%, above the bar</td></tr>
+          <tr><td>Two-thirds in the Rajya Sabha</td><td>177 of 242 voting</td><td class="pos">73.1%, above the bar</td></tr>
           <tr><td>Rajya Sabha size</td><td>Fixed at 245</td><td>Lok Sabha-to-Rajya Sabha ratio goes from 2.2 to 3.4</td></tr>
           <tr><td>Seat increase</td><td>543 × 1.5 ≈ 815–824</td><td>About +50%</td></tr>
           <tr><td>People per MP (estimate)</td><td>About 1.4 billion ÷ 824</td><td>About 1.7–1.8 million</td></tr>
@@ -428,7 +447,7 @@
       <div class="card reveal d1">
         <h3>Open questions</h3>
         <ul class="clean q" style="margin-top:8px;font-size:15px">
-          <li>Will the Rajya Sabha and half the states agree?</li>
+          <li>Will at least 14 states agree?</li>
           <li>How fair are 2011 census figures for drawing boundaries today?</li>
           <li>Is the seat split based only on population, or on other factors too?</li>
         </ul>
@@ -447,12 +466,12 @@
     <div class="reveal center">
       <span class="tag">The takeaway</span>
       <h2 style="color:#FBF7EE">In one line</h2>
-      <p class="lead" style="margin:14px auto 0">The bill delays the seat dispute until 2051. The Lok Sabha has passed it, but two more approvals are needed before it becomes law.</p>
+      <p class="lead" style="margin:14px auto 0">The bill delays the seat dispute until 2051. Both Houses have passed it — now only one approval is left: at least half the states.</p>
     </div>
     <div class="grid3" style="margin-top:32px">
-      <div class="card reveal center"><div class="num counter" data-to="363">0</div><p style="margin-top:8px">Lok Sabha votes in favour</p></div>
-      <div class="card reveal d1 center"><div class="num counter" data-to="2051">0</div><p style="margin-top:8px">Year state shares stay frozen</p></div>
-      <div class="card reveal d2 center"><div class="num counter" data-to="2">0</div><p style="margin-top:8px">Approvals still needed</p></div>
+      <div class="card reveal center"><div class="num counter" data-to="363">0</div><p style="margin-top:8px">Lok Sabha votes in favour (1 Dec)</p></div>
+      <div class="card reveal d1 center"><div class="num counter" data-to="177">0</div><p style="margin-top:8px">Rajya Sabha votes in favour (3 Dec)</p></div>
+      <div class="card reveal d2 center"><div class="num counter" data-to="14">0</div><p style="margin-top:8px">States that must say yes next</p></div>
     </div>
     <div class="sprout reveal" style="margin-top:28px;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.38);color:#FBF7EE">
       <div class="who" style="color:#BBF7D0"><svg viewBox="0 0 64 64" width="18" height="18" style="vertical-align:-3px;flex:none" aria-hidden="true"><path d="M32 62 C30 52 30 44 32 36" stroke="#58a34a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M32 38 C18 38 8 30 6 14 C18 14 28 24 32 38 Z" fill="#7cc46a"/><path d="M29 34 C24 29 19 23 14 17" stroke="#d9f0b4" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M32 38 C46 38 56 30 58 14 C46 14 36 24 32 38 Z" fill="#8fd07a"/><path d="M35 34 C40 29 45 23 50 17" stroke="#e2f4bd" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg> Keep learning with Sprout</div>
@@ -523,16 +542,16 @@
   // Steps
   const STEPS=[
     {t:"Lok Sabha",b:"Done ✅",done:true,d:"Passed on 1 December 2026 with 363 in favour and 166 against. The two-thirds majority was cleared."},
-    {t:"Rajya Sabha",b:"Next ⏳",d:"The upper house debates on 2–3 December. It also needs a two-thirds majority (ADR India). The Winter Session runs till 5 December — the bill must clear both Houses by then."},
-    {t:"Half the states",b:"Required ⏳",d:"At least 50% of state assemblies must approve, under Article 368 of the Constitution (Brut)."},
-    {t:"2029 elections",b:"Goal 🎯",d:"A three-member Commission would redraw maps using 2011 census data, so the 33% women's quota can start in 2029 (PRS India)."}
+    {t:"Rajya Sabha",b:"Done ✅",done:true,d:"Passed on 3 December 2026 with 177 in favour and 65 against. All 242 members present voted — no abstentions. The two-thirds majority was cleared."},
+    {t:"Half the states",b:"Next ⏳",d:"At least 14 of India's 28 state assemblies must approve, by a simple majority in each house, under Article 368 of the Constitution. This is the one step still left."},
+    {t:"2029 elections",b:"Goal 🎯",d:"After the states approve and the President signs, a Delimitation Commission redraws the maps, so the 33% women's quota can start in 2029 (PRS India)."}
   ];
   const stepsEl=$("#steps");
   function showStep(i){[...stepsEl.children].forEach((c,j)=>c.classList.toggle("on",j===i));const d=$("#stepDetail");d.style.opacity=0;setTimeout(()=>{d.textContent=STEPS[i].d;d.style.opacity=1;},180);}
   STEPS.forEach((s,i)=>{const el=document.createElement("button");el.className="step"+(s.done?" done":"");
     el.innerHTML=`<div class="n">Step ${i+1}</div><div class="t">${s.t}</div><div class="muted" style="font-size:13px">${s.b}</div>`;
     el.addEventListener("click",()=>showStep(i));stepsEl.appendChild(el);});
-  showStep(1);
+  showStep(2);
 
   // Seat bars
   const STATES=[
@@ -586,7 +605,7 @@
     links.forEach((l,i)=>l.classList.toggle("on",i===idx));},{passive:true});
 
   // Share buttons (finale)
-  const shareText="The Delimitation Bill, explained simply — 543 to 824 seats, shares frozen till 2051. Read it on WealthyTrees:";
+  const shareText="The Delimitation Bill, explained simply — passed by both Houses (363–166, 177–65). 543 to 824 seats, shares frozen till 2051. Read it on WealthyTrees:";
   const shareUrl=location.href.split("#")[0];
   const shareMsgEl=$("#shareMsg");
   function showShareMsg(t){ if(shareMsgEl){ shareMsgEl.textContent=t; } }
