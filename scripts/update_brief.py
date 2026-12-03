@@ -161,11 +161,19 @@ def yahoo_rows(sym):
                     continue
                 d = datetime.fromtimestamp(t + off, timezone.utc).strftime("%Y-%m-%d")
                 rows[d] = {"time": d, "open": round(o, 2), "high": round(h, 2), "low": round(l, 2), "close": round(c, 2), "volume": int(vol or 0)}
-            try:  # Yahoo often leaves the latest finished session out of the daily list; fill it from meta once that session is over
+            try:  # Guard: never store today's still-moving candle as a close.
                 mt, cp = r["meta"], r["meta"].get("currentTradingPeriod", {}).get("regular", {})
                 sd = datetime.fromtimestamp(mt["regularMarketTime"] + off, timezone.utc).strftime("%Y-%m-%d")
                 over = (cp.get("end") and time.time() >= cp["end"] and mt["regularMarketTime"] >= cp.get("start", 0)) or sd < datetime.fromtimestamp(time.time() + off, timezone.utc).strftime("%Y-%m-%d")  # a session dated before the exchange's local today is always finished (fixes the 6 AM run missing yesterday's close)
-                if sd not in rows and rows and over:
+                if sd in rows and not over:
+                    # The session for sd is still running, so Yahoo's daily candle for it
+                    # is a mid-session price, not a close. Drop it so it can never be
+                    # read as a close (a midday row like this is what put the wrong
+                    # prices into Edition 26 and Edition 28's box). The true close is
+                    # written by a later run, after the session ends.
+                    del rows[sd]
+                elif sd not in rows and rows and over:
+                    # Yahoo often leaves the latest finished session out of the daily list; fill it from meta once that session is over
                     c = float(mt["regularMarketPrice"]); pc = rows[max(rows)]["close"]
                     if sd > max(rows) and 0 < c and abs(c / pc - 1) < 0.12:
                         hi, lo = float(mt.get("regularMarketDayHigh") or c), float(mt.get("regularMarketDayLow") or c)
