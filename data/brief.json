@@ -3,109 +3,125 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,648",
-   "change": -0.95
+   "value": "25,699",
+   "change": 0.11
   },
   {
    "name": "SENSEX",
-   "value": "83,367",
-   "change": -1.32
+   "value": "83,797",
+   "change": 0.2
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,776",
-   "change": 0.13
+   "value": "3,745",
+   "change": -0.68
   },
   {
    "name": "CRUDE WTI",
-   "value": "$84.4",
-   "change": 0.07
+   "value": "$82.3",
+   "change": -2.48
   },
   {
    "name": "USD/INR",
-   "value": "92.87",
-   "change": 0.0
+   "value": "92.96",
+   "change": 0.09
   },
   {
    "name": "S&P 500",
-   "value": "7,406",
-   "change": 0.06
+   "value": "7,321",
+   "change": -1.15
   },
   {
    "name": "NASDAQ",
-   "value": "24,773",
-   "change": 0.34
+   "value": "24,188",
+   "change": -2.36
   },
   {
    "name": "DOW",
-   "value": "51,157",
-   "change": -0.2
+   "value": "51,180",
+   "change": 0.05
   }
  ],
  "items": [
   {
-   "category": "Equity",
-   "title": "Domestic Shares Extend Losses as Banking Sector Declines",
-   "summary": "Major domestic equity indexes, including the Sensex and Nifty, declined for the third consecutive session. Banking stocks led the downward pressure as market participants adopted a cautious stance. This cautious mood prevailed ahead of the central bank's upcoming monetary policy announcement.",
-   "why": "Uncertainty surrounding impending interest rate decisions often causes investors to reduce exposure to rate-sensitive sectors like banking.",
-   "source": "BusinessLine",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTVzNE1XcE1QZDZVUUFPbEJQeHJNeGE0RDNjYUt3ZGhJN3Zrb2d4OEJ6SUNjbkt6NU82QnQtR1VxNTdhLVRKZWpTNXdSd2dGV0tBN0E0TlJpLUh5dkZ2Wm9uLUh6UjdIMmtLcDFYbGwzdHNkRVczSklwLXhxbzRGc1hiRU1FZUFSSXd5bFZrZjI3enJSWktsbU1lTjZ6czYxNTg3MU1iZS1tT18wUG1PeDIzNUdlcU5jREhpT3hfd0JPZ2pESHY2b014Y9IB0gFBVV95cUxOMnd4QUltc3FXZnBUVzdBTlNodTFzNU0xR3JnOXNZS3hVZXRPUzdSUEp1QVprNEV5Nno0bXJzNjN5ajZNTGVOVEVQaDdKcEZJSTFpb2FPbXNwbjdQVGFaOWd6NzJ1elh5Y1hEZGE0Y2RjWm1qVG41N2Z6Tjh4SjNYcU1Na2FkS2dhNUdGRE9CYXFaQmlpRVB0d0lKZllCaGZuQnNHOXBQTnhFcXFZQUdNaUJ6TzNnUVJqdE1NdGhNRmZRZW85WE1jcFlTMHNuMzRlZXc?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Market Volatility Index Drops Ahead of Key Policy Announcement",
-   "summary": "The India VIX, a key gauge of market volatility, fell by nearly five percent to rest at 15.31. This contraction in volatility occurred directly ahead of the central bank's monetary policy outcome. A lower volatility index generally indicates subdued near-term panic among market participants.",
-   "why": "The volatility index measures the expected fluctuation of the market; tracking it helps investors gauge overall sentiment and risk levels.",
-   "source": "HDFC Sky",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT09NQzlFQkVhTG9lWXpuNzBhLS1Za0lMeEVLVlhVdnZUZkJRWUlrYmhWQmJFTjJoY19PUHdkRDg2Q2ZMclpYVkx5ZW5LTE5RZ2FNT2paZHRVQU9SbUlvNVJHNTRTSVd5dkxWWGt1X1RxaGx4TGFrLVlaODN4R29JNGxOOG9SNnZSbF9WU1FRYTlzYndkYlBRN3hMdnN0R3k3QWJNQ2xyYw?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "Energy Exchange Establishes Wholly Owned Mineral Trading Arm",
-   "summary": "The Indian Energy Exchange has incorporated a new wholly-owned subsidiary intended to operate as a mineral exchange. The newly formed entity falls under the financial services category, specifically focusing on auxiliary activities. This move expands the exchange's footprint beyond conventional energy trading segments.",
-   "why": "Diversifying into specialized commodity exchanges allows trading platforms to capture emerging sectors in the physical economy.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Precious Metals Surge as Gold Prices Jump Significantly",
-   "summary": "Gold prices experienced a sharp upward movement, climbing by Rs 1,600 to reach Rs 1.28 lakh, alongside noticeable gains in silver. This surge reflects robust buying interest despite recent corrections in precious metal valuations. Analysts note that these commodities continue to attract capital amid broader economic shifts.",
-   "why": "Precious metals are traditionally viewed as a store of value, drawing strong institutional and retail inflows during periods of market adjustment.",
-   "source": "Rediff MoneyWiz",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOVFSM0NoVzgzeGJsSHlkbVlaVUUwWnF5TVdtZ1RCMnRvRC1EX1Jid0Q4c3RBdEtxZDNfZUtic2duUjZXOFdTZ1RKMXlONHhpSGdOSHFkaC0tY0g2a1JkcnJzaFZwcC12OEEwTmFWWmx0ZDB3T3NvS1VqX1ZnLW9qRGthQWdsdk5GY0RqbFlMYmJWSjdKOHc4dnh1bjJrY2ZEbDZlTVZscF9DUW4xbW5raNIBtgFBVV95cUxONzFEMUI2OWxwV3QxUWxnWjFqWjR4bGJBQjJMTERpa2IwZVdGN3JjZ0gxR2UzQTh6N3ZQRlM3M2xIdTVRR3FUZjhsNXBlNkxDWGtLcERjUVJsWDNVSHVqaGFxbXJmNHdOclUxYTdrUHlleDdpNC0yODhHN2VvQi1NWGloTlFnaENoQ2R1SWZJd01rSlVXS3pWNUowZmF3MEMwWTlpblZ1UFJlVW5xOXNIeFVja2JyUQ?oc=5"
+   "category": "Economy",
+   "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after",
+   "summary": "City Union Bank shares fell 6.15% on December 4, extending a two-session decline to about 11%, even as the Nifty Bank rose. Investors are weighing higher deposit costs and pressure on margins against…",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html"
   },
   {
    "category": "Economy",
-   "title": "Markets Anticipate Second Consecutive Interest Rate Hike",
-   "summary": "Financial markets are widely pricing in a potential second straight repo rate hike by the central bank's monetary policy committee. Analysts and traders have adjusted expectations as persistent inflation pressures demand a proactive policy response. The decision is set to heavily influence borrowing costs for consumers and businesses alike.",
-   "why": "Interest rate adjustments are the primary tool central banks use to manage inflation and stabilize economic growth.",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HT1BoR0FZNUM1cEtQdmFkTWZ2TGhJcXo5by1neWg2RnJwdkZFNlkzRE5BcTNJaXZXTWYzOVhXVFE5aVdtREN1S2laWGpwRDhKbW90Tm1pSWxMUVV6ODBYbkNqVmVQR1V6bHU5dWpZU3lzZ3FqQUE?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Domestic Currency Weakens Against US Dollar on Corporate Demand",
-   "summary": "The Indian rupee declined by 14 paise to settle at 93.09 against the US dollar. The downward slide was exacerbated as domestic oil marketing companies stepped up their demand for greenbacks to fund energy imports. This movement highlights the currency's sensitivity to international crude requirements.",
-   "why": "Exchange rates fluctuate based on supply and demand dynamics for foreign currency, heavily influenced by import bills like crude oil.",
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnBLWXpOcndIbXlqUEFKdW1uTkpnc24xLXhWQ1F2SnhfSy1FYnZzRS1tZldRTDN2bWctamVQRVdPYU1Bckx0Q0t6bFpsdDVFSzhRSjFpbUhDVUhtd3kwY1BYc2Z5WVNOS3I0eklwUUZxa3hvc3l1Y3dEZjZCU3R2MnJxQnZrUGpScGdialNQY2ZFWXViSE92VWdwbWo2U215SzBYeUIwZ08zaDNyUlpzcnVDONIBswFBVV95cUxNbnBLWXpOcndIbXlqUEFKdW1uTkpnc24xLXhWQ1F2SnhfSy1FYnZzRS1tZldRTDN2bWctamVQRVdPYU1Bckx0Q0t6bFpsdDVFSzhRSjFpbUhDVUhtd3kwY1BYc2Z5WVNOS3I0eklwUUZxa3hvc3l1Y3dEZjZCU3R2MnJxQnZrUGpScGdialNQY2ZFWXViSE92VWdwbWo2U215SzBYeUIwZ08zaDNyUlpzcnVDOA?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street Closes Mixed Following Congressional Hearings",
-   "summary": "Major US stock indexes finished the trading session on a mixed note following a busy day of corporate and political developments. Investors digested legislative scrutiny involving major artificial intelligence leadership while balancing broader sector rotations. Technology shares showed resilience, offsetting declines in other traditional sectors.",
-   "why": "Tracking US market performance provides essential context for global liquidity trends and institutional risk appetite in emerging markets.",
+   "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo",
+   "summary": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike  Reuters",
+   "why": "What the RBI and the government do reaches your money.",
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5"
+  },
+  {
+   "category": "Commodity",
+   "title": "Gold, silver rates today 4 Dec 2026: MCX gold falls ₹3500, silver",
+   "summary": "MCX gold rate today in India is around  ₹1,26,250 per 10 gm, down by more than  ₹3,500 from the previous close of  ₹1,29,813/10 gm",
+   "why": "Energy and metal prices move first, and the rest follows.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for",
+   "summary": "In terms of GOI notification F. No. 4(5)-B(W&amp;M)/2021 dated October 21, 2021 (SGB 2021-22 Series VIII - Issue date December 07, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold…",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127"
   },
   {
    "category": "US Markets",
-   "title": "US Weekly Jobless Claims Reach Multi-Decade Low Level",
-   "summary": "New filings for unemployment benefits in the United States dropped to a 57-and-a-half-year low. This sharp decline points to persistent underlying strength in the American labor market despite broader economic headwinds. Robust employment data frequently influences the central bank's stance on future monetary policy.",
-   "why": "Employment figures are critical indicators of economic health that heavily dictate future interest rate trajectories in developed economies.",
-   "source": "ColoradoBiz",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUlJeU5NUC1ubGdaT01jNWZWTkxXeEYxaXY4VTEyVU5PYmFveTNWcFBhRUZtbGVEcmNmN2tCMVJqalRHOFcxb1kyZ3dpMUxra0tNTWhHNGxDMWdDTkJBei04ZHZYWHFpQ3huN21jcC1ROGxDYzRmaHNzeTJETHltU0ln?oc=5"
+   "title": "S&amp;P drops 1%, Nasdaq tumbles 500 pts as Nvidia falls on report",
+   "summary": "S&amp;P drops 1%, Nasdaq tumbles 500 pts as Nvidia falls on report of delayed quarterly filing: Stock Market Live Updates",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms"
+  },
+  {
+   "category": "US Markets",
+   "title": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
+   "summary": "Anthropic is set to join the Nasdaq 100 on December 21, marking a major milestone for the AI industry. The inclusion could trigger significant passive fund buying, boost liquidity and intensify…",
+   "why": "US trading often leads the next morning in India.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
+   "summary": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136458201.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "IREDA board approves Rs 2,994 cr fundraise via QIP",
+   "summary": "The Indian Renewable Energy Development Agency's board approved a proposal to raise Rs 2,994 crore through QIP. This decision was made during a board meeting on December 4, 2026. Shareholder approval…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Tax dept issues uniform, clear procedures for foreign investors to claim tax",
+   "summary": "The Income Tax Department has notified a uniform procedure for non-residents seeking tax treaty benefits. New Income Tax Rule 75 outlines the required documentation for claiming such benefits…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with",
+   "summary": "Jefferies strategist Chris Wood has replaced Bharti Airtel with Groww in his India long-only GREED &amp; fear portfolio after booking profits on Airtel's 80% rally. The portfolio maintains…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/chris-woods-india-portfolio-gets-a-shake-up-check-top-10-stocks-with-highest-weightage/slideshow/136457223.cms"
   }
  ]
 }
