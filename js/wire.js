@@ -25,7 +25,8 @@
       + ".sp-pop-bud{float:left;width:40px;height:40px;margin-right:10px}"
       + ".sp-pop-bud svg{width:40px;height:40px;animation:spfloat 2.8s ease-in-out infinite}"
       + ".sp-pop p{margin:2px 0 0;font-size:1rem;line-height:1.45;font-weight:600;color:var(--ink)}"
-      + ".sp-pop-x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:18px;line-height:1;color:var(--mute);cursor:pointer;padding:4px}";
+      + ".sp-pop-x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:18px;line-height:1;color:var(--mute);cursor:pointer;padding:4px}"
+      + ".sp-img{display:block;width:100%;border-radius:14px;margin:10px 0 4px;border:1px solid #e0b04f}";
     document.head.appendChild(st);
   })();
 
@@ -153,6 +154,7 @@
     var q = el("div", "sp-quote");
     q.append(el("span", "", (srcs[0] ? srcs[0].name : "") + (srcs.length > 1 ? " + " + (srcs.length - 1) + " more" : "")), el("strong", "", s.hook || s.title));
     bub.append(q);
+    if (s.img) { var im = document.createElement("img"); im.className = "sp-img"; im.src = s.img; im.alt = s.title || "RBI policy update"; im.loading = "lazy"; bub.append(im); }
     if (hasAI) bub.append(el("p", "sp-sum", s.summary));
     var det = el("div", "sp-links"); det.hidden = hasAI && !open[id];
     if (hasAI && s.hook) det.append(el("p", "sp-orig", s.title));
@@ -196,8 +198,26 @@
 
   function newest(a) { return Math.max.apply(null, a.map(function (x) { return +x.t || 0; })); }
   function quiet(a) { return a.length && Date.now() - newest(a) > 1800000; }
+  /* Featured card for today only (4 Dec 2026): RBI hiked the repo rate 50 bps to 6.00%.
+     Shows the RBI image card at the top of Live Wire for the full day. */
+  function rbiFeatured() {
+    var today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
+    if (today !== "2026-12-04") return null;
+    return {
+      id: "rbi-policy-2026-12-04", t: Date.now(),
+      title: "RBI hikes repo rate 50 bps to 6.00%", topic: "Policy",
+      hook: "RBI hikes repo rate 50 bps to 6.00%",
+      summary: "RBI raised the repo rate by 50 bps to 6.00% — the second hike in a row. Inflation is 6.1%, above RBI's 6% limit, while growth stays strong at 7.9%.",
+      simple: "RBI made borrowing costlier to fight high prices. Loans may get costlier, but FD rates may rise — good for savers.",
+      term: "Repo rate", meaning: "The rate at which RBI lends money to banks.",
+      sources: [{ name: "WealthyTrees", url: "https://wealthytrees.online/pages/the-915.html" }],
+      img: "/assets/rbi-policy-4dec.jpg"
+    };
+  }
   function apply(j, instant) {
     stories = j.stories || []; loaded = true;
+    var rbi = rbiFeatured();
+    if (rbi && !stories.some(function (x) { return x.id === rbi.id; })) stories = [rbi].concat(stories);
     note.textContent = !stories.length ? "No major stories right now. Please check back soon."
       : j.ai ? (quiet(stories) ? "No new major stories since " + ago(newest(stories)) + ". Sprout is still watching. " : "") + (j.at ? "Sprout last checked the news " + ago(j.at) + ". " : "") + "Sprout writes these from headlines only, so double-check the source. Learning only, not investment advice."
              : "Key headlines from established outlets. Each links to the original publisher.";
@@ -246,3 +266,4 @@
   setInterval(load, 180000);
   setInterval(function () { if (!document.hidden) tick(); }, 60000);
 })();
+
