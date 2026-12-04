@@ -1,5 +1,5 @@
 {
- "date": "Thursday, 03 December 2026",
+ "date": "Friday, 04 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -13,99 +13,99 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,791",
-   "change": 3.02
+   "value": "3,776",
+   "change": 0.13
   },
   {
    "name": "CRUDE WTI",
-   "value": "$84.7",
-   "change": -2.59
+   "value": "$84.4",
+   "change": 0.07
   },
   {
    "name": "USD/INR",
    "value": "92.87",
-   "change": -0.1
+   "change": 0.0
   },
   {
    "name": "S&P 500",
-   "value": "7,370",
-   "change": -0.42
+   "value": "7,406",
+   "change": 0.06
   },
   {
    "name": "NASDAQ",
-   "value": "24,630",
-   "change": -0.24
+   "value": "24,773",
+   "change": 0.34
   },
   {
    "name": "DOW",
-   "value": "50,958",
-   "change": -0.58
+   "value": "51,157",
+   "change": -0.2
   }
  ],
  "items": [
   {
    "category": "Equity",
-   "title": "Domestic Indices Slip Ahead of Key Central Bank Decision",
-   "summary": "Benchmark indices declined for the third consecutive session, with the Sensex dropping 263 points and the Nifty falling below the 25,650 threshold. Market participants remained cautious as they awaited the upcoming monetary policy outcome from the central bank. Financial counters faced notable selling pressure, contributing to the broader market downturn.",
-   "why": "Uncertainty surrounding central bank interest rate actions often triggers pre-event risk aversion among equity investors.",
-   "source": "Kotak Neo",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQU1kTzhKWEFTa3pjV2dkZFVJTUxFUG5KQzBhaUp1TWdrTDVBd2FlbUJsblFFME9SejUybWtNVWJEc3ktZ3FQWjhvblYtSm5URzRsS1JtSmFiM1pDTmlxMmY3eVB3Rk9Xd2RUY1ptTW9Qamo5bEE1dE5obVFZdGNWbmFac2lTTlFPMWF1WmtYcVNPVnU3WmNlcXd2Ylc4MXhaVl9oenl4Mkd2RHVMQ180NGtNWFo5OGc3NGR3Q2NHdGxITEVaSnV4VGk3enhlSFhZdjFDdGx3?oc=5"
+   "title": "Domestic Shares Extend Losses as Banking Sector Declines",
+   "summary": "Major domestic equity indexes, including the Sensex and Nifty, declined for the third consecutive session. Banking stocks led the downward pressure as market participants adopted a cautious stance. This cautious mood prevailed ahead of the central bank's upcoming monetary policy announcement.",
+   "why": "Uncertainty surrounding impending interest rate decisions often causes investors to reduce exposure to rate-sensitive sectors like banking.",
+   "source": "BusinessLine",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTVzNE1XcE1QZDZVUUFPbEJQeHJNeGE0RDNjYUt3ZGhJN3Zrb2d4OEJ6SUNjbkt6NU82QnQtR1VxNTdhLVRKZWpTNXdSd2dGV0tBN0E0TlJpLUh5dkZ2Wm9uLUh6UjdIMmtLcDFYbGwzdHNkRVczSklwLXhxbzRGc1hiRU1FZUFSSXd5bFZrZjI3enJSWktsbU1lTjZ6czYxNTg3MU1iZS1tT18wUG1PeDIzNUdlcU5jREhpT3hfd0JPZ2pESHY2b014Y9IB0gFBVV95cUxOMnd4QUltc3FXZnBUVzdBTlNodTFzNU0xR3JnOXNZS3hVZXRPUzdSUEp1QVprNEV5Nno0bXJzNjN5ajZNTGVOVEVQaDdKcEZJSTFpb2FPbXNwbjdQVGFaOWd6NzJ1elh5Y1hEZGE0Y2RjWm1qVG41N2Z6Tjh4SjNYcU1Na2FkS2dhNUdGRE9CYXFaQmlpRVB0d0lKZllCaGZuQnNHOXBQTnhFcXFZQUdNaUJ6TzNnUVJqdE1NdGhNRmZRZW85WE1jcFlTMHNuMzRlZXc?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Defense Manufacturer Secures Major Indigenous Equipment Contract",
-   "summary": "A prominent public sector enterprise bagged a domestic manufacturing order worth Rs 767.54 crore from the Ministry of Defence. The project involves building the nation's first indigenous Self-Propelled Mine Burier, based on a design developed by a state research organization. This follows another sizeable supply agreement secured recently from a major coal producer.",
-   "why": "Large defense procurement contracts provide order book visibility and revenue growth for manufacturing firms.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/beml-bags-rs-767-crore-order-for-indigenous-mine-burier-stock-up-75-from-march-lows-can-the-rally-sustain-11796304276605.html"
-  },
-  {
-   "category": "Economy",
-   "title": "Domestic Currency Weakens Past Key Threshold on Rising Energy Demand",
-   "summary": "The local currency depreciated significantly against the US dollar, trading near the 92.97 level during the session. Increased dollar demand from domestic oil importing firms, driven by surging global crude prices, put downward pressure on the exchange rate. Market observers are closely monitoring upcoming central bank actions for potential currency intervention cues.",
-   "why": "Rising crude oil import costs increase dollar demand, which can weaken the domestic currency and impact imported inflation.",
-   "source": "Rediff MoneyWiz",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVFJWlB6OU5oaGFkVkdEU3FoOEJuQ2hYR2pUeFFadnRHeTlLdGRZT0thbm5ocnJQeHdNNGtpT2FiS3FFYUhiVlFIRGlBeTM4T2RHSlcwamd1TDVabkYyMjMyTjY4NVgtbW1BUS1QWkRYejJFTnd2M0VlNTZuVlViQ2haTFdHYmZ3U09kaXlyUWRkNTIyRmYxUDVvU0t4SUpmT25FTDFfODNwZ9IBrwFBVV95cUxOd2xvenBXMzRaSmFDbUZ5eUVZdjNWZk14MWFhajI1Q1dUVkx2MmxfVTZrdnFGdktmMmJRdkxQdGlBbTY5RkJmYVZsbUgzb2lNb0liYWd5M001Q1FhY1kzcm5xTExhQXpyeXFhT3dwYjlRWDBWYW1RWkxPdnYtZU1feEx0SE42eEdMNXFuV3Jlb3NpRVFtVE9MZVBubVBFQjI3VFpYc1dDa2lYN0RLUU9F?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Rating Agency Revises Growth Projection Upward for the Fiscal Year",
-   "summary": "A leading domestic rating and research agency has upgraded its gross domestic product growth forecast for the financial year 2027 to 7.3 percent. The upward revision reflects resilient domestic economic activity and stronger-than-expected underlying momentum across key sectors. This optimistic outlook comes amid broader discussions regarding monetary policy adjustments to manage rising price pressures.",
-   "why": "Higher GDP growth projections signal robust economic expansion, influencing corporate earnings potential and investment sentiment.",
-   "source": "ET Retail",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVZoSTlFTFZIZ2JzaXNYdF9KNWkxZ0hxbWRZdDdHTjVCMzR1c0JaaEFnRWgza2YzbHZxTW5kd2VUcVNTWXZOZmVsQmZucFBsMVFEWko2cy03bWhQbHV2c0JURXY3ZDdiQ3FnSXk3RzFoS2ZJdmVhNGtPWUVubEdqZ2swYmNiMXBXVXdUVXRhd0RLa19PNndmQXViWjZfdEZQS291RjM5QmdKekZoOUw1UjJyMjNEUWhBZ2pERTg2ajHSAcYBQVVfeXFMT19xMWh4UHZYbVJrNnN0X1Ita2tKdlBieldfVG1oVHFEOXdrenFCa1l2bFk2cHZrci1NTXUtRDdWQnJVeEZSUnpDWnltZ3haWWFLZ3RSTVFYbmRDMmo1a2RDR3ZrYXJQZkRYa2xtRVAwRnBqeGNBa2UwaVA1eUd0Rng0NWZlcHlSbEFQTE1HM1NfeWVIaVM3SkN2SGJJTDJTYldKQ3hTVG5iUkJJcGVlZmVyNWlUbDROQkRnUVE1N25tVzM3OHFB?oc=5"
+   "title": "Market Volatility Index Drops Ahead of Key Policy Announcement",
+   "summary": "The India VIX, a key gauge of market volatility, fell by nearly five percent to rest at 15.31. This contraction in volatility occurred directly ahead of the central bank's monetary policy outcome. A lower volatility index generally indicates subdued near-term panic among market participants.",
+   "why": "The volatility index measures the expected fluctuation of the market; tracking it helps investors gauge overall sentiment and risk levels.",
+   "source": "HDFC Sky",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT09NQzlFQkVhTG9lWXpuNzBhLS1Za0lMeEVLVlhVdnZUZkJRWUlrYmhWQmJFTjJoY19PUHdkRDg2Q2ZMclpYVkx5ZW5LTE5RZ2FNT2paZHRVQU9SbUlvNVJHNTRTSVd5dkxWWGt1X1RxaGx4TGFrLVlaODN4R29JNGxOOG9SNnZSbF9WU1FRYTlzYndkYlBRN3hMdnN0R3k3QWJNQ2xyYw?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Leading Cryptocurrency Faces Sharp Correction Amid Broad Sell-Off",
-   "summary": "The world's most traded digital asset experienced a steep monthly decline, falling over 30 percent to touch multi-month lows near $53,500. Market analysts attribute the prolonged downward spiral to sustained institutional selling, outflows from exchange-traded funds, and broader macroeconomic uncertainties including elevated treasury yields.",
-   "why": "Digital assets are sensitive to liquidity conditions and macroeconomic shifts, where rising yields often reduce speculative risk appetite.",
+   "title": "Energy Exchange Establishes Wholly Owned Mineral Trading Arm",
+   "summary": "The Indian Energy Exchange has incorporated a new wholly-owned subsidiary intended to operate as a mineral exchange. The newly formed entity falls under the financial services category, specifically focusing on auxiliary activities. This move expands the exchange's footprint beyond conventional energy trading segments.",
+   "why": "Diversifying into specialized commodity exchanges allows trading platforms to capture emerging sectors in the physical economy.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-bitcoin-crashing-5-factors-that-sent-the-crypto-giant-into-a-tailspin/slideshow/136420070.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms"
   },
   {
    "category": "Commodity",
-   "title": "Precious Metals Witness Significant Price Gains Amid Market Uncertainty",
-   "summary": "Domestic bullion prices experienced a sharp upward movement, with gold jumping by Rs 1,600 to trade near Rs 1.28 lakh, while silver also posted gains. The precious metal rally persisted despite recent corrections, supported by safe-haven demand and shifting expectations around international central bank policies. Experts note that local rates continue to face key resistance levels on major domestic exchanges.",
-   "why": "Precious metals often serve as an inflation hedge and safe haven during periods of macroeconomic and currency volatility.",
+   "title": "Precious Metals Surge as Gold Prices Jump Significantly",
+   "summary": "Gold prices experienced a sharp upward movement, climbing by Rs 1,600 to reach Rs 1.28 lakh, alongside noticeable gains in silver. This surge reflects robust buying interest despite recent corrections in precious metal valuations. Analysts note that these commodities continue to attract capital amid broader economic shifts.",
+   "why": "Precious metals are traditionally viewed as a store of value, drawing strong institutional and retail inflows during periods of market adjustment.",
    "source": "Rediff MoneyWiz",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOVFSM0NoVzgzeGJsSHlkbVlaVUUwWnF5TVdtZ1RCMnRvRC1EX1Jid0Q4c3RBdEtxZDNfZUtic2duUjZXOFdTZ1RKMXlONHhpSGdOSHFkaC0tY0g2a1JkcnJzaFZwcC12OEEwTmFWWmx0ZDB3T3NvS1VqX1ZnLW9qRGthQWdsdk5GY0RqbFlMYmJWSjdKOHc4dnh1bjJrY2ZEbDZlTVZscF9DUW4xbW5raNIBtgFBVV95cUxONzFEMUI2OWxwV3QxUWxnWjFqWjR4bGJBQjJMTERpa2IwZVdGN3JjZ0gxR2UzQTh6N3ZQRlM3M2xIdTVRR3FUZjhsNXBlNkxDWGtLcERjUVJsWDNVSHVqaGFxbXJmNHdOclUxYTdrUHlleDdpNC0yODhHN2VvQi1NWGloTlFnaENoQ2R1SWZJd01rSlVXS3pWNUowZmF3MEMwWTlpblZ1UFJlVW5xOXNIeFVja2JyUQ?oc=5"
   },
   {
-   "category": "US Markets",
-   "title": "Wall Street Indices Edge Lower Ahead of Congressional Hearing",
-   "summary": "United States equities moved lower in early trading sessions as market participants braced for upcoming legislative testimony from a prominent technology executive. Futures contracts for major indices pointed toward a weak open, weighed down by losses in bellwether artificial intelligence and software enterprises. Investors are also digesting recent labor market data and assessing the trajectory of future monetary policy adjustments.",
-   "why": "Developments in mega-cap technology firms and regulatory hearings heavily influence broader market sentiment on Wall Street.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-cryptocurrency-bitcoin-price-jensen-huang-fed-rate-hike-meta-tesla-nvidia-salesforce-apple-alphabet-coinbase-strategy-treasury-yield-news-3rd-december-2026/liveblog/136421076.cms"
+   "category": "Economy",
+   "title": "Markets Anticipate Second Consecutive Interest Rate Hike",
+   "summary": "Financial markets are widely pricing in a potential second straight repo rate hike by the central bank's monetary policy committee. Analysts and traders have adjusted expectations as persistent inflation pressures demand a proactive policy response. The decision is set to heavily influence borrowing costs for consumers and businesses alike.",
+   "why": "Interest rate adjustments are the primary tool central banks use to manage inflation and stabilize economic growth.",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HT1BoR0FZNUM1cEtQdmFkTWZ2TGhJcXo5by1neWg2RnJwdkZFNlkzRE5BcTNJaXZXTWYzOVhXVFE5aVdtREN1S2laWGpwRDhKbW90Tm1pSWxMUVV6ODBYbkNqVmVQR1V6bHU5dWpZU3lzZ3FqQUE?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Domestic Currency Weakens Against US Dollar on Corporate Demand",
+   "summary": "The Indian rupee declined by 14 paise to settle at 93.09 against the US dollar. The downward slide was exacerbated as domestic oil marketing companies stepped up their demand for greenbacks to fund energy imports. This movement highlights the currency's sensitivity to international crude requirements.",
+   "why": "Exchange rates fluctuate based on supply and demand dynamics for foreign currency, heavily influenced by import bills like crude oil.",
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnBLWXpOcndIbXlqUEFKdW1uTkpnc24xLXhWQ1F2SnhfSy1FYnZzRS1tZldRTDN2bWctamVQRVdPYU1Bckx0Q0t6bFpsdDVFSzhRSjFpbUhDVUhtd3kwY1BYc2Z5WVNOS3I0eklwUUZxa3hvc3l1Y3dEZjZCU3R2MnJxQnZrUGpScGdialNQY2ZFWXViSE92VWdwbWo2U215SzBYeUIwZ08zaDNyUlpzcnVDONIBswFBVV95cUxNbnBLWXpOcndIbXlqUEFKdW1uTkpnc24xLXhWQ1F2SnhfSy1FYnZzRS1tZldRTDN2bWctamVQRVdPYU1Bckx0Q0t6bFpsdDVFSzhRSjFpbUhDVUhtd3kwY1BYc2Z5WVNOS3I0eklwUUZxa3hvc3l1Y3dEZjZCU3R2MnJxQnZrUGpScGdialNQY2ZFWXViSE92VWdwbWo2U215SzBYeUIwZ08zaDNyUlpzcnVDOA?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Greenback Strengthens as Inflation and Output Data Alter Rate Outlook",
-   "summary": "The US dollar index extended its gains following the release of stronger economic data indicating rising domestic output and stubborn inflation pressures. These robust economic indicators led market participants to reprice expectations for future central bank rate reductions, diminishing the probability of near-term monetary easing. Consequently, the currency advanced as foreign exchange traders adjusted positions to reflect a potentially longer period of restrictive borrowing costs.",
-   "why": "Stronger economic data reduces the likelihood of interest rate cuts, strengthening the currency by maintaining higher yield attractiveness.",
-   "source": "Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblFtZ093R3o0emMxbGkzU0Z5ME9NWXlwOU1kREZtZl9neTBjQTY5MGQ1S05oanNlblhtXzZrMjRwUnBDci13bXZsLUt1QXVmMUFOY0lKTEVqbkRocmFhU1ZrN3dscldFQUxDd3NaSW9HUWNfcUdDNjVZaE15NkRnZjV5MFZXUG1leWxZanllbm4xUEUxODhVTzhhSVJGbHF5?oc=5"
+   "title": "Wall Street Closes Mixed Following Congressional Hearings",
+   "summary": "Major US stock indexes finished the trading session on a mixed note following a busy day of corporate and political developments. Investors digested legislative scrutiny involving major artificial intelligence leadership while balancing broader sector rotations. Technology shares showed resilience, offsetting declines in other traditional sectors.",
+   "why": "Tracking US market performance provides essential context for global liquidity trends and institutional risk appetite in emerging markets.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "US Weekly Jobless Claims Reach Multi-Decade Low Level",
+   "summary": "New filings for unemployment benefits in the United States dropped to a 57-and-a-half-year low. This sharp decline points to persistent underlying strength in the American labor market despite broader economic headwinds. Robust employment data frequently influences the central bank's stance on future monetary policy.",
+   "why": "Employment figures are critical indicators of economic health that heavily dictate future interest rate trajectories in developed economies.",
+   "source": "ColoradoBiz",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUlJeU5NUC1ubGdaT01jNWZWTkxXeEYxaXY4VTEyVU5PYmFveTNWcFBhRUZtbGVEcmNmN2tCMVJqalRHOFcxb1kyZ3dpMUxra0tNTWhHNGxDMWdDTkJBei04ZHZYWHFpQ3huN21jcC1ROGxDYzRmaHNzeTJETHltU0ln?oc=5"
   }
  ]
 }
