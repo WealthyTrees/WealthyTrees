@@ -1,5 +1,5 @@
 {
- "date": "Friday, 04 December 2026",
+ "date": "Saturday, 05 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -13,13 +13,13 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,745",
-   "change": -0.68
+   "value": "3,808",
+   "change": 0.99
   },
   {
    "name": "CRUDE WTI",
-   "value": "$82.3",
-   "change": -2.48
+   "value": "$83.2",
+   "change": -1.38
   },
   {
    "name": "USD/INR",
@@ -28,28 +28,28 @@
   },
   {
    "name": "S&P 500",
-   "value": "7,321",
-   "change": -1.15
+   "value": "7,297",
+   "change": -1.47
   },
   {
    "name": "NASDAQ",
-   "value": "24,188",
-   "change": -2.36
+   "value": "24,187",
+   "change": -2.37
   },
   {
    "name": "DOW",
-   "value": "51,180",
-   "change": 0.05
+   "value": "50,761",
+   "change": -0.77
   }
  ],
  "items": [
   {
    "category": "Economy",
-   "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after",
-   "summary": "City Union Bank shares fell 6.15% on December 4, extending a two-session decline to about 11%, even as the Nifty Bank rose. Investors are weighing higher deposit costs and pressure on margins against…",
+   "title": "Crisil raises India's FY27 GDP growth forecast to 7.3%",
+   "summary": "Crisil raises India's FY27 GDP growth forecast to 7.3%  ETCFO.com",
    "why": "Policy and economic news shape rates and the rupee.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html"
+   "source": "ETCFO.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEZFYkdWT1VEZGlqLTFuN2tMeGp5NzQyYlZUTE50cnRROFVabjZpYWZ3bEppVXZiU2NDeF83Z3cxQ3laTG5OUmxQb1UzN2FnVi0tX3BsekdJR1pZN2lyNFB1LVhNVnFuVUVzQ1Z4c2o1LS05azlsUFd4WV9hVVJaeGxpSnh3c2l6S3NoZ0VKdDVVYWdiWW5RcFFsX05uQUZDRjlVNHlHdVRfVGhxX1hQVEpIT0ZsZ2vSAbwBQVVfeXFMTUFhU1p5NHQxa3BGTWtJeVFjNGlRa0pYcnFTNmJjNmlqa2NjWUNIZXFDSGxObkhqN2hWWEEySDVwREVkd2FHU0J5aXUwVUszRlQtM3dKSWp4eG45RDNEZmJjeGFKVERUTW93VXBBVVZqTFR4aUZYbUh2MnZpRXoycF81SWpPaFBnaHZNMnFuTmhLRUF4Z29YS1JoNklvWG5wNVJITldCQnQwR2lNdHU0UTRiOXZ0Mmp2c0ZEMmo?oc=5"
   },
   {
    "category": "Economy",
@@ -61,67 +61,67 @@
   },
   {
    "category": "Commodity",
-   "title": "Gold, silver rates today 4 Dec 2026: MCX gold falls ₹3500, silver",
-   "summary": "MCX gold rate today in India is around  ₹1,26,250 per 10 gm, down by more than  ₹3,500 from the previous close of  ₹1,29,813/10 gm",
+   "title": "Oil falls after US employment declines, crude inventories build",
+   "summary": "GLOBAL-OIL:Oil falls after US employment declines, crude inventories build",
    "why": "Energy and metal prices move first, and the rest follows.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html"
+   "url": "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html"
   },
   {
    "category": "Commodity",
-   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for",
-   "summary": "In terms of GOI notification F. No. 4(5)-B(W&amp;M)/2021 dated October 21, 2021 (SGB 2021-22 Series VIII - Issue date December 07, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold…",
+   "title": "Gold heads for second weekly gain as weak US jobs data eases",
+   "summary": "GLOBAL-PRECIOUS:Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
    "why": "Commodity prices feed into costs and inflation.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127"
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html"
   },
   {
    "category": "US Markets",
-   "title": "S&amp;P drops 1%, Nasdaq tumbles 500 pts as Nvidia falls on report",
-   "summary": "S&amp;P drops 1%, Nasdaq tumbles 500 pts as Nvidia falls on report of delayed quarterly filing: Stock Market Live Updates",
+   "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap",
+   "summary": "The US Securities and Exchange Commission charged Nasdaq for not adhering to its listing rules. This charge involved over 50 microcap IPO applications that faced scrutiny for volatility risks. Nasdaq…",
    "why": "When Wall Street moves, world markets notice.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms"
   },
   {
    "category": "US Markets",
-   "title": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
-   "summary": "Anthropic is set to join the Nasdaq 100 on December 21, marking a major milestone for the AI industry. The inclusion could trigger significant passive fund buying, boost liquidity and intensify…",
+   "title": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO",
+   "summary": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from…",
    "why": "US trading often leads the next morning in India.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+   "summary": "This week saw a notable selloff in cryptocurrencies, raising alarms regarding the demand for stablecoins in Treasury bills. Analysts assert that the Treasury market is capable of absorbing a gradual…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Carl Icahn's firm hits record low after report bondholders hire advisers amid",
+   "summary": "Icahn Enterprises is facing troubled waters as its share value plummets to a historic low. In response, bondholders are seeking legal counsel and exploring collaborative strategies to tackle the…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff/articleshow/136465313.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+   "summary": "Oracle's credit default swap experienced a notable surge amid reports indicating OpenAI fell short of revenue targets by nearly 20 percent. This development pushed the yield on Oracle's bonds to…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms"
   },
   {
    "category": "Equity",
    "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
-   "summary": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from…",
+   "summary": "In a noteworthy shift, withdrawal requests for the Blackstone Private Credit Fund saw a minor decline in the fourth quarter's tender offer, with investors looking to redeem approximately 9% of shares…",
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136458201.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "IREDA board approves Rs 2,994 cr fundraise via QIP",
-   "summary": "The Indian Renewable Energy Development Agency's board approved a proposal to raise Rs 2,994 crore through QIP. This decision was made during a board meeting on December 4, 2026. Shareholder approval…",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Tax dept issues uniform, clear procedures for foreign investors to claim tax",
-   "summary": "The Income Tax Department has notified a uniform procedure for non-residents seeking tax treaty benefits. New Income Tax Rule 75 outlines the required documentation for claiming such benefits…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with",
-   "summary": "Jefferies strategist Chris Wood has replaced Bharti Airtel with Groww in his India long-only GREED &amp; fear portfolio after booking profits on Airtel's 80% rally. The portfolio maintains…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/chris-woods-india-portfolio-gets-a-shake-up-check-top-10-stocks-with-highest-weightage/slideshow/136457223.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136459616.cms"
   }
  ]
 }
