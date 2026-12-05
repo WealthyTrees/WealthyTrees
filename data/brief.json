@@ -1,5 +1,5 @@
 {
- "date": "Saturday, 05 December 2026",
+ "date": "Sunday, 06 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -45,83 +45,67 @@
  "items": [
   {
    "category": "Economy",
-   "title": "Sensex, Nifty Weekly Gains as RBI Hikes Repo Rate",
-   "summary": "Sensex, Nifty Weekly Gains as RBI Hikes Repo Rate  HDFC Sky",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "HDFC Sky",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW5hMVNsM2d3SGVXdzAzbnpMMkRPV0dCQ0FVcHRyU0JxVTdoM05POEQxdTNpLTNSZVNyQmhHOFUyWk5DM2daX0kxQXJ0NGotOXJhbVc5ZF9VQzJ0RTFPbUJqd0N4SW00WnZnTWtoUF8tRVptSmhWOS01UzZ3UnlVM0ZsZ19UX3lCMjFwejRXbDBQcWRhVEZpNi1FTE1FYVVUSHBneEE5OGo?oc=5"
+   "title": "Reserve Bank of India Raises Benchmark Lending Rate to Six Percent",
+   "summary": "The Reserve Bank of India's Monetary Policy Committee voted to raise the benchmark repo rate by 50 basis points to reach 6.00% during its December gathering. The central bank stated that it is sticking with a calibrated approach toward monetary tightening to manage price stability. Commercial banks typically adjust their external benchmark lending rates immediately following such adjustments. Consequently, retail borrowers will see their equated monthly installments rise on floating loans, while depositors may observe improvements in returns on savings deposits.",
+   "why": "The repo rate dictates the cost of credit across the economy, influencing everything from retail loan interest rates to consumer inflation.",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNExMNnFOWkZXUG5CbFA3V0VJbGJLbFJfd0QxS1lnaDZ1MXZDV0l5UUVtU3A5NGs0VWRSTGU5UFhOdGtFUHVid3RNUEM1ajVXYmlfeW5NLUY1WW4xMjJ6S0RSanNRS19LUklGOGVEQjU3YXVFakdTM002b19HTWkwZmZqSnBrdVliLVJpNW9MaXZZOEV1S0JTYk5pS01ndmRhOU9zekduYU9YUkRhZ1dTWWJmNGFEc3hBRF9UeGJuZWJsekNFeVR2VS1abER4SmlsV0RiaGRRY1FkRjRnOHhoaGc1bVVuak3SAewBQVVfeXFMUGZCUjdBdnRmMDRoRksyV2luTHg0WUNsYk1OX01qQWtJajBJSkp2MmYtLVV2WmVOWUg0YkRxSDJsUl9udXhZMFR5OHZxNDNOd0hCNjh2WUR6WUM3aS04ZmhyQXZ0YTZrdUVITU5CcDJzV1o1aENDVVpzQ21DZU55V0V0d3dRdlVIdEFFX3dWdk51YndxMHJMbzBVbGx2SUFiZ3VRM3dZWXdqSXppU1hkNUYxamg3VXpHY1ducEZiVnBJY0VLdVNuTDRXbFg0dW5paVVNVnhCM3ZIRXpsTHZ0QkZhNjI5aU5nMWJQYzY?oc=5"
   },
   {
    "category": "Economy",
-   "title": "EMIs to Rise Further? RBI Repo Rate at 6% May Not Be",
-   "summary": "EMIs to Rise Further? RBI Repo Rate at 6% May Not Be the Peak, Expert Sees Another 25 bps Hike  NiftyTrader",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "NiftyTrader",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XOU5Td2k3dkhfUEZQZ0x5d3VGTHRSXzlPOGRZX1RoX3Fxd1JUT1ZBdzFLdnFVMzZjRDVIckI5YkppUU0ySUI3SmhONzRsclpnSkxOeXduTmNXWEwyY0dZbVZLV1liZThOWHhLS3FWOXo5OGFBUjhaSVJn?oc=5"
+   "title": "Indian Rupee Weakens to Record Low Beyond 93 Against US Dollar",
+   "summary": "The Indian domestic currency slipped to 93.03 against the greenback even after the domestic central bank raised policy interest rates. Typically, higher local yields can attract foreign inflows, but persistent foreign exchange pressure caused the domestic unit to slide. Market watchers noted that easing dollar acquisition regulations for petroleum refiners also contributed to higher overseas currency demand. Meanwhile, authorities noted that foreign exchange volatility remains under scrutiny and interventions may take place if currency movements become excessively turbulent.",
+   "why": "Currency depreciation makes imported goods like crude oil more expensive for a country, potentially increasing domestic price pressures.",
+   "source": "Rediff MoneyWiz",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT2RRa0p1dTBGVkxOU0I5bDdqX1lfaExmeVU1RWotejVIMEJMZFdTYWJnSVhNckRLWWRIbS1ZZFFuZ2s4d3hjR0FpaHI1Q3lEejlQejgzVUNQYkRSNkNwdmFCZWZucVRLQzd1eE4xemZTS1RwbXhWSUFNMTl3NzJFVE04Zlk3MWxIZFBodzY4QjUwd1M2Ynl6TWdfUjVoWWlPRE9Lc2ZzWm3SAa4BQVVfeXFMTjV4R1I1c0Etd29OamplcUlFRkFXRkNYS0FfU3c3QlFDOHdZa2o3TEVuQUNzR1Y5RmlJQkgxbEpzbWU5YnMxU3JSMW9zWGxucnpqRGdrSGRfVmpQZzFyNkt0VzZEN3RwVDlOVDAzSTZGeEd3VnZ4dUlRdUl0ZTVEdjE4OFNENmFMRlNMdUtvYXI2TkszLWlpbFFzdGgycl9NTHBJeDNJVy15LVlrVEVR?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Benchmark Nifty Crosses 25,500 Mark Supported by Banking Sector Advance",
+   "summary": "The National Stock Exchange's flagship gauge surpassed the 25,500 milestone to touch its highest level in nine months. Financial and banking sector counters spearheaded the upward move following the monetary review announcement. Broad institutional participation supported the rebound after earlier sessions faced volatility and temporary profit-taking. For equity market participants, watching how heavyweight financial institutions behave provides helpful insight into broader market sentiment, as the banking basket accounts for a major weighting across frontline Indian stock indices.",
+   "why": "Major index milestones reflect broader institutional sentiment and illustrate how sectoral leadership, especially from banks, steers market directions.",
+   "source": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNczZROVhBNUdrSUFLYlVwWWdSdi1Ya1BiVjA2cUNRMUlMNkktZHBaZGExVXRsbmd4V09OVmhIcjVRN0JoWVhnclFncVpmY1RwRHNzNVo5Nk45NE01VzZHbVlaaGFkTXRyWDJ4enpMcGE2WEh5SXFTbzBJSTdqWFdZYWl4dXA5X1dyNjNnUXZXRTVzOFhGYVlNOUlBNjVsNGNubGNPVFR6aDV3WkQtLXRqYzlmMVNfNmZGN0lBZkhhY9IBzAFBVV95cUxNMkRKNjc0N2hsZ0hQR2l5RHh3UGQ0OEV2UzU5VGg0UWFjRXBOeEZDYU4yUHlJSzlaNkhXTTNHZGlOSFRWRlJTejJ0V0lRcC1JdnIzai13LXpyWDlVazB6a05CUGk4bnJxMmdQajVzRjM2d2xhWm1VMkVSSWJKeDVnNHUyQmlPWnRNWEFZdDZpcUNKODVWNHg0cnBBbGRkVXFZMHB2a2EtUkowVXFSdHFPZlgyQkZGbXJSelYteDVwUTIyUV8wdGVrSUkxZEM?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Natural gas remains range-bound despite seasonal demand surge",
-   "summary": "At the same time, weather-driven demand fluctuations, geopolitical uncertainties affecting gas flows, and changing LNG trade dynamics have prevented a significant downside move. Market participants…",
-   "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate",
-   "summary": "Gold and silver extended their recovery from 15-month lows, supported by safe-haven demand and weak US jobs data. With gold near $3,793 an ounce and silver at $46.24, investors await the Fed's…",
-   "why": "Commodity prices feed into costs and inflation.",
+   "title": "Gold and Silver Recover From Multi-Month Lows on Safe-Haven Demand",
+   "summary": "Bullion prices rebounded from their lowest marks in fifteen months as market participants sought protective assets following soft American employment figures. Spot gold reached levels around $3,793 per troy ounce, while silver moved higher to $46.24. This turnaround marks a sharp recovery after an eight-day rally lifted bullion values by over $350. Commodity investors are now keeping close attention on upcoming monetary policy meetings, as international interest rate decisions historically alter the appeal of holding zero-yielding precious metals.",
+   "why": "Gold acts as a traditional store of value during times of macroeconomic uncertainty or fluctuating currency and interest rate conditions.",
    "source": "Mint",
    "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
   },
   {
-   "category": "US Markets",
-   "title": "Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to",
-   "summary": "According to data from Vested Finance, 11 S&amp;P 500 stocks have generated returns ranging from 110.66% to 759.07% in 2026.",
-   "why": "When Wall Street moves, world markets notice.",
+   "category": "Commodity",
+   "title": "Lenders Demand Extra Collateral as Falling Bullion Values Breach Thresholds",
+   "summary": "Commercial lenders have started demanding immediate top-up payments from borrowers who pledged physical gold to secure loans. The step comes after recent price declines caused collateral valuations to drop beneath mandatory loan-to-value caps. In response, banking regulators instructed institutions to handle affected customers with care and avoid hasty auctions of pledged jewellery until alternative solutions are exhausted. This situation highlights how shifts in underlying physical asset prices can rapidly affect credit facilities and borrower liquidity across the retail lending sector.",
+   "why": "Loan-to-value rules ensure loans remain backed by adequate collateral, protecting financial institutions from default risk when asset prices swing.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Natural Gas Prices Move Sideways Despite Winter Heating Consumption",
+   "summary": "Natural gas trading remained confined within a narrow price range even as seasonal winter requirements expanded significantly. While higher consumption for domestic heating typically drives upward momentum, changing flows in liquefied natural gas commerce helped balance overall supply. At the same time, regional weather variations and geopolitical developments prevented severe downward price corrections from materializing. Commodity traders monitor these conflicting supply and demand forces closely because energy prices directly influence operational overhead for utilities and chemical manufacturing industries.",
+   "why": "Energy commodities are essential industrial inputs, and their price stability determines production costs for manufacturing and electricity utilities.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms"
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms"
   },
   {
    "category": "US Markets",
-   "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
-   "summary": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments…",
-   "why": "US trading often leads the next morning in India.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms"
+   "title": "Nasdaq Tumbles Over Two Percent as Artificial Intelligence Shares Retrace",
+   "summary": "The tech-focused Nasdaq Composite dropped 2.4% during Friday's trading session, pulling the broader American equity market into negative territory. Heavyweight technology companies like Nvidia and Oracle experienced selling pressure as market participants reconsidered the immediate commercial profitability of vast artificial intelligence budgets. Investors displayed growing reluctance to sustain high corporate valuations without concrete evidence of immediate operational returns. This pullback shows new investors how high-growth technology shares can experience pronounced downturns whenever sentiment regarding transformative technology spending turns cautious.",
+   "why": "Big tech firms hold significant weight in global indices, meaning valuation corrections in these names can pull down the wider financial market.",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWldROUVsUkEwbHFTQ2FsSC1xTlA1bWZ0cnJlaU0zYVB2cjBLTGZsdnZ0VEJaX3FqR0txYkttZjVfLWFaeEpxNV9HVEpOS0g3RTZlWFN1SVFqTUowaDZBNHBVODB1OXhRSjQ1UEFyMjR1NUhjQnYwclo4SDlhWG1hWGNjWWZVblJfZm9XY3lsc0stdDdubDhvcnBtSk5jZ1ZnbzJiSFdaUTE2R3JkZjZpTzVCQzFwSC1H?oc=5"
   },
   {
-   "category": "Equity",
-   "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
-   "summary": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-   "summary": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check",
-   "summary": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026)",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up",
-   "summary": "According to ACE Equities data, HEG Advanced Materials led the pack with a 23.62% surge, followed by International Gemological Institute and Cyient.",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms"
+   "category": "US Markets",
+   "title": "Federal Reserve Leaves Policy Rates Steady as Consumer Prices Rise",
+   "summary": "The United States Federal Reserve elected to maintain its existing benchmark borrowing rates without change during its most recent policy gathering. This steady stance came even as inflation measures reached a three-year peak across the American economy. Policymakers chose to assess incoming economic indicators before choosing to tighten or ease financing conditions further. Decisions taken by the American central bank carry extensive consequences across international borders, as US interest rate levels determine capital flows, international currency valuations, and global borrowing costs.",
+   "why": "US monetary policy sets global liquidity standards, influencing international foreign exchange values and foreign portfolio investments worldwide.",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5"
   }
  ]
 }
