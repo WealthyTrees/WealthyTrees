@@ -45,19 +45,19 @@
  "items": [
   {
    "category": "Economy",
-   "title": "Fed Decision Will Precede November CPI Release by 18.5 Hours",
-   "summary": "Fed Decision Will Precede November CPI Release by 18.5 Hours  www.tokenpost.com",
+   "title": "Sensex, Nifty Weekly Gains as RBI Hikes Repo Rate",
+   "summary": "Sensex, Nifty Weekly Gains as RBI Hikes Repo Rate  HDFC Sky",
    "why": "Policy and economic news shape rates and the rupee.",
-   "source": "www.tokenpost.com",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBybF9CeFZOVlp2bUt5elBhcEZBaEdvSGxDXzRmMFdNNnJ5T2pfTXFvRml2QkpyQjJJNm02eUdiV1UyTHVXbXJuX1FqOWlILVJEN2VsNFpzekVJZw?oc=5"
+   "source": "HDFC Sky",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW5hMVNsM2d3SGVXdzAzbnpMMkRPV0dCQ0FVcHRyU0JxVTdoM05POEQxdTNpLTNSZVNyQmhHOFUyWk5DM2daX0kxQXJ0NGotOXJhbVc5ZF9VQzJ0RTFPbUJqd0N4SW00WnZnTWtoUF8tRVptSmhWOS01UzZ3UnlVM0ZsZ19UX3lCMjFwejRXbDBQcWRhVEZpNi1FTE1FYVVUSHBneEE5OGo?oc=5"
   },
   {
    "category": "Economy",
-   "title": "WPI inflation eases marginally to 9.78% in July from 9.87% in June",
-   "summary": "WPI inflation eases marginally to 9.78% in July from 9.87% in June  DD News",
+   "title": "EMIs to Rise Further? RBI Repo Rate at 6% May Not Be",
+   "summary": "EMIs to Rise Further? RBI Repo Rate at 6% May Not Be the Peak, Expert Sees Another 25 bps Hike  NiftyTrader",
    "why": "What the RBI and the government do reaches your money.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFQzR3RNdlVEdGkyaDlBWU9BbjgzMDZnLXdXbUVNQmRtUm1FM3JmbW1OSDByclJMR2xqTEJWdVJNYmlxSUlPY0NGNTVJTTZNdUU5NHowQzFFZ2hIaHJObEpXQ0RuUFNfT190VHhIR2IzSG9pX29qZVBaZ095YUktdVlvZzJXdFp3bGNjUWJVLUxIYV9O?oc=5"
+   "source": "NiftyTrader",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XOU5Td2k3dkhfUEZQZ0x5d3VGTHRSXzlPOGRZX1RoX3Fxd1JUT1ZBdzFLdnFVMzZjRDVIckI5YkppUU0ySUI3SmhONzRsclpnSkxOeXduTmNXWEwyY0dZbVZLV1liZThOWHhLS3FWOXo5OGFBUjhaSVJn?oc=5"
   },
   {
    "category": "Commodity",
@@ -69,33 +69,41 @@
   },
   {
    "category": "Commodity",
-   "title": "Gold price prediction: Why UBS forecast note cut 2026 target to ₹1.27",
-   "summary": "UBS lowered its 2026 and 2027 average gold-price forecasts after higher real interest rates, a stronger US dollar and competition from equities weighed on bullion. It kept its end-2027 target at…",
+   "title": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate",
+   "summary": "Gold and silver extended their recovery from 15-month lows, supported by safe-haven demand and weak US jobs data. With gold near $3,793 an ounce and silver at $46.24, investors await the Fed's…",
    "why": "Commodity prices feed into costs and inflation.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-price-prediction-ubs-cuts-2026-target-to-rs-1-27-lakh-10-gram-after-recent-fall-but-still-bullish-for-longterm-11796446363223.html"
+   "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street's big money-makers: These 11 S&amp;P 500 stocks deliver up to",
+   "summary": "According to data from Vested Finance, 11 S&amp;P 500 stocks have generated returns ranging from 110.66% to 759.07% in 2026.",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms"
   },
   {
    "category": "US Markets",
    "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
    "summary": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments…",
-   "why": "When Wall Street moves, world markets notice.",
+   "why": "US trading often leads the next morning in India.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms"
   },
   {
-   "category": "US Markets",
-   "title": "Wall Street’s 23-hour trading shift: What it means for investors and the",
-   "summary": "Indian investors could soon trade eligible US stocks such as Nvidia, Apple, Microsoft and Tesla during their regular daytime hours, without having to stay awake late at night.",
-   "why": "US trading often leads the next morning in India.",
+   "category": "Equity",
+   "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
+   "summary": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling &amp; Unanswered Questions",
+   "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/slideshow/136471294.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms"
   },
   {
    "category": "Equity",
    "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
    "summary": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
-   "why": "Share prices move on news like this.",
+   "why": "A company's share price reacts to its own news first.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms"
   },
@@ -103,7 +111,7 @@
    "category": "Equity",
    "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check",
    "summary": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026)",
-   "why": "A company's share price reacts to its own news first.",
+   "why": "News changes what investors think a business is worth.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms"
   },
@@ -111,17 +119,9 @@
    "category": "Equity",
    "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up",
    "summary": "According to ACE Equities data, HEG Advanced Materials led the pack with a 23.62% surge, followed by International Gemological Institute and Cyient.",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks",
-   "summary": "The brokerage favours a selective approach, with a preference for stocks offering strong earnings visibility. Here are the seven mid and small cap stocks Axis is bullish on.",
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/lg-electronics-dr-lal-pathlabs-among-7-mid-and-small-cap-stocks-axis-securities-is-bullish-on-with-up-to-31-upside-do-you-own-any/slideshow/136472185.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms"
   }
  ]
 }
