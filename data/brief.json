@@ -4,27 +4,27 @@
   {
    "name": "NIFTY 50",
    "value": "25,699",
-   "change": 0.11
+   "change": 0.2
   },
   {
    "name": "SENSEX",
    "value": "83,797",
-   "change": 0.2
+   "change": 0.52
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,808",
-   "change": 0.99
+   "value": "3,783",
+   "change": 0.33
   },
   {
    "name": "CRUDE WTI",
    "value": "$83.2",
-   "change": -1.38
+   "change": -1.43
   },
   {
    "name": "USD/INR",
-   "value": "92.96",
-   "change": 0.09
+   "value": "92.98",
+   "change": 0.11
   },
   {
    "name": "S&P 500",
@@ -45,83 +45,83 @@
  "items": [
   {
    "category": "Economy",
-   "title": "Crisil raises India's FY27 GDP growth forecast to 7.3%",
-   "summary": "Crisil raises India's FY27 GDP growth forecast to 7.3%  ETCFO.com",
+   "title": "Fed Decision Will Precede November CPI Release by 18.5 Hours",
+   "summary": "Fed Decision Will Precede November CPI Release by 18.5 Hours  www.tokenpost.com",
    "why": "Policy and economic news shape rates and the rupee.",
-   "source": "ETCFO.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEZFYkdWT1VEZGlqLTFuN2tMeGp5NzQyYlZUTE50cnRROFVabjZpYWZ3bEppVXZiU2NDeF83Z3cxQ3laTG5OUmxQb1UzN2FnVi0tX3BsekdJR1pZN2lyNFB1LVhNVnFuVUVzQ1Z4c2o1LS05azlsUFd4WV9hVVJaeGxpSnh3c2l6S3NoZ0VKdDVVYWdiWW5RcFFsX05uQUZDRjlVNHlHdVRfVGhxX1hQVEpIT0ZsZ2vSAbwBQVVfeXFMTUFhU1p5NHQxa3BGTWtJeVFjNGlRa0pYcnFTNmJjNmlqa2NjWUNIZXFDSGxObkhqN2hWWEEySDVwREVkd2FHU0J5aXUwVUszRlQtM3dKSWp4eG45RDNEZmJjeGFKVERUTW93VXBBVVZqTFR4aUZYbUh2MnZpRXoycF81SWpPaFBnaHZNMnFuTmhLRUF4Z29YS1JoNklvWG5wNVJITldCQnQwR2lNdHU0UTRiOXZ0Mmp2c0ZEMmo?oc=5"
+   "source": "www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBybF9CeFZOVlp2bUt5elBhcEZBaEdvSGxDXzRmMFdNNnJ5T2pfTXFvRml2QkpyQjJJNm02eUdiV1UyTHVXbXJuX1FqOWlILVJEN2VsNFpzekVJZw?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo",
-   "summary": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike  Reuters",
+   "title": "WPI inflation eases marginally to 9.78% in July from 9.87% in June",
+   "summary": "WPI inflation eases marginally to 9.78% in July from 9.87% in June  DD News",
    "why": "What the RBI and the government do reaches your money.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5"
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFQzR3RNdlVEdGkyaDlBWU9BbjgzMDZnLXdXbUVNQmRtUm1FM3JmbW1OSDByclJMR2xqTEJWdVJNYmlxSUlPY0NGNTVJTTZNdUU5NHowQzFFZ2hIaHJObEpXQ0RuUFNfT190VHhIR2IzSG9pX29qZVBaZ095YUktdVlvZzJXdFp3bGNjUWJVLUxIYV9O?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Oil falls after US employment declines, crude inventories build",
-   "summary": "GLOBAL-OIL:Oil falls after US employment declines, crude inventories build",
+   "title": "Natural gas remains range-bound despite seasonal demand surge",
+   "summary": "At the same time, weather-driven demand fluctuations, geopolitical uncertainties affecting gas flows, and changing LNG trade dynamics have prevented a significant downside move. Market participants…",
    "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html"
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms"
   },
   {
    "category": "Commodity",
-   "title": "Gold heads for second weekly gain as weak US jobs data eases",
-   "summary": "GLOBAL-PRECIOUS:Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+   "title": "Gold price prediction: Why UBS forecast note cut 2026 target to ₹1.27",
+   "summary": "UBS lowered its 2026 and 2027 average gold-price forecasts after higher real interest rates, a stronger US dollar and competition from equities weighed on bullion. It kept its end-2027 target at…",
    "why": "Commodity prices feed into costs and inflation.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html"
+   "url": "https://www.livemint.com/market/commodities/gold-price-prediction-ubs-cuts-2026-target-to-rs-1-27-lakh-10-gram-after-recent-fall-but-still-bullish-for-longterm-11796446363223.html"
   },
   {
    "category": "US Markets",
-   "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap",
-   "summary": "The US Securities and Exchange Commission charged Nasdaq for not adhering to its listing rules. This charge involved over 50 microcap IPO applications that faced scrutiny for volatility risks. Nasdaq…",
+   "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
+   "summary": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments…",
    "why": "When Wall Street moves, world markets notice.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms"
   },
   {
    "category": "US Markets",
-   "title": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO",
-   "summary": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from…",
+   "title": "Wall Street’s 23-hour trading shift: What it means for investors and the",
+   "summary": "Indian investors could soon trade eligible US stocks such as Nvidia, Apple, Microsoft and Tesla during their regular daytime hours, without having to stay awake late at night.",
    "why": "US trading often leads the next morning in India.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/slideshow/136471294.cms"
   },
   {
    "category": "Equity",
-   "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
-   "summary": "This week saw a notable selloff in cryptocurrencies, raising alarms regarding the demand for stablecoins in Treasury bills. Analysts assert that the Treasury market is capable of absorbing a gradual…",
+   "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+   "summary": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms"
   },
   {
    "category": "Equity",
-   "title": "Carl Icahn's firm hits record low after report bondholders hire advisers amid",
-   "summary": "Icahn Enterprises is facing troubled waters as its share value plummets to a historic low. In response, bondholders are seeking legal counsel and exploring collaborative strategies to tackle the…",
+   "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check",
+   "summary": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026)",
    "why": "A company's share price reacts to its own news first.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff/articleshow/136465313.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms"
   },
   {
    "category": "Equity",
-   "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
-   "summary": "Oracle's credit default swap experienced a notable surge amid reports indicating OpenAI fell short of revenue targets by nearly 20 percent. This development pushed the yield on Oracle's bonds to…",
+   "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up",
+   "summary": "According to ACE Equities data, HEG Advanced Materials led the pack with a 23.62% surge, followed by International Gemological Institute and Cyient.",
    "why": "News changes what investors think a business is worth.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms"
   },
   {
    "category": "Equity",
-   "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
-   "summary": "In a noteworthy shift, withdrawal requests for the Blackstone Private Credit Fund saw a minor decline in the fourth quarter's tender offer, with investors looking to redeem approximately 9% of shares…",
+   "title": "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks",
+   "summary": "The brokerage favours a selective approach, with a preference for stocks offering strong earnings visibility. Here are the seven mid and small cap stocks Axis is bullish on.",
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136459616.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/lg-electronics-dr-lal-pathlabs-among-7-mid-and-small-cap-stocks-axis-securities-is-bullish-on-with-up-to-31-upside-do-you-own-any/slideshow/136472185.cms"
   }
  ]
 }
