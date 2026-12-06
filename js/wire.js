@@ -214,10 +214,30 @@
       img: "/assets/rbi-policy-4dec.jpg"
     };
   }
+  /* Featured card for IPO week (6-10 Dec 2026): lists the 7 IPOs opening next week.
+     Replaces the pulse's brief IPO story so readers see the companies, dates and sizes. */
+  function ipoFeatured() {
+    var today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
+    if (today < "2026-12-06" || today > "2026-12-10") return null;
+    return {
+      id: "ipo-week-2026-12-07", t: Date.now(),
+      title: "Seven IPOs to hit primary market next week to raise \u20B96,000 crore", topic: "Markets",
+      hook: "7 IPOs next week \u2014 the full list",
+      summary: "Seven companies open IPOs next week to raise nearly \u20B96,000 crore. 7 Dec: Gujarat Victory Forgings (\u20B9281 cr). 8 Dec: Milestone Gears (\u20B9975 cr), Mehta Hitech Industries (\u20B9153 cr). 9 Dec: Veritas Finance (\u20B91,184 cr), InCred Holdings (\u20B91,494 cr). 10 Dec: Lalbaba Engineering (\u20B9967 cr), Social Worth Technologies (Fibe).",
+      simple: "Seven new companies will sell shares to the public next week. The biggest are InCred Holdings (\u20B91,494 crore) and Veritas Finance (\u20B91,184 crore). An IPO is when a company sells its shares to the public for the first time.",
+      term: "IPO", meaning: "Initial Public Offering \u2014 when a company sells shares to the public for the first time.",
+      sources: [{ name: "BusinessLine", url: "https://www.thehindubusinessline.com/markets/seven-ipos-to-hit-primary-market-next-week-to-raise-6000-crore/article71783202.ece" }]
+    };
+  }
   function apply(j, instant) {
     stories = j.stories || []; loaded = true;
     var rbi = rbiFeatured();
     if (rbi && !stories.some(function (x) { return x.id === rbi.id; })) stories = [rbi].concat(stories);
+    var ipo = ipoFeatured();
+    if (ipo) {
+      stories = stories.filter(function (x) { return !/ipo/i.test(x.title || ""); });
+      stories = [ipo].concat(stories);
+    }
     note.textContent = !stories.length ? "No major stories right now. Please check back soon."
       : j.ai ? (quiet(stories) ? "No new major stories since " + ago(newest(stories)) + ". Sprout is still watching. " : "") + (j.at ? "Sprout last checked the news " + ago(j.at) + ". " : "") + "Sprout writes these from headlines only, so double-check the source. Learning only, not investment advice."
              : "Key headlines from established outlets. Each links to the original publisher.";
