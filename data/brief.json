@@ -1,5 +1,5 @@
 {
- "date": "Sunday, 06 December 2026",
+ "date": "Monday, 07 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -14,12 +14,12 @@
   {
    "name": "GOLD $/oz",
    "value": "3,783",
-   "change": 0.33
+   "change": 0.0
   },
   {
    "name": "CRUDE WTI",
    "value": "$83.2",
-   "change": -1.43
+   "change": 0.0
   },
   {
    "name": "USD/INR",
@@ -45,67 +45,75 @@
  "items": [
   {
    "category": "Economy",
-   "title": "RBI Raises Repo Rate by 50 Basis Points to 6%",
-   "summary": "The Reserve Bank of India's Monetary Policy Committee has increased the repo rate by 50 basis points, bringing it to 6%. Officials stated this move aims to anchor inflation and ensure price stability within the broader economic framework. Following this decision, several public sector banks have begun adjusting their lending rates upward, which directly impacts existing borrowers. This tightening cycle typically influences borrowing costs across the economy before trickling down to benefit fixed-deposit holders.",
-   "why": "A higher repo rate increases the cost of borrowing for commercial banks, which is usually passed on to consumers as costlier loans and higher EMIs.",
+   "title": "Reserve Bank of India Raises Repo Rate to 6 Percent",
+   "summary": "The central bank's Monetary Policy Committee announced a 50-basis-point increase in the repo rate, bringing it to 6 percent. This monetary tightening decision is part of a calibrated approach to manage ongoing inflation pressures in the country. Governor Malhotra noted that the central bank expects this policy shift to have a minimal impact on overall gross domestic product growth. Borrowers across various sectors are now bracing for higher financing and borrowing costs.",
+   "why": "The repo rate is the interest rate at which the central bank lends money to commercial banks, directly influencing consumer loan and deposit rates across the entire economy.",
    "source": "bfsi.economictimes.indiatimes.com",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNExMNnFOWkZXUG5CbFA3V0VJbGJLbFJfd0QxS1lnaDZ1MXZDV0l5UUVtU3A5NGs0VWRSTGU5UFhOdGtFUHVid3RNUEM1ajVXYmlfeW5NLUY1WW4xMjJ6S0RSanNRS19LUklGOGVEQjU3YXVFakdTM002b19HTWkwZmZqSnBrdVliLVJpNW9MaXZZOEV1S0JTYk5pS01ndmRhOU9zekduYU9YUkRhZ1dTWWJmNGFEc3hBRF9UeGJuZWJsekNFeVR2VS1abER4SmlsV0RiaGRRY1FkRjRnOHhoaGc1bVVuak3SAewBQVVfeXFMUGZCUjdBdnRmMDRoRksyV2luTHg0WUNsYk1OX01qQWtJajBJSkp2MmYtLVV2WmVOWUg0YkRxSDJsUl9udXhZMFR5OHZxNDNOd0hCNjh2WUR6WUM3aS04ZmhyQXZ0YTZrdUVITU5CcDJzV1o1aENDVVpzQ21DZU55V0V0d3dRdlVIdEFFX3dWdk51YndxMHJMbzBVbGx2SUFiZ3VRM3dZWXdqSXppU1hkNUYxamg3VXpHY1ducEZiVnBJY0VLdVNuTDRXbFg0dW5paVVNVnhCM3ZIRXpsTHZ0QkZhNjI5aU5nMWJQYzY?oc=5"
   },
   {
    "category": "Equity",
-   "title": "SpiceJet Reports Wider Q4 Standalone Loss of Rs 705 Crore",
-   "summary": "Budget carrier SpiceJet announced a standalone net loss of Rs 705 crore for the March quarter of FY26. This figure marks a significant deterioration compared to the loss of Rs 269 crore recorded in the previous quarter and Rs 325 crore in the same period last year. Company leadership acknowledged the financial strain and highlighted plans for a capital raise to stabilize operations. Financial reports of this nature help market participants evaluate the cash burn and operational health of aviation companies.",
-   "why": "Continuous widening of net losses erodes a company's net worth and highlights structural operational challenges in capital-intensive sectors like aviation.",
+   "title": "National Stock Exchange Introduces New Trading and Settlement Rules",
+   "summary": "Starting December 7, the stock exchange implemented a revised structural framework governing closing auction timings and derivative transactions. These changes alter how the closing prices of eligible securities are determined on the trading platform. Additionally, the update establishes a separate calculation methodology for final settlement prices on expiring derivatives contracts. Market participants are required to adapt their trading strategies to align with these procedural adjustments.",
+   "why": "Clear and standardized execution and settlement rules protect market integrity and ensure fair price discovery for all participating investors.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html"
+  },
+  {
+   "category": "Equity",
+   "title": "SpiceJet Reports Wider Net Loss in Latest Quarterly Results",
+   "summary": "For the March quarter, the airline operator posted a standalone net loss of Rs 705 crore. This figure represents a significant widening compared to the Rs 269 crore loss reported in the preceding quarter and the Rs 325 crore loss from the same period last year. Management stated that upcoming fundraising efforts are critical to placing the airline on a stable financial footing. Financial analysts and market observers continue to monitor the company's liquidity and operational turnaround plans.",
+   "why": "Quarterly financial reports give investors a transparent view of a company's operational health, profitability challenges, and debt management capabilities.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms"
   },
   {
-   "category": "Commodity",
-   "title": "Bullion Investors Await US Federal Reserve Policy Meeting",
-   "summary": "Gold prices in India continue to hold high levels, crossing key psychological thresholds despite domestic monetary tightening. Market participants are now shifting their focus toward the upcoming US Federal Reserve policy meeting scheduled for December 8-9. This global event is expected to dictate the near-term trajectory for precious metals like gold and silver. Global interest rate expectations heavily influence bullion valuations since non-yielding assets compete with interest-bearing instruments.",
-   "why": "Precious metal prices in domestic markets are closely tied to global dollar strength and international interest rate decisions made by the US central bank.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
-  },
-  {
-   "category": "Equity",
-   "title": "Foreign Portfolio Investors Infuse Rs 12,733 Crore in Indian Equities",
-   "summary": "Foreign Portfolio Investors injected a total of Rs 12,733 crore into Indian equities during the first four trading days of December. This sustained buying interest comes even as domestic markets navigate central bank policy announcements and shifting global cues. Institutional flows of this magnitude often dictate market direction and provide support to frontline indices like the Nifty and Sensex. Foreign capital trends remain a critical barometer of overseas sentiment toward emerging market assets.",
-   "why": "Sustained net inflows by foreign institutional investors typically add liquidity and buying momentum to domestic stock markets.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZmpsaUF3ZDIxMVJwclhjbGFNLWR5S0tlaThXV2oyRWhTRjlEOEhUMjQ0d1M5dkM1X2RrNEtkcFROMmEtWGtsMk9vRnlORGpSRTRIMzZXMjJjV2NVT29LZDNoaEVMX1FUc2JaMldPcWowTW1nYUtOenQ2aUNHeUhRcjJocVZwSkgtWDZVbkx0ZkpEQ21aQkUxZFNQd1pXc2N0QW1hd2tKYlAtb0NDbFRpMGRVWXF2bHI4bjFMVFB3ZzlJR25naHc3d0JBVHhVdW5GU3Nqd3FqUHrSAd4BQVVfeXFMT2tZcWtFZzNFUXdkZ1ROT3FRakxSZGFhaU40a3QwcWRoVVd2YzcxY1YyWUxTN1djb3FiRk51SUtvN181b1lEZXUtcHpqYTE5TVNpNDlTdnBEWE9qSjFmVUd0RXVfS3c5VEp2WmMzcGhocjFzdUZoNnJmcTVLdVBXc2dvMlI4V19LbEExTEFEMXlHbjZNZzBNSU5nMU1oenRob2JQc0RWU3hDcFBtYThwZkF3WUhIamhSYUpiSm9Ta2s5cXdKVzkyUEtaN2NwMm94eUhfQWtJTFNtZlZqWmt3?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "SBI Report Projects Crude Oil Prices to Ease in 2027",
-   "summary": "A recent research report released by the State Bank of India suggests that international crude oil prices could decline toward $70 per barrel in 2027. The forecast attributes this potential softening to improving external global conditions and supply dynamics. Crude oil is a vital import for India, and fluctuations in its price directly influence the country's import bill and inflation metrics. Energy commodity cycles play a major role in shaping macroeconomic health for developing economies.",
-   "why": "Lower crude oil prices reduce the country's import expenses, which can positively impact the fiscal deficit, currency strength, and domestic inflation.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTNNcTBLbGNEOHQxX01DU2N1VGc5N3JPeS1tdlR2RmY1UzlLdnBHa2lXX2pzWFBKeWg4NVA3VFNZek41a3BHTmNVSWozRzNFLTR3N0k1YjRoRjdrdzYxWTFDODkxVWdiRllVZjU1dklGRmVabElsMm92S3hWd01BVllyRnkxdERObmRRSkxXb2NaRjBZcnpnck5UZldnbWp4UnBOdmFRdnZuM1FPZ3Z0eklpUzE?oc=5"
+   "category": "Economy",
+   "title": "Central Bank Announces Variable Rate Repo Auction to Manage Liquidity",
+   "summary": "Following a review of current and evolving liquidity conditions within the financial system, the monetary authority scheduled an overnight Variable Rate Repo auction. Commercial banks use this liquidity adjustment facility mechanism to borrow funds from the central bank on a short-term basis. The auction helps manage day-to-day cash flows and short-term interest rate stability in the interbank market. Such operations reflect the central bank's active management of money supply.",
+   "why": "Liquidity auctions allow central banks to fine-tune money supply and ensure that short-term interest rates remain aligned with prevailing monetary policy stances.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129"
   },
   {
    "category": "Economy",
-   "title": "Indian Rupee Slips to a Fresh Seven-Month Low",
-   "summary": "The Indian rupee registered a fresh seven-month low against the US dollar amid broad-based dollar strength in currency markets. Domestic fundamentals and foreign fund movements are currently being weighed against external macroeconomic volatility. A weakening local currency increases the landed cost of imported goods, particularly crude oil and electronics. Currency fluctuations are closely monitored by central banks to manage imported inflation.",
-   "why": "Exchange rate depreciation makes imports more expensive for domestic consumers and businesses while potentially aiding export-oriented sectors.",
-   "source": "NDTV",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNM2hYd1ltMWxkVkw4TEtGbG0wQTM5LVp2WFFtbm1tOXAwUDB1TnRQeEkzTWZxSUhIbEhmWWx6Sy1OWTFtbkxHbmstV3RzSndwOGs1TlMxY2NqdUxhUW02bTZlTDl3dE9uTENHektRUlZfVXRESGVRbDlJYkh4R2czNzZCM3hxZ2ZOcTFjdGpmNG1SMUtJRm5IZjFPZUF5ZXpyVUMxVUlMa0pmTWtLMjB1Vjh4czEza3c5T1B2RFR5TFFxMEdxX2x6eDczcklGaUM2M3dWaFk3S21ZdjRsMnlLX2ZRUHA0YnVSMi1QcmxMQ205RmJqUDNkRkhjaFAyYTdFSmlCc2h2RU0tQUdxRzNtVUdLcGg2OWh0RDVaLWdwUjBRNEZ0ZC1id2dGNWJjWTdYOTlF?oc=5"
+   "title": "RBI Expands Scope of Foreign Exchange Rules for Import Hedges",
+   "summary": "The central bank has revised its regulatory guidelines concerning foreign exchange reserves utilized for import hedging activities. The updated framework broadens the scope of permissible derivative transactions that businesses can use to protect against currency fluctuations. Importers can now utilize these expanded hedging instruments to better manage currency risk amid global market volatility. This policy change aims to provide corporate entities with enhanced flexibility in managing foreign currency exposures.",
+   "why": "Foreign exchange hedging helps businesses mitigate the financial risks associated with unpredictable currency movements during international trade transactions.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYldiUkhiZGJsYlpkTnd1T3psT2NRVTdRT2tLQlpMWnVPVGhraG5VSmNpTEVPa1N3RExUc3RCQllCRklMUEhteHBQNEtCbHM1ZkdLNjRXYlJLRmN4UnU3R2RsUURva200c2tWTUt6ZjZGOEE5QVpmODVSMDhybk90cUZGekc0NDNocDF0LVRjZDAyTHp5WEFhWVVRMXBjVWxEVHNwR2NWX0I5cGF6UVpJYVgzdkluLW9HWnhHZFFrMEdkVFp0anpMbzVUeTJaanBtNlhPVlRmTi13Z9IB2gFBVV95cUxOYldiUkhiZGJsYlpkTnd1T3psT2NRVTdRT2tLQlpMWnVPVGhraG5VSmNpTEVPa1N3RExUc3RCQllCRklMUEhteHBQNEtCbHM1ZkdLNjRXYlJLRmN4UnU3R2RsUURva200c2tWTUt6ZjZGOEE5QVpmODVSMDhybk90cUZGekc0NDNocDF0LVRjZDAyTHp5WEFhWVVRMXBjVWxEVHNwR2NWX0I5cGF6UVpJYVgzdkluLW9HWnhHZFFrMEdkVFp0anpMbzVUeTJaanBtNlhPVlRmTi13Zw?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "US Equities Face Pressure From Fed Decision and Tech Sell-offs",
-   "summary": "Wall Street indices experienced downward pressure ahead of the Federal Reserve's interest rate decision and upcoming consumer inflation data. Broad-based sentiment was further dampened by notable sell-offs in major technology bellwethers like Nvidia and declines in digital assets like Bitcoin. Investors are reassessing risk as central banks grapple with stubborn inflation readings and changing economic growth metrics. These developments on major US exchanges frequently spill over into global equity sentiment.",
-   "why": "Global markets often take direction from US macroeconomic data releases and Federal Reserve policy shifts because of the interconnected nature of global liquidity.",
-   "source": "Hindustan Times",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQ2JENHZuV1ByTmdKRlgxb0VoejNzRWF6YUhWd1dlSnloaFdnWlJ6RU45UnR1ZUFzd0RmdERaTEt1VzNwa0RxSE9FLXl5bFFGUmxsbzllZm1iMl9tV3lpNjliM1NRNElDV2dldUVyekp1ZU0wM3k5RnNhTEp5U0poNHdKcmtBUmlSNUVaZXpNRWlabnoxS3BzOVAtXzFLZjZSYm9td0UzN3BaS1RkV2FZSEhRNFoxUlMxN1BJOXU0V3JpN1RUVFBMYVFmRURDZEdoZHY0X3hOQmFiQ2N3OVozbEY2LUg1RGtoMXVURmNfX0IxNnFHRnJGTjc4UlV0LTQwdDk3UHBreDE3bm_SAZACQVVfeXFMTk5pNWFpZlN2ZDlnd0RKUEkxZ25nU0RHamxXSjVOOWFPRU9GaklCVXJKZXNPUHpWV2RyRHU4TUo1QlVXSXJ2Y2czenZMLUg4bmg1bm0zT3k3SzllcHN4R0prem1zYzBQZGxfTzlxWDR4U2xxSzdMcDE0RmllQWtBWVF1TVprbmkwWHUyeFRhTnBkZHh3S1NRUThGRUdXZThjcC1ndjlYS2IzLXF5NDdMYm1PMTIwZzV3ZGRhTVBuSTRQSDNmVElPS2tsSkVOU193NkIwT3NrMHlpT3RzT0t3VjE2dWt3eWoyM2lTV0lzYzg4ck1McTVQS202Z0VWTHVsRk5WU2NNZGJaYngtSFFycWY?oc=5"
+   "title": "Wall Street Prepares for Federal Reserve Rate Decision and Inflation Data",
+   "summary": "US financial markets are gearing up for a busy week driven by key macroeconomic announcements and corporate earnings reports. Investors are widely anticipating a 25-basis-point increase in the benchmark interest rate, though a larger 50-basis-point hike remains a possibility among market participants. Upcoming November inflation figures and Broadcom's financial results will also heavily influence trading sentiment. These data points provide critical clues regarding the trajectory of monetary policy in the world's largest economy.",
+   "why": "US monetary policy and inflation data heavily sway global capital flows, impacting foreign institutional investment trends in emerging markets like India.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html"
   },
   {
    "category": "US Markets",
-   "title": "Citi Anticipates Near-Term Fed Rate Hikes Followed by 2027 Cuts",
-   "summary": "Financial institution Citi has projected that the US Federal Reserve may implement interest rate increases during its December and January policy meetings. According to their projections, these potential hikes could be followed by a series of three interest rate cuts over the course of 2027. Wall Street strategists evaluate employment data, payroll reports, and inflation prints to forecast central bank actions. Interest rate expectations remain the primary driver of asset valuations in global capital markets.",
-   "why": "Anticipations of central bank monetary policy shifts dictate borrowing costs, bond yields, and valuation multiples across global equity markets.",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd05pVW1xRlAtWGRZYURIS2JxWkJzN1k0Q0RjNUhJb1ZlenhtX3o4ODNHdFE1eEZiZlJ6VE15RWloZnkyMldWajhLMFlNSDdYSDU1VkF6dEhFaDNyWnNyVkw0Q1VqQ0JsWUxsTmlFN3dYdWpLYk9mSDBWVjhobkdXTk9Yc1ZNc3kyRUVXTnAyN3d6MlRST25WeUR1azg?oc=5"
+   "title": "US Stock Exchanges Implement 23-Hour Trading Schedule",
+   "summary": "Major US stock exchanges have officially transitioned to an extended 23-hour daily trading model to attract international market participants. This structural shift allows investors across different global time zones to execute trades outside traditional market hours. Proponents argue that the extended hours offer greater flexibility and responsiveness to breaking news events. However, market analysts are closely watching whether lower liquidity during overnight sessions will introduce additional execution risks.",
+   "why": "Extended trading hours change how global investors react to overnight geopolitical and economic events, potentially altering intraday volatility patterns.",
+   "source": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZFUxZUFJMFlsMDR3cDU3aVFkS09CQ2hoOXdRU2tMbWdpMXd5Zk9GZUJkWEg5NWdpX1NGdUxIamVsMFVzb0dDdVJ1RUdxOFdpQUF6dEN5UEdvZjhvSXhSNlhaZ01GNGJtV2duLUllLUU1c0xVQ2NXWElIdW45QWRPczk5WENnZDgtSWxvNXYtTG9JbzdzMGVpRm14dE5jV3F0TnVzb1dXc2NPdmVacXg2d0xuUm5SeVpZR0hXckF3TTctTmZ6WFFxbFhBbmhhc2VLUncxWdIB2gFBVV95cUxPN0NqMTRFVm1lOWFTekpWem40b2swOFVKTXYyNWpoa2Z3TzJKang2U2huV3JmWUc0TXBUOEkycEYyYjN6WHVUbFZtNnBjOUFlcGlXNnB6WDBhdWVBT01Oc3dmcFdORUpYX0VzOG1YZVpFSFoxSGNDUzJQb3hZRlB1MkgtUTV2ZzVRQWRVUVJHcXNMTkoyYlpyUGhpb2VIVlREc2QzOVNIbGZaS1pBUFU1OEs3RVE4Zm5hRVRRZkJUNnV4U2QzMzNzLWhkbXExWTZyQWxraHloMktidw?oc=5"
+  },
+  {
+   "category": "Commodity",
+   "title": "Bitcoin Prices Drop Below Forty-Two Thousand Dollars Amid AI Security Concerns",
+   "summary": "The leading digital asset experienced a sharp selloff, falling beneath the forty-two thousand dollar threshold for the first time in three years. Market participants attributed the downward pressure to growing anxieties regarding potential artificial intelligence and quantum computing threats to cryptographic security. Weak risk appetite across financial markets triggered heavy liquidations of leveraged digital asset positions. The broader cryptocurrency ecosystem saw declining volumes as investors reassessed structural risks.",
+   "why": "Cryptocurrencies are increasingly traded as high-beta risk assets, making their valuations sensitive to broader market liquidity and technological security concerns.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Precious Metals Face Volatility Ahead of Central Bank Policy Meetings",
+   "summary": "Gold and silver prices experienced heightened volatility as market participants shifted their focus toward upcoming central bank policy announcements. Investors are analyzing how potential interest rate adjustments by major global central banks will influence non-yielding bullion assets. Domestic retail rates in major Indian cities mirrored these international fluctuations as traders weighed currency movements and inflation metrics. The upcoming monetary policy guidance is expected to dictate the near-term direction for precious metals.",
+   "why": "Precious metals often serve as traditional hedges against inflation and currency depreciation, making their prices highly responsive to global interest rate expectations.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
   }
  ]
 }
