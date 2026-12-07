@@ -211,42 +211,6 @@ def tidy_summary(s):
     return html.escape(raw)
 
 
-# ---- People and Parliament (new section) ----
-# A separate, always-on slot in the newsletter for the People and Parliament
-# feature. Update PARLIAMENT_* when the featured story changes (next bill,
-# next explainer). The link goes to the full explainer page on the site.
-PARLIAMENT_URL = SITE + "/pages/delimitation-bill-2026.html"
-PARLIAMENT_KICKER = "People and Parliament"
-PARLIAMENT_TITLE = "The Delimitation Bill, Explained Simply"
-PARLIAMENT_SUMMARY = (
-    "Parliament is about to grow. On Monday the Lok Sabha passed the Delimitation "
-    "Bill (363 for, 166 against), so seats go from 543 to about 824 — every state "
-    "gets about 50% more seats, and its share is frozen till 2051. Women's 33% "
-    "reservation (about 275 seats) starts from the 2029 elections. The Rajya "
-    "Sabha debates it on 2-3 December; the Winter Session runs till 5 December."
-)
-PARLIAMENT_CTA = "Read the full explainer →"
-
-def parliament_section():
-    return (
-        '<tr><td class="wt-pad" style="padding:18px 24px 2px;">'
-        '<div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1.5px;color:#b98a2e;text-transform:uppercase;">'
-        + html.escape(PARLIAMENT_KICKER) + '</div></td></tr>'
-        '<tr><td class="wt-pad" style="padding:6px 24px 4px;">'
-        '<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:#0e2a20;border-radius:14px;padding:20px 22px;">'
-        '<div style="font-family:Georgia,serif;font-size:21px;font-weight:bold;line-height:1.3;color:#ffffff;">'
-        + html.escape(PARLIAMENT_TITLE) + '</div>'
-        '<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.65;color:#d7e5dc;margin-top:8px;">'
-        + html.escape(PARLIAMENT_SUMMARY) + '</div>'
-        '<div style="margin-top:14px;"><a href="' + PARLIAMENT_URL + '" '
-        'style="display:inline-block;background:#f5c26b;color:#0e1f1a;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;text-decoration:none;padding:11px 20px;border-radius:999px;">'
-        + html.escape(PARLIAMENT_CTA) + '</a></div>'
-        '<div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#b8c8bf;margin-top:12px;">'
-        'Got a question? Ask Sprout on the page — it knows the whole bill, A to Z.</div>'
-        '</td></tr></table></td></tr>'
-        '<tr><td style="padding:10px 24px 0;"><div style="border-top:1px solid #eadfc3;"></div></td></tr>'
-    )
-
 def story_rows():
     rows = []
     for it in stories:
@@ -326,9 +290,6 @@ html_doc = f"""<!DOCTYPE html>
 <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#6b7a72;margin-top:12px;">Also inside: Live Wire, the heatmap, and today&rsquo;s Learn lesson.</div>
 </td></tr>
 <tr><td style="padding:0 24px;"><div style="border-top:1px solid #eadfc3;"></div></td></tr>
-
-<!-- 2b · PEOPLE AND PARLIAMENT -->
-{parliament_section()}
 
 <!-- 3 · THANK YOU + SHARE -->
 <tr><td class="wt-pad" style="padding:20px 24px 6px;text-align:center;">
