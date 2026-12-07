@@ -218,15 +218,15 @@
      Replaces the pulse's brief IPO story so readers see the companies, dates and sizes. */
   function ipoFeatured() {
     var today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
-    if (today < "2026-12-06" || today > "2026-12-10") return null;
+    if (today < "2026-12-06" || today > "2026-12-11") return null;
     return {
       id: "ipo-week-2026-12-07", t: Date.now(),
-      title: "Seven IPOs to hit primary market next week to raise \u20B96,000 crore", topic: "Markets",
-      hook: "7 IPOs next week \u2014 the full list",
-      summary: "Seven companies open IPOs next week to raise nearly \u20B96,000 crore. 7 Dec: Gujarat Victory Forgings (\u20B9281 cr). 8 Dec: Milestone Gears (\u20B9975 cr), Mehta Hitech Industries (\u20B9153 cr). 9 Dec: Veritas Finance (\u20B91,184 cr), InCred Holdings (\u20B91,494 cr). 10 Dec: Lalbaba Engineering (\u20B9967 cr), Social Worth Technologies (Fibe).",
-      simple: "Seven new companies will sell shares to the public next week. The biggest are InCred Holdings (\u20B91,494 crore) and Veritas Finance (\u20B91,184 crore). An IPO is when a company sells its shares to the public for the first time.",
+      title: "Nine mainboard IPOs open this week to raise over \u20B99,000 crore", topic: "Markets",
+      hook: "9 mainboard IPOs this week \u2014 the full list",
+      summary: "Nine mainboard IPOs open this week. 7 Dec: Gujarat Victory Forgings (\u20B9281 cr). 8 Dec: Milestone Gears (\u20B9975 cr), Mehta Hitech Industries (\u20B9153 cr). 9 Dec: Veritas Finance (\u20B91,184 cr), InCred Holdings (\u20B91,494 cr). 10 Dec: Lalbaba Engineering (\u20B9967 cr), Social Worth Technologies (Fibe). 11 Dec: Oyo parent Prism (\u20B93,350 cr), Atomberg Technologies (\u20B91,000 cr).",
+      simple: "Nine new companies will sell shares to the public this week. The biggest are Oyo parent Prism (\u20B93,350 crore) and InCred Holdings (\u20B91,494 crore). An IPO is when a company sells its shares to the public for the first time.",
       term: "IPO", meaning: "Initial Public Offering \u2014 when a company sells shares to the public for the first time.",
-      sources: [{ name: "BusinessLine", url: "https://www.thehindubusinessline.com/markets/seven-ipos-to-hit-primary-market-next-week-to-raise-6000-crore/article71783202.ece" }]
+      sources: [{ name: "Economic Times", url: "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-oyo-and-14-others-to-raise-around-rs-10650-crore-this-week/articleshow/136511516.cms" }, { name: "Upstox", url: "https://upstox.com/news/market-news/ipo/upcoming-ip-os-dec-7-week-gujarat-victory-forging-mehta-hitech-milestone-gears-in-cred-holdings-7-other-issues-to-open-10-listings-scheduled/article-204498/" }]
     };
   }
   function apply(j, instant) {
