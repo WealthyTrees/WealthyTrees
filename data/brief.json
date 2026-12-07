@@ -1,111 +1,127 @@
 {
- "date": "Monday, 07 December 2026",
+ "date": "Tuesday, 08 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,745",
-   "change": 0.18
+   "value": "25,921",
+   "change": 0.87
   },
   {
    "name": "SENSEX",
-   "value": "83,949",
-   "change": 0.18
+   "value": "84,200",
+   "change": 0.48
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,814",
-   "change": 0.81
+   "value": "3,793",
+   "change": 0.26
   },
   {
    "name": "CRUDE WTI",
-   "value": "$84.7",
-   "change": 1.83
+   "value": "$81.4",
+   "change": -2.12
   },
   {
    "name": "USD/INR",
-   "value": "92.82",
-   "change": -0.15
+   "value": "92.72",
+   "change": -0.26
   },
   {
    "name": "S&P 500",
-   "value": "7,297",
-   "change": -1.47
+   "value": "7,209",
+   "change": -1.21
   },
   {
    "name": "NASDAQ",
-   "value": "24,187",
-   "change": -2.37
+   "value": "23,767",
+   "change": -1.74
   },
   {
    "name": "DOW",
-   "value": "50,761",
+   "value": "50,371",
    "change": -0.77
   }
  ],
  "items": [
   {
    "category": "Economy",
-   "title": "RBI Raises Repo Rate to 6.00% to Tackle Inflation",
-   "summary": "The Reserve Bank of India increased its benchmark repo rate by 50 basis points to 6.00% in response to persistent, broad-based inflationary pressures across the country. This marked the central bank's second consecutive rate hike as policymakers work to cool domestic price rises. Following the announcement, multiple commercial banks began raising their lending rates and fixed deposit returns, directly increasing borrowing costs for consumers and businesses.",
-   "why": "The repo rate is the interest rate at which the central bank lends money to commercial banks, serving as the main tool to control inflation by influencing overall borrowing costs in the economy.",
+   "title": "RBI Policy, US Fed Meeting, India CPI data among key triggers to",
+   "summary": "RBI Policy, US Fed Meeting, India CPI data among key triggers to drive stock market this week  ETCFO.com",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "ETCFO.com",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaUZIcHNINHdPb3dQbUNoejlvRkRNSXdFQnVtWEJuenRKWXZMY3ZYS1ZCWmZGV2JqWE5jbHg1c25LRkRvcHllV3lJNVR6Z3lJYnFBeW92WEhfZUFNUlBDVmYwTjBSQ2JTZHlkTENmUXVkbVFrS0VJVXppeHl0WmdTekswOHlyZk94d1pCbTFhczB2VmVEeExJeDdWOG1ULUlnMHlyS3V6YTlzT1djLTBMZUItYVJ2MDNPdjhITHpUS2FoX2NVMzllR1NHMlNYc2lEYXJ5ekljeTd6dWVoODgwZ191b2htM3FFUDlFeW5xejPSAfABQVVfeXFMTmlGSHBzSDR3T293UG1DaHo5b0ZETUl3RUJ1bVhCbnp0Sll2TGN2WEtWQlpmRldialhOY2x4NXNuS0ZEb3B5ZVd5STVUemd5SWJxQXlvdlhIX2VBTVJQQ1ZmME4wUkNiU2R5ZExDZlF1ZG1Ra0tFSVV6aXh5dFpnU3pLMDh5cmZPeHdaQm0xYXMwdlZlRHhMSXg3VjhtVC1JZzB5ckt1emE5c09XYy0wTGVCLWFSdjAzT3Y4SEx6VEthaF9jVTM5ZUdTRzJTWHNpRGFyeXpJY3k3enVlaDg4MGdfdW9obTNxRVA5RXlucXoz?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures",
+   "summary": "RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures  FF News",
+   "why": "What the RBI and the government do reaches your money.",
    "source": "FF News",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNHVHdmpwWWx6TkZ2VDZYZ0FEZHk2UENQckJydXFINVdsa0haWDlOMjlya3J2RGpSYVdEeDBiQmlCX1Q0VHVUYXdCUWRIbkQ5eGtockNKUUVWLURBNzVSdm1WT2xGMC1qdGp3Tm1NbjBmSTAyYnB0RWRwY0g5U1JXZ3BtVUdOZ29SQ3pRYTdWd0ttT2ZlVEVsQW5XZDU3ZlJ0?oc=5"
   },
   {
-   "category": "US Markets",
-   "title": "U.S. Exchanges Launch 23-Hour Weekday Stock Trading",
-   "summary": "Stock exchanges in the United States have rolled out a 23-hour weekday trading schedule to provide international participants with extended market access. While this grants greater flexibility across different time zones, market observers warn that lower overnight liquidity can lead to wider bid-ask spreads and heightened price volatility. This operational change alters how global investors interact with American equities outside traditional Wall Street hours.",
-   "why": "Extended trading hours allow participants to react immediately to overnight news, but lower trading volumes during these windows can amplify price swings due to thin order books.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "National Stock Exchange Becomes World's Fifth-Largest Exchange",
-   "summary": "India's National Stock Exchange has grown its total market capitalization to surpass both Nasdaq and the Hong Kong Exchanges, landing it the position of the fifth-largest listed exchange globally. This milestone reflects the massive expansion of domestic retail participation and the rising valuation of Indian corporate equities. The exchange's ascent highlights the growing prominence of Indian capital markets on the international stage.",
-   "why": "Exchange market capitalization measures the combined value of all companies listed on its platform, serving as a primary indicator of a country's capital market depth and corporate growth.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Indian Rupee Stabilizes Following Central Bank Actions",
-   "summary": "The Indian rupee exhibited notable stability and minor gains, trading around the 92.82 level against the US dollar. This resilience was supported by a cooling of anticipated Federal Reserve interest rate hikes and recent adjustments in domestic monetary policy by the Reserve Bank of India. Traders also pointed to relatively muted foreign capital flows as a factor keeping currency fluctuations contained during the session.",
-   "why": "Currency stability is crucial for controlling imported inflation and managing the cost of external debt, reflecting the balance of capital flows and central bank policy between nations.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-muted-flows/articleshow/136516451.cms"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street Ends Mixed Following Tech Executive Testimony",
-   "summary": "United States stock indices finished the trading day mixed after prominent technology sector leadership delivered testimony before the Senate. Investors weighed regulatory discussions and sector-specific developments against broader macroeconomic indicators as the Federal Reserve's upcoming policy meeting approached. Market participants remained cautious as they evaluated valuations in high-flying technology names amid shifting interest rate expectations.",
-   "why": "Congressional testimonies involving major technology figures often influence regulatory sentiment and short-term valuations for market-leading growth stocks.",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5"
+   "category": "Commodity",
+   "title": "Gold retreats from over two-week high, Fed rate decision in focus",
+   "summary": "GLOBAL-PRECIOUS:Gold retreats from over two-week high, Fed rate decision in focus",
+   "why": "Energy and metal prices move first, and the rest follows.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus-11796670842348.html"
   },
   {
    "category": "Commodity",
-   "title": "Bullion Volatility Drives Strong Earnings for MCX",
-   "summary": "The Multi Commodity Exchange experienced a significant boost in business activity, driven by record options turnover and heightened retail participation in gold and silver contracts. Market analysts note that while these elevated price swings have substantially improved exchange earnings, future revenue sustainability may depend on whether current bullion volatility persists. Retail interest in precious metals has remained a primary engine for exchange trading volumes.",
-   "why": "Commodity exchanges generate revenue primarily through transaction volumes and trading activity, making them sensitive to market volatility that encourages hedging and speculative trading.",
+   "title": "Gold slips from 2-week high as dollar strengthens ahead of US Fed",
+   "summary": "MCX gold and silver fell on Monday after hitting intraday highs, though both metals extended their weekly gains. Weak US jobs data eased expectations for further Fed tightening in 2027, while…",
+   "why": "Commodity prices feed into costs and inflation.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/mcx-share-price-outlook-gold-silver-volatility-earnings-growth-11796621768502.html"
+   "url": "https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dollar-strengthens-ahead-of-us-fed-meet-should-investors-book-profits-or-stay-invested-11796647974290.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty,",
+   "summary": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaXNaN3AwaE5LVDdTcFltdTlrM0ZFN3RXRl9rRXNDa2xINmFpQUVKNmFpV3VYTk12LXFOcEV4dVFaSllSbDZCNnJLaFNGYkZBWU9DMVd5SHlwaVRjMlV2QTB2bGhCR1pJenNKVWhQRVFGSEQ4cUpabktTa082aVhhUEtiSkw3c2F6dVB6TGc0ZFhJY1ZqUnlhT0JNdE1oX1VnbDdhdFJfWGZkSjdkS0VfNmtZeHd3UE1EeEQ1MU9XYm5kWXFCVkZiMXl6eWVLQk5hWThCSUtlYmhuWHRfcEJzbGZoaDdTUVZNTkhGWUZCRHh5WVE1LTRHNHJuMWtUWkFMdGMtS1lvVGRfQdIBjwJBVV95cUxORzZWc0Y3Y0dPX1lET0NhZDgyVGE1NDF6ZElKeGZuckd3dnJfdnRIVklZY3VpNl9ZdHY0eWdmRnFPVE1KSEZZVHNwWXphdy0wQ2N2Y0o5M2Y4bjd0WEpod0I2TDk1eE9tNEk3dFM3NU9pS3pBMXprQjVfbEZ0X2JwWFhyZjhfU0VieGNYTVZtQlB2eHlWTUNXSTJYMmtZX19DZmhRY2FJM3FvaXE5X1dydDlvYU1KVDBZTkdLd0VKZ1h0ck9jcHIwSGxPZ0d0ZUs0OWRmeWthV1hOSlMwWDZMRTBsRlhpOUxaNmZ4S1NnTzNxS0loUjYxQUd5RlJYLW9UZzVHLS1XS01OSDIza2dZ?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street’s 2027 Stock Market Forecasts Are In. Here’s Why I’m Ignoring",
+   "summary": "Wall Street’s 2027 Stock Market Forecasts Are In. Here’s Why I’m Ignoring Them.  Nasdaq",
+   "why": "US trading often leads the next morning in India.",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUdaWFFBb21wYzRKYy13bHF2enlsa2JOaXU2QWZHNWJKcEZZNEdGUWZ5QmJDV2lxcC1FT3JQaU1lblJtcGd0U2hwVmRxYThuazVzU3FzREplOG5ZM2VlVk1aODVmOHFreU5VUWVjYm5EdWNlb1A0bFlBUk1VU3RrVm5NRm1VRGlnWEgzWTdVZE1ONnYzbVdLUVY5dG15d3VsRzZ5SmFB?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Foreign Portfolio Investors Withdraw Funds from Textile Stocks",
-   "summary": "Data compiled by financial analysts revealed that foreign portfolio investors pulled $40 million out of Indian textile stocks during the month of November. The sector has struggled to attract sustained institutional interest for a large portion of the year, prompting market watchers to question whether upcoming trade agreements could improve sentiment. Domestic and international demand factors continue to weigh on the industry's relative market performance.",
-   "why": "Foreign portfolio investments represent cross-border capital flows; significant outflows from specific sectors often signal reduced institutional confidence or shifting global preferences.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/mark-to-market/indian-textile-stocks-fpi-outflows-fta-export-growth-outlook-11796626308602.html"
+   "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
+   "summary": "AssetGro Fintech Ltd has secured approval from the Securities and Exchange Board of India (Sebi) for its upcoming initial public offering, aiming to raise between Rs 2,000 and Rs 2,500 crore. This…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/articleshow/136533081.cms"
   },
   {
    "category": "Equity",
-   "title": "Cupid Hits 52-Week High After Strong Financial Results",
-   "summary": "Shares of the multibagger stock Cupid rose nearly 3% to touch a new 52-week high following the release of robust quarterly financial figures and an upward revision of its annual corporate guidance. The company reported a 133% year-on-year surge in net profit to ₹56.22 crore for the second quarter, reinforcing strong operational momentum. The stock has posted substantial multi-year gains, drawing considerable attention from retail investors.",
-   "why": "Strong earnings growth and upwardly revised forecasts often act as fundamental catalysts that drive investor demand and push share prices toward new highs.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-cupid-touches-52-week-high-soars-331-in-2026-gives-21-000-returns-in-5-years-key-levels-to-watch-11796626845918.html"
+   "title": "US stocks today: US stocks slide as AI trade faces fresh scrutiny,",
+   "summary": "The Nasdaq and S&amp;P 500 faced setbacks as worries over artificial intelligence stunted growth in technology stocks. Tesla's share prices tanked after its merger talks with SpaceX fell apart due to…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check",
+   "summary": "Oyo parent Prism's Rs 3,350-crore IPO opens December 11, with a price band of Rs 12-13 per share. Here's a look at key dates, valuation, financials and issue details.",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Propstack inks pact with Knight Frank India to provide data on office,",
+   "summary": "Propstack has teamed up with Knight Frank India to provide enhanced transaction data on office and warehousing assets. This strategic partnership aims to empower Knight Frank's research and advisory…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/propstack-inks-pact-with-knight-frank-india-to-provide-data-on-office-warehousing-assets/articleshow/136529900.cms"
   }
  ]
 }
