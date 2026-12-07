@@ -3,28 +3,28 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,699",
-   "change": 0.2
+   "value": "25,745",
+   "change": 0.18
   },
   {
    "name": "SENSEX",
-   "value": "83,797",
-   "change": 0.52
+   "value": "83,949",
+   "change": 0.18
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,783",
-   "change": 0.0
+   "value": "3,814",
+   "change": 0.81
   },
   {
    "name": "CRUDE WTI",
-   "value": "$83.2",
-   "change": 0.0
+   "value": "$84.7",
+   "change": 1.83
   },
   {
    "name": "USD/INR",
-   "value": "92.96",
-   "change": 0.09
+   "value": "92.82",
+   "change": -0.15
   },
   {
    "name": "S&P 500",
@@ -45,75 +45,67 @@
  "items": [
   {
    "category": "Economy",
-   "title": "Reserve Bank of India Raises Repo Rate to 6 Percent",
-   "summary": "The central bank's Monetary Policy Committee announced a 50-basis-point increase in the repo rate, bringing it to 6 percent. This monetary tightening decision is part of a calibrated approach to manage ongoing inflation pressures in the country. Governor Malhotra noted that the central bank expects this policy shift to have a minimal impact on overall gross domestic product growth. Borrowers across various sectors are now bracing for higher financing and borrowing costs.",
-   "why": "The repo rate is the interest rate at which the central bank lends money to commercial banks, directly influencing consumer loan and deposit rates across the entire economy.",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNExMNnFOWkZXUG5CbFA3V0VJbGJLbFJfd0QxS1lnaDZ1MXZDV0l5UUVtU3A5NGs0VWRSTGU5UFhOdGtFUHVid3RNUEM1ajVXYmlfeW5NLUY1WW4xMjJ6S0RSanNRS19LUklGOGVEQjU3YXVFakdTM002b19HTWkwZmZqSnBrdVliLVJpNW9MaXZZOEV1S0JTYk5pS01ndmRhOU9zekduYU9YUkRhZ1dTWWJmNGFEc3hBRF9UeGJuZWJsekNFeVR2VS1abER4SmlsV0RiaGRRY1FkRjRnOHhoaGc1bVVuak3SAewBQVVfeXFMUGZCUjdBdnRmMDRoRksyV2luTHg0WUNsYk1OX01qQWtJajBJSkp2MmYtLVV2WmVOWUg0YkRxSDJsUl9udXhZMFR5OHZxNDNOd0hCNjh2WUR6WUM3aS04ZmhyQXZ0YTZrdUVITU5CcDJzV1o1aENDVVpzQ21DZU55V0V0d3dRdlVIdEFFX3dWdk51YndxMHJMbzBVbGx2SUFiZ3VRM3dZWXdqSXppU1hkNUYxamg3VXpHY1ducEZiVnBJY0VLdVNuTDRXbFg0dW5paVVNVnhCM3ZIRXpsTHZ0QkZhNjI5aU5nMWJQYzY?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "National Stock Exchange Introduces New Trading and Settlement Rules",
-   "summary": "Starting December 7, the stock exchange implemented a revised structural framework governing closing auction timings and derivative transactions. These changes alter how the closing prices of eligible securities are determined on the trading platform. Additionally, the update establishes a separate calculation methodology for final settlement prices on expiring derivatives contracts. Market participants are required to adapt their trading strategies to align with these procedural adjustments.",
-   "why": "Clear and standardized execution and settlement rules protect market integrity and ensure fair price discovery for all participating investors.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html"
-  },
-  {
-   "category": "Equity",
-   "title": "SpiceJet Reports Wider Net Loss in Latest Quarterly Results",
-   "summary": "For the March quarter, the airline operator posted a standalone net loss of Rs 705 crore. This figure represents a significant widening compared to the Rs 269 crore loss reported in the preceding quarter and the Rs 325 crore loss from the same period last year. Management stated that upcoming fundraising efforts are critical to placing the airline on a stable financial footing. Financial analysts and market observers continue to monitor the company's liquidity and operational turnaround plans.",
-   "why": "Quarterly financial reports give investors a transparent view of a company's operational health, profitability challenges, and debt management capabilities.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Central Bank Announces Variable Rate Repo Auction to Manage Liquidity",
-   "summary": "Following a review of current and evolving liquidity conditions within the financial system, the monetary authority scheduled an overnight Variable Rate Repo auction. Commercial banks use this liquidity adjustment facility mechanism to borrow funds from the central bank on a short-term basis. The auction helps manage day-to-day cash flows and short-term interest rate stability in the interbank market. Such operations reflect the central bank's active management of money supply.",
-   "why": "Liquidity auctions allow central banks to fine-tune money supply and ensure that short-term interest rates remain aligned with prevailing monetary policy stances.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129"
-  },
-  {
-   "category": "Economy",
-   "title": "RBI Expands Scope of Foreign Exchange Rules for Import Hedges",
-   "summary": "The central bank has revised its regulatory guidelines concerning foreign exchange reserves utilized for import hedging activities. The updated framework broadens the scope of permissible derivative transactions that businesses can use to protect against currency fluctuations. Importers can now utilize these expanded hedging instruments to better manage currency risk amid global market volatility. This policy change aims to provide corporate entities with enhanced flexibility in managing foreign currency exposures.",
-   "why": "Foreign exchange hedging helps businesses mitigate the financial risks associated with unpredictable currency movements during international trade transactions.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYldiUkhiZGJsYlpkTnd1T3psT2NRVTdRT2tLQlpMWnVPVGhraG5VSmNpTEVPa1N3RExUc3RCQllCRklMUEhteHBQNEtCbHM1ZkdLNjRXYlJLRmN4UnU3R2RsUURva200c2tWTUt6ZjZGOEE5QVpmODVSMDhybk90cUZGekc0NDNocDF0LVRjZDAyTHp5WEFhWVVRMXBjVWxEVHNwR2NWX0I5cGF6UVpJYVgzdkluLW9HWnhHZFFrMEdkVFp0anpMbzVUeTJaanBtNlhPVlRmTi13Z9IB2gFBVV95cUxOYldiUkhiZGJsYlpkTnd1T3psT2NRVTdRT2tLQlpMWnVPVGhraG5VSmNpTEVPa1N3RExUc3RCQllCRklMUEhteHBQNEtCbHM1ZkdLNjRXYlJLRmN4UnU3R2RsUURva200c2tWTUt6ZjZGOEE5QVpmODVSMDhybk90cUZGekc0NDNocDF0LVRjZDAyTHp5WEFhWVVRMXBjVWxEVHNwR2NWX0I5cGF6UVpJYVgzdkluLW9HWnhHZFFrMEdkVFp0anpMbzVUeTJaanBtNlhPVlRmTi13Zw?oc=5"
+   "title": "RBI Raises Repo Rate to 6.00% to Tackle Inflation",
+   "summary": "The Reserve Bank of India increased its benchmark repo rate by 50 basis points to 6.00% in response to persistent, broad-based inflationary pressures across the country. This marked the central bank's second consecutive rate hike as policymakers work to cool domestic price rises. Following the announcement, multiple commercial banks began raising their lending rates and fixed deposit returns, directly increasing borrowing costs for consumers and businesses.",
+   "why": "The repo rate is the interest rate at which the central bank lends money to commercial banks, serving as the main tool to control inflation by influencing overall borrowing costs in the economy.",
+   "source": "FF News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNHVHdmpwWWx6TkZ2VDZYZ0FEZHk2UENQckJydXFINVdsa0haWDlOMjlya3J2RGpSYVdEeDBiQmlCX1Q0VHVUYXdCUWRIbkQ5eGtockNKUUVWLURBNzVSdm1WT2xGMC1qdGp3Tm1NbjBmSTAyYnB0RWRwY0g5U1JXZ3BtVUdOZ29SQ3pRYTdWd0ttT2ZlVEVsQW5XZDU3ZlJ0?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Prepares for Federal Reserve Rate Decision and Inflation Data",
-   "summary": "US financial markets are gearing up for a busy week driven by key macroeconomic announcements and corporate earnings reports. Investors are widely anticipating a 25-basis-point increase in the benchmark interest rate, though a larger 50-basis-point hike remains a possibility among market participants. Upcoming November inflation figures and Broadcom's financial results will also heavily influence trading sentiment. These data points provide critical clues regarding the trajectory of monetary policy in the world's largest economy.",
-   "why": "US monetary policy and inflation data heavily sway global capital flows, impacting foreign institutional investment trends in emerging markets like India.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html"
+   "title": "U.S. Exchanges Launch 23-Hour Weekday Stock Trading",
+   "summary": "Stock exchanges in the United States have rolled out a 23-hour weekday trading schedule to provide international participants with extended market access. While this grants greater flexibility across different time zones, market observers warn that lower overnight liquidity can lead to wider bid-ask spreads and heightened price volatility. This operational change alters how global investors interact with American equities outside traditional Wall Street hours.",
+   "why": "Extended trading hours allow participants to react immediately to overnight news, but lower trading volumes during these windows can amplify price swings due to thin order books.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "National Stock Exchange Becomes World's Fifth-Largest Exchange",
+   "summary": "India's National Stock Exchange has grown its total market capitalization to surpass both Nasdaq and the Hong Kong Exchanges, landing it the position of the fifth-largest listed exchange globally. This milestone reflects the massive expansion of domestic retail participation and the rising valuation of Indian corporate equities. The exchange's ascent highlights the growing prominence of Indian capital markets on the international stage.",
+   "why": "Exchange market capitalization measures the combined value of all companies listed on its platform, serving as a primary indicator of a country's capital market depth and corporate growth.",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Indian Rupee Stabilizes Following Central Bank Actions",
+   "summary": "The Indian rupee exhibited notable stability and minor gains, trading around the 92.82 level against the US dollar. This resilience was supported by a cooling of anticipated Federal Reserve interest rate hikes and recent adjustments in domestic monetary policy by the Reserve Bank of India. Traders also pointed to relatively muted foreign capital flows as a factor keeping currency fluctuations contained during the session.",
+   "why": "Currency stability is crucial for controlling imported inflation and managing the cost of external debt, reflecting the balance of capital flows and central bank policy between nations.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-muted-flows/articleshow/136516451.cms"
   },
   {
    "category": "US Markets",
-   "title": "US Stock Exchanges Implement 23-Hour Trading Schedule",
-   "summary": "Major US stock exchanges have officially transitioned to an extended 23-hour daily trading model to attract international market participants. This structural shift allows investors across different global time zones to execute trades outside traditional market hours. Proponents argue that the extended hours offer greater flexibility and responsiveness to breaking news events. However, market analysts are closely watching whether lower liquidity during overnight sessions will introduce additional execution risks.",
-   "why": "Extended trading hours change how global investors react to overnight geopolitical and economic events, potentially altering intraday volatility patterns.",
-   "source": "India Today",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZFUxZUFJMFlsMDR3cDU3aVFkS09CQ2hoOXdRU2tMbWdpMXd5Zk9GZUJkWEg5NWdpX1NGdUxIamVsMFVzb0dDdVJ1RUdxOFdpQUF6dEN5UEdvZjhvSXhSNlhaZ01GNGJtV2duLUllLUU1c0xVQ2NXWElIdW45QWRPczk5WENnZDgtSWxvNXYtTG9JbzdzMGVpRm14dE5jV3F0TnVzb1dXc2NPdmVacXg2d0xuUm5SeVpZR0hXckF3TTctTmZ6WFFxbFhBbmhhc2VLUncxWdIB2gFBVV95cUxPN0NqMTRFVm1lOWFTekpWem40b2swOFVKTXYyNWpoa2Z3TzJKang2U2huV3JmWUc0TXBUOEkycEYyYjN6WHVUbFZtNnBjOUFlcGlXNnB6WDBhdWVBT01Oc3dmcFdORUpYX0VzOG1YZVpFSFoxSGNDUzJQb3hZRlB1MkgtUTV2ZzVRQWRVUVJHcXNMTkoyYlpyUGhpb2VIVlREc2QzOVNIbGZaS1pBUFU1OEs3RVE4Zm5hRVRRZkJUNnV4U2QzMzNzLWhkbXExWTZyQWxraHloMktidw?oc=5"
+   "title": "Wall Street Ends Mixed Following Tech Executive Testimony",
+   "summary": "United States stock indices finished the trading day mixed after prominent technology sector leadership delivered testimony before the Senate. Investors weighed regulatory discussions and sector-specific developments against broader macroeconomic indicators as the Federal Reserve's upcoming policy meeting approached. Market participants remained cautious as they evaluated valuations in high-flying technology names amid shifting interest rate expectations.",
+   "why": "Congressional testimonies involving major technology figures often influence regulatory sentiment and short-term valuations for market-leading growth stocks.",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Bitcoin Prices Drop Below Forty-Two Thousand Dollars Amid AI Security Concerns",
-   "summary": "The leading digital asset experienced a sharp selloff, falling beneath the forty-two thousand dollar threshold for the first time in three years. Market participants attributed the downward pressure to growing anxieties regarding potential artificial intelligence and quantum computing threats to cryptographic security. Weak risk appetite across financial markets triggered heavy liquidations of leveraged digital asset positions. The broader cryptocurrency ecosystem saw declining volumes as investors reassessed structural risks.",
-   "why": "Cryptocurrencies are increasingly traded as high-beta risk assets, making their valuations sensitive to broader market liquidity and technological security concerns.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Precious Metals Face Volatility Ahead of Central Bank Policy Meetings",
-   "summary": "Gold and silver prices experienced heightened volatility as market participants shifted their focus toward upcoming central bank policy announcements. Investors are analyzing how potential interest rate adjustments by major global central banks will influence non-yielding bullion assets. Domestic retail rates in major Indian cities mirrored these international fluctuations as traders weighed currency movements and inflation metrics. The upcoming monetary policy guidance is expected to dictate the near-term direction for precious metals.",
-   "why": "Precious metals often serve as traditional hedges against inflation and currency depreciation, making their prices highly responsive to global interest rate expectations.",
+   "title": "Bullion Volatility Drives Strong Earnings for MCX",
+   "summary": "The Multi Commodity Exchange experienced a significant boost in business activity, driven by record options turnover and heightened retail participation in gold and silver contracts. Market analysts note that while these elevated price swings have substantially improved exchange earnings, future revenue sustainability may depend on whether current bullion volatility persists. Retail interest in precious metals has remained a primary engine for exchange trading volumes.",
+   "why": "Commodity exchanges generate revenue primarily through transaction volumes and trading activity, making them sensitive to market volatility that encourages hedging and speculative trading.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
+   "url": "https://www.livemint.com/market/mcx-share-price-outlook-gold-silver-volatility-earnings-growth-11796621768502.html"
+  },
+  {
+   "category": "Equity",
+   "title": "Foreign Portfolio Investors Withdraw Funds from Textile Stocks",
+   "summary": "Data compiled by financial analysts revealed that foreign portfolio investors pulled $40 million out of Indian textile stocks during the month of November. The sector has struggled to attract sustained institutional interest for a large portion of the year, prompting market watchers to question whether upcoming trade agreements could improve sentiment. Domestic and international demand factors continue to weigh on the industry's relative market performance.",
+   "why": "Foreign portfolio investments represent cross-border capital flows; significant outflows from specific sectors often signal reduced institutional confidence or shifting global preferences.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/mark-to-market/indian-textile-stocks-fpi-outflows-fta-export-growth-outlook-11796626308602.html"
+  },
+  {
+   "category": "Equity",
+   "title": "Cupid Hits 52-Week High After Strong Financial Results",
+   "summary": "Shares of the multibagger stock Cupid rose nearly 3% to touch a new 52-week high following the release of robust quarterly financial figures and an upward revision of its annual corporate guidance. The company reported a 133% year-on-year surge in net profit to ₹56.22 crore for the second quarter, reinforcing strong operational momentum. The stock has posted substantial multi-year gains, drawing considerable attention from retail investors.",
+   "why": "Strong earnings growth and upwardly revised forecasts often act as fundamental catalysts that drive investor demand and push share prices toward new highs.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-cupid-touches-52-week-high-soars-331-in-2026-gives-21-000-returns-in-5-years-key-levels-to-watch-11796626845918.html"
   }
  ]
 }
