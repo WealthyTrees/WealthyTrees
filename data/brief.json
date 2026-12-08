@@ -1,5 +1,5 @@
 {
- "date": "Tuesday, 08 December 2026",
+ "date": "Wednesday, 09 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -8,18 +8,18 @@
   },
   {
    "name": "SENSEX",
-   "value": "84,407",
-   "change": 0.73
+   "value": "84,539",
+   "change": 0.89
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,805",
-   "change": 0.53
+   "value": "3,792",
+   "change": 0.19
   },
   {
    "name": "CRUDE WTI",
-   "value": "$82.4",
-   "change": 0.97
+   "value": "$81.9",
+   "change": 0.43
   },
   {
    "name": "USD/INR",
@@ -28,84 +28,100 @@
   },
   {
    "name": "S&P 500",
-   "value": "7,223",
-   "change": -1.02
+   "value": "7,247",
+   "change": 0.35
   },
   {
    "name": "NASDAQ",
-   "value": "23,826",
-   "change": -1.49
+   "value": "23,987",
+   "change": 0.68
   },
   {
    "name": "DOW",
-   "value": "50,421",
-   "change": -0.67
+   "value": "50,581",
+   "change": 0.32
   }
  ],
  "items": [
   {
    "category": "Economy",
-   "title": "Reserve Bank of India raises repo rate by 50 bps",
-   "summary": "The central bank monetary policy committee increased the benchmark repo rate by 50 basis points, taking it to 6%. Officials chose to maintain a calibrated tightening stance to manage prevailing economic conditions. This policy shift directly impacts borrowing and lending costs across the entire financial system. Commercial lenders have quickly responded by adjusting their deposit and loan rates upward.",
-   "why": "A higher repo rate makes credit more expensive for consumers and businesses, helping cool inflation by slowing down overall economic demand.",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNExMNnFOWkZXUG5CbFA3V0VJbGJLbFJfd0QxS1lnaDZ1MXZDV0l5UUVtU3A5NGs0VWRSTGU5UFhOdGtFUHVid3RNUEM1ajVXYmlfeW5NLUY1WW4xMjJ6S0RSanNRS19LUklGOGVEQjU3YXVFakdTM002b19HTWkwZmZqSnBrdVliLVJpNW9MaXZZOEV1S0JTYk5pS01ndmRhOU9zekduYU9YUkRhZ1dTWWJmNGFEc3hBRF9UeGJuZWJsekNFeVR2VS1abER4SmlsV0RiaGRRY1FkRjRnOHhoaGc1bVVuak3SAewBQVVfeXFMUGZCUjdBdnRmMDRoRksyV2luTHg0WUNsYk1OX01qQWtJajBJSkp2MmYtLVV2WmVOWUg0YkRxSDJsUl9udXhZMFR5OHZxNDNOd0hCNjh2WUR6WUM3aS04ZmhyQXZ0YTZrdUVITU5CcDJzV1o1aENDVVpzQ21DZU55V0V0d3dRdlVIdEFFX3dWdk51YndxMHJMbzBVbGx2SUFiZ3VRM3dZWXdqSXppU1hkNUYxamg3VXpHY1ducEZiVnBJY0VLdVNuTDRXbFg0dW5paVVNVnhCM3ZIRXpsTHZ0QkZhNjI5aU5nMWJQYzY?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Indian rupee hits one-week high on foreign inflows",
-   "summary": "The domestic currency climbed to its strongest level in a week, bolstered by steady foreign institutional buying of local equities. Increased dollar selling by foreign banks, combined with a dip in global crude oil prices, further supported the local unit. This appreciation reflects a temporary relief in the foreign exchange market amid robust portfolio inflows.",
-   "why": "Currency strength is driven by capital flows and import costs, directly influencing foreign investor returns and domestic import inflation.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street tumbles as technology and chip stocks decline",
-   "summary": "United States equities experienced a sharp sell-off as major indices like the Nasdaq 100 and S&P 500 dropped by up to 1.3%. Artificial intelligence darlings and major technology firms led the losses, with chipmaker Nvidia falling significantly. Investors reacted cautiously to mounting sector challenges, governance scrutiny, and broader market sentiment.",
-   "why": "US tech corrections often trigger sentiment shifts and risk-off behavior across global emerging markets, including Indian equities.",
-   "source": "Upstox",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM1BfVHFXNVZwZGhIV3RlR3FYLVhJZ1lRdzdYUm1qb1ZJUm5FcmlhSWc5aXBFVWpPTkR3NmlLRkZ5Ym1FY3RVcXdZNXE0TXotNENiWkNiTnY0SzFSeUNyamtabV8wR1U4RHVIM0Z4aGNCUy1vU0NIR2s5Ni0xOXYtN0Rpd1dxSmo3bVpJT2FNbTZIMTYxMGhvMFVtbE5fWkZiSWpCVTVKcTdpUHc3Mm5jdGRxQWFtdF9RN2YxRlhGVGp5dnlIWExRLXdyMktrTm8zNlEzcWM1Q2FNSFd1aVJTekE3R3p2ZmRsenlPVnRUTTdLZUJlYm95SQ?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Large stake sale in Adani Power triggers stock decline",
-   "summary": "Investment firm GQG Partners disposed of a massive block of nearly 694 million shares in Adani Power. The transaction, valued at approximately $1.35 billion, represented a major block deal on the bourses. Following the heavy supply of shares, the company's stock price experienced a 5.5% correction during the trading session.",
-   "why": "Large-scale secondary market block sales create temporary supply imbalances, directly impacting short-term price discovery and stock volatility.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms"
-  },
-  {
-   "category": "US Markets",
-   "title": "US Federal Reserve prepares for anticipated rate increase",
-   "summary": "Financial markets are pricing in another 25 basis point interest rate hike by the American central bank, pushing the benchmark rate near 4.1%. Persistent inflation concerns, combined with external political pressures, have shaped expectations ahead of the upcoming announcement. Investors globally are closely monitoring the commentary for clues on future monetary tightening.",
-   "why": "US interest rate decisions dictate global liquidity flows, foreign institutional investments, and currency valuations in emerging markets like India.",
+   "title": "Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and",
+   "summary": "US Fed is likely to hike interest rates by 25 basis points on Wednesday, taking its benchmark rate to around 4.1%.",
+   "why": "Policy and economic news shape rates and the rupee.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms"
   },
   {
    "category": "Economy",
-   "title": "Cost of home-cooked meals climbs sharply in November",
-   "summary": "A recent analysis by Crisil reveals that the average cost of preparing vegetarian and non-vegetarian thalis rose by 11% last month. This increase pushed meal expenses close to two-year high levels, driven by rising kitchen ingredient prices. Such upward momentum in food plate economics adds pressure to household budgets.",
-   "why": "Changes in everyday food plate costs serve as a direct gauge of retail inflation felt by common households before official data releases.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN3pSN2gwbzFaYmZpdmVDX0MwUHZycTFOWkdibnREbVJCVkRlS0dMNXM2Z09fbEhVaFZzYVlVT091QVpPbGsxdldoZlA1c0pHcEg1WWh3R2FLai0tN2hKM0NHX1dFVXVCUE1xQXRMa1dhUGFzVjlpOWstRDFucHRwakhqZ1V0bVRYRHFYYzB1RUgtRnRhY2s0TTUxUTdydnZZZll4NmhxWmJ5cElrWUxVN0Z0UHg2aE5ZLW40UV9JTjV4dmR4UnNUTExtT0d5bVB0QUJKRNIB2gFBVV95cUxQWlh1OUVQQU9QTHJxdm5NRVpYc1FFSzJndVVaWlBManVkUUZsbVRDM2ZxWnFBdmdMUU1EQ01qSk8tMmgybFBtczBVd2F1NmJqQ1ZSTUIzX1dFSmZiUXIzNkNYaldtVDJ5UDAyeVJxd1lseERhbmtLb0hjSURSVXJ2b1UyRUVoa0cyTkdPTzhSR0EtclBYQnBrZkxBeTFLN05tOThKei1vcFRLU1RaSTU1dU5MZHVvTDRPOVZsXzhVcnhGRVdpWkN5TFgwYkxJT1pHZ1c0cFpzUDFuQQ?oc=5"
+   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans",
+   "summary": "Reserve Bank has issued certain instructions on matters related to disclosure of interest rates on loans extended by banks. Further, certain instructions on disclosure of interest rates have been…",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150"
   },
   {
-   "category": "Economy",
-   "title": "Commercial banks raise fixed deposit rates after rate hike",
-   "summary": "Following the central bank decision to increase the repo rate, several scheduled commercial banks have revised their deposit structures. Retail savers can now access higher returns, with peak fixed deposit rates reaching up to 7.75%. This adjustment aims to attract more domestic savings into the formal banking system.",
-   "why": "Banks raise deposit rates to compete for capital and maintain liquidity balance when central bank borrowing costs increase.",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSXFUcFZLSDZKLVR5eHRrVHUwLVFGb0drN0lqZHk3ZXdWdy0wZ1VKV0dVSzFRVVpzOUJXaElHcnowLWtFalN1cUFsaU91OWRVMmpfZ25pZmJNU25IU2w1N0luVDNRSHRLd0RZTVktS3k2QXJKUXFHS1JnU2hIM3pXTTVvbzZTTHFxT1NMcEwxaGFXWlVrUmloY2dQYXFleUo5YmYtcXlNNnh3bDA3WW5JZlRBTS1yMkZqWV9qalEzWnczeUpFMXdmbzE3bWpFc2ZY0gHWAUFVX3lxTE9QOHo4bkM1VC1lTGpkOWVKSEFKZEhVa0V0aE1EVUxkc2pkaUh3bXdESHAxcUVGc05qZjN6VEViUndoVG85dWxxZExvS3BETVQ3ekJoalJNc1lWdm03Mm13SlBCZTF6TEtxNnVuS0J5Uzd2RXNhX2dlRUE0b0dnVS1MV0pwRkRNQ1BoVFBZaWlnTEIzcXlmZDBlVWRmaGE5UG1WZ09QVWl3V0RPUkFfZ1puYm5hZmZ4NDJGMzhpM1NuR19XcVdnUW56a1k0RWlyaS10MnZFSHc?oc=5"
+   "category": "Commodity",
+   "title": "Gold price forecast: Can MCX gold reclaim ₹1.50 lakh or fall towards",
+   "summary": "Gold price forecast: On Tuesday, gold prices extended their recovery as investors awaited the US Federal Reserve’s interest rate decision. On the MCX, the February gold futures contract was trading…",
+   "why": "Energy and metal prices move first, and the rest follows.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-mcx-gold-reclaim-1-50-lakh-or-fall-towards-1-lakh-after-us-fed-meeting-experts-views-11796738864467.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for",
+   "summary": "In terms of GOI notification F.No. 4(5)-B(W&amp;M)/2021 dated May 12, 2021 (SGB 2021-22 Series III - Issue date June 08, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be…",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
+   "summary": "Wall Street banks mostly anticipate US municipal-bond sales will total more than $600 billion in 2027, potentially setting a record for a fourth straight year as local governments tackle deferred…",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/wall-street-sees-record-muni-sales-above-600-billion-in-2027-11796755042762.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "Longer stock market hours could cost you money: The risks of India",
+   "summary": "Longer stock market hours could cost you money: The risks of India following Wall Street's 23-hour model  The Times of India",
+   "why": "US trading often leads the next morning in India.",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZkt0R1V0V2g3OVNvSDhnV01uaDk1V0ZSVGt5cmVvaTZpcjRiU3hGTk03UEhGY0NxZ08xdFZodjlEQnd2Y0VYVnM1Tl9MaldvcHgxOGh6MFVXanRYek5KLUVxTFRZeHZLYlNZdWN3VWRfcnpFN0ZPdHBENUlVSl82QmNLSHJVU1d3R2V4WE5HVDhfYkJpTjVTamZxbUVNS2pKWGZkcTJZZ3llVTF5cEZzekxaMnNMUVhwUnA1Y0xTV1FndDZOT2hfVjk1ZTkwM2NZSFo1akFyRDVHX0dYQ0NMdjJOWE5RT0hPdkNHUmR5SFFlQnUtajBwOGtWRjNMdFRNWmJiSEI1NWk0dGkyeDdMTl9SOWxYRUk?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Massive share lock-in expiries scheduled across companies",
-   "summary": "Approximately $94 billion worth of restricted shares across 119 Indian companies will become eligible for public trading through March 2027. Major market infrastructure entities and industrial firms are included in this upcoming supply unlock window. While the expiry does not mandate selling, it increases the potential availability of shares in the open market.",
-   "why": "Lock-in expiries expand the free float of listed entities, which can influence trading volumes and institutional positioning over time.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/ipo-lock-in-expiry-94-bln-worth-of-shares-set-to-unlock-across-119-companies-by-march-2027-nse-hero-motors-in-focus-11796717412591.html"
+   "title": "Venture Catalysts launches Rs 300-cr listed equities investment fund",
+   "summary": "Venture Catalysts has introduced Ashv Holdings, a Rs 300-crore alternative investment fund focused on listed equities. This fund is its first venture into public markets following a decade in private…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/aif-pms/venture-catalysts-launches-rs-300-cr-listed-equities-investment-fund/articleshow/136567141.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on",
+   "summary": "Analysts recommend five stocks for Wednesday, including Gabriel India, Voltas, LTM, Syngene and Bank of India. Technical breakouts, improving momentum and bullish indicators support these trading…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
+   "summary": "Tesla and SpaceX have abandoned merger talks after failing to agree on valuation and deal terms. The collapse raises questions about Tesla's standalone growth prospects and Musk's broader AI…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/slideshow/136562390.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Piccadily Agro Industries among 8 stocks that hit 52-week lows and fell",
+   "summary": "Eight BSE 1000 stocks, including AAVAS Financiers, Chambal Fertilisers and DB Corp, touched fresh 52-week lows on Tuesday as the Sensex plunged over 800 points from its intraday high, highlighting…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/piccadily-agro-industries-among-8-stocks-that-hit-52-week-lows-and-fell-up-to-20-in-a-month/slideshow/136562157.cms"
   }
  ]
 }
