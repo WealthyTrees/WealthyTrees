@@ -13,13 +13,13 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,792",
-   "change": 0.19
+   "value": "3,777",
+   "change": -0.53
   },
   {
    "name": "CRUDE WTI",
-   "value": "$81.9",
-   "change": 0.43
+   "value": "$82.2",
+   "change": -0.17
   },
   {
    "name": "USD/INR",
@@ -28,18 +28,18 @@
   },
   {
    "name": "S&P 500",
-   "value": "7,247",
-   "change": 0.35
+   "value": "7,257",
+   "change": 0.48
   },
   {
    "name": "NASDAQ",
-   "value": "23,987",
-   "change": 0.68
+   "value": "24,026",
+   "change": 0.84
   },
   {
    "name": "DOW",
-   "value": "50,581",
-   "change": 0.32
+   "value": "50,739",
+   "change": 0.63
   }
  ],
  "items": [
@@ -61,11 +61,11 @@
   },
   {
    "category": "Commodity",
-   "title": "Gold price forecast: Can MCX gold reclaim ₹1.50 lakh or fall towards",
-   "summary": "Gold price forecast: On Tuesday, gold prices extended their recovery as investors awaited the US Federal Reserve’s interest rate decision. On the MCX, the February gold futures contract was trading…",
+   "title": "Gold edges down as traders brace for Feds final rate decision of",
+   "summary": "GLOBAL-PRECIOUS/ (UPDATE 9):PRECIOUS-Gold edges down as traders brace for Fed's final rate decision of the year",
    "why": "Energy and metal prices move first, and the rest follows.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-mcx-gold-reclaim-1-50-lakh-or-fall-towards-1-lakh-after-us-fed-meeting-experts-views-11796738864467.html"
+   "url": "https://www.livemint.com/market/gold-edges-down-as-traders-brace-for-feds-final-rate-decision-of-the-year-11796757274082.html"
   },
   {
    "category": "Commodity",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:56:36+00:00",
+ "updated": "2026-12-08T23:41:23+00:00",
  "charts": {
   "Nifty 50": {
    "yahoo": "ok",
@@ -35,15 +35,15 @@
   },
   "S&P 500": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Nasdaq": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Dow": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Gold": {
    "yahoo": "ok",
