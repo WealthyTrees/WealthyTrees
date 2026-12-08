@@ -13,83 +13,107 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,793",
-   "change": 0.26
+   "value": "3,810",
+   "change": 0.66
   },
   {
    "name": "CRUDE WTI",
-   "value": "$81.4",
-   "change": -2.12
+   "value": "$81.2",
+   "change": -0.49
   },
   {
    "name": "USD/INR",
    "value": "92.72",
-   "change": -0.26
+   "change": 0.0
   },
   {
    "name": "S&P 500",
-   "value": "7,209",
-   "change": -1.21
+   "value": "7,223",
+   "change": -1.02
   },
   {
    "name": "NASDAQ",
-   "value": "23,767",
-   "change": -1.74
+   "value": "23,826",
+   "change": -1.49
   },
   {
    "name": "DOW",
-   "value": "50,371",
-   "change": -0.77
+   "value": "50,421",
+   "change": -0.67
   }
  ],
  "items": [
   {
    "category": "Economy",
-   "title": "RBI Policy, US Fed Meeting, India CPI data among key triggers to",
-   "summary": "RBI Policy, US Fed Meeting, India CPI data among key triggers to drive stock market this week  ETCFO.com",
+   "title": "The Fed's looming interest rate increase is the easy part. What comes",
+   "summary": "The Fed's looming interest rate increase is the easy part. What comes next will be harder  CNBC",
    "why": "Policy and economic news shape rates and the rupee.",
-   "source": "ETCFO.com",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaUZIcHNINHdPb3dQbUNoejlvRkRNSXdFQnVtWEJuenRKWXZMY3ZYS1ZCWmZGV2JqWE5jbHg1c25LRkRvcHllV3lJNVR6Z3lJYnFBeW92WEhfZUFNUlBDVmYwTjBSQ2JTZHlkTENmUXVkbVFrS0VJVXppeHl0WmdTekswOHlyZk94d1pCbTFhczB2VmVEeExJeDdWOG1ULUlnMHlyS3V6YTlzT1djLTBMZUItYVJ2MDNPdjhITHpUS2FoX2NVMzllR1NHMlNYc2lEYXJ5ekljeTd6dWVoODgwZ191b2htM3FFUDlFeW5xejPSAfABQVVfeXFMTmlGSHBzSDR3T293UG1DaHo5b0ZETUl3RUJ1bVhCbnp0Sll2TGN2WEtWQlpmRldialhOY2x4NXNuS0ZEb3B5ZVd5STVUemd5SWJxQXlvdlhIX2VBTVJQQ1ZmME4wUkNiU2R5ZExDZlF1ZG1Ra0tFSVV6aXh5dFpnU3pLMDh5cmZPeHdaQm0xYXMwdlZlRHhMSXg3VjhtVC1JZzB5ckt1emE5c09XYy0wTGVCLWFSdjAzT3Y4SEx6VEthaF9jVTM5ZUdTRzJTWHNpRGFyeXpJY3k3enVlaDg4MGdfdW9obTNxRVA5RXlucXoz?oc=5"
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5"
   },
   {
    "category": "Economy",
-   "title": "RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures",
-   "summary": "RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures  FF News",
+   "title": "U.S. Fed interest rate decision looms, global markets brace",
+   "summary": "U.S. Fed interest rate decision looms, global markets brace  Ticker News",
    "why": "What the RBI and the government do reaches your money.",
-   "source": "FF News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNHVHdmpwWWx6TkZ2VDZYZ0FEZHk2UENQckJydXFINVdsa0haWDlOMjlya3J2RGpSYVdEeDBiQmlCX1Q0VHVUYXdCUWRIbkQ5eGtockNKUUVWLURBNzVSdm1WT2xGMC1qdGp3Tm1NbjBmSTAyYnB0RWRwY0g5U1JXZ3BtVUdOZ29SQ3pRYTdWd0ttT2ZlVEVsQW5XZDU3ZlJ0?oc=5"
+   "source": "Ticker News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Gold retreats from over two-week high, Fed rate decision in focus",
-   "summary": "GLOBAL-PRECIOUS:Gold retreats from over two-week high, Fed rate decision in focus",
+   "title": "Gold holds steady as investors await Fed decision",
+   "summary": "Gold prices experienced a slight stabilization in early Asian trading following a recent surge. Investors are keenly anticipating the Federal Reserve's interest rate decision scheduled for Wednesday.…",
    "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus-11796670842348.html"
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-investors-await-fed-decision/articleshow/136545638.cms"
   },
   {
    "category": "Commodity",
-   "title": "Gold slips from 2-week high as dollar strengthens ahead of US Fed",
-   "summary": "MCX gold and silver fell on Monday after hitting intraday highs, though both metals extended their weekly gains. Weak US jobs data eased expectations for further Fed tightening in 2027, while…",
+   "title": "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
+   "summary": "Asian stocks fell for a third consecutive day as Nvidia's issues raised concerns about the artificial intelligence sector. Wall Street benchmarks also retreated, with Nvidia declining and Tesla…",
    "why": "Commodity prices feed into costs and inflation.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dollar-strengthens-ahead-of-us-fed-meet-should-investors-book-profits-or-stay-invested-11796647974290.html"
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms"
   },
   {
    "category": "US Markets",
-   "title": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty,",
-   "summary": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
+   "title": "Wall Street extends the trading day, faces test of overnight liquidity",
+   "summary": "Wall Street's new venture into 23-hour trading days is set to reshape how investors engage with the market. This revolutionary move enables quicker reactions to breaking news, hinting at a global…",
    "why": "When Wall Street moves, world markets notice.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaXNaN3AwaE5LVDdTcFltdTlrM0ZFN3RXRl9rRXNDa2xINmFpQUVKNmFpV3VYTk12LXFOcEV4dVFaSllSbDZCNnJLaFNGYkZBWU9DMVd5SHlwaVRjMlV2QTB2bGhCR1pJenNKVWhQRVFGSEQ4cUpabktTa082aVhhUEtiSkw3c2F6dVB6TGc0ZFhJY1ZqUnlhT0JNdE1oX1VnbDdhdFJfWGZkSjdkS0VfNmtZeHd3UE1EeEQ1MU9XYm5kWXFCVkZiMXl6eWVLQk5hWThCSUtlYmhuWHRfcEJzbGZoaDdTUVZNTkhGWUZCRHh5WVE1LTRHNHJuMWtUWkFMdGMtS1lvVGRfQdIBjwJBVV95cUxORzZWc0Y3Y0dPX1lET0NhZDgyVGE1NDF6ZElKeGZuckd3dnJfdnRIVklZY3VpNl9ZdHY0eWdmRnFPVE1KSEZZVHNwWXphdy0wQ2N2Y0o5M2Y4bjd0WEpod0I2TDk1eE9tNEk3dFM3NU9pS3pBMXprQjVfbEZ0X2JwWFhyZjhfU0VieGNYTVZtQlB2eHlWTUNXSTJYMmtZX19DZmhRY2FJM3FvaXE5X1dydDlvYU1KVDBZTkdLd0VKZ1h0ck9jcHIwSGxPZ0d0ZUs0OWRmeWthV1hOSlMwWDZMRTBsRlhpOUxaNmZ4S1NnTzNxS0loUjYxQUd5RlJYLW9UZzVHLS1XS01OSDIza2dZ?oc=5"
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-extends-the-trading-day-faces-test-of-overnight-liquidity/articleshow/136545707.cms"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street’s 2027 Stock Market Forecasts Are In. Here’s Why I’m Ignoring",
-   "summary": "Wall Street’s 2027 Stock Market Forecasts Are In. Here’s Why I’m Ignoring Them.  Nasdaq",
+   "title": "Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty,",
+   "summary": "Sensex and Nifty 50 are expected to open flat on Tuesday as weak global cues, including a technology-led Wall Street selloff and concerns over Nvidia, offset optimism from Monday’s gains. Investors…",
    "why": "US trading often leads the next morning in India.",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUdaWFFBb21wYzRKYy13bHF2enlsa2JOaXU2QWZHNWJKcEZZNEdGUWZ5QmJDV2lxcC1FT3JQaU1lblJtcGd0U2hwVmRxYThuazVzU3FzREplOG5ZM2VlVk1aODVmOHFreU5VUWVjYm5EdWNlb1A0bFlBUk1VU3RrVm5NRm1VRGlnWEgzWTdVZE1ONnYzbVdLUVY5dG15d3VsRzZ5SmFB?oc=5"
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-8-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796690047013.html"
+  },
+  {
+   "category": "Equity",
+   "title": "Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to",
+   "summary": "Adani Enterprises is set to open its fourth public issue of non-convertible debentures on December 9. The company aims to raise ₹1,000 crore with effective annual yields up to 9.25%. This issue…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
+   "summary": "The Australian dollar is on a downward trajectory as traders await crucial announcements from the Reserve Bank of Australia and the Federal Reserve. A new survey highlights that Australian business…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms/articleshow/136545694.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
+   "summary": "On Monday, cyberattacks caused significant disruptions for businesses globally, affecting production and operational plans. Notable incidents included a battery maker in South Korea halting…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms"
   },
   {
    "category": "Equity",
@@ -98,30 +122,6 @@
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/articleshow/136533081.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "US stocks today: US stocks slide as AI trade faces fresh scrutiny,",
-   "summary": "The Nasdaq and S&amp;P 500 faced setbacks as worries over artificial intelligence stunted growth in technology stocks. Tesla's share prices tanked after its merger talks with SpaceX fell apart due to…",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check",
-   "summary": "Oyo parent Prism's Rs 3,350-crore IPO opens December 11, with a price band of Rs 12-13 per share. Here's a look at key dates, valuation, financials and issue details.",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Propstack inks pact with Knight Frank India to provide data on office,",
-   "summary": "Propstack has teamed up with Knight Frank India to provide enhanced transaction data on office and warehousing assets. This strategic partnership aims to empower Knight Frank's research and advisory…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/propstack-inks-pact-with-knight-frank-india-to-provide-data-on-office-warehousing-assets/articleshow/136529900.cms"
   }
  ]
 }
