@@ -3,28 +3,28 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,921",
-   "change": 0.87
+   "value": "25,935",
+   "change": 0.92
   },
   {
    "name": "SENSEX",
-   "value": "84,200",
-   "change": 0.48
+   "value": "84,407",
+   "change": 0.73
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,810",
-   "change": 0.66
+   "value": "3,805",
+   "change": 0.53
   },
   {
    "name": "CRUDE WTI",
-   "value": "$81.2",
-   "change": -0.49
+   "value": "$82.4",
+   "change": 0.97
   },
   {
    "name": "USD/INR",
-   "value": "92.72",
-   "change": 0.0
+   "value": "92.53",
+   "change": -0.2
   },
   {
    "name": "S&P 500",
@@ -45,83 +45,67 @@
  "items": [
   {
    "category": "Economy",
-   "title": "The Fed's looming interest rate increase is the easy part. What comes",
-   "summary": "The Fed's looming interest rate increase is the easy part. What comes next will be harder  CNBC",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5"
+   "title": "Reserve Bank of India raises repo rate by 50 bps",
+   "summary": "The central bank monetary policy committee increased the benchmark repo rate by 50 basis points, taking it to 6%. Officials chose to maintain a calibrated tightening stance to manage prevailing economic conditions. This policy shift directly impacts borrowing and lending costs across the entire financial system. Commercial lenders have quickly responded by adjusting their deposit and loan rates upward.",
+   "why": "A higher repo rate makes credit more expensive for consumers and businesses, helping cool inflation by slowing down overall economic demand.",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNExMNnFOWkZXUG5CbFA3V0VJbGJLbFJfd0QxS1lnaDZ1MXZDV0l5UUVtU3A5NGs0VWRSTGU5UFhOdGtFUHVid3RNUEM1ajVXYmlfeW5NLUY1WW4xMjJ6S0RSanNRS19LUklGOGVEQjU3YXVFakdTM002b19HTWkwZmZqSnBrdVliLVJpNW9MaXZZOEV1S0JTYk5pS01ndmRhOU9zekduYU9YUkRhZ1dTWWJmNGFEc3hBRF9UeGJuZWJsekNFeVR2VS1abER4SmlsV0RiaGRRY1FkRjRnOHhoaGc1bVVuak3SAewBQVVfeXFMUGZCUjdBdnRmMDRoRksyV2luTHg0WUNsYk1OX01qQWtJajBJSkp2MmYtLVV2WmVOWUg0YkRxSDJsUl9udXhZMFR5OHZxNDNOd0hCNjh2WUR6WUM3aS04ZmhyQXZ0YTZrdUVITU5CcDJzV1o1aENDVVpzQ21DZU55V0V0d3dRdlVIdEFFX3dWdk51YndxMHJMbzBVbGx2SUFiZ3VRM3dZWXdqSXppU1hkNUYxamg3VXpHY1ducEZiVnBJY0VLdVNuTDRXbFg0dW5paVVNVnhCM3ZIRXpsTHZ0QkZhNjI5aU5nMWJQYzY?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Indian rupee hits one-week high on foreign inflows",
+   "summary": "The domestic currency climbed to its strongest level in a week, bolstered by steady foreign institutional buying of local equities. Increased dollar selling by foreign banks, combined with a dip in global crude oil prices, further supported the local unit. This appreciation reflects a temporary relief in the foreign exchange market amid robust portfolio inflows.",
+   "why": "Currency strength is driven by capital flows and import costs, directly influencing foreign investor returns and domestic import inflation.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street tumbles as technology and chip stocks decline",
+   "summary": "United States equities experienced a sharp sell-off as major indices like the Nasdaq 100 and S&P 500 dropped by up to 1.3%. Artificial intelligence darlings and major technology firms led the losses, with chipmaker Nvidia falling significantly. Investors reacted cautiously to mounting sector challenges, governance scrutiny, and broader market sentiment.",
+   "why": "US tech corrections often trigger sentiment shifts and risk-off behavior across global emerging markets, including Indian equities.",
+   "source": "Upstox",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM1BfVHFXNVZwZGhIV3RlR3FYLVhJZ1lRdzdYUm1qb1ZJUm5FcmlhSWc5aXBFVWpPTkR3NmlLRkZ5Ym1FY3RVcXdZNXE0TXotNENiWkNiTnY0SzFSeUNyamtabV8wR1U4RHVIM0Z4aGNCUy1vU0NIR2s5Ni0xOXYtN0Rpd1dxSmo3bVpJT2FNbTZIMTYxMGhvMFVtbE5fWkZiSWpCVTVKcTdpUHc3Mm5jdGRxQWFtdF9RN2YxRlhGVGp5dnlIWExRLXdyMktrTm8zNlEzcWM1Q2FNSFd1aVJTekE3R3p2ZmRsenlPVnRUTTdLZUJlYm95SQ?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Large stake sale in Adani Power triggers stock decline",
+   "summary": "Investment firm GQG Partners disposed of a massive block of nearly 694 million shares in Adani Power. The transaction, valued at approximately $1.35 billion, represented a major block deal on the bourses. Following the heavy supply of shares, the company's stock price experienced a 5.5% correction during the trading session.",
+   "why": "Large-scale secondary market block sales create temporary supply imbalances, directly impacting short-term price discovery and stock volatility.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms"
+  },
+  {
+   "category": "US Markets",
+   "title": "US Federal Reserve prepares for anticipated rate increase",
+   "summary": "Financial markets are pricing in another 25 basis point interest rate hike by the American central bank, pushing the benchmark rate near 4.1%. Persistent inflation concerns, combined with external political pressures, have shaped expectations ahead of the upcoming announcement. Investors globally are closely monitoring the commentary for clues on future monetary tightening.",
+   "why": "US interest rate decisions dictate global liquidity flows, foreign institutional investments, and currency valuations in emerging markets like India.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms"
   },
   {
    "category": "Economy",
-   "title": "U.S. Fed interest rate decision looms, global markets brace",
-   "summary": "U.S. Fed interest rate decision looms, global markets brace  Ticker News",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "Ticker News",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5"
+   "title": "Cost of home-cooked meals climbs sharply in November",
+   "summary": "A recent analysis by Crisil reveals that the average cost of preparing vegetarian and non-vegetarian thalis rose by 11% last month. This increase pushed meal expenses close to two-year high levels, driven by rising kitchen ingredient prices. Such upward momentum in food plate economics adds pressure to household budgets.",
+   "why": "Changes in everyday food plate costs serve as a direct gauge of retail inflation felt by common households before official data releases.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN3pSN2gwbzFaYmZpdmVDX0MwUHZycTFOWkdibnREbVJCVkRlS0dMNXM2Z09fbEhVaFZzYVlVT091QVpPbGsxdldoZlA1c0pHcEg1WWh3R2FLai0tN2hKM0NHX1dFVXVCUE1xQXRMa1dhUGFzVjlpOWstRDFucHRwakhqZ1V0bVRYRHFYYzB1RUgtRnRhY2s0TTUxUTdydnZZZll4NmhxWmJ5cElrWUxVN0Z0UHg2aE5ZLW40UV9JTjV4dmR4UnNUTExtT0d5bVB0QUJKRNIB2gFBVV95cUxQWlh1OUVQQU9QTHJxdm5NRVpYc1FFSzJndVVaWlBManVkUUZsbVRDM2ZxWnFBdmdMUU1EQ01qSk8tMmgybFBtczBVd2F1NmJqQ1ZSTUIzX1dFSmZiUXIzNkNYaldtVDJ5UDAyeVJxd1lseERhbmtLb0hjSURSVXJ2b1UyRUVoa0cyTkdPTzhSR0EtclBYQnBrZkxBeTFLN05tOThKei1vcFRLU1RaSTU1dU5MZHVvTDRPOVZsXzhVcnhGRVdpWkN5TFgwYkxJT1pHZ1c0cFpzUDFuQQ?oc=5"
   },
   {
-   "category": "Commodity",
-   "title": "Gold holds steady as investors await Fed decision",
-   "summary": "Gold prices experienced a slight stabilization in early Asian trading following a recent surge. Investors are keenly anticipating the Federal Reserve's interest rate decision scheduled for Wednesday.…",
-   "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-investors-await-fed-decision/articleshow/136545638.cms"
+   "category": "Economy",
+   "title": "Commercial banks raise fixed deposit rates after rate hike",
+   "summary": "Following the central bank decision to increase the repo rate, several scheduled commercial banks have revised their deposit structures. Retail savers can now access higher returns, with peak fixed deposit rates reaching up to 7.75%. This adjustment aims to attract more domestic savings into the formal banking system.",
+   "why": "Banks raise deposit rates to compete for capital and maintain liquidity balance when central bank borrowing costs increase.",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSXFUcFZLSDZKLVR5eHRrVHUwLVFGb0drN0lqZHk3ZXdWdy0wZ1VKV0dVSzFRVVpzOUJXaElHcnowLWtFalN1cUFsaU91OWRVMmpfZ25pZmJNU25IU2w1N0luVDNRSHRLd0RZTVktS3k2QXJKUXFHS1JnU2hIM3pXTTVvbzZTTHFxT1NMcEwxaGFXWlVrUmloY2dQYXFleUo5YmYtcXlNNnh3bDA3WW5JZlRBTS1yMkZqWV9qalEzWnczeUpFMXdmbzE3bWpFc2ZY0gHWAUFVX3lxTE9QOHo4bkM1VC1lTGpkOWVKSEFKZEhVa0V0aE1EVUxkc2pkaUh3bXdESHAxcUVGc05qZjN6VEViUndoVG85dWxxZExvS3BETVQ3ekJoalJNc1lWdm03Mm13SlBCZTF6TEtxNnVuS0J5Uzd2RXNhX2dlRUE0b0dnVS1MV0pwRkRNQ1BoVFBZaWlnTEIzcXlmZDBlVWRmaGE5UG1WZ09QVWl3V0RPUkFfZ1puYm5hZmZ4NDJGMzhpM1NuR19XcVdnUW56a1k0RWlyaS10MnZFSHc?oc=5"
   },
   {
-   "category": "Commodity",
-   "title": "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
-   "summary": "Asian stocks fell for a third consecutive day as Nvidia's issues raised concerns about the artificial intelligence sector. Wall Street benchmarks also retreated, with Nvidia declining and Tesla…",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street extends the trading day, faces test of overnight liquidity",
-   "summary": "Wall Street's new venture into 23-hour trading days is set to reshape how investors engage with the market. This revolutionary move enables quicker reactions to breaking news, hinting at a global…",
-   "why": "When Wall Street moves, world markets notice.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-extends-the-trading-day-faces-test-of-overnight-liquidity/articleshow/136545707.cms"
-  },
-  {
-   "category": "US Markets",
-   "title": "Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty,",
-   "summary": "Sensex and Nifty 50 are expected to open flat on Tuesday as weak global cues, including a technology-led Wall Street selloff and concerns over Nvidia, offset optimism from Monday’s gains. Investors…",
-   "why": "US trading often leads the next morning in India.",
+   "category": "Equity",
+   "title": "Massive share lock-in expiries scheduled across companies",
+   "summary": "Approximately $94 billion worth of restricted shares across 119 Indian companies will become eligible for public trading through March 2027. Major market infrastructure entities and industrial firms are included in this upcoming supply unlock window. While the expiry does not mandate selling, it increases the potential availability of shares in the open market.",
+   "why": "Lock-in expiries expand the free float of listed entities, which can influence trading volumes and institutional positioning over time.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-8-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796690047013.html"
-  },
-  {
-   "category": "Equity",
-   "title": "Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to",
-   "summary": "Adani Enterprises is set to open its fourth public issue of non-convertible debentures on December 9. The company aims to raise ₹1,000 crore with effective annual yields up to 9.25%. This issue…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
-   "summary": "The Australian dollar is on a downward trajectory as traders await crucial announcements from the Reserve Bank of Australia and the Federal Reserve. A new survey highlights that Australian business…",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms/articleshow/136545694.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
-   "summary": "On Monday, cyberattacks caused significant disruptions for businesses globally, affecting production and operational plans. Notable incidents included a battery maker in South Korea halting…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
-   "summary": "AssetGro Fintech Ltd has secured approval from the Securities and Exchange Board of India (Sebi) for its upcoming initial public offering, aiming to raise between Rs 2,000 and Rs 2,500 crore. This…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/articleshow/136533081.cms"
+   "url": "https://www.livemint.com/market/stock-market-news/ipo-lock-in-expiry-94-bln-worth-of-shares-set-to-unlock-across-119-companies-by-march-2027-nse-hero-motors-in-focus-11796717412591.html"
   }
  ]
 }
