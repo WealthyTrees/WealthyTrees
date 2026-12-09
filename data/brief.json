@@ -1,5 +1,5 @@
 {
- "date": "Wednesday, 09 December 2026",
+ "date": "Thursday, 10 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -13,99 +13,107 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,801",
-   "change": 0.1
+   "value": "3,858",
+   "change": 1.6
   },
   {
    "name": "CRUDE WTI",
-   "value": "$82.1",
-   "change": -0.23
+   "value": "$82.3",
+   "change": 0.02
   },
   {
    "name": "USD/INR",
-   "value": "92.48",
-   "change": -0.05
+   "value": "92.43",
+   "change": -0.11
   },
   {
    "name": "S&P 500",
-   "value": "7,257",
-   "change": 0.48
+   "value": "7,258",
+   "change": 0.01
   },
   {
    "name": "NASDAQ",
-   "value": "24,026",
-   "change": 0.84
+   "value": "24,063",
+   "change": 0.16
   },
   {
    "name": "DOW",
-   "value": "50,739",
-   "change": 0.63
+   "value": "50,735",
+   "change": -0.01
   }
  ],
  "items": [
   {
-   "category": "Equity",
-   "title": "Domestic Shares Rebound as IT and Banking Sectors Advance",
-   "summary": "Indian benchmark indices experienced a notable recovery, with the Sensex advancing 422 points and the Nifty moving back above the 26,000 threshold. This positive momentum was largely driven by sustained buying activity across information technology and banking counters. Market participants responded to shifting sector trends and foreign institutional participation during the session. Such market movements highlight the strong influence that large-cap weighted sectors like IT and banking have on overall index directions.",
-   "why": "Sector concentration in indices means that broad market sentiment often hinges on the performance of heavy-weight industries.",
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcFhpZnNwN0sxSExrb3k3ZGNOeDdITHR5Mm9meHZDZjlKSVdfQlBZeGRNMDdMZHBXbURfSkhjdm9UTWVacXpiQW41Wkh3UFQ0RDI1SVlCcktBZGdNaWdfWG0ybWQ0czJIT2xWNDM0R19OYno2ZkxqaDhyR2NqV0ZQODhveGxTcEc4N3JoVXlQY2xQMGZLUHhDQlB2Unh1QTJOdWV1Ml9PN1FuREZvM3JCTXNmSTdsdzVXejU5NkthZ05SOFJtV3ZPc0t1MkdaeVh5ZS1iNEdhTWFwd9IB4AFBVV95cUxONFVxR2l1LUZoZ2RxWVZndUI2YXp3UV96bDRmMXd2elBoUjAxSkFwVWFRdGJSdUppN3hLODBnZm1jWHhXRE52eXloVTRrVVI0UlJzM3NjSHRNQnlWR2ZCWXJEdHpnVWVTX3Z0QS14d0p1ZDV5eUlCenJRa0gyc09zVnRWcUFFQTh4dVdWdkZfQTBMVkJ0VzZUbGw4cWhXV01zMTcySEozaW1DOEZUckZ5MktjVWw4VVZUdXVqSl9MdWJybDJhVExIandtcUxjai0wZVNSWE5DTmtBTW91LUZZag?oc=5"
+   "category": "US Markets",
+   "title": "Federal Reserve Raises Benchmark Interest Rate by 25 Basis Points",
+   "summary": "The United States Federal Reserve concluded its policy discussions by raising borrowing costs by a quarter percentage point, aligning with market projections. Officials indicated that at least two additional rate increases could follow in the upcoming year to ensure price stability. For beginners, changes in American interest rates alter the cost of global capital, impacting foreign investment flows across international borders. The policy decision sets the tone for worldwide financial liquidity.",
+   "why": "Central bank rates guide borrowing costs across the world, directly affecting how global investors allocate money between advanced and developing economies.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-meeting-outcome-announced-after-fomc-deliberations-decision-for-25-bps-what-kevin-warsh-said-11796837991597.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street Indices Weaken Following Central Bank Interest Rate Hike",
+   "summary": "American equity markets remained under selling pressure after the Federal Reserve adjusted its target policy rate into a 4% to 4.5% band. Policymakers noted that stubborn inflation figures and durable economic growth required tighter credit conditions. When interest rates rise, corporate borrowing becomes more expensive, which can compress profit margins and discourage risk-taking among equity investors. As a result, major US exchanges witnessed downward momentum across several sectors.",
+   "why": "US stock performance often sets the mood for international trading desks, influencing opening sentiment in Asian and emerging equity markets.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-impact-us-stocks-remain-under-pressure-after-widely-expected-25-bps-rate-hike-11796837060781.html"
   },
   {
    "category": "Commodity",
-   "title": "Precious Metals See Mixed Movement Ahead of Key Central Bank Actions",
-   "summary": "Gold prices remained relatively steady near ₹13,102 for 24-karat variants, while silver prices experienced a notable decline of nearly 3% during trading sessions. These precious metal fluctuations occurred as traders positioned themselves ahead of a crucial United States Federal Reserve monetary policy announcement. Investors closely monitor global interest rate decisions because bullion does not yield regular income, making its relative appeal sensitive to shifts in borrowing costs. Retail consumers in domestic markets track these daily retail quotes across major cities for purchasing decisions.",
-   "why": "Precious metals often react inversely to changes in global interest rates and currency valuations.",
-   "source": "Upstox",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZUZiZmFfT2hzazA4SndYVDNJbXQya0x5by1zdjYxYzJ4eE1oRy1iWW4xRGwxNlZtS3RGRTd0d2RjMEJjbmJ2cml2LWo5Mi1RQkhkWXY4QWp0ZkduNmx5eTlkX2xjUDhHSlktUGpReHdvNFlFVWZyWm5FcmNzNWl1TDVxTW1vc082dUdsTlJqeWN5aFE5cThka3I0bFVTZUlJRE45dTgzOEx6LWJXM2xReERObEpTeEhYYWdneWR4VXQxUGMycGExaEx6SVBYQUtkTlZFSGlNWXJ6bENLVGxRcFUtQ1NZUUN3cExOcXNZZ2hQWnlHZjV2WWtiOF9FbWdPMXp4SmhjMEo?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "November Retail Inflation Expected to Exceed Central Bank Tolerance Limits",
-   "summary": "Projections indicate that India's retail inflation rate likely climbed to 6.3% in November, remaining persistently above the target threshold mandated for the central bank. This sustained price pressure stems from ongoing costs in essential consumer segments, which continue to challenge broader purchasing power. Economists and policymakers monitor these monthly consumer price index prints to gauge domestic economic stability and determine future monetary policy adjustments. Keeping consumer price growth within mandated bounds remains a primary objective for maintaining financial equilibrium.",
-   "why": "Retail inflation metrics directly influence central bank interest rate decisions and household purchasing capacity.",
-   "source": "Moneycontrol.com",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNDJxOVM1U2x3NDRzc0lHT2hkMWNCVndwRXQxVTMxSTAtU1VZNkZlWGN4UkxiSkp4NXp4Sm9NenlSV3hMX05TclFMWExlbm43YUNRVk9hZUZKdDg2VHFGNGljejRvdEw1S0xsOWpIMGc1V3pSRTAteUQzWDNJYURpc3VTQ18xSmNPM2ViOUFWaGMtSFdNVWhncnYtbURjM1NIWXBhN0tCQmNJTk1EdmRzcmF0b1F1Q21PaU9TZ3FpWkNvQlRGSDYxcmVQTzhlcXo4V3A2M1ZmWk9waUg0cl9abkl1VEQ1YXg1WWl0QmROUmhka2tmN0pmYXA3NjU?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "US Federal Reserve Prepares for Final Policy Meeting and Rate Decision",
-   "summary": "The United States central bank approached its concluding policy meeting with widespread market expectations pointing toward a 25 basis point interest rate increase. This anticipated adjustment would push the target federal funds rate range to between 4% and 4.25% as policymakers continue battling persistent inflationary pressures. Global equity and currency markets braced for potential volatility surrounding the official announcement and subsequent commentary. International investors track these decisions closely because shifts in American monetary policy heavily influence global capital flows.",
-   "why": "US monetary policy dictates global liquidity conditions and impacts foreign portfolio flows into emerging markets like India.",
+   "title": "Precious Metals Slide as US Interest Rates Move Upward",
+   "summary": "Precious metals witnessed declines following the American central bank's recent policy announcement, with gold dropping 0.8% and silver easing 0.25%. The decline came after policymakers lifted benchmark rates by 25 basis points and signaled that borrowing costs may climb higher. Bullion assets generate no regular yield or interest, which makes holding them less attractive compared to fixed-income instruments when rates rise. The stronger monetary stance subsequently cooled retail and institutional demand for metals.",
+   "why": "Precious metals do not pay yields, so rising interest rates make cash and bonds more attractive by comparison.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html"
+   "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-25-bps-rate-hike-decision-impact-on-gold-silver-rates-check-latest-price-movement-11796844456709.html"
   },
   {
-   "category": "US Markets",
-   "title": "Wall Street Advances as Technology Shares Recover Prior to Policy Outcome",
-   "summary": "Major United States stock indexes posted gains as technology sector shares staged a rebound ahead of the anticipated central bank policy announcement. Investors balanced tech sector momentum against potential volatility stemming from upcoming interest rate adjustments and corporate reporting deadlines. Technology stocks have historically driven significant index movements due to their heavy weightings in major benchmarks. Market participants use these pre-announcement trading phases to reassess risk exposure across growth-oriented equities.",
-   "why": "Technology stock movements heavily influence broader US market indices, serving as a barometer for global risk appetite.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5"
+   "category": "Commodity",
+   "title": "Crude Oil Prices Ease After Increase in American Fuel Inventories",
+   "summary": "International crude petroleum prices retreated as government data revealed a larger-than-anticipated accumulation in US commercial stockpiles. When stored volumes rise substantially, it signals that domestic refinery demand or broad fuel consumption may be slowing down relative to output. Energy commodities regularly react to inventory figures because they provide immediate feedback on the balance between physical consumption and available supplies. This build-up triggered downward pressure on trading desks worldwide.",
+   "why": "Oil inventory levels reveal supply-demand dynamics, which directly influence energy costs, transportation inflation, and corporate production expenses.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/oil-falls-on-larger-than-expected-build-in-us-crude-stockpiles-11796842053832.html"
   },
   {
    "category": "Equity",
-   "title": "Adani Enterprise Retail Bond Offering Oversubscribed on Opening Day",
-   "summary": "The latest retail bond issuance from Adani Enterprises achieved full oversubscription on its very first day of public bidding. This rapid uptake demonstrates robust retail investor appetite for corporate debt instruments offering fixed returns. The strong response arrives as individual investors increasingly explore fixed-income alternatives alongside traditional equity markets. Corporate bond sales allow large conglomerates to diversify their funding sources directly from public investors rather than relying solely on institutional loans.",
-   "why": "Retail bond oversubscription reflects shifting investor demand toward corporate debt instruments for fixed income generation.",
+   "title": "Indian Government Plans Stake Sale in Steel Authority of India",
+   "summary": "The central government plans to offload a portion of its holding in state-owned Steel Authority of India through an offer for sale. The divestment is valued at up to 42.79 billion rupees, equivalent to approximately 462 million dollars, with a minimum floor price established at 148 rupees per share. An offer for sale allows major promoters or governments to divest shares transparently via exchange platforms. This step helps the administration meet fiscal targets while increasing the public float of the company.",
+   "why": "Disinvestments help the government raise capital and increase the volume of public shares available to trade in state-run enterprises.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Central Bank Policy Committee Implements Significant Repo Rate Increase",
-   "summary": "The Monetary Policy Committee enacted a 50 basis point hike to the repo rate, bringing the benchmark lending rate to 6% while maintaining a calibrated tightening stance. This policy adjustment represents a direct effort to address macro-financial conditions and prevailing price pressures within the domestic economy. Commercial banks subsequently adjusted their deposit and lending rates in response to the higher benchmark borrowing cost. Such policy rate changes directly affect consumer loan EMIs and returns on fixed-income savings products.",
-   "why": "Changes in the repo rate serve as the primary tool for managing economic liquidity and controlling domestic price stability.",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNExMNnFOWkZXUG5CbFA3V0VJbGJLbFJfd0QxS1lnaDZ1MXZDV0l5UUVtU3A5NGs0VWRSTGU5UFhOdGtFUHVid3RNUEM1ajVXYmlfeW5NLUY1WW4xMjJ6S0RSanNRS19LUklGOGVEQjU3YXVFakdTM002b19HTWkwZmZqSnBrdVliLVJpNW9MaXZZOEV1S0JTYk5pS01ndmRhOU9zekduYU9YUkRhZ1dTWWJmNGFEc3hBRF9UeGJuZWJsekNFeVR2VS1abER4SmlsV0RiaGRRY1FkRjRnOHhoaGc1bVVuak3SAewBQVVfeXFMUGZCUjdBdnRmMDRoRksyV2luTHg0WUNsYk1OX01qQWtJajBJSkp2MmYtLVV2WmVOWUg0YkRxSDJsUl9udXhZMFR5OHZxNDNOd0hCNjh2WUR6WUM3aS04ZmhyQXZ0YTZrdUVITU5CcDJzV1o1aENDVVpzQ21DZU55V0V0d3dRdlVIdEFFX3dWdk51YndxMHJMbzBVbGx2SUFiZ3VRM3dZWXdqSXppU1hkNUYxamg3VXpHY1ducEZiVnBJY0VLdVNuTDRXbFg0dW5paVVNVnhCM3ZIRXpsTHZ0QkZhNjI5aU5nMWJQYzY?oc=5"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms"
   },
   {
    "category": "Equity",
-   "title": "Cybersecurity Stocks Rally Amid Heightened Global Digital Security Concerns",
-   "summary": "Shares of companies operating in the digital security sector, including Saksoft, experienced sharp upward movements amid a broader wave of industry attention. Global cyberattacks and rising demand for advanced data encryption prompted increased institutional and retail interest in technology-focused firms. Companies in this space have seen heightened trading volumes as digital infrastructure protection becomes a priority for enterprises worldwide. Investors often rotate capital into specialized technology segments during periods of perceived rising digital threats.",
-   "why": "Sector-specific rallies are frequently driven by sudden shifts in global risk themes, such as cybersecurity demand.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/saksoft-share-price-jumps-10-rallies-39-in-a-week-amid-cybersecurity-buzz-what-lies-ahead-target-price-stoploss-11796806391892.html"
+   "title": "Indian Equities Settle Higher With Nifty Crossing Key Milestone",
+   "summary": "Domestic equity benchmarks closed with modest advances as the BSE Sensex added 105 points while the NSE Nifty finished above the 25,950 level. Market participants remained cautious throughout the trading day in anticipation of key monetary announcements from the US central bank. Selective buying in sectors like information technology and state-owned lenders provided underlying support against regional volatility. Trading sessions that precede major international central bank meetings typically see measured position-taking and narrow trading ranges.",
+   "why": "Benchmark indices track overall domestic market health, reflecting how local investors balance broader global uncertainties with domestic economic strength.",
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmFoUm9GV09IeUZhbmtuM1BMMjFDU0NCaXJkWXMxNDh4TzBGNTloMElnQW5VMTFvekRNano3V3JNN0JmenpzOWxBc3FENkVCUXoyMmtrd3dGOVRTMTdtLU9hN1E0WFlMSUd3b2hPd2tQLWQyN1d1MTVTU05IbFgzSTd4VW4zSWtkd2NybnVtNXMyLTl2Rl9YXzlJNnJSV21UWm93RkdLX2I2djNWQ1NXYzd0M3l3cktuNEt0bzZUMXR6czh1djAtM2FKdG0wbDlWZFZXYWRMZFJXSF9oT3lB0gHmAUFVX3lxTE5fZFJSbXNZX0RFUTlvZFJkRWV4VmlxZTUyY2hSUUI4eUdZcFpzYjhqNmFkdTdPN3M2X0x4NE5YRkpuSzB2X3ZpZm1ZMHlSQnlxSTBHdlV0aFYtY05UYW5MdVBsU0VRUl9zNTF1ODYzZFRJRk1YT3lBOVlaT1RxTnVVVDd6b2Y5Q05yand1LTVVRUZ1dHVEaTRHOHZWZTNRcDJ6ZkkyN2xXR3l5bTIwRzFoVldRYUtwNVNqVXN3WExzdmowVXJZemZZaERnX3hlZDNDYXhxQVFpNkVHM3p4TTVlaEFMWDB3?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Asian Development Bank Raises India's Annual Growth Estimate to 7.1%",
+   "summary": "The Asian Development Bank revised its gross domestic product growth forecast for India upward to 7.1% for the ongoing fiscal period. The multilateral lender highlighted resilient domestic consumption, steady household spending, and active public infrastructure investments as core drivers of the upgrade. Gross domestic product measures the total value of all finished goods and services generated within a nation during a given timeframe. An improved economic outlook indicates that domestic business activity remains strong despite turbulent external conditions.",
+   "why": "GDP projections offer a roadmap of economic momentum, signaling healthy consumer demand and business expansion to domestic and foreign investors.",
+   "source": "ET Retail",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeExGTERibFdmSXBySDBwNWFjT3FfX2pBWk5TdmNHeWVKa2dlSGo4c1hkSmJFM1VYWC1hb1d6dWFXOG1vN0RXTHh5QUdicmZpaUJORTFrMHY1dDlPdXVONjY5SC1rekJKTm5ZbUtKUXBoOEdtNjVCQXlrQ2VEcFZQRm5hUXExd0FoeGp4OWh4QjdHQjJYcDVERmhxUHhOd3N1NnZfQWhSTFBjZ1pwYWRnMDhYbE5LOURwdWI1dEh3TmlESEgxLW1QRWwybVRLLS1ES2phWjI5bFV2eE56MzU3cVJ5NE9UT3I4Uk8zMndoVkjSAfYBQVVfeXFMUF93ZmdhLTJ2TGRCdGV3VmJHMEM3ZWNIRk4zWVpHRTFyZDZYbFFLYkRYdllxS0FUckRMZnc5a1ktUTA1YjNBNVZEWHRvUXZDNmVrc3VUcWVHSS12ek9iSkJmZnI2czBULWg4RFUxaXNVTGg0TDJmTXJxODVHN2NIaFVKRjNobVpCUWpqa3prNmJfbEI1aWlmblpVdGVkQ19HenQtcF80NlRTSGZsQjJMNHFxZWhOTlZWcTRBQ250dVVldUVhUm1jWFZfN0pLajVCLTNZSWN0THN3RWxDUi1ac3d1UEliS2JwVVVneTBqZ05GaS00eGxn?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Rupee Strengthens Slightly to 92.61 Against the American Dollar",
+   "summary": "The Indian rupee appreciated by 3 paise to reach 92.61 against the United States dollar during opening trading hours. A slight softening in global energy prices and steady local equity market performances provided early support to the domestic currency. The exchange rate reflects the purchasing power of local money relative to international trade settlement currencies like the greenback. Even small currency movements can alter the import bills for commodities and influence overseas capital flows into domestic financial assets.",
+   "why": "Currency fluctuations impact import costs and inflation, directly affecting everyday prices for energy and goods across the economy.",
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVGtYLV93R0djUVhwV2dUU1F5UzZyVUFrRnJLTjBJVFdmcUJySmgwNXVzdVJ6dGlVQTJtVXhTNlp3aGRpdHB4RF9GRlNhRjNJRWNJVWtpc3FkRTBXdUFNcFJEMmxGdS15LTl0V1pVWU5LUGtlSzY0VHhKdEF4TnMtSzNfWnpoZUpYQTc5UVRzV09VVkhWQ1hxQUNhcW9aSmFrdUpYMFJCN29FNGhVU25xTnVmM2lXRkR3U1JrbGVpMNIBxgFBVV95cUxNSGlqUFhETHE0VlJRa1Q5aVZhSkgyVHpvdTdZZV9ITWo4ZmdzUG1VSXdjVWpWNGRQOEJ3UDVkQUFLSlJxaVFkbGR1dmJLSVV6OVdwUURmWHI0ZHd5WFdaM2ZzQlBfdmRWbnd1cFNCTGJlYUNkbmozdjdsNWlLeEt4c3p4TDlTbDVfRjNPSEpoRXljR2g5X3hnY09GQ2c5dDQ0OC1GcS1zcnBKOXNJamhMUTM5bTYtdENVOF9CTWFSOXlNdE1xZGc?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Commercial Banks Adjust Term Deposit Rates Upward After Policy Tightening",
+   "summary": "Several domestic lenders, including Canara Bank and UCO Bank, have revised their interest rates on fixed deposits following policy rate increases by the Reserve Bank of India. The new adjustments offer savers and senior citizens deposit returns reaching up to 7.75% across specified tenures. When the central bank lifts its repo rate, commercial banks pay more to borrow from the monetary authority and pass along higher returns to attract household savings. This helps savers earn higher nominal returns on their conservative investments.",
+   "why": "Fixed deposit rate changes illustrate the monetary transmission mechanism, showing how central bank decisions directly reach individual household savings.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTWpxbTNKb3B1VHdGVkhKaDZxZk45WFp5UTNSNFdDc182SHMzckVNQTN4REs4VHpfMWZvOGNRR3c5N0ZONkxwUFp3VXdVNjJzNlI4aUlKNHlMS3h0QThocVIxMVl2d1ZkSFg5YzN6SHVyV3dNZzFqMzZDRTJTN2dQVE1zbU5CX3VJaHNVd3dQeFhZUFVSckVtSE1DcXBPclgxOGZISzhWZkhyVnBsbzZoR1B4eWI3RFRXcXllVDRkS3Z2S0wzaTNlSXhZUjY3Z1ByQ3VOYzNSTkJiZWNPUmfSAeMBQVVfeXFMUDZQVGxVNFBlcWlkcGt5LU5xMTN1RlRKbU9wUEw5NmlPR0d1VzdsSmR4WGlFVnBVMWNYdDg5eldPbm4yZnBUM3dlSVctdDJfMk53MDVLdEJfTGR1RHRqM0lwWmxRVTlqc0NRNjNWZTEwQUhqaTJGUHNCS25td0JqRDNBZ0xTcnNmTERoZ0hES2FCSnBBNmsybzdUMlozWXk1YjE5dUlWNVVUU3p4cXBkbjYxR3kwcmxLZnl1SUZHVTVYNlBnTEFjSWQ2MnUzNDI3QXhDa0lTZHZsU2U5WkZKLUhQalU?oc=5"
   }
  ]
 }
