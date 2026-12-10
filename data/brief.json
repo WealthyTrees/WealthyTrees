@@ -3,109 +3,125 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,963",
-   "change": 0.16
+   "value": "25,719",
+   "change": -0.83
   },
   {
    "name": "SENSEX",
-   "value": "84,493",
-   "change": 0.02
+   "value": "83,968",
+   "change": -0.52
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,805",
-   "change": 0.08
-  },
-  {
-   "name": "CRUDE WTI",
-   "value": "$81.8",
-   "change": -0.32
-  },
-  {
-   "name": "USD/INR",
-   "value": "92.43",
-   "change": 0.0
-  },
-  {
-   "name": "S&P 500",
-   "value": "7,258",
+   "value": "3,802",
    "change": 0.01
   },
   {
+   "name": "CRUDE WTI",
+   "value": "$82.9",
+   "change": 1.07
+  },
+  {
+   "name": "USD/INR",
+   "value": "92.66",
+   "change": 0.25
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,250",
+   "change": -0.11
+  },
+  {
    "name": "NASDAQ",
-   "value": "24,063",
-   "change": 0.16
+   "value": "24,133",
+   "change": 0.29
   },
   {
    "name": "DOW",
-   "value": "50,735",
-   "change": -0.01
+   "value": "50,332",
+   "change": -0.8
   }
  ],
  "items": [
   {
-   "category": "US Markets",
-   "title": "US Federal Reserve Lifts Interest Rates to 4.00%-4.25%",
-   "summary": "In its final meeting of the year, the United States central bank unanimously voted to increase benchmark overnight interest rates by 25 basis points to a range of 4.00% to 4.25%. Federal Reserve officials pointed to persistent inflationary pressures as the primary driver behind the move, signaling that further increases could occur next year. This policy decision impacts global liquidity, borrowing costs, and foreign capital flows into emerging markets like India.",
-   "why": "US monetary policy dictates global borrowing costs and influences foreign institutional investor flows into domestic equities.",
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street Ends Mixed as Tech Gains Offset Flat Indices",
-   "summary": "Major Wall Street indices finished on a mixed note following the central bank's policy announcement and accompanying commentary about future rate paths. While the Dow Jones Industrial Average and the S&P 500 closed virtually flat, the tech-heavy Nasdaq advanced on support from semiconductor and major technology shares. Investors digested the updated economic projections and hints of additional policy tightening slated for the coming year.",
-   "why": "Performance of major global indices shapes investor sentiment and sets the opening direction for Asian markets.",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVkFKa1JfOGZqdGVsQ3JmT3E1UDk5RUtMazlYTlg3eHZyNXhLWjR5Nl9STFUzajIyVkVBYU10S0RNdDZFeHM1b2ZKNEI5LXlLQW9yVzI2YWJsU3VoU3JIbEpXSlpCZEZwQmlVSW9JdEpGMGxQSjZVaVJLMGFBRU82aWlKTlBUbzdDNjZJbjdyT3d6WkRnU3NpNkVPQ2x6b0E5VWE2NmdSTGRvajUzei1VQ3JONTZOUURFWXcydHhEY0haakhfazhyRXB5WkNWd3FleXU2TnJvajB6S2FBUlRXRA?oc=5"
+   "category": "Economy",
+   "title": "US market opens lower after inflation data fuels rate-hike bets: Stock Market",
+   "summary": "US market opens lower after inflation data fuels rate-hike bets: Stock Market Live Update",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms"
   },
   {
    "category": "Economy",
-   "title": "Asian Development Bank Upgrades India Growth Forecast to 7.1%",
-   "summary": "The Asian Development Bank has revised its gross domestic product growth projection for India upward to 7.1% for the current fiscal year. This optimistic revision comes despite ongoing global economic headwinds and warnings regarding domestic retail price pressures. Robust internal consumption and favorable demographics continue to underpin the country's long-term expansion trajectory relative to other major global economies.",
-   "why": "Independent macroeconomic forecasts help investors gauge the fundamental health and growth momentum of the domestic economy.",
-   "source": "Rediff MoneyWiz",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb05zMnNWdHFPaE9pSGhfUk1vVlRNSDgwcFBGWnd6RG05YXJHZEota2xuc1FET3M5NnhfcG41QXBqSUYxV0Z1R0xBdkpXVFhKeHl6QndYZWhwQld0bjBfTGhud3lXNGlnOTUxWjk3RUl6c1pyX0lVX3htT180aEFYZ1lfcXloRXVRNThhcy1wWlJmdUJQZjkxd0NNYnNlZmdCQUJSR0ZEMlVxUEdzU0hFM21n0gG3AUFVX3lxTFBoVHNPRnpLQ3RGbmNFUkFSRVVGbWV1VlRKLVVUOEYwNUlzSk80UmN4T1RUTWFuR2h2enRIaEhHbnhYamxQVTRFUlhrSmxLMTlncjVxNEdHX2NvQ1NtM2o1R19BSEtsQ0hZemdGRURicHQxaFVnRlRGTnlqRzVIQ1dadE5vREJvNlJYczZ4WEhyWTVDYVZTcWdOVXRsWml6eC13djVUWFliLTJPTEtkNWF0d2ZOTjRVQQ?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "November Retail Inflation Projected to Breach RBI Tolerance Band",
-   "summary": "Market estimates suggest that India's retail inflation rate will climb to 6.3% for the month of November, pushing it above the central bank's upper tolerance threshold. Persistent price increases in essential consumer goods and food items continue to challenge policymakers tasked with maintaining price stability. Sustained high inflation limits the central bank's ability to lower borrowing costs and influences fixed-income yields.",
-   "why": "Retail inflation metrics directly dictate central bank monetary policy adjustments, interest rate directions, and consumer purchasing power.",
-   "source": "Moneycontrol.com",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNDJxOVM1U2x3NDRzc0lHT2hkMWNCVndwRXQxVTMxSTAtU1VZNkZlWGN4UkxiSkp4NXp4Sm9NenlSV3hMX05TclFMWExlbm43YUNRVk9hZUZKdDg2VHFGNGljejRvdEw1S0xsOWpIMGc1V3pSRTAteUQzWDNJYURpc3VTQ18xSmNPM2ViOUFWaGMtSFdNVWhncnYtbURjM1NIWXBhN0tCQmNJTk1EdmRzcmF0b1F1Q21PaU9TZ3FpWkNvQlRGSDYxcmVQTzhlcXo4V3A2M1ZmWk9waUg0cl9abkl1VEQ1YXg1WWl0QmROUmhka2tmN0pmYXA3NjU?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Domestic Benchmarks Advance as Nifty Settles Above 25,950",
-   "summary": "Indian benchmark indices registered gains during the trading session, with the Sensex rising over 100 points and the Nifty closing comfortably above the 25,950 mark. Market participants exercised caution as they awaited the crucial interest rate decision from the US Federal Reserve. Buying support in key sector constituents helped offset broader macroeconomic anxieties and sustained the recent positive market streak.",
-   "why": "Tracking daily index movements provides a clear picture of market breadth, risk appetite, and domestic investor sentiment.",
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmFoUm9GV09IeUZhbmtuM1BMMjFDU0NCaXJkWXMxNDh4TzBGNTloMElnQW5VMTFvekRNano3V3JNN0JmenpzOWxBc3FENkVCUXoyMmtrd3dGOVRTMTdtLU9hN1E0WFlMSUd3b2hPd2tQLWQyN1d1MTVTU05IbFgzSTd4VW4zSWtkd2NybnVtNXMyLTl2Rl9YXzlJNnJSV21UWm93RkdLX2I2djNWQ1NXYzd0M3l3cktuNEt0bzZUMXR6czh1djAtM2FKdG0wbDlWZFZXYWRMZFJXSF9oT3lB0gHmAUFVX3lxTE5fZFJSbXNZX0RFUTlvZFJkRWV4VmlxZTUyY2hSUUI4eUdZcFpzYjhqNmFkdTdPN3M2X0x4NE5YRkpuSzB2X3ZpZm1ZMHlSQnlxSTBHdlV0aFYtY05UYW5MdVBsU0VRUl9zNTF1ODYzZFRJRk1YT3lBOVlaT1RxTnVVVDd6b2Y5Q05yand1LTVVRUZ1dHVEaTRHOHZWZTNRcDJ6ZkkyN2xXR3l5bTIwRzFoVldRYUtwNVNqVXN3WExzdmowVXJZemZZaERnX3hlZDNDYXhxQVFpNkVHM3p4TTVlaEFMWDB3?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Commercial Banks Hike Fixed Deposit Rates Following Repo Adjustments",
-   "summary": "Several major financial institutions have revised their retail fixed deposit interest rates upward following recent repo rate modifications by the Reserve Bank of India. Senior citizens can now secure returns of up to 7.75% across various maturity slabs offered by lenders such as Canara Bank and UCO Bank. These upward revisions give conservative savers higher nominal returns amid elevated retail inflation rates.",
-   "why": "Changes in deposit rates affect household savings behavior and dictate the cost of funds for commercial lenders.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1hBTFRFT0tJcXpwN2VlN1ZhVnF3dzFBNk1DeEFTdElDMEtiTFRZUVk3MUhMTEtxLUVPdkphMkRPYVpuVzRLQWc0dGFiT0wyWHNXZmtleWVNQXFxelIxZUJnMTl5QmlDa0pOZlVoZUJpdVBkZWJzbDlmaDk0T1FSRlpUVHBnZVN0YzNQbk1hbXJnTzlITkQyWHdqWkptWWZQWTloRHk3Vk42eTFxQmZuMEpuUE9WQ0djdUFseUcweHc1TlloVGxnOEZhWFk5eDdxVjlVLWJBZTc3WkNaV2I5c0lhLVU4ZlROaEVvdVB6VXFmT0lCMUFab2RfTkcxNWtFMFBv0gGIAkFVX3lxTE4xS05CZWVsUHpYVEVuZjF2b2xFODRrdG9fWnpIZGhOTEE2SFdEVDFCc1BSWmYxODc5Y2dtQUJmN0xrNmtLZHFIZ3phamZQVl9BV2VRV0oyZVlVMFJGekVFcXI3MDlyRG8xT2ZWQmlFRDlfbUY2bzRJTWlaanNnaEtpMTBnUWRFR3ptZDQtTDFvSGFxTlJDZ3ExLW1FWlFJdWEwUFFFNnRMcWFWdWVTbENNUmJMSGJzS01SUDBWVnVENmh1OF9vbEpUcTFjWW9xSUZqSklsVXN2OFgzVzVrY0FMVlNpYmVOdlZrZFNKeFQ0SkRtbGRudEVrSWluVFEzQnFuaDE2Tl9VOA?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "FY27 Balance of Payments Surplus Projected at $75 Billion",
-   "summary": "Projections indicate that India's balance of payments surplus will reach $75 billion for the 2027 fiscal year, bolstered by resilient external accounts. This substantial foreign currency buffer is anticipated to provide structural stability to the local currency against external shocks and global dollar strength. A healthy external surplus reflects strong capital inflows relative to the country's current account deficit.",
-   "why": "The balance of payments measures a country's trade and financial transactions with the world, directly influencing currency stability.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSmdMMzhmbkQyT0JDTThfUFR6Q0xYZmRrYUFpSG9mdUtVYkVzRnJjOGx0dWZkYUNiVDlpU3RYY0EtUy1YcFlzczd5NTZBWmV0SWRoSDBSQ2JLODE0ZFlISG53MUZHUWt6dDI4eXVwOWVST3lPaUp4d0E5VDdrMnhjVVZnM1hreUpzaUFrVVprQno5OUwzTTNNOFBUX0xGcWJKZHd2UV9NVFdxTHA5VHNHdWFaVEJNQzRERHJCaU9UTDloT3Q5SE5WeThxTXhWVWtWTWZEQ2YxaUhSUXd5Q2Q3cGdXSzE4SWNxUXNVaDh30gHnAUFVX3lxTE1tTmtWMTFiQ0ZFLXMzQ3ozWXhwOWNJYVJadi03ay1FS0VER3hoWFNfdkJ1LUNqSUhSTGpqdjlreXoxaDlJT2piQ1lIOHNBQVNwXzZ1Z3NRY3d1Tkh5QzIwN1NsTkZnSGdZcDN6d0d6dVVTeGVMbmw2TV9iSV95MVNFcEJSZWFxMEI3d0VLakJnTGIxR1dFTUpBUWxuaWdfS0FHYVI2NGNNR2Qwb2F5U2J5RE9nVFQtVDItanlPOTZHdENMdHBaczRLcDVzM011LUI2bDBKZVRFNmVfTVF3QndSNkNSeERMYw?oc=5"
+   "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As",
+   "summary": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate  NDTV",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2M4NFhWakhkMGkxVUdTVUoydUxZZnlNX0MzeENqOGI4YnNvRFJNVkd1STBubVVUV3lUN2NPN000OFRQQUZLem10MFNsNUh0Q1VJY1VfUFk2Yi0xdlcyLV9ia0hzbGM5OFJTc2daZ1R0T0JzLWZUR2VCcXNPcG5kVHYtdGNaZzdOZUtPbl9YTEVJaXNEa0hDTHFzaUtUR29DQllRVjE2Q2pTYzNBV0dQd3dCdjhsU1pXTXlWMmVlbjRzYjQwZE5KQjZ3ZFZhVFIxTG5saXk0VdIB3wFBVV95cUxNcUxFTmk3bWRhMWE4SndzOUZVcW1JbWp3TVM0XzhibEJmeXhnMTZ0eG5KNzF3Z1ZUWXFwZVhWZXRqQ2VJcG9VSGdZRTFMOEMwdGJlX3dFcms2elJoMUEzSHJkOUg3Uk5JNTI3U183d1VtMUNyN0JmbFpFUDdGWS1FRVppVUdJdDNYaEtNVUpxTjcyQnlSVGNVZ2ZNQTJRd0stWHZ6TXFjazAyTmc0SXV3aVljYVRiU3JTTEZGbnE2NzB2Y1M2bWI1Rzk0NElXUXEyazZXdGRFb1U4endPVEo0?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Gold Prices Pull Back From Three-Week Highs After Fed Action",
-   "summary": "Domestic and international gold prices experienced a downward correction after touching a three-week peak prior to the central bank's policy announcement. Investors evaluated the implications of the US Federal Reserve's rate hike and accompanying commentary regarding future monetary tightening. Precious metal valuations remain sensitive to shifts in global interest rates and currency valuations.",
-   "why": "Gold serves as a traditional hedge against inflation and currency depreciation, making its price trends vital for asset allocation.",
+   "title": "Gold price forecast: Can bullion rally to ₹1.36 lakh/10g after US Fed",
+   "summary": "Gold fell after the US Federal Reserve raised interest rates by 25 basis points, but technical indicators point to a possible recovery. FXEmpire analyst Bruce Powers sees upside targets at $3,849,…",
+   "why": "Energy and metal prices move first, and the rest follows.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-bullion-rally-to-rs-1-36-lakh-10g-after-us-fed-rate-hike-fxempire-identifies-3-upside-targets-11796899274060.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for",
+   "summary": "In terms of GOI notification F.No. 4(7)-B(W&amp;M)/2019 dated May 30, 2019 (SGB 2019-20 Series I - Issue date June 11, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be…",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street Highlights: S&P 500, Nasdaq Erase Post-Fed Losses As Bond Yields",
+   "summary": "Wall Street Highlights: S&P 500, Nasdaq Erase Post-Fed Losses As Bond Yields Fall  NDTV Profit",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORHgzMkwwR0Q4U0U5WGZCTzg2UVFac3VyTTlYcVZRZVA4RE9ESE5qdEIzdDVvQ3FmS1VtUEZrSnhWdU15ak8zMVNJd2VqZ19mcTlTMmZPWWZnMEVESzFxaGppMzFyVjdPLUlWanZub25qQnF5YXd3OGVEVjZsd3IyMkpyanNobUYwOWt5OVZjbFFMUzlMNzk0OXl2eVJ6QWVKSDVKYi1veEk5YVVpbk1DVEFwM3ZIX0F0a1RLcGFsYknSAcgBQVVfeXFMUDUzZDh6di1wMjFtRmZ5bEtlSWZldm9sWFFiZUU0R3FNYTR3Qm83NVJCcFpzby1WYmVXQTB1SmVXMXZ1MUlGak9lamFtVFVxNjdTc1hGVWNSVWlSa1JUMjRCRzhxSFh0QW4wTUhqUzNMZnNSbi1UV1hFdy1jcEMwTXZfNlhjQW1Zdmc5bHp4aWl2TXBJZG9jR1M3b1Q1cTlVQjdFczZtMzZ5U0hXaFJKMTlMRXpDV2VkYzVTaC1vZm9nY3ktZS1CUWI?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State",
+   "summary": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)  Benzinga",
+   "why": "US trading often leads the next morning in India.",
+   "source": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHg3SzJ4S1pKY1dkYURKaUxZR1d2MXM0NFVBdjdxN2F3MjB2ZGVfY1JZXzdYckJfRThvVFR5Q3ZEM1RrdXZ6elZwM2NPLUJGb0FEbkZ0R2ZqWXpQTkJ6QXBrU2duT1ZYSW1CdXZvMDFpVVppV2hEZWh3UzU0bmNlTWpTTy1pS1NEMDVIU19KS2VEZ1FsdVhGWjUtTWJLbURhN1FfN0Q2M21Ldw?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth",
+   "summary": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with PSUs contributing nearly a third. Motilal Oswal sees banks, FMCG and IT stocks emerging as potential wealth…",
+   "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-from-3-week-high-as-markets-assess-fed-decision/articleshow/136608934.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Ashiana Housing inks pact to build senior living homes with Rs 1k",
+   "summary": "The joint development agreement was signed with Bengaluru-based landowners. The company will share the developed area with landowners.",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/ashiana-housing-inks-pact-to-build-senior-living-homes-with-rs-1k-cr-revenue-potential-in-bengaluru/articleshow/136623813.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Simpliwork rents 3.5 lakh sq ft office space from Tata Realty",
+   "summary": "Kunal Walia, CEO of Simpliwork Offices, said, \"The opportunity in India's managed office market is no longer just about businesses wanting shorter commitments or ready-made offices. It is about a…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/simpliwork-rents-3-5-lakh-sq-ft-office-space-from-tata-realty/articleshow/136623743.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Indian bonds inch lower ahead of new 10-year note supply",
+   "summary": "The market turned cautious ahead of New Delhi's 340 billion-rupee ($3.68 billion) sale of the new 10-year note on Friday, as the auction cutoff yield will be key to whether the bond rally resumes,…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-inch-lower-ahead-of-new-10-year-note-supply/articleshow/136623480.cms"
   }
  ]
 }
