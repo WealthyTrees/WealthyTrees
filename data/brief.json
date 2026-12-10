@@ -1,5 +1,5 @@
 {
- "date": "Thursday, 10 December 2026",
+ "date": "Friday, 11 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -13,13 +13,13 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,802",
-   "change": 0.01
+   "value": "3,710",
+   "change": -0.96
   },
   {
    "name": "CRUDE WTI",
-   "value": "$82.9",
-   "change": 1.07
+   "value": "$81.3",
+   "change": -0.76
   },
   {
    "name": "USD/INR",
@@ -28,100 +28,92 @@
   },
   {
    "name": "S&P 500",
-   "value": "7,250",
-   "change": -0.11
+   "value": "7,047",
+   "change": -2.91
   },
   {
    "name": "NASDAQ",
-   "value": "24,133",
-   "change": 0.29
+   "value": "23,334",
+   "change": -3.03
   },
   {
    "name": "DOW",
-   "value": "50,332",
-   "change": -0.8
+   "value": "49,149",
+   "change": -3.13
   }
  ],
  "items": [
   {
-   "category": "Economy",
-   "title": "US market opens lower after inflation data fuels rate-hike bets: Stock Market",
-   "summary": "US market opens lower after inflation data fuels rate-hike bets: Stock Market Live Update",
-   "why": "Policy and economic news shape rates and the rupee.",
+   "category": "Equity",
+   "title": "AU Small Finance Bank Completes Expanded Institutional Share Sale",
+   "summary": "AU Small Finance Bank has raised six thousand crore rupees by issuing shares to institutional buyers. The lender originally intended to gather four thousand crore rupees, but increased the issue size following strong buyer interest. Capital gathered through this qualified institutional placement will serve to reinforce the lender's financial buffers. This transaction demonstrates how commercial banks obtain growth funding directly from mutual funds and global asset managers without conducting a public offering.",
+   "why": "A qualified institutional placement allows listed firms to secure substantial equity capital rapidly, strengthening balance sheets without lengthy retail subscription processes.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms"
   },
   {
-   "category": "Economy",
-   "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As",
-   "summary": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate  NDTV",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "NDTV",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2M4NFhWakhkMGkxVUdTVUoydUxZZnlNX0MzeENqOGI4YnNvRFJNVkd1STBubVVUV3lUN2NPN000OFRQQUZLem10MFNsNUh0Q1VJY1VfUFk2Yi0xdlcyLV9ia0hzbGM5OFJTc2daZ1R0T0JzLWZUR2VCcXNPcG5kVHYtdGNaZzdOZUtPbl9YTEVJaXNEa0hDTHFzaUtUR29DQllRVjE2Q2pTYzNBV0dQd3dCdjhsU1pXTXlWMmVlbjRzYjQwZE5KQjZ3ZFZhVFIxTG5saXk0VdIB3wFBVV95cUxNcUxFTmk3bWRhMWE4SndzOUZVcW1JbWp3TVM0XzhibEJmeXhnMTZ0eG5KNzF3Z1ZUWXFwZVhWZXRqQ2VJcG9VSGdZRTFMOEMwdGJlX3dFcms2elJoMUEzSHJkOUg3Uk5JNTI3U183d1VtMUNyN0JmbFpFUDdGWS1FRVppVUdJdDNYaEtNVUpxTjcyQnlSVGNVZ2ZNQTJRd0stWHZ6TXFjazAyTmc0SXV3aVljYVRiU3JTTEZGbnE2NzB2Y1M2bWI1Rzk0NElXUXEyazZXdGRFb1U4endPVEo0?oc=5"
+   "category": "Equity",
+   "title": "Tata Sons Informs Central Bank Regarding Potential Public Listing Timetable",
+   "summary": "Tata Sons has informed the Reserve Bank of India that it plans to list its shares within one hundred and eighty days after obtaining shareholder consent. The company's leadership team approved a formal resolution on November 30 to align with central bank regulatory guidelines. However, executing this listing roadmap remains dependent on securing necessary approvals from its equity owners. This communication addresses compliance requirements mandated for large holding entities categorized under the regulatory framework.",
+   "why": "Tracking how prominent parent conglomerates transition toward public listing helps beginners understand regulatory adherence and corporate governance obligations.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Venture Funds Divest Substantial Holding in Brokerage Platform Groww",
+   "summary": "Venture capital investors Sequoia Capital and Peak XV Partners completed significant share sales in online discount broker Groww through stock exchange block windows. Stock exchange filings revealed that the combined transaction was valued at 23.12 billion rupees, representing approximately 249.23 million dollars. These coordinated transactions permit early financial backers to liquidate large equity blocks directly to other institutional buyers. The activity highlights regular secondary market transfers where institutional founders rebalance portfolio holdings.",
+   "why": "Block deals allow significant stakeholders to transfer massive share volumes in dedicated trading windows without creating abrupt price swings in open regular trading.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms"
   },
   {
    "category": "Commodity",
-   "title": "Gold price forecast: Can bullion rally to ₹1.36 lakh/10g after US Fed",
-   "summary": "Gold fell after the US Federal Reserve raised interest rates by 25 basis points, but technical indicators point to a possible recovery. FXEmpire analyst Bruce Powers sees upside targets at $3,849,…",
-   "why": "Energy and metal prices move first, and the rest follows.",
+   "title": "Crude Oil Prices Waver Under Ample Supplies and Currency Strength",
+   "summary": "International crude petroleum prices traded in an uneven fashion during quiet market sessions as competing factors influenced sentiment. Rising product availability and an appreciating American dollar counterbalanced market worries that escalated Middle Eastern clashes could interrupt fuel transit lines. Consequently, energy traders reoriented their focus from regional supply conflicts toward broad economic measurements and currency trends. This interaction illustrates how currency valuations and inventory balances directly constrain raw commodity price movements.",
+   "why": "Crude pricing heavily affects importing nations, where elevated fuel costs can expand trade deficits and generate imported consumer price inflation.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-bullion-rally-to-rs-1-36-lakh-10g-after-us-fed-rate-hike-fxempire-identifies-3-upside-targets-11796899274060.html"
+   "url": "https://www.livemint.com/market/oil-drifts-as-investors-shift-focus-to-macroeconomic-signals-11796935641055.html"
   },
   {
    "category": "Commodity",
-   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for",
-   "summary": "In terms of GOI notification F.No. 4(7)-B(W&amp;M)/2019 dated May 30, 2019 (SGB 2019-20 Series I - Issue date June 11, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be…",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174"
+   "title": "Soybean Prices Climb While Corn Declines Following Agricultural Trade Data",
+   "summary": "Global agricultural commodities diverged following the release of international shipment estimates by trade monitors. Soybean prices advanced on the back of solid purchasing interest from overseas importers. Meanwhile, corn values dropped sharply after the United States Department of Agriculture reduced its official export outlook for the grain. These uneven performances illustrate how government balance sheet revisions and fluctuating foreign consumption immediately shift pricing dynamics across worldwide agricultural commodity exchanges.",
+   "why": "Agricultural contracts respond swiftly to export projections, as international inventory shifts govern raw food and feed prices across global trade channels.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/soybeans-gain-on-export-demand-corn-tumbles-as-usda-cuts-us-export-view-11796933113942.html"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Highlights: S&P 500, Nasdaq Erase Post-Fed Losses As Bond Yields",
-   "summary": "Wall Street Highlights: S&P 500, Nasdaq Erase Post-Fed Losses As Bond Yields Fall  NDTV Profit",
-   "why": "When Wall Street moves, world markets notice.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORHgzMkwwR0Q4U0U5WGZCTzg2UVFac3VyTTlYcVZRZVA4RE9ESE5qdEIzdDVvQ3FmS1VtUEZrSnhWdU15ak8zMVNJd2VqZ19mcTlTMmZPWWZnMEVESzFxaGppMzFyVjdPLUlWanZub25qQnF5YXd3OGVEVjZsd3IyMkpyanNobUYwOWt5OVZjbFFMUzlMNzk0OXl2eVJ6QWVKSDVKYi1veEk5YVVpbk1DVEFwM3ZIX0F0a1RLcGFsYknSAcgBQVVfeXFMUDUzZDh6di1wMjFtRmZ5bEtlSWZldm9sWFFiZUU0R3FNYTR3Qm83NVJCcFpzby1WYmVXQTB1SmVXMXZ1MUlGak9lamFtVFVxNjdTc1hGVWNSVWlSa1JUMjRCRzhxSFh0QW4wTUhqUzNMZnNSbi1UV1hFdy1jcEMwTXZfNlhjQW1Zdmc5bHp4aWl2TXBJZG9jR1M3b1Q1cTlVQjdFczZtMzZ5U0hXaFJKMTlMRXpDV2VkYzVTaC1vZm9nY3ktZS1CUWI?oc=5"
+   "title": "Federal Reserve Lifts Benchmark Policy Rate to Four Percent Range",
+   "summary": "The United States central bank pushed its benchmark lending rate higher into a range of 4 to 4.25 percent. Policymakers opted to lift borrowing expenses even while observing weakness in domestic labor conditions, noting that price inflation remains elevated. Central bank guidance pointed to the prospect of further rate increases on the horizon. This hawkish monetary adjustment pushed American equities downward as equity traders priced in higher prolonged corporate borrowing costs.",
+   "why": "Changes in American interest rates influence global capital flows, often prompting foreign portfolio investors to adjust exposure in emerging markets like India.",
+   "source": "Upstox",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeW5haEVNcTRCdERnZG5HX2U5bUhYRG9DaDBYZ092a1V6ZzBUVzNRb3prLXdvdUZZbzlIUW9MOVhXWjYtUzQxVmRYM0JiNUJLMk51TUZUY19LbERURFpvSWpDSEtoNjJZano4NnhKcVE2bWdDQmRrekhUY0QzOHZQZEk0U283MUpmaEpzWk9JWWI5WGFST1Y0SFoxazllZU9PdER2SjgwRXRadUhOOEt5RFZwVHpYaW0yODhkREpGMk9xekJRTXlGb3JFbEh5RmxtdDd3NnJlNTBjdTFxWDhuRHFBRGpacGtHdGx3RVJ0WlFJTW1JZjduT25qLURPQQ?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State",
-   "summary": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)  Benzinga",
-   "why": "US trading often leads the next morning in India.",
-   "source": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHg3SzJ4S1pKY1dkYURKaUxZR1d2MXM0NFVBdjdxN2F3MjB2ZGVfY1JZXzdYckJfRThvVFR5Q3ZEM1RrdXZ6elZwM2NPLUJGb0FEbkZ0R2ZqWXpQTkJ6QXBrU2duT1ZYSW1CdXZvMDFpVVppV2hEZWh3UzU0bmNlTWpTTy1pS1NEMDVIU19KS2VEZ1FsdVhGWjUtTWJLbURhN1FfN0Q2M21Ldw?oc=5"
+   "title": "US Securities Regulator Proposes Revisions to Broker Messaging Record Rules",
+   "summary": "The Securities and Exchange Commission is advancing measures to reform compliance standards governing mobile messaging across brokerage operations. Regulators plan to diminish obligations requiring investment firms to archive every communication sent by financial advisers across personal messaging platforms such as WhatsApp. Previously, strict recordkeeping mandates generated substantial compliance expenditures and regulatory penalties across major financial houses. The proposed adjustment aims to modernize surveillance expectations while reducing operational burdens for market intermediaries.",
+   "why": "Recordkeeping regulations ensure market transparency and auditability, though regulatory revisions can alter operational costs and internal compliance practices for brokerage institutions.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/wall-street-whatsapp-retention-rules-to-get-sec-overhaul-11796930634542.html"
   },
   {
-   "category": "Equity",
-   "title": "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth",
-   "summary": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with PSUs contributing nearly a third. Motilal Oswal sees banks, FMCG and IT stocks emerging as potential wealth…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms"
+   "category": "Economy",
+   "title": "India Balance of Payments Deficit Reaches Over Twenty-One Billion Dollars",
+   "summary": "Preliminary macroeconomic data released by the central bank showed that India registered a balance of payments deficit of 21.1 billion dollars for October. This ledger tallies all cross-border financial and commercial transactions between domestic residents and the rest of the world. A expanding shortfall indicates that foreign exchange outflows exceeded inflows during the monthly recording period. Monitoring these foreign currency accounts helps policymakers determine pressure on domestic reserves and the exchange value of the rupee.",
+   "why": "The balance of payments reflects national external financial stability, directly influencing central bank reserve management and domestic currency stability.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVEtHYkhURUJvQnJXc1N6MWhjOXR6UTlKN0IwYlREa1hPN19UazNJQnVKTl93ZVpPOHdrczJwLVlxY0ZXWGVPUXVyYjVxLU1yaHhndzFQdkhVV21pNDZBNlNFNGRtamprME1wRE5KdDl2cnNOUUlsand4Y1FncndKQVNvUm1qekxzMG4xdjdOWDFlQzVQTDhxQ1BQUmxBMmYzWDRkZXZxeTZTN3E1Wkpia0d1RmVIZnFRZF81a3BqX2JhbXBvdDVlcmJtYVBPb291dU1zUklPbERDRFFTZklPOWcwVHA2NEJQbjFv0gHkAUFVX3lxTE1sTk5ReE5xMkl4TC1yM2RzUzJoTENyZVJkQS1YaUlmLVpTdzllOEdNYnYzVVBzal9tdkREd3RWVWtVOVV3WmxWNzFwQmlFNGdQOURfYjZpWFhJd1FhamppMEVfSDlFcnlnZnFfeWtRbEE2ZkFLZC1VTktxYkRQWXJLRTNiSmdhU2lxT1M0aU9TdTQxRnNlQTJKTXJKNXdXQkZDTlNVVDFGa2N4bS1hR09jMVNuUk5obC05RUtYWnlxc3FudUFjWE1VRTlXMGYxTF95ZVNXd3pxWnRtN0lkcTQwV2Q2bA?oc=5"
   },
   {
-   "category": "Equity",
-   "title": "Ashiana Housing inks pact to build senior living homes with Rs 1k",
-   "summary": "The joint development agreement was signed with Bengaluru-based landowners. The company will share the developed area with landowners.",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/ashiana-housing-inks-pact-to-build-senior-living-homes-with-rs-1k-cr-revenue-potential-in-bengaluru/articleshow/136623813.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Simpliwork rents 3.5 lakh sq ft office space from Tata Realty",
-   "summary": "Kunal Walia, CEO of Simpliwork Offices, said, \"The opportunity in India's managed office market is no longer just about businesses wanting shorter commitments or ready-made offices. It is about a…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/simpliwork-rents-3-5-lakh-sq-ft-office-space-from-tata-realty/articleshow/136623743.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Indian bonds inch lower ahead of new 10-year note supply",
-   "summary": "The market turned cautious ahead of New Delhi's 340 billion-rupee ($3.68 billion) sale of the new 10-year note on Friday, as the auction cutoff yield will be key to whether the bond rally resumes,…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-inch-lower-ahead-of-new-10-year-note-supply/articleshow/136623480.cms"
+   "category": "Economy",
+   "title": "Major Indian Lenders Increase Term Deposit Rates Following Policy Tightening",
+   "summary": "Several commercial banking institutions, including ICICI Bank, Canara Bank, and Federal Bank, have lifted returns offered on fixed deposits. This upward adjustment follows the Reserve Bank of India's recent decision to raise its key repo rate by 50 basis points. When the monetary authority lifts official benchmarks, retail lenders pass on higher financing expenses to borrowers while enhancing deposit returns to attract savings. The revised structures provide conservative household investors with improved yields on newly locked term deposits.",
+   "why": "Transmission of policy rates into fixed deposit yields illustrates how central bank monetary decisions directly impact returns for everyday household savers.",
+   "source": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPU053VFBHMEJOOW5HS0hDMGVseWliTnlSRWVncFN3ejBiS2pnd1NhaU05TWxWLWQ1QnBEU0JuRjBWLXY3TTV5Rk1WWlpuQ29HM0Z4aVBOdVRuMWNfSWVmd3VkWklDeGw0ZXNXYTBJb0xTNEl4dWJsUXk3MV94S19SS1h6Q19EUGw1VHFxeUo5OHM5YkFybk1vY2swTHNIX2p0MXZVc3M2bEtHeVlWZy1BanVobU4yNDVaalRUQ2syamJ1dVFDbmVYdG5zd3Q3ZzY3NDVKNmJqRXgxaGF4ckdORjg1WUY0NWFiVmFKbXlnaXgtX0Y1aU9kMHlmZ3R4VWNDRmtTRGpNckPSAY4CQVVfeXFMUHpESHl6OURFUnJCalFQV0ZIMXZaVC0wQXRjRWs0TzlDREZWZENjX1lMMVp1a3RDR0t6S2o3cDR5cWlvWnE1X0RZcHczVEJkbTQ4Z2FYd0V2MjVQMUU3NlByTHRrLTVwMDNPWHBZNzl2dGJJbUdnWXExeFhHT0xtaW56T2taRmdhWDRXZE9FUmo0SkdnSTR4NjRJQ0ZsUVVubkpLNFJHanl6WkEtOFJOVkhoaUhIVDRoS010czBoak5uSTZHUkY2NFZLcnFiTGpxWm1zcVhjQ1BBbTFLWlQzMGVlWmtndUlTbEh0X0g4ODVTTUY1SmFMVG5XV0Z3blZkM2NnWkl0aHRqMGN3Qjh3?oc=5"
   }
  ]
 }
