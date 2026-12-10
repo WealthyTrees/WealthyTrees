@@ -5,7 +5,7 @@
   if (!ol || !bar) return;
   ol.className = "chat";
 
-  var stories = [], topic = "All", seen = {}, firstDraw = true, open = {}, xp = {}, loaded = false;
+  var stories = [], topic = "All", seen = {}, firstDraw = true, open = {}, loaded = false;
 
   /* The card bud + pop-up styles travel with this file, so a stale cached
      homepage can never leave the buds unstyled (an empty gold box). */
@@ -164,14 +164,12 @@
     });
     if (hasAI) {
       var acts = el("div", "sp-acts");
-      var sm = el("div", "sp-simple"); sm.hidden = !xp[id];
+      var sm = el("div", "sp-simple");
       sm.append(el("b", "", "Explain simply"), el("span", "", s.simple));
       if (s.term && s.meaning) { var tp = el("p", "sp-term"); tp.append(el("b", "", s.term), document.createTextNode(" \u00B7 " + s.meaning)); sm.append(tp); }
-      var b1 = el("button", "sp-more", xp[id] ? "Hide \u25B4" : "Explain simply \u25BE"); b1.type = "button"; b1.setAttribute("aria-expanded", String(!!xp[id]));
-      b1.onclick = function () { var on = sm.hidden; sm.hidden = !on; xp[id] = on; b1.setAttribute("aria-expanded", String(on)); b1.textContent = on ? "Hide \u25B4" : "Explain simply \u25BE"; };
       var b2 = el("button", "sp-more", open[id] ? "Hide sources \u25B4" : "Sources \u25BE"); b2.type = "button"; b2.setAttribute("aria-expanded", String(!!open[id]));
       b2.onclick = function () { var on = det.hidden; det.hidden = !on; open[id] = on; b2.setAttribute("aria-expanded", String(on)); b2.textContent = on ? "Hide sources \u25B4" : "Sources \u25BE"; };
-      acts.append(b1, b2); bub.append(acts, sm, det);
+      acts.append(b2); bub.append(sm, acts, det);
     } else bub.append(det);
     main.append(meta, bub); li.append(main);
     return li;
