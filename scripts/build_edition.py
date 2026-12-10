@@ -16,6 +16,11 @@ items = brief["items"]
 items = [i for i in items if (i.get("summary") or "").strip() and i["summary"].strip() != (i.get("title") or "").strip()]
 DH_DATE = "2026-11-06"
 DW_DATE = "2026-11-07"  # Diwali weekend special: front page gets Diwali animation + Learn promo
+FW_DATE = "2026-12-11"  # Fed Week tab: Edition 34 only, one day (closes by itself)
+FW = TODAY == FW_DATE
+OF = 6 if FW else 5          # footer "PAGE n OF ..." — 6 on Fed Week day, else 5
+SL_P = 6 if FW else 5         # Sprout's Lesson page number (last page)
+SL_G = 5 if FW else 4         # Sprout's Lesson tab index (data-go)
 DH_ITEM = {"category": "Equity", "title": "Happy Dhanteras: why India buys gold today",
  "summary": "Dhanteras, also called Dhantrayodashi, falls on the thirteenth day of the waning moon in the month of Kartik, and opens the five days of Diwali. The name joins \u2018dhan\u2019, wealth, with \u2018teras\u2019, thirteen. Families traditionally mark the day by bringing home something new \u2014 often gold, silver or a utensil \u2014 as a sign of prosperity for the year ahead.",
  "why": "Festival days move a lot of gold buying, so the tradition behind the headlines is worth knowing first. A custom is not a market signal, and this paper never treats it as one.",
@@ -72,7 +77,7 @@ def story(i, w=True):
 def page(n, tag, head, body, title):
     return (f'<section class="pg" id="p{n}" data-title="{e(title)}"><div class="bar"><b>THE 9:15</b><span>{e(edno)}</span></div>'
             f'<div class="in"><small class="tag">PAGE {n} · {tag}</small><h2>{head}</h2>{body}</div>'
-            f'<footer><span>wealthytrees.online · PAGE {n} OF 5</span><span>EDUCATION ONLY · NOT INVESTMENT ADVICE</span></footer></section>')
+            f'<footer><span>wealthytrees.online · PAGE {n} OF {OF}</span><span>EDUCATION ONLY · NOT INVESTMENT ADVICE</span></footer></section>')
 
 d0, d, n, x = dt.date(2026, 10, 27), now.date(), 0, dt.date(2026, 10, 27)
 while x <= d:
@@ -89,6 +94,8 @@ stamp = "Closing prices · " + (dt.date.fromisoformat(_n["d"]).strftime("%a %d %
 eq, ec, cm, us = by("Equity"), by("Economy"), by("Commodity"), by("US Markets")
 lead = eq[0] if eq else items[0]
 inside = [(2, "MARKETS", (eq[1:] or [lead])[0]), (3, "INDIA &amp; ECONOMY", (ec or [lead])[0]), (4, "COMMODITIES &amp; WORLD", (cm + us or [lead])[0])]
+if FW:
+    inside.append((5, "FED WEEK", {"title": "Fed Week: poora hafta, ek jagah"}))
 def _mod(t): return (t.get("learn") or "").split("#")[0].split("?")[0]
 _seq, _pool, _last = [], [], None
 for _k in range(max(n, 0) + 1):  # replay from Edition 0 so each day is new and never opens the same module two days running
@@ -128,7 +135,7 @@ lvl("Nifty 50", "Nifty 50 closed at {v} ({c:+.2f}%).")
 lvl("Sensex", "Sensex closed at {v} ({c:+.2f}%).")
 lvl("Crude WTI", "Crude (WTI) settled at {v} ({c:+.2f}%).")
 lvl("S&P 500", "Wall Street’s S&P 500 ended {c:+.2f}%.")
-btm = ('<div class="btm dx"><a class="bx" href="#p5" data-go="4"><small>SPROUT’S LESSON</small><h4>'+e(ex['title'])+'</h4><p>'+e(ex['intro'])+'</p><i>Page 5 →</i></a>'
+btm = ('<div class="btm dx"><a class="bx" href="#p' + str(SL_P) + '" data-go="' + str(SL_G) + '"><small>SPROUT’S LESSON</small><h4>'+e(ex['title'])+'</h4><p>'+e(ex['intro'])+'</p><i>Page ' + str(SL_P) + ' →</i></a>'
        '<div class="bx"><small>LATEST CLOSE</small>'+closetbl()+'</div>'
        '<a class="bx bg" href="#" data-wt-sub><small>GET IT FREE</small><h4>THE 9:15, every weekday morning</h4><p>Get it in your inbox every weekday morning. Free, learning only, no tips.</p><i>Subscribe free →</i></a></div>')
 LEARN_STRIP = """<a class="learn9" href="/pages/learn.html"><small>NEW TO MARKETS? · LEARN, FREE</small><h4>Start with Learn — 6 beginner modules, 23 short lessons, about 35 minutes</h4><p>Market basics, reading a company, key ratios, charts, RBI to portfolio, risk &amp; behaviour. Plain English, no tips, no predictions.</p><i>Start learning →</i></a>"""
@@ -139,7 +146,7 @@ p1 = (f'<div class="strip">{card("Nifty 50","NIFTY 50")}{card("Sensex","SENSEX")
       f'<p class="src">{(f'<a href="{e(lead["url"])}" rel="noopener">Source: {e(lead["source"])} →</a>' if lead.get("url") else f"Source: {e(lead.get('source', ''))}")}</p></div>'
       f'<aside class="fside"><div class="ins"><b>INSIDE TODAY</b>'
       + "".join(f'<a href="#p{p}" data-go="{p-1}"><i>PAGE {p}</i> {e(i["title"])}</a>' for p, t, i in inside)
-      + f'<a class="ex m-only" href="#p5" data-go="4"><i>PAGE 5 · SPROUT’S LESSON</i> {e(ex["title"])}</a></div></aside></div>'
+      + f'<a class="ex m-only" href="#p{SL_P}" data-go="{SL_G}"><i>PAGE {SL_P} · SPROUT’S LESSON</i> {e(ex["title"])}</a></div></aside></div>'
       + btm + (LEARN_STRIP if TODAY == DW_DATE else ""))
 DH_CSS = """.wt-dh-ep-mast{border-top:3px double #c9a227;padding:6px 12px 4px;text-align:center;background:linear-gradient(90deg,rgba(250,247,240,0) 0%,rgba(255,241,207,0.65) 50%,rgba(250,247,240,0) 100%);font-variant-numeric:lining-nums;opacity:0;animation:wt-dh-ep-fade 0.8s ease-out 0.05s 1 forwards;}
 .wt-dh-ep-badge{display:inline-flex;align-items:center;gap:8px;padding:3px 14px;border:1px solid #c9a227;border-radius:999px;background:linear-gradient(90deg,#fff6dc 0%,#ffe3a3 50%,#fff6dc 100%);color:#16241d;}
@@ -187,13 +194,206 @@ DW_MAST = """<div class="wt-dw-ep-mast" role="region" aria-label="Shubh Diwali">
     <svg class="wt-dw-ep-diya" viewBox="0 0 24 24" aria-hidden="true"><path class="wt-dw-ep-flame" d="M12 4c1.9 2.4 2.9 4.1 2.9 5.9a2.9 2.9 0 1 1-5.8 0c0-1.8 1-3.5 2.9-5.9z" fill="#ff7a00"/><path class="wt-dw-ep-flame" d="M12 6.6c1 1.3 1.5 2.2 1.5 3a1.5 1.5 0 1 1-3 0c0-.8.5-1.7 1.5-3z" fill="#ffd23e"/><path d="M3.5 12.5h17c0 3.6-3.8 6.2-8.5 6.2s-8.5-2.6-8.5-6.2z" fill="#b34a1a"/><path d="M3.5 12.5h17" stroke="#e8a33d" stroke-width="1.4" fill="none"/></svg>
   </div>
 </div>"""
+FW_CSS = """.gold-hero{background:linear-gradient(180deg,#fbf3d3,#f8ecc0);border:1px solid var(--gold);border-radius:12px;padding:1.1rem 1rem 1.2rem;margin:1.2rem 0}
+.gold-hero .gtag{display:block;font:700 .68rem Inter,sans-serif;letter-spacing:.16em;color:#9a7b12;margin-bottom:.35rem}
+.gold-hero h3{margin-bottom:.4rem}
+.gold-hero p{font-size:1rem}
+.gstats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.6rem;margin:.9rem 0}
+.gstat{background:#fffdf4;border:1px solid #e3d29a;border-radius:10px;padding:.7rem .5rem;text-align:center}
+.gstat small{display:block;font:700 .64rem Inter,sans-serif;letter-spacing:.08em;color:#5a6a60;text-transform:uppercase}
+.gstat b{display:block;font:800 1.3rem/1.25 "Playfair Display","Noto Serif",Georgia,serif;color:var(--g);margin:.15rem 0;font-variant-numeric:lining-nums}
+.gstat span{font:600 .78rem Inter,sans-serif;color:#5a6a60}
+@media(max-width:640px){.gstats{grid-template-columns:1fr}.gstat b{font-size:1.45rem}}
+table.fc{width:100%;border-collapse:collapse;margin:.9rem 0 .4rem;font-size:.95rem}
+.fc th{font:700 .66rem Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#5a6a60;text-align:left;padding:.45rem .5rem;border-bottom:2px solid var(--gold)}
+.fc th:last-child,.fc td:last-child{text-align:right}
+.fc td{padding:.5rem;border-bottom:1px solid #e3d29a;vertical-align:baseline}
+.fc td.bank{font-weight:700}
+.fc td.num{font-weight:700;white-space:nowrap;font-variant-numeric:lining-nums}
+.fc tr:last-child td{border-bottom:0}
+@media(max-width:640px){table.fc{font-size:.88rem}}
+.fnote{font:600 .82rem Inter,sans-serif;color:#5a6a60;line-height:1.5;margin:.5rem 0}
+.fline{font-size:.98rem;line-height:1.6;margin:.45rem 0}
+.fline b{color:var(--g)}
+ul.tl{margin:0;padding:0;list-style:none}
+ul.tl li{font-size:1.02rem;line-height:1.55;padding:.8rem 0 .8rem 1.8rem;border-bottom:1px solid #c9c2ae;position:relative}
+ul.tl li::before{content:"◆";color:var(--gold);position:absolute;left:0;top:.9rem;font-size:.8rem}
+ul.tl li b{color:var(--g)}
+.diag{background:#fff;border:1px solid #d8d0b8;border-radius:10px;padding:1rem .8rem;margin:1rem 0}
+.diag svg{width:100%;height:auto;display:block}
+.diag svg text{font-variant-numeric:lining-nums}
+.diag figcaption{font:600 .85rem Inter,sans-serif;color:#5a6a60;margin-top:.6rem;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}
+.chip{background:#fbf1d6;border:1px solid var(--gold);border-radius:999px;padding:.4rem .9rem;font:700 .85rem Inter,sans-serif;color:var(--ink)}
+.wa-card{background:#e8f1ea;border:1px solid #bcd5c4;border-top:4px solid var(--g);border-radius:10px;padding:1.2rem;margin:1.4rem 0;display:flex;gap:1rem;align-items:flex-start}
+.wa-logo{flex:none;width:52px;height:52px;border-radius:50%;background:#25d366;display:grid;place-items:center}
+.wa-logo svg{width:30px;height:30px}
+.wa-card h3{margin-bottom:.3rem}
+.wa-card p{font-size:.98rem;color:#33453b}
+.wa-btn{display:inline-block;margin-top:.7rem;background:#25d366;color:#fff;text-decoration:none;font:700 .92rem Inter,sans-serif;padding:.65rem 1.2rem;border-radius:999px}
+.note{background:#fbf1d6;border:1px solid var(--gold);border-radius:10px;padding:1rem 1.2rem;font:600 .95rem/1.55 Inter,sans-serif;margin:1.2rem 0}
+.note b{display:block;font:800 1.05rem "Playfair Display","Noto Serif",serif;margin-bottom:.2rem}
+@media(min-width:900px){.pg[data-title="Fed Week"] .sty{padding:1.1rem 0;border-bottom:1px solid #c9c2ae;border-right:0}.pg[data-title="Fed Week"] .sty:last-child{border-bottom:0}}"""
+FW_BODY = '''<p class="lead">Is hafte ki poori kahani ek hi cheez ke aas-paas ghoomi — America ka central bank, Federal Reserve. Neeche poora hafta, number aur diagram ke saath, simple words mein.</p>
+
+<!-- GOLD HERO -->
+<div class="gold-hero">
+<span class="gtag">GOLD · IS HAFTE KI SABSE BADI KAHANI</span>
+<h3>Gold: gira, phir wapas — aur aaj kahan hai?</h3>
+<div class="gstats">
+<div class="gstat"><small>Aaj · Kitco 11:41 AM ET</small><b>$3,735.10</b><span>per ounce</span></div>
+<div class="gstat"><small>Subah · Reuters</small><b>~$3,763</b><span>per ounce</span></div>
+<div class="gstat"><small>Delhi · 10g 24k</small><b>₹1,33,000</b><span>▼ ₹1,500 · Thu 10 Dec</span></div>
+</div>
+<figure class="diag" style="margin:.6rem 0">
+<svg viewBox="0 0 560 220" role="img" aria-label="Gold: faisle se pehle 3794 dollar, faisle ke baad 3721 dollar 50 cent, COMEX settle 3858 dollar 80 cent">
+<text x="70" y="30" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="16" font-weight="800" fill="#16241d">$3,794</text>
+<text x="280" y="30" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="16" font-weight="800" fill="#16241d">$3,721.50</text>
+<text x="490" y="30" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="16" font-weight="800" fill="#16241d">$3,858.80</text>
+<polyline points="70,110 280,178 490,68" fill="none" stroke="#c9a227" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="110" r="6" fill="#0f3d2e" stroke="#faf7f0" stroke-width="2"/>
+<circle cx="280" cy="178" r="6" fill="#b3261e" stroke="#faf7f0" stroke-width="2"/>
+<circle cx="490" cy="68" r="6" fill="#0f7b55" stroke="#faf7f0" stroke-width="2"/>
+<text x="70" y="208" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#5a6a60">faisle se pehle</text>
+<text x="280" y="208" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#5a6a60">faisle ke baad · −1%</text>
+<text x="490" y="208" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#5a6a60">COMEX settle · +1.62%</text>
+</svg>
+<figcaption>Faisle se pehle $3,794 → faisle ke baad $3,721.50 → COMEX settle $3,858.80 → aaj ~$3,735–3,780.</figcaption>
+</figure>
+<h3 style="margin-top:1rem">Bade bank kya keh rahe hain</h3>
+<table class="fc">
+<tr><th>Bank</th><th>Anumaan</th><th>Kab tak</th></tr>
+<tr><td class="bank">J.P. Morgan</td><td class="num">$4,500</td><td>Q4 2026 average</td></tr>
+<tr><td class="bank">J.P. Morgan</td><td class="num">~$4,600</td><td>end-2027</td></tr>
+<tr><td class="bank">Goldman Sachs</td><td class="num">$4,150 / $4,650</td><td>end-2026 / end-2027</td></tr>
+<tr><td class="bank">Bank of America</td><td class="num">$4,000 / $4,813</td><td>Q4 2026 avg / 2027 avg</td></tr>
+<tr><td class="bank">Citi</td><td class="num">$4,500 / $5,000</td><td>0–3 months / 6–12 months</td></tr>
+<tr><td class="bank">Morgan Stanley</td><td class="num">$4,450</td><td>Q4 2026</td></tr>
+<tr><td class="bank">UBS</td><td class="num">$5,200</td><td>next 12 months</td></tr>
+</table>
+<p class="fnote">Sabhi anumaan 30 Nov 2026 tak ke published reports se — Goldman Sachs 16 Nov, Bank of America 12 Oct, Citi 4 Nov.</p>
+<p class="fline"><b>June mein JPM ne $6,000 kaha tha, July mein $4,500 kar diya</b> — bade bank bhi apna anumaan badalte rehte hain.</p>
+<p class="fline"><b>Ye unka anumaan hai, WealthyTrees ki salah nahi — hum tips nahi dete.</b></p>
+<p class="fline">Log kya dekhte hain: dollar, real interest rates, central-bank buying, ETF flows.</p>
+</div>
+
+<div class="sty">
+<h3>Hafte ki kahani, din-ba-din</h3>
+<ul class="tl">
+<li><b>Somvaar, 7 Dec</b> — Market Week Ahead series shuru. Sensex <b class="up">+681 → 84,478</b> (+0.81%), Nifty <b class="up">+222 → 25,921</b> (+0.87%).</li>
+<li><b>Mangalvaar, 8 Dec</b> — RBA ne rate <b>4.85%</b> par roka. Sensex <b class="dn">−71 → 84,407</b> (−0.08%), Nifty <b class="up">+14 → 25,935</b> (+0.05%).</li>
+<li><b>Budhvaar, 9 Dec</b> — Fed eve. Sensex <b class="up">+106 → 84,512</b> (+0.13%), Nifty <b class="up">+28 → 25,963</b> (+0.11%).</li>
+<li><b>Budhvaar, 9 Dec ki raat, 12:30 baje (10 Dec, 12:30 AM IST)</b> — Fed ne rate <b>+25 bps</b> badhaya → <b>4.00 – 4.25%</b>. Vote <b>12–0</b>. 2026 ki doosri hike.</li>
+<li><b>Guruvaar, 10 Dec · shaam 3:30 baje</b> — Market band: Sensex <b class="dn">−673 → 83,840</b> (−0.80%), Nifty <b class="dn">−244 → 25,719</b> (−0.94%), Bank Nifty <b class="dn">−426 → 63,870</b> (−0.66%). Rupee <b>₹92.75</b>.</li>
+<li><b>Guruvaar, 10 Dec · shaam 7 baje</b> — US CPI: headline <b>−0.1% / +3.7%</b>, core <b>+0.2% / +2.9%</b> — ummeed ke hisaab se.</li>
+<li><b>Shukravaar, 11 Dec</b> — Market reaction shaam ko aayega — shaam ki reel aur close post mein.</li>
+</ul>
+<p class="why"><b>EK ZAROORI BAAT</b> Guruvaar ko market CPI se pehle band hua — isliye din ki giravat Fed ki kahani hai, CPI ki nahi.</p>
+</div>
+
+<div class="sty">
+<h3>Fed rate: kya badla?</h3>
+<figure class="diag">
+<svg viewBox="0 0 560 190" role="img" aria-label="Fed rate 3.75 se 4.00 pratishat se badhkar 4.00 se 4.25 pratishat hua, 25 basis points ki hike">
+<rect x="16" y="64" width="240" height="84" rx="10" fill="#ffffff" stroke="#d8d0b8"/>
+<rect x="304" y="64" width="240" height="84" rx="10" fill="#0f3d2e"/>
+<text x="136" y="92" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#5a6a60">PEHLE</text>
+<text x="424" y="92" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#e0b04f">AB</text>
+<text x="136" y="128" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="30" font-weight="800" fill="#16241d">3.75% – 4.00%</text>
+<text x="424" y="128" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="30" font-weight="800" fill="#f5c26b">4.00% – 4.25%</text>
+<rect x="238" y="26" width="84" height="28" rx="14" fill="#c9a227"/>
+<text x="280" y="45" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#0b2e22">+25 bps</text>
+<line x1="264" y1="106" x2="296" y2="106" stroke="#c9a227" stroke-width="3"/>
+<polygon points="298,106 288,99 288,113" fill="#c9a227"/>
+</svg>
+<figcaption>Fed ne apna target rate 25 basis points badhaya — 3.75% – 4.00% se 4.00% – 4.25%.</figcaption>
+</figure>
+<div class="chips"><span class="chip">Vote: 12–0 · sab ekmat</span><span class="chip">2026 ki doosri hike</span></div>
+</div>
+
+<div class="sty">
+<h3>Dot plot: 2027 mein rate kahan dikhta hai?</h3>
+<p>Fed ke officers ka anumaan — beech wala number (median).</p>
+<figure class="diag">
+<svg viewBox="0 0 560 260" role="img" aria-label="Dot plot median: 2026 me 4.1, 2027 me 4.6, 2028 me 4.1, 2029 me 3.6, lambe samay me 3.4 pratishat">
+<text x="60" y="34" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="17" font-weight="800" fill="#16241d">4.1%</text>
+<text x="160" y="34" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="17" font-weight="800" fill="#16241d">4.6%</text>
+<text x="260" y="34" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="17" font-weight="800" fill="#16241d">4.1%</text>
+<text x="360" y="34" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="17" font-weight="800" fill="#16241d">3.6%</text>
+<text x="460" y="34" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="17" font-weight="800" fill="#16241d">3.4%</text>
+<line x1="16" y1="87" x2="544" y2="87" stroke="#c9a227" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="28" y="87" width="64" height="123" fill="#0f7b55"/>
+<rect x="128" y="72" width="64" height="138" fill="#c9a227"/>
+<rect x="228" y="87" width="64" height="123" fill="#0f7b55"/>
+<rect x="328" y="102" width="64" height="108" fill="#0f7b55"/>
+<rect x="428" y="108" width="64" height="102" fill="#0f7b55"/>
+<line x1="16" y1="210" x2="544" y2="210" stroke="#c9c2ae" stroke-width="1.5"/>
+<text x="60" y="238" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#5a6a60">2026</text>
+<text x="160" y="238" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#5a6a60">2027</text>
+<text x="260" y="238" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#5a6a60">2028</text>
+<text x="360" y="238" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#5a6a60">2029</text>
+<text x="460" y="238" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#5a6a60">Lamba samay</text>
+</svg>
+<figcaption>2027 ka median September mein 4.1% tha, ab 4.6% hai. 2027 ke liye 9 officers ko 2 aur hikes dikhte hain, 8 ko 3. Dashed line September ka median dikhati hai.</figcaption>
+</figure>
+</div>
+
+<div class="sty">
+<h3>Sensex: is hafte din-ba-din</h3>
+<figure class="diag">
+<svg viewBox="0 0 560 280" role="img" aria-label="Sensex hafte bhar: Somvaar plus 681, Mangalvaar minus 71, Budhvaar plus 106, Guruvaar minus 673 points">
+<text x="80" y="34" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="16" font-weight="800" fill="#16241d">+681</text>
+<text x="210" y="34" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="16" font-weight="800" fill="#16241d">−71</text>
+<text x="340" y="34" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="16" font-weight="800" fill="#16241d">+106</text>
+<text x="470" y="34" text-anchor="middle" font-family="Playfair Display,Noto Serif,Georgia,serif" font-size="16" font-weight="800" fill="#16241d">−673</text>
+<line x1="20" y1="150" x2="540" y2="150" stroke="#c9c2ae" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="44" y="50" width="72" height="100" fill="#0f7b55"/>
+<rect x="174" y="150" width="72" height="10.4" fill="#b3261e"/>
+<rect x="304" y="134.4" width="72" height="15.6" fill="#0f7b55"/>
+<rect x="434" y="150" width="72" height="98.8" fill="#b3261e"/>
+<text x="80" y="272" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#5a6a60">Som · 7 Dec</text>
+<text x="210" y="272" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#5a6a60">Mangal · 8 Dec</text>
+<text x="340" y="272" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#5a6a60">Budh · 9 Dec</text>
+<text x="470" y="272" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#5a6a60">Guru · 10 Dec</text>
+</svg>
+<figcaption>Points mein change, din ke close par. Hafta +681 se shuru hua, −673 par band hua.</figcaption>
+</figure>
+</div>
+
+<div class="sty">
+<h3>US CPI: mehngai ka number</h3>
+<p>Headline <b>−0.1%</b> / <b>+3.7%</b>, core <b>+0.2%</b> / <b>+2.9%</b> — bilkul ummeed ke hisaab se. Petrol <b>−8.6%</b> — isliye headline gira; core abhi bhi Fed ke 2% target se upar hai.</p>
+</div>
+
+<div class="sty">
+<h3>Iska matlab kya hai?</h3>
+<ul class="tl">
+<li><b>Rate upar + 2027 mein 2 aur hikes ka signal →</b> dollar mazboot.</li>
+<li><b>Dollar mazboot →</b> gold aur rupee par pressure.</li>
+<li><b>CPI ummeed ke hisaab se →</b> Fed ka plan badla nahi.</li>
+</ul>
+<p class="why"><b>YAAD RAKHO</b> Ye sirf samajh hai — koi tip nahi.</p>
+</div>
+
+<div class="wa-card">
+<div class="wa-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
+<div>
+<h3>Hamara WhatsApp channel</h3>
+<p>Roz subah THE 9:15 paper yahan circulate karte hain — paper ke saath summary aur badi khabar bhi dete hain. Ye hamari community hai — join karein, free hai.</p>
+<a class="wa-btn" href="https://whatsapp.com/channel/0029VbESBbl9MF8sTPAF8P11" target="_blank" rel="noopener">Join our WhatsApp channel →</a>
+</div>
+</div>
+
+<div class="note"><b>Ek din ke liye</b>Ye tab sirf Edition 34 (Fri 11 Dec) mein aayega, aur Friday ki market reaction ke baad band ho jayega. Friday ki reaction shaam ki reel aur close post mein aayegi.</div>
+
+'''
 mast = (f'<header class="mast"><div class="m-l"><img src="/assets/logo-dark.svg" alt=""><span class="m-wt">WealthyTrees</span></div>'
         f'<div class="m-c"><small>WEALTHYTREES</small><h1 class="mh">THE 9:15</h1></div><span>{e(edno)}</span></header>'
         + (DH_MAST if TODAY == DH_DATE else "")
         + (DW_MAST if TODAY == DW_DATE else "")
         + f'<p class="tagl">The Morning Paper — Markets, simplified. In 2 minutes.</p>')
 pages = [f'<section class="pg first" id="p1" data-title="Front Page">{mast}<div class="in">{p1}</div>'
-         f'<footer><span>wealthytrees.online · PAGE 1 OF 5</span><span>EDUCATION ONLY · NOT INVESTMENT ADVICE</span></footer></section>']
+         f'<footer><span>wealthytrees.online · PAGE 1 OF {OF}</span><span>EDUCATION ONLY · NOT INVESTMENT ADVICE</span></footer></section>']
 def stories(lst, k_show=2, first_w=True, glance_html=""):
     items = "".join(story(i, first_w and k == 0).replace('class="sty"', 'class="sty%s"' % (" dx" if k >= k_show else ""), 1) for k, i in enumerate(lst))
     total = len(lst) + (1 if glance_html else 0)
@@ -222,11 +422,15 @@ pages.append(page(4, "COMMODITIES &amp; WORLD", "Commodities &amp; World",
     + stories((cm[:2] + us[:2]), 2, False) + quiz(2), "Commodities & World"))
 wa = "https://wa.me/?text=" + urllib.parse.quote("THE 9:15 — The Morning Paper. Markets, simplified. In 2 minutes. https://wealthytrees.online/the915", safe="")
 steps = "".join(f'<div class="st"><span>{k+1}</span><div><h3>{e(s[0])}</h3><p>{e(s[1])}</p></div></div>' for k, s in enumerate(ex["steps"]))
-pages.append(page(5, "SPROUT’S LESSON", e(ex["title"]),
+if FW:
+    pages.append(page(5, "FED WEEK · EK DIN KE LIYE", "Fed Week: poora hafta, ek jagah", FW_BODY, "Fed Week"))
+pages.append(page(SL_P, "SPROUT’S LESSON", e(ex["title"]),
     f'<div class="xwrap"><div class="xl"><p class="lead">{e(ex["intro"])}</p><p class="why one"><b>THE ONE-LINE VERSION</b> {e(ex["oneline"])}</p><a class="share cta9" href="{e(ex.get("learn", "/pages/learn.html"))}">Learn this properly, free →</a> <a class="share" style="margin-top:.9rem" href="{wa}" rel="noopener">Share this paper on WhatsApp</a></div><div class="xr">{steps}</div></div>', "Sprout’s Lesson"))
 
-CSS = open(f"{R}/scripts/edition.css").read() + open(f"{R}/scripts/edition-desk.css").read() + open(f"{R}/scripts/tools.css").read() + open(f"{R}/scripts/mobile.css").read() + open(f"{R}/scripts/quiz.css").read() + (DH_CSS if TODAY == DH_DATE else "") + (DW_CSS if TODAY == DW_DATE else "")
+CSS = open(f"{R}/scripts/edition.css").read() + open(f"{R}/scripts/edition-desk.css").read() + open(f"{R}/scripts/tools.css").read() + open(f"{R}/scripts/mobile.css").read() + open(f"{R}/scripts/quiz.css").read() + (DH_CSS if TODAY == DH_DATE else "") + (DW_CSS if TODAY == DW_DATE else "") + (FW_CSS if FW else "")
 titles = ["Front Page", "Markets", "India & Economy", "Commodities & World", "Sprout’s Lesson"]
+if FW:
+    titles.insert(4, "Fed Week")
 util = ('<div class="util"><a href="/" aria-label="WealthyTrees home">←<span class="ut"> WealthyTrees</span></a><nav class="tabs9">'
         + "".join(f'<button data-go="{k}">{e(t)}</button>' for k, t in enumerate(titles))
         + '</nav><span class="arr"><button id="pv" aria-label="Previous page">←</button><button id="nx" aria-label="Next page">→</button></span></div>')
@@ -237,6 +441,8 @@ document.addEventListener('click',function(ev){var g=ev.target.closest('[data-go
 document.getElementById('pv').onclick=function(){show(i-1,1)};document.getElementById('nx').onclick=function(){show(i+1,1)};
 document.addEventListener('keydown',function(ev){if(!q.matches)return;if(ev.key==='ArrowRight')show(i+1,1);if(ev.key==='ArrowLeft')show(i-1,1)});
 q.addEventListener?q.addEventListener('change',init):0;init()})();"""
+if FW:
+    JS = JS.replace("Math.min(4,n)", "Math.min(5,n)").replace("/^#p([1-5])$/", "/^#p([1-6])$/")
 JS += open(f"{R}/scripts/tools.js").read()
 JS += """document.addEventListener('click',function(ev){var b=ev.target.closest('.quiz .qo button');if(!b)return;var q=b.closest('.quiz');if(q.classList.contains('done'))return;q.classList.add('done');var a=+q.getAttribute('data-a'),i=+b.getAttribute('data-i');[].forEach.call(q.querySelectorAll('.qo button'),function(x,k){if(k===a)x.classList.add('ok');else if(k===i)x.classList.add('no')});var w=q.querySelector('.qw');w.hidden=false;w.insertAdjacentText('afterbegin',(i===a?'Correct. ':'Not quite. '))});"""
 GA_TAG = '<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-4YSB382RQ0"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4YSB382RQ0");</script>'

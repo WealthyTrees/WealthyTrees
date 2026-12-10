@@ -17,11 +17,11 @@ main{max-width:1280px;margin:0 auto;display:block;padding:2rem 1.5rem 3rem}
 .mast{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:2rem;background:var(--g);color:#f4ecd8;padding:1.3rem 3rem 1.1rem;border-bottom:4px double var(--gold)}
 .m-l{display:flex;align-items:center;gap:1rem}.m-l img{width:4.6rem}.m-wt{display:block!important;font:700 1.9rem Fraunces,Georgia,serif;color:#faf7f0;letter-spacing:-.01em}.m-c small{display:none!important}
 .m-c{text-align:center}.m-c small{display:block;letter-spacing:.6em;font:600 .8rem Inter,sans-serif;color:var(--gold);margin-bottom:.2rem}
-.mh{font:900 6rem/.95 "Playfair Display",Georgia,serif;color:#faf7f0;letter-spacing:.01em;border:0;padding:0}
+.mh{font:900 6rem/.95 "Playfair Display","Noto Serif",Georgia,serif;color:#faf7f0;letter-spacing:.01em;border:0;padding:0;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 .mast>span{justify-self:end;text-align:right;font:600 .85rem/1.6 Inter,sans-serif;color:var(--gold);letter-spacing:.06em;max-width:none}
 .tagl{font:italic 600 1.2rem "Playfair Display",Georgia,serif;color:var(--g);text-align:center;padding:.7rem 1rem;border-bottom:1px solid var(--ink);margin:0 3rem;letter-spacing:.02em}
 .bar{display:flex;justify-content:space-between;align-items:baseline;background:var(--g);color:#f4ecd8;padding:.9rem 3rem;border-bottom:4px double var(--gold)}
-.bar b{font:900 1.9rem "Playfair Display",Georgia,serif;letter-spacing:.02em}.bar span{font:600 .8rem Inter,sans-serif;letter-spacing:.08em;color:var(--gold);text-transform:uppercase}
+.bar b{font:900 1.9rem "Playfair Display","Noto Serif",Georgia,serif;letter-spacing:.02em;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}.bar span{font:600 .8rem Inter,sans-serif;letter-spacing:.08em;color:var(--gold);text-transform:uppercase}
 footer{display:flex;justify-content:space-between;padding:.8rem 3rem;border-top:1px solid var(--ink);margin:0 3rem 0;padding-left:0;padding-right:0;font:600 .72rem Inter,sans-serif;letter-spacing:.1em;color:#5a6a60;background:none}footer span:last-child{color:#5a6a60}
 .pg{padding-bottom:.4rem}
 /* shared type */

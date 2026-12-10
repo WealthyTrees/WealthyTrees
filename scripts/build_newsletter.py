@@ -233,6 +233,27 @@ def story_rows():
         )
     return "".join(rows)
 
+
+# ---- Fed Week one-day section (Fri 11 Dec 2026 only) ----
+FW_NL = date_str.startswith("Friday, 11 December 2026")
+FW_SECTION = (f"""<tr><td class="wt-pad" style="padding:10px 24px 2px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:#fbf3d3;border:1px solid #e0b04f;border-radius:10px;padding:16px 18px;">
+<div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1.5px;color:#b98a2e;text-transform:uppercase;">Fed Week · Ek hafte ki kahani</div>
+<div style="font-family:Georgia,serif;font-size:21px;font-weight:bold;line-height:1.3;color:#0e2a20;margin:6px 0;">Fed ne rate badhaya — poora hafta, ek jagah</div>
+<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.65;color:#3d4a44;">Somvaar se Guruvaar tak: Fed hike, dot plot, gold ka whipsaw aur CPI — sab kuch number aur diagram ke saath, simple words mein. Sirf aaj ke paper mein, Fed Week tab mein.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:14px 0;"><tr>
+<td style="width:50%;padding:10px;text-align:center;border:1px solid #e8ddc0;background:#fffdf4;"><div style="font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:bold;letter-spacing:1px;color:#6b7a72;text-transform:uppercase;">Fed rate</div><div style="font-family:Georgia,serif;font-size:18px;font-weight:bold;color:#0e2a20;margin:3px 0;">4.00 – 4.25%</div><div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:#c0392b;">▲ +25 bps</div></td>
+<td style="width:50%;padding:10px;text-align:center;border:1px solid #e8ddc0;background:#fffdf4;"><div style="font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:bold;letter-spacing:1px;color:#6b7a72;text-transform:uppercase;">2027 median</div><div style="font-family:Georgia,serif;font-size:18px;font-weight:bold;color:#0e2a20;margin:3px 0;">4.6%</div><div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:#6b7a72;">Sept: 4.1%</div></td>
+</tr><tr>
+<td style="width:50%;padding:10px;text-align:center;border:1px solid #e8ddc0;background:#fffdf4;"><div style="font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:bold;letter-spacing:1px;color:#6b7a72;text-transform:uppercase;">Sensex · Thu</div><div style="font-family:Georgia,serif;font-size:18px;font-weight:bold;color:#0e2a20;margin:3px 0;">83,840</div><div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:#c0392b;">▼ −673</div></td>
+<td style="width:50%;padding:10px;text-align:center;border:1px solid #e8ddc0;background:#fffdf4;"><div style="font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:bold;letter-spacing:1px;color:#6b7a72;text-transform:uppercase;">US CPI headline</div><div style="font-family:Georgia,serif;font-size:18px;font-weight:bold;color:#0e2a20;margin:3px 0;">3.7%</div><div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:#6b7a72;">as expected</div></td>
+</tr></table>
+<div style="background:#fbf3d3;border:1px solid #e0b04f;border-radius:10px;padding:12px 14px;margin:14px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6;color:#3d4a44;"><b style="color:#0e2a20;">Gold: $3,735.10/oz</b> (Kitco) · Delhi 10g 24k <b style="color:#0e2a20;">₹1,33,000</b> (▼ ₹1,500) · Bade bank ka anumaan: <b style="color:#0e2a20;">$4,000 se $5,200</b> tak.</div>
+<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.65;color:#3d4a44;"><b style="color:#0e2a20;">Iska matlab:</b> rate upar + 2 aur hikes ka signal → dollar mazboot → gold aur rupee par pressure. CPI ummeed ke hisaab se — Fed ka plan badla nahi.</div>
+<div style="background:#e8f1ea;border:1px solid #bcd5c4;border-radius:10px;padding:12px 14px;margin:14px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6;color:#3d4a44;">💬 Roz subah THE 9:15 paper aur badi khabar — hamare WhatsApp channel par. Ye hamari community hai — join karein.<br><a href="https://whatsapp.com/channel/0029VbESBbl9MF8sTPAF8P11" style="color:#14532d;font-weight:bold;">Join our WhatsApp channel →</a></div>
+<div style="text-align:center;padding:6px 0 2px;"><a href="{PAPER_URL}" style="display:inline-block;background:#0e2a20;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;text-decoration:none;padding:13px 28px;border-radius:999px;">Read the full paper →</a></div>
+</td></tr></table></td></tr>""") if FW_NL else ""
+
 html_doc = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -255,7 +276,7 @@ html_doc = f"""<!DOCTYPE html>
 <!-- MASTHEAD -->
 <tr><td style="background:#0e2a20;padding:26px 24px 20px;text-align:center;">
 <img src="{BUD_GIF}" width="52" height="52" alt="Sprout" style="display:block;margin:0 auto 8px;border:0;">
-<div class="wt-h1" style="font-family:Georgia,serif;font-size:36px;font-weight:bold;letter-spacing:1px;color:#ffffff;line-height:1.1;">THE 9:15</div>
+<div class="wt-h1" style="font-family:Georgia,serif;font-size:36px;font-weight:bold;letter-spacing:1px;color:#ffffff;line-height:1.1;font-variant-numeric:lining-nums;">THE 9:15</div>
 <div style="font-family:Georgia,serif;font-size:14px;color:#f5c26b;margin-top:4px;">by WealthyTrees</div>
 <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#b8c8bf;margin-top:10px;">The Morning Paper — Markets, simplified. In 2 minutes. &nbsp;·&nbsp; {html.escape(date_str)}</div>
 </td></tr>
@@ -282,6 +303,7 @@ html_doc = f"""<!DOCTYPE html>
 <tr><td class="wt-pad" style="padding:8px 24px 4px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{market_cells()}</tr></table></td></tr>
 <tr><td class="wt-pad" style="padding:4px 24px 8px;font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#8a9a92;">Prices from the latest close. For education only — not investment advice.</td></tr>
+{FW_SECTION}
 <tr><td class="wt-pad" style="padding:10px 24px 2px;">
 <div style="font-family:Georgia,serif;font-size:21px;font-weight:bold;color:#0e2a20;">Today&rsquo;s top stories</div></td></tr>
 {story_rows()}
