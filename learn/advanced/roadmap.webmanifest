@@ -1,0 +1,38 @@
+{
+ "name": "Advanced Roadmap",
+ "short_name": "Roadmap",
+ "description": "My goal: syllabus by 25 Jan, exam cleared comfortably on 28 Feb.",
+ "start_url": "/learn/advanced/module-1",
+ "scope": "/learn/advanced/",
+ "id": "/learn/advanced/module-1",
+ "display": "standalone",
+ "background_color": "#fff7e6",
+ "theme_color": "#1d6b4a",
+ "lang": "en",
+ "icons": [
+  {
+   "purpose": "any",
+   "sizes": "192x192",
+   "src": "/assets/icons/icon-192.png",
+   "type": "image/png"
+  },
+  {
+   "purpose": "any",
+   "sizes": "512x512",
+   "src": "/assets/icons/icon-512.png",
+   "type": "image/png"
+  },
+  {
+   "purpose": "maskable",
+   "sizes": "192x192",
+   "src": "/assets/icons/icon-maskable-192.png",
+   "type": "image/png"
+  },
+  {
+   "purpose": "maskable",
+   "sizes": "512x512",
+   "src": "/assets/icons/icon-maskable-512.png",
+   "type": "image/png"
+  }
+ ]
+}
