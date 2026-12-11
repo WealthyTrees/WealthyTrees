@@ -1,5 +1,5 @@
 {
- "date": "Friday, 11 December 2026",
+ "date": "Saturday, 12 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -13,13 +13,13 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,719",
-   "change": -0.7
+   "value": "3,753",
+   "change": 0.2
   },
   {
    "name": "CRUDE WTI",
-   "value": "$76.3",
-   "change": -6.86
+   "value": "$77.0",
+   "change": -6.06
   },
   {
    "name": "USD/INR",
@@ -28,100 +28,92 @@
   },
   {
    "name": "S&P 500",
-   "value": "7,075",
-   "change": 0.4
+   "value": "7,066",
+   "change": 0.28
   },
   {
    "name": "NASDAQ",
-   "value": "23,498",
-   "change": 0.7
+   "value": "23,588",
+   "change": 1.09
   },
   {
    "name": "DOW",
-   "value": "49,322",
-   "change": 0.35
+   "value": "48,994",
+   "change": -0.31
   }
  ],
  "items": [
   {
-   "category": "Economy",
-   "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
-   "summary": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes  Bloomberg",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as",
-   "summary": "US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off  Kotak Neo",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "Kotak Neo",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnBpb3Y3MVpfMzRaMlU0NDJFZ1Y0akYxR1hEMjNlQ2pLbzk3WWFKTFJWU3lHX29CUWVkTU9hS1E1eVJaNDZqYkV4YW5aNFpsaUdKYkhlQXUtRG1nSmVOQW5nQVV4eXV4STRQVlZ3QVo1VWE0ZXNFU2V1X0Y2Q1Bfam54VGlKLXowYkdNQnlMNXBSbGdKbEp2cUhkYlpKU0JPcnlHcTA2UVR2YjBVYTY1bGQ3WEUzZDFXeEpsVkRvLUl5elk4b3RFZXBSNmhTRF9iMlVFZ1NpVjdRUHd6TEFYLW9CdUJwQmJPQlU0RnRqanFTUi00LWd4VGJuR09FRWlS?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "India bonds notch first weekly gain in three as oil, US yields",
-   "summary": "Indian government bonds recorded their first weekly gain in three weeks, supported by falling crude oil prices and declining US Treasury yields.",
-   "why": "Energy and metal prices move first, and the rest follows.",
+   "category": "US Markets",
+   "title": "Major American Exchanges Complete Initial Week of Overnight Equity Trading",
+   "summary": "Leading United States bourses recently introduced continuous overnight trading sessions, allowing market participants across Asia and retail accounts to execute transactions outside traditional Wall Street hours. During the debut week, transaction activity remained heavily concentrated within major technology companies, artificial intelligence thematic funds, and leveraged instruments. This trading mechanism provides international investors with expanded access to American securities during their local daytime hours. It allows market participants to react swiftly to unexpected corporate announcements and macroeconomic data.",
+   "why": "Extended trading hours offer global participants immediate liquidity, though overnight sessions typically carry wider bid-ask spreads and distinct volatility risks.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-notch-first-weekly-gain-in-three-as-oil-us-yields-slide/articleshow/136654962.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Rupee gains on week as oil prices drop, AI worries draw foreign",
-   "summary": "The Indian rupee strengthened 0.4% to 92.42 against the US dollar on Friday, gaining 0.6% for the week, supported by falling crude oil prices and foreign fund inflows into domestic equities.",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/articleshow/136651307.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/four-takeaways-from-all-night-stock-markets-first-week/articleshow/136665286.cms"
   },
   {
    "category": "US Markets",
-   "title": "Cautious sentiment on Wall Street? Dow, S&P 500, Nasdaq futures hint at",
-   "summary": "Cautious sentiment on Wall Street? Dow, S&P 500, Nasdaq futures hint at a flat opening on Dec 11; key things to watch  Upstox",
-   "why": "When Wall Street moves, world markets notice.",
-   "source": "Upstox",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWoyM1FzVy0xQlZYVEJzZnJMVFQxbzAtNUV3Njh2SU5wUW1PY3lHLWdxRkpIUGd6dFltY1VubE5pcFJMMUt3Ty1ZYmY1VFBsOFJUZVl2d2lpYmoyZUNEVm5sbEEzMlZnYVhjWVM1WnBWRXBVSHV6N19DVkVPZlNCTXY2NWltOUx4Y1A1VWtOaG82ZXZUcGszclhiMkRoQUx1V0dWUkZxNVVzU2llQlQtYWtwMTNlMFd1MG5LSnRnNXJmSjlBUWVOaGx6eTIwSk5zTzg0NkNtMU96Y2NfcWdTTVUxQzM1M3JGd2ZnU1B6Zm1QN3ZMUVd1WjNHdGtxZUFVNVdNd01ET1VfRlk?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street Highlights: S&P 500, Nasdaq Hit By AI Funding Fears On",
-   "summary": "Wall Street Highlights: S&P 500, Nasdaq Hit By AI Funding Fears On Fed-Hike Wagers  NDTV Profit",
-   "why": "US trading often leads the next morning in India.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVJuRWJocWNScE9yLUZISEV2aG1ZZFBINXFNbTU3R2ZnRm9BOXlYZFNFd3VNb2UwZS1qV0diSU55TmVSRkFtWVVTS1NxSl9Bc05oNWxwMVoyUVdlYUNfUnktenVtTnBWc0ltYTFodGRwRkQzM25icDB2OHBSN0I5Q1hoWVZDa2dMcGl0R3dpQWhaS0luZlBKbHRNNHB0Y0J4d0VnU2dqQ21nT3pGOF95NWJhYzN3VHFjV0NtZUJ4VTdId9IBygFBVV95cUxOUEVrdVVxYUdTRWZiakxucFZaUk9DbG5Dd1RGbzJXcmYwcUNUNVlncG5OT254TjB0azJUYTZDdWVERVZFSXA5cG84VUFnQ0lKLUIzTUFaZnVYaGRCWFlpNUdzZEtRU0c3UVFpZUFHWTVad284MUh5dnRUMWZnMENVLWhpbUE0V0RwWVZqbkNscTBtM1BCN0hQYnFxc3oxb3lPbnlJbGVxdS1ETTdyRlVzbTNmUGFIWG5Kdy1tZVg5T0xKMjBKZkFvRE5n?oc=5"
+   "title": "American Securities Regulator Plans Revisions to Short Selling Disclosure Framework",
+   "summary": "The United States Securities and Exchange Commission has introduced a proposal to restructure existing reporting requirements for short sellers alongside securities lending transactions. This regulatory adjustment represents a broader push to reduce compliance demands on financial institutions under Chairman Paul Atkins. Short sellers borrow shares to capitalize on potential price declines, and mandatory reporting has historically served as a monitoring mechanism for systemic leverage. The proposed adjustments aim to streamline administrative burdens across Wall Street trading desks and institutional lenders.",
+   "why": "Tracking short selling and borrowed shares gives regulators visibility into market sentiment and heavy downward bets on listed companies.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/sec-to-overhaul-short-seller-securities-lending-reporting-11797030926459.html"
   },
   {
    "category": "Equity",
-   "title": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
-   "summary": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming…",
-   "why": "Share prices move on news like this.",
+   "title": "GQG Partners Halves JSW Energy Holding Through Share Sale",
+   "summary": "Investment firm GQG Partners divested a 0.84% ownership stake in power producer JSW Energy, realizing approximately 713 crore rupees from the transaction. Following this block offloading, the asset management company reduced its total ownership in the utility firm down to 0.84%. This divestment arrives right after the fund slashed its position in Adani Power by 10,153 crore rupees. The transactions show an institutional asset manager actively rebalancing capital out of selected Indian thermal and green power infrastructure counters.",
+   "why": "Significant block trades by prominent foreign institutions indicate strategic portfolio realignment and can alter immediate supply-demand dynamics in listed shares.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms"
   },
   {
    "category": "Equity",
-   "title": "Agrum Foods plans to raise Rs 180-200 cr via IPO",
-   "summary": "Agrum Foods India Ltd, a Punjab-based agri-infrastructure and food processing company, plans to raise about Rs 180-200 crore through an IPO to fund its next phase of growth. It intends to file its…",
-   "why": "A company's share price reacts to its own news first.",
+   "title": "Exchange Halts SpiceJet Stock Dealings Impacting Over Four Lakh Retail Investors",
+   "summary": "The Bombay Stock Exchange has enacted a formal trading halt on aviation carrier SpiceJet, freezing marketplace liquidity for the company's securities. This regulatory suspension affects more than 4.3 lakh individual shareholders who are now unable to liquidate their holdings through ordinary secondary exchange platforms. Although the shares remain parked within electronic demat accounts, normal buying and selling processes remain completely blocked. The development leaves retail participants holding illiquid paper during an ongoing regulatory review.",
+   "why": "Trading halts eliminate an investor's ability to convert shares into cash quickly, highlighting the fundamental liquidity risk present in distressed listed firms.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms"
   },
   {
    "category": "Equity",
-   "title": "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know",
-   "summary": "Singapore-based cloud computing firm Megaspeed is under investigation over the alleged diversion of restricted Nvidia AI chips to China. The US has indicted Chinese businessman Shuwei Shao, accusing…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nvidia-chip-smuggling-probe-puts-megaspeed-in-spotlight-5-things-to-know-about-the-singapore-firm/slideshow/136655665.cms"
+   "title": "Indian Railway Finance Corporation Upgraded to Maharatna Public Sector Enterprise",
+   "summary": "Indian Railway Finance Corporation has secured formal Maharatna status, representing the fifteenth central public sector enterprise to earn this distinction. The financing institution stands out as the very first railway-linked public sector undertaking to attain this specific corporate category. Company filings highlighted an expedited progression through government tiers, moving swiftly from its previous Miniratna-I classification directly into the top bracket. This designation will expand the enterprise's operational autonomy and financial decision-making latitude for future railway infrastructure funding operations.",
+   "why": "Attaining Maharatna classification grants state-owned enterprises greater financial independence, enabling management to make larger capital investments without seeking prior ministerial sign-off.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html"
   },
   {
-   "category": "Equity",
-   "title": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to",
-   "summary": "Five BSE 100 stocks, Apollo Hospitals, Axis Bank, Eicher Motors, InterGlobe Aviation and Marico, touched fresh 52-week highs on Friday as the Sensex rallied 765 points to close at 84,605, reflecting…",
-   "why": "Share prices move on news like this.",
+   "category": "Commodity",
+   "title": "Global Gold Ticks Higher Following Pullback in Greenback and Treasury Yields",
+   "summary": "International gold prices experienced a rebound after sustained declines, taking advantage of a softening United States dollar and lower sovereign bond yields. Despite this daily bounce, the precious metal remained positioned to record an overall net loss across the full weekly cycle. Gold functions globally as a non-yielding asset, which often struggles when interest rates and sovereign yields climb higher. The late-week relief rally reflects immediate stabilization across broader currency markets as investors reassess interest rate trajectories.",
+   "why": "Because gold yields no regular interest or dividends, its price typically shares an inverse relationship with government bond yields and currency strength.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-11797016326431.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Agricultural Futures Decline as Wheat Touches Contract Lows Amid Fund Offloading",
+   "summary": "International wheat benchmark contracts dropped to fresh contract low levels following extensive liquidation from institutional investment funds. The broader agricultural commodity complex also came under pressure, with corn and soybean prices registering corresponding losses alongside wheat. Speculative fund selling accelerated the downward momentum across grain futures exchanges worldwide. Favorable harvest projections and shifting supply expectations globally have reduced buying interest, leaving grain derivatives exposed to systemic selling pressure from systematic portfolio operators.",
+   "why": "Commodity price shifts in essential agricultural grains directly affect global food procurement budgets, processing company input costs, and consumer inflation calculations.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/wheat-sinks-to-contract-lows-on-fund-selling-corn-and-soy-also-down-11797014101552.html"
+  },
+  {
+   "category": "Economy",
+   "title": "Indian Sovereign Debt Posts First Weekly Advance in Three Weeks",
+   "summary": "Sovereign government bonds in India recorded their inaugural weekly price advance in three weeks, breaking a multi-week stretch of selling pressure. This debt market recovery was primarily fueled by retreating global crude oil prices alongside declining United States Treasury yields. Lower international energy costs decrease import pressure on the domestic balance of payments, easing inflationary worries for fixed-income participants. Concurrently, softening overseas borrowing costs lessened upward yield pressure across domestic benchmark government paper.",
+   "why": "Bond prices move inversely to yields; when imported oil and foreign rates drop, domestic inflation expectations cool, boosting local bond prices.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-notch-first-weekly-gain-in-three-as-oil-us-yields-slide/articleshow/136654962.cms"
+  },
+  {
+   "category": "Economy",
+   "title": "Central Bank Retains Three Lenders as Domestic Systemically Important Banks",
+   "summary": "The Reserve Bank of India announced its latest categorization of Domestic Systemically Important Banks, confirming that State Bank of India, HDFC Bank, and ICICI Bank remain on the designated roster. The regulatory framework maintains these three financial institutions within the exact same supervisory buckets established during the previous annual assessment. Due to their immense size and integral economic function, institutions categorized in this tier are deemed too critical to fail. Consequently, they are required to uphold higher regulatory capital reserves.",
+   "why": "Systemically important banks face elevated capital conservation standards to protect the financial ecosystem from systemic shocks if an enormous lender experiences distress.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025"
   }
  ]
 }
