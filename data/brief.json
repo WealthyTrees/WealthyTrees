@@ -4,27 +4,27 @@
   {
    "name": "NIFTY 50",
    "value": "25,922",
-   "change": -0.16
+   "change": 0.79
   },
   {
    "name": "SENSEX",
-   "value": "84,624",
-   "change": 0.13
+   "value": "84,605",
+   "change": 0.91
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,753",
-   "change": 0.2
+   "value": "3,744",
+   "change": -0.06
   },
   {
    "name": "CRUDE WTI",
-   "value": "$77.0",
-   "change": -6.06
+   "value": "$77.2",
+   "change": -5.75
   },
   {
    "name": "USD/INR",
-   "value": "92.32",
-   "change": -0.37
+   "value": "92.42",
+   "change": -0.26
   },
   {
    "name": "S&P 500",
@@ -44,76 +44,68 @@
  ],
  "items": [
   {
-   "category": "US Markets",
-   "title": "Major American Exchanges Complete Initial Week of Overnight Equity Trading",
-   "summary": "Leading United States bourses recently introduced continuous overnight trading sessions, allowing market participants across Asia and retail accounts to execute transactions outside traditional Wall Street hours. During the debut week, transaction activity remained heavily concentrated within major technology companies, artificial intelligence thematic funds, and leveraged instruments. This trading mechanism provides international investors with expanded access to American securities during their local daytime hours. It allows market participants to react swiftly to unexpected corporate announcements and macroeconomic data.",
-   "why": "Extended trading hours offer global participants immediate liquidity, though overnight sessions typically carry wider bid-ask spreads and distinct volatility risks.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/four-takeaways-from-all-night-stock-markets-first-week/articleshow/136665286.cms"
+   "category": "Equity",
+   "title": "Domestic Institutional Investors Balance Out Foreign Outflows",
+   "summary": "During the week, foreign institutional investors sold Indian equities worth Rs 15,900 crore. However, domestic institutional investors stepped in strongly, purchasing shares worth Rs 22,790 crore. This substantial domestic buying helped the benchmark Sensex rally 760 points and the Nifty reclaim the 25,900 level. Strong local participation continues to provide a crucial cushion against international capital withdrawals.",
+   "why": "It shows how a mature domestic investor base can absorb selling pressure from foreign funds and stabilize local markets.",
+   "source": "HDFC Sky",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjJKRTVxX1ZpdkdtdVlZeVBXMGEzUGlteEFRaXpoN29JZkxwbU1UMy1KTFMwWmU2SHZTTVFfYUgwZGVvUlBmR1hsV09BcHZrZTNpN0Q1U1Nna3hPbWlHOWk1eXFRQ0lLZGpFYng1LU1RTlJpUTlOTDNLY0FKNENBQUdsM3dxc0R1RnBaQXZIa25fM1lJYmVrZlRvdzM1RVJEZlpSbHRfZWtSTFJadjY3ZElkMXZPdHlvanJ0bFg5VC1OdjdPOElycA?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "American Securities Regulator Plans Revisions to Short Selling Disclosure Framework",
-   "summary": "The United States Securities and Exchange Commission has introduced a proposal to restructure existing reporting requirements for short sellers alongside securities lending transactions. This regulatory adjustment represents a broader push to reduce compliance demands on financial institutions under Chairman Paul Atkins. Short sellers borrow shares to capitalize on potential price declines, and mandatory reporting has historically served as a monitoring mechanism for systemic leverage. The proposed adjustments aim to streamline administrative burdens across Wall Street trading desks and institutional lenders.",
-   "why": "Tracking short selling and borrowed shares gives regulators visibility into market sentiment and heavy downward bets on listed companies.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/sec-to-overhaul-short-seller-securities-lending-reporting-11797030926459.html"
+   "title": "European Markets Slide to Two-Week Low",
+   "summary": "European equities closed lower on Friday, with the STOXX 600 index dropping 0.64% for the day and 2% across the week. This decline broke a two-week winning streak for regional indices. Energy and banking stocks led the downward trend as investors monitored global inflation metrics and central bank rate paths. Market participants remain cautious amid shifting monetary policy expectations.",
+   "why": "Global equity markets often move in tandem, and European trends provide insight into international investor sentiment affecting cross-border capital flows.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/europes-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/articleshow/136671864.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Gold Rebounds as Dollar and Yields Retreat",
+   "summary": "Bullion prices recovered on Friday, lifting from a one-week low as the US dollar and Treasury yields eased. Despite the late-week recovery, gold remained on track for a 1.7% weekly decline. The metal faced prior pressure from recent central bank monetary tightening and a stronger greenback. Investors continue to balance safe-haven demand against shifting interest rate outlooks.",
+   "why": "Gold prices are inversely related to the US dollar and bond yields, making currency and debt market movements key drivers for precious metals.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms"
+  },
+  {
+   "category": "Economy",
+   "title": "Banks Raise Fixed Deposit Rates Following Repo Hike",
+   "summary": "Following the Reserve Bank of India's decision to increase the repo rate, several commercial banks have hiked their fixed deposit interest rates. Multiple institutions are now offering returns of up to 8.25% on term deposits. Borrowers and savers alike are adjusting to a higher interest rate environment designed to manage domestic liquidity and inflation. This shift directly impacts retail savings products across the banking sector.",
+   "why": "Changes in the repo rate transmit through the financial system, altering deposit and lending rates for everyday consumers.",
+   "source": "Upstox",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYUp2ejZfakJnbXFEdnZrUnNFanluSWk5T3pJVGpiS2pjZ2hoQVBUbURlaHpPUWcxdVgxS01tcDlKZVM1eW03aFZoX245amlQTnczODc2QnEzdzNxRTBpQ1FmMnNKZG5uc3VkTmREbDFpWXZnYWtxTWNsOUVwNFZBX011MWhjMmFfbkdoSFVhRGZVekZBaGRNZmtNeWIyVDlLaFNMWkZoRW5uWGRYMktuRkxXczBuclJ0ZE1mVEhsem9YOEtranlick9VcWlqWGRzZllydmJQVXJvQTNqdU90MWhDdC11RzJtRHVjVmpFOEVyZGV4ODZIYmM5bE5JLTg2V2c?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Indian Rupee Strengthens on Soft Crude and Inflows",
+   "summary": "The Indian rupee appreciated to near 92.43 against the US dollar late in the week. This recovery was aided by a drop in international crude oil prices and incoming foreign capital inflows. A softer oil import bill helps reduce pressure on India's current account deficit. Currency traders also continue to monitor potential intervention levels by the central bank.",
+   "why": "Crude oil is India's largest import, meaning falling oil prices directly strengthen the local currency by lowering foreign exchange demand.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX0x1ZnhXSEpqcERURlhnQUx4LThhVzdUWnNfem9PR0tqa29ZeHppbVRNWXhudVZvNVNQTHpraS1IYlNsWmdUNmJidlRySk0yVmdBYzlEZ0c3SFY0TUNzWk9IRHJDMllqeFdfMUVMOU8wVEVmUHpzT2pUSmxqZVFWd0pKMWowaEpWZnFVaUVjSS1yMlV0VkZUNi1WSFVKZ1ZLMTRQcVFfQUhHTU1pYjQwZmE1aHM1UXY0aHVMRjF5WVVHYzM2TzZJM2Q5RWFRd1pzb2fSAdcBQVVfeXFMUFUxcW4zamNDRVFYZVpsRFd6eVdWa3I3cUxZNWRKbDk0dWc5bTU2czVVaEZmOFJqUFBwSUlKRzFad2ZBZjk3bWhGS3JsTjdmd2kwUk4tSUtZMUFnd0RVOHVDNnFNazZpS1JrbWtIOGdITmNFelNvSURuUmI5Ni1BaTltZmtod0tRdllOb2JURWlQWjhJclZhSlk4dFl3WTlVdFE2VlVtdXlybnQ2MF9XVzlvWXBzZzlKMnoxY2cxYV9KZHRPbzRiXzBJaThMOW9GYkFDeWJ2akU?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street Bounces Back Led by Tech and Lower Oil",
+   "summary": "US equity benchmarks finished the week higher as technology shares staged a recovery and oil prices tumbled. The Nasdaq and S&P 500 both posted gains, helping investors catch their breath after a bruising previous session. Despite the end-of-week rebound, major Wall Street indices still recorded weekly losses. Markets continue to weigh artificial intelligence sector valuations against ongoing monetary tightening.",
+   "why": "US market movements heavily influence global risk appetite, setting the tone for trading sessions in emerging markets like India.",
+   "source": "NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDFtM1NYcWdDZmhabWc4VnJLQlY2ZzAyTFV4ejRrdDVFVXR4MThFRUR1a0V1RkxWR21vSmxtSXh3NzM0T2NEdUN3a0Uwenh6TXozdllqLUdudnJjYWxzdy1TTlU4cWFOMzJMUlBiNWVhdGNPazlOQ0dmVXEyQmRtZ19mX2RjeDFMdGtiV0FVM3JWb2hmNkN5dEM1eUUyTWtHOTgyM2hGYjlHMVnSAbMBQVVfeXFMTld0V3p3dlJnbmgtT3JsTFBqWFpjcTBSeFBMTE9xVHdXd29JVlZLZWloVzY2b1d3LWlIcENUZF9fYzdGc1BTQ3VDS3VVUXBkV1pSdm9DYlNkYW9ZbklsbkhwTGZRNzZNdnFJRU5FOHFoc1RrSmU3a3lyQ09MR2ZkeGNCbjl6eDhDTnpnbm1FNWZLQ0FFOU5oVS1zUWw2Vm85S3ktaC1GMzdNLXQ2Y2owWVJ6c3M?oc=5"
   },
   {
    "category": "Equity",
-   "title": "GQG Partners Halves JSW Energy Holding Through Share Sale",
-   "summary": "Investment firm GQG Partners divested a 0.84% ownership stake in power producer JSW Energy, realizing approximately 713 crore rupees from the transaction. Following this block offloading, the asset management company reduced its total ownership in the utility firm down to 0.84%. This divestment arrives right after the fund slashed its position in Adani Power by 10,153 crore rupees. The transactions show an institutional asset manager actively rebalancing capital out of selected Indian thermal and green power infrastructure counters.",
-   "why": "Significant block trades by prominent foreign institutions indicate strategic portfolio realignment and can alter immediate supply-demand dynamics in listed shares.",
+   "title": "GQG Partners Trims Stake in JSW Energy",
+   "summary": "Global investment firm GQG Partners reduced its shareholding in JSW Energy by selling a 0.84% stake for Rs 713 crore. This transaction effectively halved the firm's holding in the power company to 0.84%. The move follows a larger recent stake reduction by the same investor in Adani Power. Such large portfolio adjustments highlight active repositioning by prominent institutional investors in the Indian energy sector.",
+   "why": "Tracking block deals by major institutional investors provides insight into shifting sector preferences among large funds.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms"
   },
   {
-   "category": "Equity",
-   "title": "Exchange Halts SpiceJet Stock Dealings Impacting Over Four Lakh Retail Investors",
-   "summary": "The Bombay Stock Exchange has enacted a formal trading halt on aviation carrier SpiceJet, freezing marketplace liquidity for the company's securities. This regulatory suspension affects more than 4.3 lakh individual shareholders who are now unable to liquidate their holdings through ordinary secondary exchange platforms. Although the shares remain parked within electronic demat accounts, normal buying and selling processes remain completely blocked. The development leaves retail participants holding illiquid paper during an ongoing regulatory review.",
-   "why": "Trading halts eliminate an investor's ability to convert shares into cash quickly, highlighting the fundamental liquidity risk present in distressed listed firms.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Indian Railway Finance Corporation Upgraded to Maharatna Public Sector Enterprise",
-   "summary": "Indian Railway Finance Corporation has secured formal Maharatna status, representing the fifteenth central public sector enterprise to earn this distinction. The financing institution stands out as the very first railway-linked public sector undertaking to attain this specific corporate category. Company filings highlighted an expedited progression through government tiers, moving swiftly from its previous Miniratna-I classification directly into the top bracket. This designation will expand the enterprise's operational autonomy and financial decision-making latitude for future railway infrastructure funding operations.",
-   "why": "Attaining Maharatna classification grants state-owned enterprises greater financial independence, enabling management to make larger capital investments without seeking prior ministerial sign-off.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Global Gold Ticks Higher Following Pullback in Greenback and Treasury Yields",
-   "summary": "International gold prices experienced a rebound after sustained declines, taking advantage of a softening United States dollar and lower sovereign bond yields. Despite this daily bounce, the precious metal remained positioned to record an overall net loss across the full weekly cycle. Gold functions globally as a non-yielding asset, which often struggles when interest rates and sovereign yields climb higher. The late-week relief rally reflects immediate stabilization across broader currency markets as investors reassess interest rate trajectories.",
-   "why": "Because gold yields no regular interest or dividends, its price typically shares an inverse relationship with government bond yields and currency strength.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-11797016326431.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Agricultural Futures Decline as Wheat Touches Contract Lows Amid Fund Offloading",
-   "summary": "International wheat benchmark contracts dropped to fresh contract low levels following extensive liquidation from institutional investment funds. The broader agricultural commodity complex also came under pressure, with corn and soybean prices registering corresponding losses alongside wheat. Speculative fund selling accelerated the downward momentum across grain futures exchanges worldwide. Favorable harvest projections and shifting supply expectations globally have reduced buying interest, leaving grain derivatives exposed to systemic selling pressure from systematic portfolio operators.",
-   "why": "Commodity price shifts in essential agricultural grains directly affect global food procurement budgets, processing company input costs, and consumer inflation calculations.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/wheat-sinks-to-contract-lows-on-fund-selling-corn-and-soy-also-down-11797014101552.html"
-  },
-  {
    "category": "Economy",
-   "title": "Indian Sovereign Debt Posts First Weekly Advance in Three Weeks",
-   "summary": "Sovereign government bonds in India recorded their inaugural weekly price advance in three weeks, breaking a multi-week stretch of selling pressure. This debt market recovery was primarily fueled by retreating global crude oil prices alongside declining United States Treasury yields. Lower international energy costs decrease import pressure on the domestic balance of payments, easing inflationary worries for fixed-income participants. Concurrently, softening overseas borrowing costs lessened upward yield pressure across domestic benchmark government paper.",
-   "why": "Bond prices move inversely to yields; when imported oil and foreign rates drop, domestic inflation expectations cool, boosting local bond prices.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-notch-first-weekly-gain-in-three-as-oil-us-yields-slide/articleshow/136654962.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Central Bank Retains Three Lenders as Domestic Systemically Important Banks",
-   "summary": "The Reserve Bank of India announced its latest categorization of Domestic Systemically Important Banks, confirming that State Bank of India, HDFC Bank, and ICICI Bank remain on the designated roster. The regulatory framework maintains these three financial institutions within the exact same supervisory buckets established during the previous annual assessment. Due to their immense size and integral economic function, institutions categorized in this tier are deemed too critical to fail. Consequently, they are required to uphold higher regulatory capital reserves.",
-   "why": "Systemically important banks face elevated capital conservation standards to protect the financial ecosystem from systemic shocks if an enormous lender experiences distress.",
+   "title": "RBI Releases Preliminary Balance of Payments Data",
+   "summary": "The Reserve Bank of India published preliminary balance of payments statistics for October, outlining major cross-border transactions. The dataset captures external trade, capital flows, and the current account position for the period. These figures help economists evaluate India's external economic stability and foreign exchange reserves. Policymakers use this data to monitor the country's financial standing globally.",
+   "why": "Balance of payments data reveals the health of a nation's economic transactions with the rest of the world, impacting currency stability.",
    "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025"
+   "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172"
   }
  ]
 }
