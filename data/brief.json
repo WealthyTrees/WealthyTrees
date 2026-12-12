@@ -45,67 +45,75 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Domestic Institutional Investors Balance Out Foreign Outflows",
-   "summary": "During the week, foreign institutional investors sold Indian equities worth Rs 15,900 crore. However, domestic institutional investors stepped in strongly, purchasing shares worth Rs 22,790 crore. This substantial domestic buying helped the benchmark Sensex rally 760 points and the Nifty reclaim the 25,900 level. Strong local participation continues to provide a crucial cushion against international capital withdrawals.",
-   "why": "It shows how a mature domestic investor base can absorb selling pressure from foreign funds and stabilize local markets.",
-   "source": "HDFC Sky",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjJKRTVxX1ZpdkdtdVlZeVBXMGEzUGlteEFRaXpoN29JZkxwbU1UMy1KTFMwWmU2SHZTTVFfYUgwZGVvUlBmR1hsV09BcHZrZTNpN0Q1U1Nna3hPbWlHOWk1eXFRQ0lLZGpFYng1LU1RTlJpUTlOTDNLY0FKNENBQUdsM3dxc0R1RnBaQXZIa25fM1lJYmVrZlRvdzM1RVJEZlpSbHRfZWtSTFJadjY3ZElkMXZPdHlvanJ0bFg5VC1OdjdPOElycA?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "European Markets Slide to Two-Week Low",
-   "summary": "European equities closed lower on Friday, with the STOXX 600 index dropping 0.64% for the day and 2% across the week. This decline broke a two-week winning streak for regional indices. Energy and banking stocks led the downward trend as investors monitored global inflation metrics and central bank rate paths. Market participants remain cautious amid shifting monetary policy expectations.",
-   "why": "Global equity markets often move in tandem, and European trends provide insight into international investor sentiment affecting cross-border capital flows.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/europes-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/articleshow/136671864.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Gold Rebounds as Dollar and Yields Retreat",
-   "summary": "Bullion prices recovered on Friday, lifting from a one-week low as the US dollar and Treasury yields eased. Despite the late-week recovery, gold remained on track for a 1.7% weekly decline. The metal faced prior pressure from recent central bank monetary tightening and a stronger greenback. Investors continue to balance safe-haven demand against shifting interest rate outlooks.",
-   "why": "Gold prices are inversely related to the US dollar and bond yields, making currency and debt market movements key drivers for precious metals.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Banks Raise Fixed Deposit Rates Following Repo Hike",
-   "summary": "Following the Reserve Bank of India's decision to increase the repo rate, several commercial banks have hiked their fixed deposit interest rates. Multiple institutions are now offering returns of up to 8.25% on term deposits. Borrowers and savers alike are adjusting to a higher interest rate environment designed to manage domestic liquidity and inflation. This shift directly impacts retail savings products across the banking sector.",
-   "why": "Changes in the repo rate transmit through the financial system, altering deposit and lending rates for everyday consumers.",
-   "source": "Upstox",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYUp2ejZfakJnbXFEdnZrUnNFanluSWk5T3pJVGpiS2pjZ2hoQVBUbURlaHpPUWcxdVgxS01tcDlKZVM1eW03aFZoX245amlQTnczODc2QnEzdzNxRTBpQ1FmMnNKZG5uc3VkTmREbDFpWXZnYWtxTWNsOUVwNFZBX011MWhjMmFfbkdoSFVhRGZVekZBaGRNZmtNeWIyVDlLaFNMWkZoRW5uWGRYMktuRkxXczBuclJ0ZE1mVEhsem9YOEtranlick9VcWlqWGRzZllydmJQVXJvQTNqdU90MWhDdC11RzJtRHVjVmpFOEVyZGV4ODZIYmM5bE5JLTg2V2c?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Indian Rupee Strengthens on Soft Crude and Inflows",
-   "summary": "The Indian rupee appreciated to near 92.43 against the US dollar late in the week. This recovery was aided by a drop in international crude oil prices and incoming foreign capital inflows. A softer oil import bill helps reduce pressure on India's current account deficit. Currency traders also continue to monitor potential intervention levels by the central bank.",
-   "why": "Crude oil is India's largest import, meaning falling oil prices directly strengthen the local currency by lowering foreign exchange demand.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX0x1ZnhXSEpqcERURlhnQUx4LThhVzdUWnNfem9PR0tqa29ZeHppbVRNWXhudVZvNVNQTHpraS1IYlNsWmdUNmJidlRySk0yVmdBYzlEZ0c3SFY0TUNzWk9IRHJDMllqeFdfMUVMOU8wVEVmUHpzT2pUSmxqZVFWd0pKMWowaEpWZnFVaUVjSS1yMlV0VkZUNi1WSFVKZ1ZLMTRQcVFfQUhHTU1pYjQwZmE1aHM1UXY0aHVMRjF5WVVHYzM2TzZJM2Q5RWFRd1pzb2fSAdcBQVVfeXFMUFUxcW4zamNDRVFYZVpsRFd6eVdWa3I3cUxZNWRKbDk0dWc5bTU2czVVaEZmOFJqUFBwSUlKRzFad2ZBZjk3bWhGS3JsTjdmd2kwUk4tSUtZMUFnd0RVOHVDNnFNazZpS1JrbWtIOGdITmNFelNvSURuUmI5Ni1BaTltZmtod0tRdllOb2JURWlQWjhJclZhSlk4dFl3WTlVdFE2VlVtdXlybnQ2MF9XVzlvWXBzZzlKMnoxY2cxYV9KZHRPbzRiXzBJaThMOW9GYkFDeWJ2akU?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street Bounces Back Led by Tech and Lower Oil",
-   "summary": "US equity benchmarks finished the week higher as technology shares staged a recovery and oil prices tumbled. The Nasdaq and S&P 500 both posted gains, helping investors catch their breath after a bruising previous session. Despite the end-of-week rebound, major Wall Street indices still recorded weekly losses. Markets continue to weigh artificial intelligence sector valuations against ongoing monetary tightening.",
-   "why": "US market movements heavily influence global risk appetite, setting the tone for trading sessions in emerging markets like India.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDFtM1NYcWdDZmhabWc4VnJLQlY2ZzAyTFV4ejRrdDVFVXR4MThFRUR1a0V1RkxWR21vSmxtSXh3NzM0T2NEdUN3a0Uwenh6TXozdllqLUdudnJjYWxzdy1TTlU4cWFOMzJMUlBiNWVhdGNPazlOQ0dmVXEyQmRtZ19mX2RjeDFMdGtiV0FVM3JWb2hmNkN5dEM1eUUyTWtHOTgyM2hGYjlHMVnSAbMBQVVfeXFMTld0V3p3dlJnbmgtT3JsTFBqWFpjcTBSeFBMTE9xVHdXd29JVlZLZWloVzY2b1d3LWlIcENUZF9fYzdGc1BTQ3VDS3VVUXBkV1pSdm9DYlNkYW9ZbklsbkhwTGZRNzZNdnFJRU5FOHFoc1RrSmU3a3lyQ09MR2ZkeGNCbjl6eDhDTnpnbm1FNWZLQ0FFOU5oVS1zUWw2Vm85S3ktaC1GMzdNLXQ2Y2owWVJ6c3M?oc=5"
+   "title": "OYO Parent Company Launches Public Offering With Moderate First-Day Response",
+   "summary": "PRISM, the holding entity behind hospitality platform OYO, officially launched its initial public offering to raise ₹3,350 crore. On the opening day, the overall issue achieved a subscription level of 44%, reflecting an initial period of investor assessment. Everyday retail participants accounted for roughly 52% of the shares reserved specifically for their segment. Tracking early subscription figures helps market observers evaluate how actively the public and institutions are participating during a company's transition to the stock exchange.",
+   "why": "Subscription levels on the opening day indicate market demand, showing how enthusiastically retail and institutional participants are bidding for a new listing.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/ipo/oyo-ipo-siddharth-malhotra-to-ashish-kacholia-check-star-studded-investor-club-backing-ritesh-agarwal-led-prism-11797077645637.html"
   },
   {
    "category": "Equity",
-   "title": "GQG Partners Trims Stake in JSW Energy",
-   "summary": "Global investment firm GQG Partners reduced its shareholding in JSW Energy by selling a 0.84% stake for Rs 713 crore. This transaction effectively halved the firm's holding in the power company to 0.84%. The move follows a larger recent stake reduction by the same investor in Adani Power. Such large portfolio adjustments highlight active repositioning by prominent institutional investors in the Indian energy sector.",
-   "why": "Tracking block deals by major institutional investors provides insight into shifting sector preferences among large funds.",
+   "title": "Domestic Funds Offset Foreign Outflows in Indian Stock Markets",
+   "summary": "During the past week, overseas institutional investors pulled out ₹15,900 crore from domestic shares through sustained net sales. In contrast, local institutional players stepped in heavily by purchasing ₹22,790 crore worth of equities over the identical timeframe. This heavy domestic buying helped counter the liquidity drain caused by overseas exits. Observing opposing capital movements between foreign and local institutions offers beginners clear insight into which investor groups are providing buying support to domestic indices.",
+   "why": "When domestic institutions absorb heavy selling from foreign investors, it demonstrates local market depth and helps keep broad equity benchmarks stable.",
+   "source": "Fortune India",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXBLRXlELWdLXzIzVTJ1M2Y5Z3k4ZVJxaXVrdHdVcFNZU1NHNk1qRkNTRzBDM19EQTBzSWZFVjBnTERubTJoWmsxVmxIaEFkWkswRjR5bkNlU3NHVlg2TkpXRm5xZWtPd1pDNXc3azAybmpLOGtfOGVpMVJZSTdKTW9qZXNPMDloZDRySkRRNHJXQWd1bGJWTG8wcXVYT01MRkRRMURXQkhlZEc4VGlHZ3F1NHpWZ9IBwwFBVV95cUxPZ0lfMFpIQ3g2M1kxbjNDQlpnOVd4X2xoQUd4aUNvMDFEOXJSd00tRFNiLWQ1SzZxRG9feUlSaklxbkVpbkZ4Ny1SNEx5VU1VZlJ0amFBSDNxb3lRQXdtSzkxalhPSm1VSHRKbWY3NkN1UFZoWEgzT3pWUm15QzRrelpCcml6c2RlYzlJUjlWV1RjWUhWbWxyc3pBcmxieFJOTlJiRVlZbE5wN1c4YTU2Wk9FUHMzTzJDclpNZTZhNEJKSXM?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Titan Finalises Plan to Raise Long-Term Funds via Debentures",
+   "summary": "Consumer lifestyle major Titan Company completed arrangements to secure ₹2,500 crore through the private placement of debt instruments. The capital raise involves issuing 250,000 non-convertible debentures carrying an individual face value of ₹1 lakh to qualified entities. Unlike equity shares, these fixed-income instruments do not provide an ownership stake or dilute voting control for existing shareholders. Companies frequently utilize this borrowing method to fund business requirements while managing their overall cost of capital.",
+   "why": "Debentures allow listed corporations to raise substantial capital from institutional participants without giving up company ownership or diluting existing shareholder value.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Major Industrial and Precious Metals Pull Back From Historic Highs",
+   "summary": "Both gold and silver started the year 2026 by touching historic record prices before experiencing substantial downward price corrections. Around the same time, copper also retreated downward after achieving its own highest valuation level. These sharp reversals across precious and base metals reflect shifts in underlying global buying momentum following previous extended rallies. For newcomers, tracking multi-metal trends provides a clearer picture of how commodity markets recalibrate after reaching unprecedented valuation territory.",
+   "why": "Commodity prices regularly cycle between sharp expansions and corrective phases as industrial demand and investor risk appetite adjust over time.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-what-lies-ahead-for-these-three-metals-in-2027-expert-decodes-outlook-key-levels-11797069849517.html"
   },
   {
    "category": "Economy",
-   "title": "RBI Releases Preliminary Balance of Payments Data",
-   "summary": "The Reserve Bank of India published preliminary balance of payments statistics for October, outlining major cross-border transactions. The dataset captures external trade, capital flows, and the current account position for the period. These figures help economists evaluate India's external economic stability and foreign exchange reserves. Policymakers use this data to monitor the country's financial standing globally.",
-   "why": "Balance of payments data reveals the health of a nation's economic transactions with the rest of the world, impacting currency stability.",
+   "title": "Reserve Bank Schedules Short-Term Liquidity Injection via Repo Auction",
+   "summary": "The Reserve Bank of India announced plans to hold a 14-day Variable Rate Repo auction on December 14, 2026. This operation was initiated after the monetary authority conducted an assessment of prevailing and near-term cash conditions across the banking system. Through such repo operations, the central bank lends short-term funds to commercial banks against government securities. This routine intervention ensures that financial institutions have sufficient day-to-day liquidity to support normal credit flow and money market stability.",
+   "why": "Central bank repo auctions adjust the quantity of cash in the banking system, directly influencing short-term lending rates and liquidity availability.",
    "source": "RBI",
-   "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172"
+   "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189"
+  },
+  {
+   "category": "Economy",
+   "title": "Indian Rupee Advances Against Dollar as Petroleum Costs Soften",
+   "summary": "The Indian rupee strengthened by 8 paise during trade, closing at 92.65 against the United States dollar. A primary catalyst behind this currency gain was a drop in international petroleum valuations. Since India imports a substantial portion of its crude oil requirements, cheaper energy prices decrease the nation's foreign currency outflow for fuel purchases. Reduced demand for dollars relieves downward pressure on the domestic currency, aiding overall macroeconomic balance.",
+   "why": "Because energy imports form a huge portion of India's import bill, cheaper oil reduces the demand for US dollars, supporting the rupee's exchange value.",
+   "source": "BW Businessworld",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNPaXpkNjBtT193bGEyeDBNdjVuRFRmNHBZcXFaOTZoX181SEU3Y1JYOUxfOHlwWkFVam1PUEJHWEdfamFVXzlCRjN1R2tfNjBVUVpzY0RIeWxWUEkyRmplMFRxdU9NMUVGTTVnMUhCWEQ0TXB3ZUN3WWZuWnJIMVVhQ0JIU1BNZ1MyZHp1cWZ6b3ByQ1hQaEpRSGhsc0NfMkdyblp4TWwzVGNH?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Regulatory Portal Handles Over Five Thousand Investor Grievances in November",
+   "summary": "Markets regulator SEBI successfully settled 5,077 investor grievances through its specialized digital complaint system, SCORES, during November 2026. Over the same monthly period, investors filed 5,154 brand-new grievances regarding market intermediaries and listed firms. Due to new submissions slightly outpacing clearances, unresolved grievances edged up 1.31% to finish at 5,976 cases. A robust grievance redressal infrastructure is vital for maintaining transparency and safeguarding retail participants within capital markets.",
+   "why": "Efficient dispute resolution mechanisms protect small investors and ensure that market intermediaries remain accountable to regulatory standards.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street Benchmarks Rebound as Technology Selloff Pauses",
+   "summary": "Major United States market gauges, including the Nasdaq and the S&P 500, concluded trading sessions with gains. This upward move was supported by an easing of recent selling pressure across technology equities alongside a retreat in oil costs. Lower energy prices help reduce operational expenses for businesses while calming broader cost-of-living concerns. When pressure on mega-cap tech shares subsides, US equity indices frequently experience a noticeable boost in overall performance.",
+   "why": "Technology firms carry substantial weighting in primary US market indices, meaning shifts in tech sentiment significantly sway global equity directions.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Federal Reserve Increases Interest Rates to Address Inflationary Pressures",
+   "summary": "The United States Federal Reserve implemented another increase to its benchmark interest rate, continuing its tight monetary policy stance. Higher interest rates raise the cost of borrowing for American consumers and corporations alike. This monetary action is designed to cool economic overheating and restrain persistent price increases across goods and services. For international investors, rising US interest rates often influence global capital allocations, bond yields, and foreign exchange rates.",
+   "why": "Decisions made by the Federal Reserve set the tone for global borrowing costs and directly impact how international capital moves across emerging and developed markets.",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5"
   }
  ]
 }
