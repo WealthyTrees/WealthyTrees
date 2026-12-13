@@ -4,12 +4,12 @@
   {
    "name": "NIFTY 50",
    "value": "25,922",
-   "change": 0.79
+   "change": -0.16
   },
   {
    "name": "SENSEX",
    "value": "84,605",
-   "change": 0.91
+   "change": 0.11
   },
   {
    "name": "GOLD $/oz",
@@ -45,75 +45,67 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Domestic Institutions Absorb Foreign Capital Outflows in Weekly Market Action",
-   "summary": "Foreign institutional participants pulled fifteen thousand nine hundred crore rupees out of Indian shares during a single week. To counter this extensive divestment, domestic institutional investors stepped in by purchasing equities valued at twenty-two thousand seven hundred ninety crore rupees. This substantial absorption of shares by domestic funds provided critical liquidity support to the financial system. Such counter-cyclical activity prevented sharper market drawdowns during an intense period of overseas portfolio offloading.",
-   "why": "Domestic fund flows highlight how local savings through mutual funds and institutions can cushion the equity market against foreign capital flight.",
-   "source": "Fortune India",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXBLRXlELWdLXzIzVTJ1M2Y5Z3k4ZVJxaXVrdHdVcFNZU1NHNk1qRkNTRzBDM19EQTBzSWZFVjBnTERubTJoWmsxVmxIaEFkWkswRjR5bkNlU3NHVlg2TkpXRm5xZWtPd1pDNXc3azAybmpLOGtfOGVpMVJZSTdKTW9qZXNPMDloZDRySkRRNHJXQWd1bGJWTG8wcXVYT01MRkRRMURXQkhlZEc4VGlHZ3F1NHpWZ9IBwwFBVV95cUxPZ0lfMFpIQ3g2M1kxbjNDQlpnOVd4X2xoQUd4aUNvMDFEOXJSd00tRFNiLWQ1SzZxRG9feUlSaklxbkVpbkZ4Ny1SNEx5VU1VZlJ0amFBSDNxb3lRQXdtSzkxalhPSm1VSHRKbWY3NkN1UFZoWEgzT3pWUm15QzRrelpCcml6c2RlYzlJUjlWV1RjWUhWbWxyc3pBcmxieFJOTlJiRVlZbE5wN1c4YTU2Wk9FUHMzTzJDclpNZTZhNEJKSXM?oc=5"
+   "title": "India's Top Wealth Creators Add Rs 122 Lakh Crore",
+   "summary": "India's top 100 wealth-creating enterprises added Rs 122 lakh crore over the five-year period from 2021 to 2026. Major financial and telecom institutions like Bharti Airtel, State Bank of India, and ICICI Bank spearheaded this surge. This comprehensive study highlights the firms that generated the most substantial shareholder value across the broader market.",
+   "why": "Tracking top wealth creators helps new investors understand which corporate giants consistently compound capital and reward long-term shareholders.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms"
   },
   {
    "category": "Equity",
-   "title": "Indian Benchmark Indices Rebound Led by Strength in Information Technology Shares",
-   "summary": "India's headline equity gauges advanced sharply as the Sensex rallied by one thousand one hundred nine points during the trading session. The broader Nifty index settled past the twenty-two thousand seven hundred threshold, regaining lost ground. Software and information technology firms spearheaded the upward movement, attracting renewed investor attention across the board. This broad rebound offered stability to overall equity sentiment after persistent turbulence had depressed major sector valuations.",
-   "why": "Major benchmark indices reflect broader economic health, and sector leaders like technology companies heavily dictate overall index momentum.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQU5lZUF0cDJFdWtHTGRiN1JDak1IMnNiMnJXVmdlaHJ0ODRSSDVWcDk2SlMydTNFTDhvWmJLOFFMZnM3Mkd2R1RvSnBxeFJzV2tjZEJfYnhHbDhwRk0yNWNMajZBcjZValVMZ2NydlRMQ3pvTDg4bXByV3RfNGhlM19Gd19NWEtsOFJaUlhZZ2FObS1qNG1uTGJwYmp4a0pROExJaF83NThLUURnTHRj?oc=5"
+   "title": "Domestic Institutional Investors Offset Major Foreign Outflows",
+   "summary": "Foreign institutional investors offloaded shares worth Rs 15,900 crore from Indian equities. Despite this heavy selling pressure from overseas participants, domestic institutional investors stepped in with strong local buying. This robust domestic capital inflow successfully maintained positive momentum across local benchmark indices.",
+   "why": "It shows how growing domestic participation through mutual funds and retail channels helps cushion Indian markets against sudden foreign capital exits.",
+   "source": "Telangana Today",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVkluUjV5Y1FMMEVWMWhjWTZhRmo4LUNVQl9RV2VSUUFHTVFVWWlxQUxTV29nLWhWdVJhWXFleF9XeEJsc2xVclBmRnpvMkdBbkxsVmY0LVhKbFp0RWpxanhqZTgwNUx5REU5LWhMLWktV3V6Q280NXU2MWNnVndEUkk3ei1oODlBcFZpVUUxT3RXbWkxcE4w?oc=5"
+  },
+  {
+   "category": "Commodity",
+   "title": "Gold Prices Rebound Following Earlier Sharp Decline",
+   "summary": "Gold staged a recovery late in the week, helped by a softer US dollar and declining Treasury yields. Earlier in the year, precious metal prices had retreated significantly from their peak levels reached in 2026. Market participants continue to weigh potential future monetary policy tightening by the Federal Reserve against safe-haven demand.",
+   "why": "Precious metals react strongly to global currency fluctuations and central bank interest rate expectations, influencing retail investment choices.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-crashes-29-from-2026-peak-of-rs-1-8-lakh-to-rs-1-27-lakh-is-worst-behind-or-will-2027-bring-a-golden-comeback-11797088751453.html"
+  },
+  {
+   "category": "Economy",
+   "title": "Asian Development Bank Raises India Growth Forecast",
+   "summary": "The Asian Development Bank upgraded India's economic growth projection for the 2027 fiscal year to 7.1 per cent. Strong export performance driven by technology sectors contributed to this positive revision. However, multilateral institutions also noted lingering external risks concerning potential commodity and food price volatility.",
+   "why": "GDP growth forecasts provide macroeconomic context on overall business activity, which directly influences corporate earnings and market sentiment.",
+   "source": "PropNewsTime",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU1J0MVBEaVZJQ0dlcFlLZ0RCWnFCdXI5QXZ0a2NhazdiSUpXeUd6Zko5TjJKcDg2SGwzckZjcFhjSTVwTEgxQzBiV2JMUS1sanNJYjFWbXZOTGMwbGRPbTBHRDZ3cUJBNUlpclVYd2JLbUZMeWNnUVp5Ui1wTVlqS1lBVHpIaG5MRFVSSVRDeU1yRXZJbnpaN0s2UkNfYVFUTWlZaTZYcVdiNGpjZkpQVWtFaDdzZ25Gdy1uSEgwdWpzUEVIU1k4Mg?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "SBI Research Expects Central Bank Rate Pause",
+   "summary": "A recent research report from State Bank of India anticipates that the central bank will keep benchmark interest rates unchanged through the remainder of the fiscal year. Analysts also projected that the Indian rupee could strengthen toward the 90-92 range against the US dollar. This outlook follows recent policy adjustments and measures to stabilize currency fluctuations.",
+   "why": "Understanding interest rate trajectories helps students grasp how borrowing costs affect both consumer spending and business expansion plans.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFZ4WW5RU0Y5UHpqMVpUd2FQVXFQT09LMm1kNWVwcERpVmhXZm50WGZMQ1F3UkpOTDA5NzFKVnZGQnFTdVJ2cWhlVjVqRDNwU2ZuLU1UdWVDbUUzclFpOVljZWNoTFN4VWNONUVlVnR6TExNMEJhS3hzaVhHUGRTRGplZXBISncweGVybVVmRW1ndjk4SzlIcHRlZE5LQ0tORHgySGVZN1BWYVRDZG9yM2ZuX19KNHUzLU9fWXBQVklhZWtZVDk0YU5lQWdneFXSAdQBQVVfeXFMTzY1UnBkektMUll6RV9RaGZqM29paUpQUnJGRjRLYXZmNWtyNFF1Mk9iby1uZmc2Mk1xRnB3MUJuVG9sNU9fVlJXV25jSVI2VjhhTjlNRmR6N2wwc2pCVEI0UmhGUGg0YmVaQ2lxdjNBVkNhQWh3RHJKU1VZS2hBVGx2dkNMWEFCdndsZFI3elZYd3FFaWg0ZUV0clphUW53cVNQcTRGS2c5OUhhcVV6ekVhZDNvMG1IRnlUNWtkUEhNeUJ5MHpybmlYcWtvcnR3cjFIdnU?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Titan Finalizes Long-Term Debt Placement to Raise Corporate Funding",
-   "summary": "Consumer lifestyle major Titan Company has concluded a private debt issuance to secure twenty-five hundred crore rupees from qualified buyers. The financing arrangement involves issuing two hundred fifty thousand non-convertible debentures carrying an individual valuation of one lakh rupees. Through this borrowing route, the enterprise secures long-term institutional capital without diluting its existing equity base. These instruments provide fixed-income institutional investors with contracted repayment terms over specified tenure periods.",
-   "why": "Non-convertible debentures enable corporations to mobilize debt capital from institutions without giving up shareholder control or ownership percentage.",
+   "title": "Titan Company Announces Rs 2,500 Crore Debt Offering",
+   "summary": "Titan Company has finalized a private placement of non-convertible debentures to raise Rs 2,500 crore. The financing structure involves issuing 250,000 debentures, each set at a face value of one lakh rupees, targeted at eligible institutional investors. Large corporations frequently utilize debt instruments to fund operational requirements and expansion initiatives.",
+   "why": "NCDs are fixed-income securities that allow companies to borrow directly from investors without diluting existing equity ownership.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms"
   },
   {
-   "category": "Commodity",
-   "title": "Historical Bullion Performance Reveals Long-Term Resilience Despite Recent Sharp Drop",
-   "summary": "After touching an all-time peak earlier in 2026, international gold prices tumbled by nearly thirty-one percent in subsequent trading. Despite such steep intermediate downturns, broader records spanning from 1980 through 2025 demonstrate that gold concluded thirty-six out of forty-six calendar years in positive territory. Sharp corrections often occur after rapid valuation expansions as market participants rebalance their defensive holdings. Long-term statistics illustrate that short-term price swings are common even within broader positive trends.",
-   "why": "Gold is widely held for wealth preservation, and studying multi-decade cycles helps investors understand that severe pullbacks can occur within long-term secular gains.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/golds-2026-roller-coaster-prices-fall-31-from-peak-how-often-has-gold-crashed-but-still-ended-year-with-gains-11797091092423.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Global Commodity Markets Weaken as Crude Oil Slides Seven Percent",
-   "summary": "International commodities encountered wide-ranging selling pressure as petroleum prices retreated seven percent over the weekly cycle. Industrial and precious metals followed a similar downward trajectory, with gold and silver also experiencing noticeable declines. Lower fuel values help alleviate corporate production costs and ease pressure on transport networks across dependent economies. This broad cooling across energy and metal complexes alters input costs for manufacturing supply chains.",
-   "why": "Tracking raw material prices helps investors evaluate inflation trends, as lower energy costs typically translate into smaller import bills and reduced manufacturing costs.",
-   "source": "Upstox",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNW9jdXhKWGk5c2FETzk0dk9YbTdsNzlxWHNCY2FMNW94Q0p3aUVzeE03SFZ5Z2R6enJOaXk0bjN1cFpNVGEtaEJyZUtSMEZ1TkVLLS1OWWpDTHhnTmFoZTNGNEhqOGNfdjRfazdwemZway1rV1NSQzU1VHktUURtRnN0cHhnMng1a0o2eVUxWEdOSUtuTE5UVVJVbjJkd3g4WGdTRF82ZnZTZlRpYjVjSk9YeDlaMThaeVpsdDQzLTFQZ1B6MzRsNEx5dGU1NWc3c1o0N0NvcDE?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Rupee Strengthens Against Dollar Following Drop in International Petroleum Values",
-   "summary": "The Indian rupee appreciated by twenty-two paise against the American dollar, ending the day at 92.51 per unit of foreign currency. The domestic currency drew strength from declining international petroleum costs, which reduced foreign exchange requirements for oil imports. A less expensive crude basket lessens the outflow of dollar reserves needed to settle overseas energy transactions. Such positive exchange-rate adjustments provide financial stability for import-reliant domestic businesses.",
-   "why": "Currency exchange rates dictate the cost of imported raw materials, directly influencing domestic purchasing power and foreign currency reserves.",
-   "source": "Daily Excelsior",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWlLY0g1X0ZneE1mM255dFNIVjk4c3BKLWN1ZzlpRDRfbnZkVVJxN050Mkp0aEFlN0R0MzlhTldTazdVS1h5ak5DTkM1MjFYS1BvcGFOUWtnS2M4RkRuekozVXJDcXRYQjBHNV84Q0VjOEYzN2xYYzJ2Qk5SUFRKdEdHRjlObXFvWXBXQzZTeVlYc2RKUGw0U0xRSm0yQU5FSFIxSHhsbFZZQdIBrgFBVV95cUxOY0VvWEYzdl92OFhHalVkSVh0ZmdjZkwzZHhILThRaGJrTU56TDNQNzMzcUJ3QUk3SUR2SmdsaWdZWU04Q3RuQkZtbl9SbVZRVjNWRUdLb1NxUy1HSnZ6bVowMGtxVl96Njh0LXVqUXJfM3pIVkFuQUlRX2FXQUpReGU0eE9NMC00UEtfWmxiWC1PNnVfTWVFZk11b1JCV1lqRjJhVldHNGVtMThkZlE?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Reserve Bank Cancels Operating Licences of Thirty-Six Shadow Financial Entities",
-   "summary": "The Reserve Bank of India revoked the regulatory registration certificates belonging to thirty-six non-banking financial entities across the country. This supervisory enforcement was carried out under the legal authority granted by section 45-IA of the central banking statute. Losing these credentials strips the institutions of their formal authority to operate as recognized credit providers. The regulator enforces these cancellations to maintain governance standards and safeguard public confidence in financial intermediaries.",
-   "why": "Regulatory oversight of non-banking lenders ensures credit institutions comply with statutory norms, protecting the financial system and borrowers from unauthorized practices.",
-   "source": "RBI",
-   "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186"
+   "category": "US Markets",
+   "title": "Wall Street Closes Out Rough Week Despite Late Rally",
+   "summary": "US equity benchmarks finished the week in negative territory despite a late Friday rebound led by semiconductor stocks. Major indices faced heavy selling pressure earlier in the period amid shifting monetary policy signals and valuation concerns. Investor sentiment remained cautious as participants evaluated the economic outlook for the upcoming year.",
+   "why": "Global markets are interconnected, and significant sell-offs in New York frequently influence sentiment and trading behavior across Indian exchanges.",
+   "source": "BusinessToday Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2pWRFVxS25NcEVyY0ZuRHdkZnVXeUk2c3kzVEQ2MmM5T3VYeVJ0blpBNEVYdnRVR1R6SjBhQjdfM19Md0hPMlVwR2hPSVhkVFlCUGs3NHB4c3FLNURtRzNRTjRNLTJmV3VtWDNva2xBSkN6NHdQOUlSaTd1WHpsOU9EWTFHRGlaOVVqbkhzaExzemt3ak44bEhyTEh0OHNFZlh3aVRRMDY?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Advances as Technology Selling Abates and Petroleum Drops",
-   "summary": "United States equity markets closed on a firmer footing as both the S&P 500 and the Nasdaq recorded gains during the session. The upward trajectory was aided by a noticeable lull in selling across major technology holdings, combined with weakening oil prices. Falling fuel costs often provide relief to business operating expenses and consumer budgets. This stabilization in major technology names helped lift general sentiment across broader American equities.",
-   "why": "Technology companies dominate US stock benchmarks, meaning that a recovery in these large firms frequently drives broad global market sentiment.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Federal Reserve Indicates Potential Additional Interest Rate Increases Ahead",
-   "summary": "The US Federal Reserve has provided policy forward guidance pointing to potential further interest rate increases leading into 2027. This communication highlights ongoing monetary restraint intended to address persistent macroeconomic pressures across the American financial system. Higher benchmark borrowing costs in the United States tend to elevate worldwide bond yields while strengthening the dollar. Such policy trajectories influence cross-border investment flows, creating headwinds for emerging market liquidity.",
-   "why": "US interest rate decisions determine global borrowing costs, currency valuations, and the pace of institutional investment into emerging markets.",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5"
+   "title": "Analysts Warn US Economy Faces Headwinds in 2027",
+   "summary": "Economic analysts raised concerns that the United States economy could encounter a double blow next year from elevated interest rates and uncertain returns on technology investments. Persistent monetary tightening cycles create borrowing hurdles for domestic businesses and consumers alike. These macroeconomic factors contribute to heightened volatility across global financial assets.",
+   "why": "Monitoring US economic health is vital because global liquidity conditions and foreign institutional allocations depend heavily on American monetary policy.",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Rnh2NWZsWDdZcXAySWxqX1hmNDJlM0FCQjBrbjZkVkczcXoyUm81WUJWMG00T0JwU1RteHhWTUROdGNfOWFhRUVsemJEbm5CWldmaExfZVowMlF6WWdDY0d6WmtkdmE2RXl0VWxQZnpXZTlKZmc?oc=5"
   }
  ]
 }
