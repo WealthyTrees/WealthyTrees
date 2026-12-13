@@ -1,5 +1,5 @@
 {
- "date": "Sunday, 13 December 2026",
+ "date": "Monday, 14 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -14,17 +14,17 @@
   {
    "name": "GOLD $/oz",
    "value": "3,744",
-   "change": -0.06
+   "change": 0.0
   },
   {
    "name": "CRUDE WTI",
    "value": "$77.2",
-   "change": -5.75
+   "change": 0.0
   },
   {
    "name": "USD/INR",
-   "value": "92.42",
-   "change": -0.26
+   "value": "92.32",
+   "change": -0.37
   },
   {
    "name": "S&P 500",
@@ -45,75 +45,75 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Maharashtra Power Utility Plans Massive Initial Public Offering",
-   "summary": "State-owned electricity distributor MSEDCL is preparing an initial public offering to raise 10,000 crore rupees from public markets. If successful, this move would mark the first time a government-run electricity distribution utility in India lists its shares. Market observers note that this major offering could open the pathway for other regional state power companies to tap equity capital. For beginner investors, this highlights how public infrastructure providers seek stock market funding to finance their operations.",
-   "why": "An initial public offering allows public sector utilities to raise broad equity capital while introducing market discipline and public transparency into state-level utility management.",
+   "title": "Maharashtra State Power Utility Prepares Landmark Ten Thousand Crore Public Offering",
+   "summary": "Maharashtra State Electricity Distribution Company is preparing a ten-thousand-crore initial public offering in the domestic market. If completed, the transaction will mark the first public listing of an Indian state-owned electricity distribution enterprise. Industry observers note that this move could pave the path for other regional government utilities to access capital markets. For newer market participants, this transaction demonstrates how public sector infrastructure entities seek equity financing directly from broad market investors.",
+   "why": "A successful listing creates a public valuation standard for state distribution companies and expands investment options within India's utility sector.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms"
   },
   {
    "category": "Equity",
-   "title": "Nifty Benchmark Rallies Toward 26,000 Level on Improving Sentiment",
-   "summary": "The benchmark Nifty 50 index rose almost one percent to settle at 25,921.80, marking two back-to-back weeks of upward momentum. Market participants are watching to see if the index can overcome key overhead hurdle levels to set a fresh record high. Trading indicators currently point to strengthening buying participation, though sustained trading above immediate levels remains necessary. Understanding benchmark indices helps new investors track overall domestic market health before evaluating individual company shares.",
-   "why": "Major benchmark levels act as psychological milestones and technical reference zones that guide institutional portfolio adjustments and retail investor sentiment.",
+   "title": "Primary Market Momentum Persists With Multiple Initial Public Offerings Next Week",
+   "summary": "Fundraising momentum in the primary market continues as eight separate firms, including Carlsberg India and Svatantra Microfin, plan to initiate share sales. This scheduled wave comes immediately after seven firms launched offerings two weeks prior and nine companies opened subscription windows last week. The steady schedule shows robust issuer appetite for raising funds directly from institutions and retail participants. Understanding these primary issuance patterns helps beginners see how expanding corporate entities mobilize fresh investment capital.",
+   "why": "High initial public offering activity signals corporate confidence in tapping household savings and institutional liquidity to fund long-term expansion plans.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/nifty-50-hovers-at-26-000-can-the-benchmark-reclaim-its-record-high-next-week-key-resistance-and-support-levels-11797168538312.html"
+   "url": "https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html"
+  },
+  {
+   "category": "Economy",
+   "title": "Bilateral Trade Negotiations Finalized Between India and Canada Spanning Key Industries",
+   "summary": "Discussions regarding the Comprehensive Economic Partnership Agreement between India and Canada have reached conclusion, placing several export sectors in the spotlight. The bilateral commercial framework highlights manufacturing industries including garments, leather goods, information technology, and energy enterprises. These targeted segments are expected to observe shifts in export volumes and cross-border commercial transactions under the negotiated terms. For learners, trade treaties typically modify tariff structures, directly influencing operating margins and market access for participating domestic businesses.",
+   "why": "Bilateral trade pacts can lower import-export barriers, boosting global competitiveness and revenue opportunities for domestic manufacturers.",
+   "source": "Upstox",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYXBPb2xFT09LajB6V2Nyc0d0RzJveFRPc1BKYXVPSEdoN0x2LTNkbFN6MHl4UGJmdkhwMDN6ZmI0VkpjR1dkVnU4NFUwRGg5NDkwbEhnWVlTcXNMV2dSRGZsX0JUQVZidE82aTloT3VsWDFyckRRVVlFclJ3d3RqR2RDaV9nOUtydGozeFFqM2xPMmNCdC1KcWVJbUp3QkZSd0txY3ZBWDU4c3lBRzY2TkRDeVFtakZ6c3Qwb0xvejBkU3Ewb1UxVWUyb0V3cmpveVROdEFTNmhHUzhqUl9UNmVDcnpvT1VENFFtUUI1WnF4ME0?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Reserve Bank Plans Fourteen Day Repurchase Operation to Support Banking System",
+   "summary": "The Reserve Bank of India announced a fourteen-day Variable Rate Repo auction scheduled under its Liquidity Adjustment Facility for December 14, 2026. The central monetary authority initiated this measure after assessing prevailing and emerging liquidity demands within the banking framework. Under repo operations, commercial banks borrow cash reserves against sovereign securities to meet interim shortfalls. For new investors, understanding liquidity management highlights how the monetary guardian regulates available funds to maintain orderly short-term interbank lending conditions.",
+   "why": "Variable rate repo auctions ensure commercial banks have adequate cash reserves, helping keep short-term interest rates stable across financial markets.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189"
+  },
+  {
+   "category": "Economy",
+   "title": "Research Arm Anticipates Stable Policy Rates Alongside Specific Domestic Currency Bounds",
+   "summary": "SBI Research projects that the central bank will keep benchmark interest rates unchanged through financial year 2027 following a prior fifty-basis-point increase. The research team also anticipates the Indian currency to fluctuate within an estimated range between 90 and 92 against the US dollar. These projections reflect institutional expectations concerning domestic macroeconomic stability and ongoing monetary stewardship. New investors should observe that central bank policy trajectories heavily impact bank borrowing expenses and sovereign foreign exchange conditions.",
+   "why": "Interest rate stability helps businesses plan borrowing costs effectively, while currency predictability assists firms engaged in cross-border trade.",
+   "source": "Fortune India",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaF9zeUgwd2RMUkZHRHY4NThjRmVpQVBENTBBUjNRRV90ZV8zR2g3cHZ3Uk0tb1BMX1BlSEcwVWYzX2ZIUTBtRkdmeVltOXVsZXU1LThTODZYdkhjTzRlWmx1c0JHYlZ0cWowaU5TU0hYMUp2bk54WlBDNFV3UHUxc2NpN0JyaDU4QWV5YkI5NWc1TGRrejRIbjF1ZGctN3FBb2NGdWtXLVFvWWJpREtBTDhEaXNIZkstLVZYWVgwWS1rUdIBzwFBVV95cUxPQ25Ic2NkNEF1ZnE0RFE5Nmd1dkRmb3Y3OWNKYnVrSHMwaUllQmpwUUdqSGpnRENTalZSQlVJc2pIeThHSjRBY1ZGcDlsa3JoUmdoVWhpMXN6NkUtS0JJQmo1TmJBUGlTQV8tamFYNVc0LV9PN243VThlRl8zbTYzZ0NBRXBMMWpfZ0RyQ3VUNDRYNk1mV1VEMVBpUWo3c3VVTkNXTzlSeW8wM2ItQnBfMUhDVnJpZU5Vdi1GZXh5YURHUjA4OVpPTFpkQXZDdE0?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Crude Oil Price Drop and Capital Inflows Strengthen Indian Rupee",
-   "summary": "The Indian currency staged a recovery from 97 down to 92 per US dollar, supported by declining global crude oil rates and steady incoming foreign capital. India imports the vast majority of its petroleum needs, meaning that lower international fuel costs directly reduce the country's import expenses. This downward shift in energy prices eased pressure on domestic foreign exchange reserves. For learners, tracking crude oil is essential because international commodity price swings heavily influence domestic currency stability.",
-   "why": "Energy commodities dictate India's trade balance; cheaper oil decreases foreign currency outflows, directly boosting the domestic currency's purchasing value.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnNlMGF2V1d0SkNGSzFlNkNzUnpPajBKU1h1a1hNa0RfSTdZSjVleWNRdXo1N09DbFhyU0VNWUhGaFc0QUZKT2FuMUw1XzFaeHZreU1hMy1wZjJxYkI2ek1OQ0tvdVVyU2JuX1I0czZtR08wem1mNFNLU216N05ORldEeEZsRkdxTU5VQk1VS2JUc043TVdxbDdxdXR4NjB5M1pYNEQxV3U0OXh5UnVjS0NFOHZIX1o3WG9IVDdRUzg?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "India and Canada Negotiate Fifty Billion Dollar Commercial Agreement",
-   "summary": "A massive bilateral commercial pact valued at fifty billion dollars between India and Canada is set to support several key domestic industries. Sectors such as gems and jewellery, pharmaceuticals, textiles, leather goods, footwear, and handicrafts are positioned as the primary beneficiaries of this agreement. Expanded international trade channels offer these manufacturing segments access to broad foreign consumer demand. For market beginners, cross-border trade arrangements illustrate how intergovernmental diplomacy creates structural revenue opportunities for export-oriented domestic businesses.",
-   "why": "Bilateral trade treaties lower export barriers, helping domestic manufacturers expand overseas shipments and generate sustainable long-term economic expansion.",
+   "title": "European Natural Gas Prices Head Lower Amid Robust Inflows and Warmer Weather",
+   "summary": "Natural gas prices across Europe are poised for a fourth consecutive week-on-week decline. This price retreat stems from liquefied natural gas shipments nearing peak historical volumes alongside atmospheric projections of milder regional temperatures. Higher supply shipments paired with diminished heating requirements have reduced immediate strain on regional energy stockpiles. For beginners in commodity evaluation, this trend shows how climatic variations and sea-borne transport volumes interact to shape international wholesale fuel pricing.",
+   "why": "Plentiful energy supplies help lower utility costs for industrial manufacturers, reducing broader wholesale inflation pressures across major economies.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/indiacanada-massive-us-50-bn-trade-deal-jewellery-pharma-among-6-sectors-to-benefit-most-list-top-stocks-to-watch-11797165236028.html"
+   "url": "https://www.livemint.com/market/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record-11797197999684.html"
   },
   {
-   "category": "Economy",
-   "title": "Reserve Bank Conducts Fourteen-Day Repo Auction to Balance Banking Liquidity",
-   "summary": "The Reserve Bank of India announced a fourteen-day Variable Rate Repo auction scheduled for December 14, 2026, under its standard liquidity adjustment facility. The central bank initiated this operation following an internal assessment of short-term cash conditions across the domestic banking system. Repo actions allow commercial banks to borrow temporary funds from the monetary authority by pledging government debt. New investors should recognize that these liquidity operations keep cash supplies stable across financial institutions, preventing erratic spikes in borrowing costs.",
-   "why": "Central bank repo auctions regulate money availability in the banking system, ensuring credit flows smoothly without triggering unexpected short-term liquidity crunches.",
-   "source": "RBI",
-   "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189"
-  },
-  {
-   "category": "Economy",
-   "title": "Asian Development Bank Raises Indian Economic Growth Projection to 7.1%",
-   "summary": "The Asian Development Bank upgraded its economic growth forecast for India, estimating a 7.1 percent expansion for fiscal year 2027. This upward revision reflects continued domestic demand and broad resilience across manufacturing and services. Multilateral organizations consistently evaluate developing economies to help global market participants assess sovereign macroeconomic stability. For novice investors, positive gross domestic product projections indicate a vibrant business atmosphere that can support corporate revenue expansion across various commercial sectors.",
-   "why": "Upgraded growth forecasts from global agencies bolster confidence in a country's economic fundamentals, attracting foreign capital and sustaining domestic enterprise development.",
-   "source": "PropNewsTime",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU1J0MVBEaVZJQ0dlcFlLZ0RCWnFCdXI5QXZ0a2NhazdiSUpXeUd6Zko5TjJKcDg2SGwzckZjcFhjSTVwTEgxQzBiV2JMUS1sanNJYjFWbXZOTGMwbGRPbTBHRDZ3cUJBNUlpclVYd2JLbUZMeWNnUVp5Ui1wTVlqS1lBVHpIaG5MRFVSSVRDeU1yRXZJbnpaN0s2UkNfYVFUTWlZaTZYcVdiNGpjZkpQVWtFaDdzZ25Gdy1uSEgwdWpzUEVIU1k4Mg?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Central Bank Governor Downplays Growth Fallout From Half-Percent Rate Increase",
-   "summary": "Reserve Bank Governor Sanjay Malhotra stated that the recent fifty-basis-point policy rate hike will not cause substantial harm to India's gross domestic product growth. Central banking officials often raise policy rates to counter persistent inflation, even though higher interest charges increase borrowing expenses for businesses and retail consumers. The leadership's comments reassure financial markets that underlying economic activity remains sufficiently resilient to absorb monetary tightening. Understanding policy statements helps students see how regulators balance consumer price stability against long-term national output.",
-   "why": "Central banks aim to tame inflationary pressures without choking economic momentum, making official commentary vital for evaluating future borrowing conditions.",
+   "category": "Commodity",
+   "title": "Research Report Points to Possible Softening in International Crude Oil Benchmarks",
+   "summary": "A report published by the State Bank of India indicates that global crude oil could drop toward seventy dollars per barrel in 2027. The research attributes this possible decline to improving international economic and geopolitical conditions. Global energy price shifts carry substantial significance for import-reliant nations that procure large volumes of liquid fuel from international producers. Beginners should note that crude expenses feed directly into domestic transportation costs, commercial trade deficits, and broader consumer inflation readings.",
+   "why": "Lower crude oil prices ease the import bill for energy-dependent nations like India, supporting currency strength and cooling domestic inflation.",
    "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTQ4X2taajRyX3dEZ3RsLWhmOGlMdjI1S2R0S1o5ejJWMENlZ0szdkswUWhuUzNRVHN2XzdnZFVIM0dsZVVuNlZDdjkxSWtfSW91b2ZmbDFkMTVyRG1NWl9MbDdvMlVFdlloNXNIRHJ1em9yQjN0T0dxd3JoTDI0dlMyUUVtNzlBOUJPMVVyaFFmTVBuZ2xqeHlkQ1k2SlJ3azF0Xw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTNNcTBLbGNEOHQxX01DU2N1VGc5N3JPeS1tdlR2RmY1UzlLdnBHa2lXX2pzWFBKeWg4NVA3VFNZek41a3BHTmNVSWozRzNFLTR3N0k1YjRoRjdrdzYxWTFDODkxVWdiRllVZjU1dklGRmVabElsMm92S3hWd01BVllyRnkxdERObmRRSkxXb2NaRjBZcnpnck5UZldnbWp4UnBOdmFRdnZuM1FPZ3Z0eklpUzE?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "United States Equities Slip Over Week Despite Late Technology Rebound",
-   "summary": "Major Wall Street stock benchmarks ended the trading week lower overall, even as semiconductor companies orchestrated a strong recovery on Friday. The late-week rebound in technology shares was not sufficient to overcome earlier losses driven by cautious investor sentiment. Broad US indices frequently experience short-term volatility as participants digest evolving interest rate outlooks and macroeconomic indicators. For beginner investors, observing weekly movements in American indices is critical because shifts in global risk appetite regularly spill over into foreign equity centers.",
-   "why": "Weekly performance trends across major US exchanges dictate global institutional asset allocations and signal international risk tolerance across developing financial markets.",
-   "source": "BusinessToday Malaysia",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2pWRFVxS25NcEVyY0ZuRHdkZnVXeUk2c3kzVEQ2MmM5T3VYeVJ0blpBNEVYdnRVR1R6SjBhQjdfM19Md0hPMlVwR2hPSVhkVFlCUGs3NHB4c3FLNURtRzNRTjRNLTJmV3VtWDNva2xBSkN6NHdQOUlSaTd1WHpsOU9EWTFHRGlaOVVqbkhzaExzemt3ak44bEhyTEh0OHNFZlh3aVRRMDY?oc=5"
+   "title": "Wall Street Focuses on Major Corporate Earnings and Key Inflation Releases",
+   "summary": "United States financial markets are monitoring quarterly corporate scorecards from prominent corporations such as Oracle, Micron, Nike, BlackBerry, and Accenture. Alongside these corporate announcements, market observers are awaiting fresh Producer Price Index numbers and upcoming addresses from Federal Reserve leadership. These updates offer critical perspectives on business spending, technological manufacturing, and lingering wholesale inflationary pressures across the American landscape. For introductory investors, such scheduled data points regularly guide broad institutional sentiment and influence international investment allocations.",
+   "why": "Wholesale inflation statistics and technology earnings indicate corporate health and shape expectations around future central bank interest rate decisions.",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVJybGhsckR5X09DOFhPc1dBM09EXzNpS0oyc29sZFR3NXRHZDRtN3ZjZ1JDNDl0WUtEM2hJVWxpMWY3bXViZ0xfX2dVX1ktbVVEVGloN3oxWlJCM3BkWjUwYzUzMkhMakpCa1MxU0NzekdwVHd4X3BNS3YycV8weXhURXIyMUc0U1B4Vkc3MWp3c2JlZ3pz?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "American Sovereign Bond Yields Fluctuate Following Federal Reserve Policy Increase",
-   "summary": "Yields on United States government bonds experienced volatile and choppy trading sessions after the Federal Reserve implemented another interest rate hike. Fixed-income investors quickly recalibrated their portfolios to account for higher official borrowing costs alongside potential impacts on economic expansion. Bond yields move inversely to debt security prices, reflecting the compensation required by lenders in a high-rate environment. New investors should watch sovereign debt yields because American government borrowing rates serve as the global risk-free baseline for pricing corporate assets worldwide.",
-   "why": "US Treasury yield movements serve as the global benchmark for borrowing costs, impacting worldwide capital flows, foreign exchange rates, and international stock valuations.",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5"
+   "title": "American Stock Indices Retract Over Persistent Inflation and Monetary Policy Fears",
+   "summary": "Equities on Wall Street experienced a steep downward correction driven by ongoing worries regarding stubborn inflation and potential Federal Reserve policy moves. Market participants expressed concern over the possibility of prolonged elevated borrowing costs dampening broader economic activity. The sharp sell-off illustrates how sensitive equity valuations remain to shifting expectations around central bank tightening. New market participants should recognize that sustained inflation often prompts monetary authorities to restrain money supply, which can compress equity multiples.",
+   "why": "Expectations of restrictive central bank actions can reduce corporate profit margins and prompt investors to shift capital toward lower-risk assets.",
+   "source": "Crowdfund Insider",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3hIbHRGUnozQ1FaTS1WWFhDM1MtcGNuY3QxTDNRbi1oRXlDNXRUVm5hbjVPUFRRQkRFNXNOUWZYelI0c0ZJS2ltWjIzZDZnQWJpZzZuazliREY2YWRzZFZaSU5SZjUxbndiNTJPWVowLWVJUHhsOUkxNm1GMmtBdzJyYUFtYVVDSE1CTHQwRmdTU0lGa2h3bFVKU2FVYldvdGFwNTZCZmVxbGMwb2FmaEhUQ21KeU9yTE1IMWxqWE1LRmRlUmVBNTVuRmROWGR4ZDVYSG1hU2dnODBLcHc?oc=5"
   }
  ]
 }
