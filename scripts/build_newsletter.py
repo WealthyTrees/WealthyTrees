@@ -37,7 +37,25 @@ def clean(s):
     return html.unescape((s or "").strip())
 
 def get_quotes():
-    """Live quotes from the site API; falls back to data/charts.json closes."""
+    """Last completed closes from data/charts.json (agree with THE 9:15 price
+    box); live API only as fallback. The API 'prev' can lag a session and
+    Monday-morning offshore USD/INR is not Friday's close (14 Dec 2026)."""
+    try:
+        charts = json.load(open(os.path.join(ROOT, "data", "charts.json")))
+        keymap = {"NIFTY 50": "Nifty 50", "SENSEX": "Sensex", "BANK NIFTY": "Bank Nifty",
+                  "CRUDE WTI": "Crude WTI", "USD/INR": "USD/INR"}
+        out = []
+        for name, key in keymap.items():
+            bars = charts.get(key)
+            if not bars or len(bars) < 2:
+                continue
+            price, prev = bars[-1]["close"], bars[-2]["close"]
+            pct = (price - prev) / prev * 100
+            out.append((name, price, pct))
+        if len(out) == len(keymap):
+            return out
+    except Exception as e:
+        print("charts.json closes unavailable (%s); falling back to live quotes" % e)
     import time
     d = None
     last_err = None
