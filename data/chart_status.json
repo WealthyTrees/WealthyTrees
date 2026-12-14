@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-14T03:54:55+00:00",
+ "updated": "2026-12-14T14:42:39+00:00",
  "charts": {
   "Nifty 50": {
    "yahoo": "ok",
-   "rows": 492
+   "rows": 493
   },
   "Sensex": {
    "yahoo": "ok",
-   "rows": 491
+   "rows": 492
   },
   "Bank Nifty": {
    "yahoo": "ok",
-   "rows": 491
+   "rows": 492
   },
   "Nifty IT": {
    "yahoo": "ok",
-   "rows": 491
+   "rows": 492
   },
   "Nifty Pharma": {
    "yahoo": "ok",
-   "rows": 490
+   "rows": 491
   },
   "Nifty Auto": {
    "yahoo": "ok",
-   "rows": 489
+   "rows": 490
   },
   "Nifty Metal": {
    "yahoo": "ok",
-   "rows": 489
+   "rows": 490
   },
   "India VIX": {
    "yahoo": "ok",
-   "rows": 489
+   "rows": 490
   },
   "S&P 500": {
    "yahoo": "ok",
-   "rows": 501
+   "rows": 499
   },
   "Nasdaq": {
    "yahoo": "ok",
-   "rows": 501
+   "rows": 499
   },
   "Dow": {
    "yahoo": "ok",
-   "rows": 501
+   "rows": 499
   },
   "Gold": {
    "yahoo": "ok",
-   "rows": 501
+   "rows": 500
   },
   "Silver": {
    "yahoo": "ok",
-   "rows": 501
+   "rows": 500
   },
   "Crude WTI": {
    "yahoo": "ok",
-   "rows": 501
+   "rows": 500
   },
   "Brent": {
    "yahoo": "ok",
-   "rows": 501
+   "rows": 500
   },
   "Natural Gas": {
    "yahoo": "ok",
-   "rows": 501
+   "rows": 500
   },
   "Copper": {
    "yahoo": "ok",
-   "rows": 501
+   "rows": 500
   },
   "USD/INR": {
    "yahoo": "ok",

@@ -3,117 +3,125 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,942",
-   "change": 0.08
+   "value": "25,932",
+   "change": 0.04
   },
   {
    "name": "SENSEX",
-   "value": "84,605",
-   "change": 0.0
+   "value": "84,350",
+   "change": -0.3
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,724",
-   "change": -0.53
+   "value": "3,718",
+   "change": -0.69
   },
   {
    "name": "CRUDE WTI",
-   "value": "$77.8",
-   "change": 0.82
+   "value": "$78.1",
+   "change": 1.13
   },
   {
    "name": "USD/INR",
-   "value": "92.30",
-   "change": -0.02
+   "value": "92.17",
+   "change": -0.16
   },
   {
    "name": "S&P 500",
-   "value": "7,066",
-   "change": 0.28
+   "value": "7,117",
+   "change": 0.72
   },
   {
    "name": "NASDAQ",
-   "value": "23,588",
-   "change": 1.09
+   "value": "23,867",
+   "change": 1.18
   },
   {
    "name": "DOW",
-   "value": "48,994",
-   "change": -0.31
+   "value": "49,035",
+   "change": 0.08
   }
  ],
  "items": [
   {
    "category": "Economy",
-   "title": "Indian Swap Spreads Signal Anticipated Pause in Central Bank Rate Hikes",
-   "summary": "Domestic interest rate swap markets indicate that market participants anticipate the Reserve Bank of India is nearing the conclusion of its rate-tightening cycle. Spreads on certain maturities have inverted, reflecting expectations that borrowing costs will decline once price pressures diminish. This shift emerged following the central bank's recent policy tightening move during the month. Traders are closely monitoring upcoming inflation data to determine the future trajectory of borrowing costs across domestic debt markets.",
-   "why": "Interest rate swaps reflect institutional expectations of future borrowing costs, which influence corporate borrowing rates and bond valuations.",
+   "title": "India WPI inflation eases to 11.9% in November; retail price risks remain",
+   "summary": "India WPI inflation eases to 11.9% in November; retail price risks remain  BusinessLine",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "BusinessLine",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONTJSU1JZWWFoZ0lVck1HUkdLR2VwZ040a2syVTdaZEJ6Q3EzTmp2dGJsNkdNVzZyaklwc1VDbkQyWldxZ0k2MUh2d3pORXpfQmsyRDRMRm5VTmVaLTRURWcwNzFFRVJ0TVlWRXplLWNYam5oTFdnTDV0eTdEX0ZfS0phNnY3WExSWUlKM1hMNG43TUJwN29KZ0Z1NHEtRWlELUw2OXJTWEYyRXRMamdhM3JBUnMzNktNV0JpUWFZM05yY1QwQkJOZ2pmSGpxWWZaQ3o3Tms3SHh4YUtOVTV6S09iUFg2OEHSAe4BQVVfeXFMT2pJaERRQS1CbGlJYy1RemVCTks5YWUxRmFMVXpTSXhRMnUyZ3JYbmhmUmJPbUNLelN4TzQ4MVpHMTBSU2o2cDhDQXptbEplZl80enNHZ1VyRHdoOWh2cUhaTEZGN2ZzTEE5NjhqWXBhUktkeGVjdFZPeFNSbEJHWlVrcmdDS2syRmhFeUMwSDNvNzA0Rjk2TDNQU3R5dTBrc2R5YWZXTmxLZ0JtMmtKX3ZEbkNUTklEY3NjMnoxdGVsbkhmSHdtXzUtSEo3QTM1S0JnWnE1azRRajBscUs5LVM1Rk5zLTdpV2hSWnBxZw?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "India bonds gain as inflation print undershoots forecasts",
+   "summary": "Indian bonds rallied Monday after November inflation came in below forecasts, easing pressure for aggressive rate hikes. Traders expect the Reserve Bank to tighten by 25 basis points, not 50, over…",
+   "why": "What the RBI and the government do reaches your money.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms"
   },
   {
    "category": "Commodity",
-   "title": "Gold Prices Rebound from One-Week Lows Amid Evolving Rate Expectations",
-   "summary": "Spot gold prices advanced by 0.4 percent to reach $3,744.82 per ounce on Monday, recovering from their lowest levels in a week. United States gold futures also gained 0.6 percent during early trading sessions. The precious metal had previously faced downward pressure due to expectations surrounding international benchmark interest rates. Investors are assessing upcoming central bank policy decisions to gauge the directional momentum of bullion in the near term.",
-   "why": "Gold is traditionally regarded as a hedge against inflation and currency weakness, making its price sensitive to shifts in global interest rate projections.",
+   "title": "Gold outlook 2027: Can the yellow metal bounce back after a disappointing",
+   "summary": "Gold's 2027 outlook hinges on interest rates, the US dollar, geopolitical risks and central bank buying. The World Gold Council outlines potential bull and bear scenarios.",
+   "why": "Energy and metal prices move first, and the rest follows.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms"
   },
   {
    "category": "Commodity",
-   "title": "Global Wheat Prices Decline Near Ten-Month Lows on Ample Supplies",
-   "summary": "International wheat prices traded near their lowest levels in ten months as abundant global supplies triggered active selling by investment funds. Plentiful inventory levels in major agricultural markets have eased concerns regarding worldwide grain shortfalls. These high supply figures have prompted institutional investors to reduce long positions across global commodity exchanges. Market watchers continue to observe delivery volumes and export availability to evaluate sustained pricing trends for essential farm goods.",
-   "why": "Commodity prices for basic staples directly influence food inflation and input costs for consumer packaged goods companies.",
+   "title": "Gold, silver prices today, 14 December: Check retail rates of 24K, 22K,",
+   "summary": "Gold, silver prices today, 14 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi  Livemint",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSUZHSGs2cGc1ZXlndUhnMWRQQ1gtdzlWZExJMGh3cndUN2hkcjBQTUUyeG1OYnAwZjRKRlVTdGp5OVR0SHM5TE1lWlJQY2RFV19qNDB2c01hZjl3QTBnODdkaGZmUlVLdFNPYng0SU5ZVWdpOGlJQldsWDV2eTc0RU82VE5KRlNUTHJKS252OTY2eEVab0VzalVnSUhHeFJkZW5kOFdBbko5RjRFZUJBVmhTNVFiR0U2VHloT2VSbUdGb0p2OHBPOE9yWVlTUzF3WW56UUtGS2R4WHFNd0pIcXh3dnNUNDRzbks2anNMS292Z285MzZ1SW1RWnpnaFBt0gGGAkFVX3lxTE1PWUtmX2lWSXhlRTYtUUJqZUtjRk45SG53TF82R0JMNTR3dDAxTXZfNE0ta3VnN0puZk9NalRpRFFlbUNuNzllTmRzSnlXTU5XMHBaNVhOZ01yUTRkOHZGRW40NFZPTzI4RjY5MzctS054bDJFM2NIQzBZQ3otWnVTbGY1a1RaaEdtU1lxUE1Wc1lQV1JNVF9RY1NWNy1BSnJBMTRYNFk5aUt0MF9GZ3NwV0ZSQnpfV041NkxWQWktOXkwZWFFQXlCbzV5M1RTTjQwTnZZMlFsR0RhRnJIdHo1UldPNW4xWHI0aHRoeTBPR2dKYWZSUWMtVklkTFlodGpsVHJzTEE?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "SEBI not keen on extending Indian stock market trading hours like Nasdaq;",
+   "summary": "SEBI is not planning to extend stock market trading hours, prioritising better liquidity in the domestic cash market. The regulator is also reviewing margin trading rules and the securities lending…",
+   "why": "When Wall Street moves, world markets notice.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/wheat-hovers-around-10-month-lows-as-ample-supply-fuels-fund-selling-11797212205127.html"
-  },
-  {
-   "category": "Economy",
-   "title": "Reserve Bank Cancels Operating Licenses of Thirty-Six Non-Banking Lenders",
-   "summary": "The Reserve Bank of India has cancelled the certificates of registration for thirty-six non-banking financial companies across the country. The regulatory action was enforced under powers provided by Section 45-IA (6) of the Reserve Bank of India Act, 1934. Entities that lose their operating licenses are prohibited from carrying out the business of non-banking financial institutions. This development highlights the banking regulator's ongoing compliance enforcement across the broader domestic credit sector.",
-   "why": "Strict licensing oversight by the banking regulator safeguards depositors and borrowers while ensuring the financial system remains well-governed.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186"
-  },
-  {
-   "category": "Equity",
-   "title": "Broader Market Struggles as Most Listed Shares Face Losses in 2026",
-   "summary": "Approximately sixty-three percent of listed equities are on track to conclude 2026 with negative returns. This widespread weakness contrasts with the apparent stability shown by headline benchmark gauges such as the Sensex and Nifty 50. While top-weighted companies supported key indices, midcap and smallcap shares experienced broader selling pressure throughout the year. New market participants must recognize that index performance does not always mirror the performance of individual portfolio holdings.",
-   "why": "Market breadth reveals the true participation of listed companies, helping investors understand whether rallies are widespread or confined to a few heavyweights.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYnp1VVdXeU1KRU4zU3lZME00d01ZQUVsLTZ4TWpCczNXeFEyQUdfdkVlTDJaUUJOdktaaGxsbWY4Y3Q1YVltZEE5LS1CYzdsOGxmbUs0eUZVb1lick1aNl84ekJhMXhfUUpkNjExMkNQODdWbWNNaERYX2RZZEZWWVlUbHgwWXJCdlNNTndwNHkwaHVqdnF5dmZfM0FQdko5UG9Mbko3THFSQ3FaQVhGZXhURTBITTFEQVVYRHFPYjZsMzMyYWN1LU12bFRlUlNkQUtXMlVIdDY?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Indian Equities Gain Boost as North American Trade Discussions Progress",
-   "summary": "Sentiment across Indian equity markets improved following signs of progress in international trade discussions involving Canada and the United States. Constructive negotiations have eased concerns regarding cross-border commerce restrictions, boosting confidence among market participants. Domestic export-oriented sectors often react favorably to developments that support international market access and bilateral economic cooperation. Market participants are tracking subsequent official updates to gauge potential impacts on foreign trade volumes and corporate earnings.",
-   "why": "Cross-border trade talks can enhance international market access, directly impacting revenues for export-reliant listed businesses.",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0x6T19mRjVyNm1hcENScUhHNkp3dmVqc28wekUxemxmYThOTVJBTFNPTTRfcm00VVlZZ29iZWRZeTV3V3k3UVBBbkpnU0tNRG5iVFhJbGpBMUxvT05KZGtrTVZ3ZHllcld3VktLSG8xVk5zUlU5YkVFYkNZNFVrYTczSUZDLW5YTDRCbnVfZ21PUU1OUTlhTTNmLVpPMW1KS2Q3aXdSZ18tVW9GWWN5WmRjdDRYRFFhX2lN?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Rupee Recovers Toward Ninety-Two per Dollar on Oil Drop and Inflows",
-   "summary": "The Indian rupee strengthened notably from ninety-seven per dollar toward ninety-two per dollar in recent currency trades. This significant rebound was driven by renewed foreign capital inflows into domestic markets alongside a steep retreat in international crude oil prices. As a major importer of energy resources, India benefits directly from falling crude costs through reduced trade deficits. The strengthening local currency provides relief to domestic importers while easing foreign exchange volatility.",
-   "why": "The exchange rate influences imported inflation, import costs for businesses, and the returns foreign institutional investors realize on domestic assets.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnNlMGF2V1d0SkNGSzFlNkNzUnpPajBKU1h1a1hNa0RfSTdZSjVleWNRdXo1N09DbFhyU0VNWUhGaFc0QUZKT2FuMUw1XzFaeHZreU1hMy1wZjJxYkI2ek1OQ0tvdVVyU2JuX1I0czZtR08wem1mNFNLU216N05ORldEeEZsRkdxTU5VQk1VS2JUc043TVdxbDdxdXR4NjB5M1pYNEQxV3U0OXh5UnVjS0NFOHZIX1o3WG9IVDdRUzjSAcgBQVVfeXFMUDZLaW9RcF82TmUwaVZJa2NGQlJucDRxcUdDT1A1WmsyVExnQ2lvdkFDbU1XcU96bUp2SVdLb0lqcWw2eDlsZ0RoV2NmQWlSVV81dE1HMklVNnFYWXVfejdNbVotVktESGU2UERUamdRUEYxLUZrYms0YUtjamJxOVg0RmptTjdaS3lySUNKME13d1JCZUEySmZmV0tIVEk5cmQtdHF3dVZkRHc3bExOZEd1dHVJV1VGZ2YzN0NaUm9RZkZMTjItLTE?oc=5"
+   "url": "https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html"
   },
   {
    "category": "US Markets",
-   "title": "US Futures Rebound Following Tech Declines Amid Year-End Rate Scrutiny",
-   "summary": "United States equity index futures recovered following a steep pullback in technology shares driven by artificial intelligence concerns. The previous downturn was triggered by regulatory scrutiny surrounding major chipmakers such as Nvidia alongside lingering expectations of Federal Reserve policy tightening. Despite the early morning recovery, investors remain cautious regarding tech sector valuations toward the close of the calendar year. Broader market sentiment continues to fluctuate between earnings prospects and persistent interest rate pressures.",
-   "why": "Developments in the US technology industry often set the risk appetite for global markets, directly impacting IT services exporters worldwide.",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oUjJrOUNDMVJVbllpaWx1ZmR6NDNyOE5PQmtQSE9WWXVla21HSDhfRlJDenJWbzNQdnhva05ZaGxoRXc5N25VUTM0cFQ0WndsT01ld2Y3WTNmbk5RaUZqc0lRU3V6bloxay04VkpLOW5UWnVxTHc?oc=5"
+   "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500",
+   "summary": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027, According to Wall Street  Nasdaq",
+   "why": "US trading often leads the next morning in India.",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONFFzQ3U3RENMWTk3YkduQVJyMXRSUnloVGdVU2Z3SG15WF8yTVNPbFZtdkRsaV9qdEg5U1hick5KbE4wX2dJbUJvamlCTW9YOXFKN0ttN3dUOWwyLVk3R2ZkZkFFTjBPR3ZqSEZid2tETlVmWENMTU5BbmZSdzNYMWJ0b2dWNVNGWEV1MDNHQXFzUmwzOTkya0RiWnhzTVFmcTNr?oc=5"
   },
   {
-   "category": "US Markets",
-   "title": "Wall Street Declines as Stubborn Inflation Stirs Rate Hike Concerns",
-   "summary": "Major United States equity benchmarks dropped sharply as concerns over persistent inflation rattled investor sentiment across Wall Street. Traders grew anxious that sticky inflation readings would force the Federal Reserve to maintain elevated borrowing costs or execute additional interest rate hikes. Higher interest rates typically reduce equity valuations by raising borrowing expenses for corporations and dampening consumer spending. Market participants are closely watching macroeconomic gauges to evaluate future monetary decisions by American policymakers.",
-   "why": "Rising interest rates in the world's largest economy raise global capital costs and often trigger foreign fund outflows from emerging markets.",
-   "source": "Crowdfund Insider",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3hIbHRGUnozQ1FaTS1WWFhDM1MtcGNuY3QxTDNRbi1oRXlDNXRUVm5hbjVPUFRRQkRFNXNOUWZYelI0c0ZJS2ltWjIzZDZnQWJpZzZuazliREY2YWRzZFZaSU5SZjUxbndiNTJPWVowLWVJUHhsOUkxNm1GMmtBdzJyYUFtYVVDSE1CTHQwRmdTU0lGa2h3bFVKU2FVYldvdGFwNTZCZmVxbGMwb2FmaEhUQ21KeU9yTE1IMWxqWE1LRmRlUmVBNTVuRmROWGR4ZDVYSG1hU2dnODBLcHc?oc=5"
+   "category": "Equity",
+   "title": "US Stock Market Live: US stock futures rise as AI shares recover;",
+   "summary": "US Stock Market Live: US stock futures rise as AI shares recover; Dow, S&amp;P 500 gain ahead of key data",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Extending equity market hours not a priority for Sebi, focus on improving",
+   "summary": "SEBI is not prioritising longer equity-market hours, citing ecosystem costs and operational demands for participants. Longer sessions could help investors track global markets, but benefits must be…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become",
+   "summary": "Sebi is exploring a pre-IPO trading platform that would complement, not replace, public listings. It is assessing models, including multiple platforms, and expects public consultation after…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
+   "summary": "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/india-canada-50-billion-trade-deal-which-stocks-stand-to-gain-the-most/videoshow/136728288.cms"
   }
  ]
 }
