@@ -3,28 +3,28 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,922",
-   "change": -0.16
+   "value": "25,942",
+   "change": 0.08
   },
   {
    "name": "SENSEX",
    "value": "84,605",
-   "change": 0.11
+   "change": 0.0
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,744",
-   "change": 0.0
+   "value": "3,724",
+   "change": -0.53
   },
   {
    "name": "CRUDE WTI",
-   "value": "$77.2",
-   "change": 0.0
+   "value": "$77.8",
+   "change": 0.82
   },
   {
    "name": "USD/INR",
-   "value": "92.32",
-   "change": -0.37
+   "value": "92.30",
+   "change": -0.02
   },
   {
    "name": "S&P 500",
@@ -44,74 +44,74 @@
  ],
  "items": [
   {
-   "category": "Equity",
-   "title": "Maharashtra State Power Utility Prepares Landmark Ten Thousand Crore Public Offering",
-   "summary": "Maharashtra State Electricity Distribution Company is preparing a ten-thousand-crore initial public offering in the domestic market. If completed, the transaction will mark the first public listing of an Indian state-owned electricity distribution enterprise. Industry observers note that this move could pave the path for other regional government utilities to access capital markets. For newer market participants, this transaction demonstrates how public sector infrastructure entities seek equity financing directly from broad market investors.",
-   "why": "A successful listing creates a public valuation standard for state distribution companies and expands investment options within India's utility sector.",
+   "category": "Economy",
+   "title": "Indian Swap Spreads Signal Anticipated Pause in Central Bank Rate Hikes",
+   "summary": "Domestic interest rate swap markets indicate that market participants anticipate the Reserve Bank of India is nearing the conclusion of its rate-tightening cycle. Spreads on certain maturities have inverted, reflecting expectations that borrowing costs will decline once price pressures diminish. This shift emerged following the central bank's recent policy tightening move during the month. Traders are closely monitoring upcoming inflation data to determine the future trajectory of borrowing costs across domestic debt markets.",
+   "why": "Interest rate swaps reflect institutional expectations of future borrowing costs, which influence corporate borrowing rates and bond valuations.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Gold Prices Rebound from One-Week Lows Amid Evolving Rate Expectations",
+   "summary": "Spot gold prices advanced by 0.4 percent to reach $3,744.82 per ounce on Monday, recovering from their lowest levels in a week. United States gold futures also gained 0.6 percent during early trading sessions. The precious metal had previously faced downward pressure due to expectations surrounding international benchmark interest rates. Investors are assessing upcoming central bank policy decisions to gauge the directional momentum of bullion in the near term.",
+   "why": "Gold is traditionally regarded as a hedge against inflation and currency weakness, making its price sensitive to shifts in global interest rate projections.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Global Wheat Prices Decline Near Ten-Month Lows on Ample Supplies",
+   "summary": "International wheat prices traded near their lowest levels in ten months as abundant global supplies triggered active selling by investment funds. Plentiful inventory levels in major agricultural markets have eased concerns regarding worldwide grain shortfalls. These high supply figures have prompted institutional investors to reduce long positions across global commodity exchanges. Market watchers continue to observe delivery volumes and export availability to evaluate sustained pricing trends for essential farm goods.",
+   "why": "Commodity prices for basic staples directly influence food inflation and input costs for consumer packaged goods companies.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/wheat-hovers-around-10-month-lows-as-ample-supply-fuels-fund-selling-11797212205127.html"
+  },
+  {
+   "category": "Economy",
+   "title": "Reserve Bank Cancels Operating Licenses of Thirty-Six Non-Banking Lenders",
+   "summary": "The Reserve Bank of India has cancelled the certificates of registration for thirty-six non-banking financial companies across the country. The regulatory action was enforced under powers provided by Section 45-IA (6) of the Reserve Bank of India Act, 1934. Entities that lose their operating licenses are prohibited from carrying out the business of non-banking financial institutions. This development highlights the banking regulator's ongoing compliance enforcement across the broader domestic credit sector.",
+   "why": "Strict licensing oversight by the banking regulator safeguards depositors and borrowers while ensuring the financial system remains well-governed.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186"
   },
   {
    "category": "Equity",
-   "title": "Primary Market Momentum Persists With Multiple Initial Public Offerings Next Week",
-   "summary": "Fundraising momentum in the primary market continues as eight separate firms, including Carlsberg India and Svatantra Microfin, plan to initiate share sales. This scheduled wave comes immediately after seven firms launched offerings two weeks prior and nine companies opened subscription windows last week. The steady schedule shows robust issuer appetite for raising funds directly from institutions and retail participants. Understanding these primary issuance patterns helps beginners see how expanding corporate entities mobilize fresh investment capital.",
-   "why": "High initial public offering activity signals corporate confidence in tapping household savings and institutional liquidity to fund long-term expansion plans.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html"
+   "title": "Broader Market Struggles as Most Listed Shares Face Losses in 2026",
+   "summary": "Approximately sixty-three percent of listed equities are on track to conclude 2026 with negative returns. This widespread weakness contrasts with the apparent stability shown by headline benchmark gauges such as the Sensex and Nifty 50. While top-weighted companies supported key indices, midcap and smallcap shares experienced broader selling pressure throughout the year. New market participants must recognize that index performance does not always mirror the performance of individual portfolio holdings.",
+   "why": "Market breadth reveals the true participation of listed companies, helping investors understand whether rallies are widespread or confined to a few heavyweights.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYnp1VVdXeU1KRU4zU3lZME00d01ZQUVsLTZ4TWpCczNXeFEyQUdfdkVlTDJaUUJOdktaaGxsbWY4Y3Q1YVltZEE5LS1CYzdsOGxmbUs0eUZVb1lick1aNl84ekJhMXhfUUpkNjExMkNQODdWbWNNaERYX2RZZEZWWVlUbHgwWXJCdlNNTndwNHkwaHVqdnF5dmZfM0FQdko5UG9Mbko3THFSQ3FaQVhGZXhURTBITTFEQVVYRHFPYjZsMzMyYWN1LU12bFRlUlNkQUtXMlVIdDY?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Indian Equities Gain Boost as North American Trade Discussions Progress",
+   "summary": "Sentiment across Indian equity markets improved following signs of progress in international trade discussions involving Canada and the United States. Constructive negotiations have eased concerns regarding cross-border commerce restrictions, boosting confidence among market participants. Domestic export-oriented sectors often react favorably to developments that support international market access and bilateral economic cooperation. Market participants are tracking subsequent official updates to gauge potential impacts on foreign trade volumes and corporate earnings.",
+   "why": "Cross-border trade talks can enhance international market access, directly impacting revenues for export-reliant listed businesses.",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ0x6T19mRjVyNm1hcENScUhHNkp3dmVqc28wekUxemxmYThOTVJBTFNPTTRfcm00VVlZZ29iZWRZeTV3V3k3UVBBbkpnU0tNRG5iVFhJbGpBMUxvT05KZGtrTVZ3ZHllcld3VktLSG8xVk5zUlU5YkVFYkNZNFVrYTczSUZDLW5YTDRCbnVfZ21PUU1OUTlhTTNmLVpPMW1KS2Q3aXdSZ18tVW9GWWN5WmRjdDRYRFFhX2lN?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Bilateral Trade Negotiations Finalized Between India and Canada Spanning Key Industries",
-   "summary": "Discussions regarding the Comprehensive Economic Partnership Agreement between India and Canada have reached conclusion, placing several export sectors in the spotlight. The bilateral commercial framework highlights manufacturing industries including garments, leather goods, information technology, and energy enterprises. These targeted segments are expected to observe shifts in export volumes and cross-border commercial transactions under the negotiated terms. For learners, trade treaties typically modify tariff structures, directly influencing operating margins and market access for participating domestic businesses.",
-   "why": "Bilateral trade pacts can lower import-export barriers, boosting global competitiveness and revenue opportunities for domestic manufacturers.",
-   "source": "Upstox",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYXBPb2xFT09LajB6V2Nyc0d0RzJveFRPc1BKYXVPSEdoN0x2LTNkbFN6MHl4UGJmdkhwMDN6ZmI0VkpjR1dkVnU4NFUwRGg5NDkwbEhnWVlTcXNMV2dSRGZsX0JUQVZidE82aTloT3VsWDFyckRRVVlFclJ3d3RqR2RDaV9nOUtydGozeFFqM2xPMmNCdC1KcWVJbUp3QkZSd0txY3ZBWDU4c3lBRzY2TkRDeVFtakZ6c3Qwb0xvejBkU3Ewb1UxVWUyb0V3cmpveVROdEFTNmhHUzhqUl9UNmVDcnpvT1VENFFtUUI1WnF4ME0?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Reserve Bank Plans Fourteen Day Repurchase Operation to Support Banking System",
-   "summary": "The Reserve Bank of India announced a fourteen-day Variable Rate Repo auction scheduled under its Liquidity Adjustment Facility for December 14, 2026. The central monetary authority initiated this measure after assessing prevailing and emerging liquidity demands within the banking framework. Under repo operations, commercial banks borrow cash reserves against sovereign securities to meet interim shortfalls. For new investors, understanding liquidity management highlights how the monetary guardian regulates available funds to maintain orderly short-term interbank lending conditions.",
-   "why": "Variable rate repo auctions ensure commercial banks have adequate cash reserves, helping keep short-term interest rates stable across financial markets.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189"
-  },
-  {
-   "category": "Economy",
-   "title": "Research Arm Anticipates Stable Policy Rates Alongside Specific Domestic Currency Bounds",
-   "summary": "SBI Research projects that the central bank will keep benchmark interest rates unchanged through financial year 2027 following a prior fifty-basis-point increase. The research team also anticipates the Indian currency to fluctuate within an estimated range between 90 and 92 against the US dollar. These projections reflect institutional expectations concerning domestic macroeconomic stability and ongoing monetary stewardship. New investors should observe that central bank policy trajectories heavily impact bank borrowing expenses and sovereign foreign exchange conditions.",
-   "why": "Interest rate stability helps businesses plan borrowing costs effectively, while currency predictability assists firms engaged in cross-border trade.",
-   "source": "Fortune India",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaF9zeUgwd2RMUkZHRHY4NThjRmVpQVBENTBBUjNRRV90ZV8zR2g3cHZ3Uk0tb1BMX1BlSEcwVWYzX2ZIUTBtRkdmeVltOXVsZXU1LThTODZYdkhjTzRlWmx1c0JHYlZ0cWowaU5TU0hYMUp2bk54WlBDNFV3UHUxc2NpN0JyaDU4QWV5YkI5NWc1TGRrejRIbjF1ZGctN3FBb2NGdWtXLVFvWWJpREtBTDhEaXNIZkstLVZYWVgwWS1rUdIBzwFBVV95cUxPQ25Ic2NkNEF1ZnE0RFE5Nmd1dkRmb3Y3OWNKYnVrSHMwaUllQmpwUUdqSGpnRENTalZSQlVJc2pIeThHSjRBY1ZGcDlsa3JoUmdoVWhpMXN6NkUtS0JJQmo1TmJBUGlTQV8tamFYNVc0LV9PN243VThlRl8zbTYzZ0NBRXBMMWpfZ0RyQ3VUNDRYNk1mV1VEMVBpUWo3c3VVTkNXTzlSeW8wM2ItQnBfMUhDVnJpZU5Vdi1GZXh5YURHUjA4OVpPTFpkQXZDdE0?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "European Natural Gas Prices Head Lower Amid Robust Inflows and Warmer Weather",
-   "summary": "Natural gas prices across Europe are poised for a fourth consecutive week-on-week decline. This price retreat stems from liquefied natural gas shipments nearing peak historical volumes alongside atmospheric projections of milder regional temperatures. Higher supply shipments paired with diminished heating requirements have reduced immediate strain on regional energy stockpiles. For beginners in commodity evaluation, this trend shows how climatic variations and sea-borne transport volumes interact to shape international wholesale fuel pricing.",
-   "why": "Plentiful energy supplies help lower utility costs for industrial manufacturers, reducing broader wholesale inflation pressures across major economies.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record-11797197999684.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Research Report Points to Possible Softening in International Crude Oil Benchmarks",
-   "summary": "A report published by the State Bank of India indicates that global crude oil could drop toward seventy dollars per barrel in 2027. The research attributes this possible decline to improving international economic and geopolitical conditions. Global energy price shifts carry substantial significance for import-reliant nations that procure large volumes of liquid fuel from international producers. Beginners should note that crude expenses feed directly into domestic transportation costs, commercial trade deficits, and broader consumer inflation readings.",
-   "why": "Lower crude oil prices ease the import bill for energy-dependent nations like India, supporting currency strength and cooling domestic inflation.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTNNcTBLbGNEOHQxX01DU2N1VGc5N3JPeS1tdlR2RmY1UzlLdnBHa2lXX2pzWFBKeWg4NVA3VFNZek41a3BHTmNVSWozRzNFLTR3N0k1YjRoRjdrdzYxWTFDODkxVWdiRllVZjU1dklGRmVabElsMm92S3hWd01BVllyRnkxdERObmRRSkxXb2NaRjBZcnpnck5UZldnbWp4UnBOdmFRdnZuM1FPZ3Z0eklpUzE?oc=5"
+   "title": "Rupee Recovers Toward Ninety-Two per Dollar on Oil Drop and Inflows",
+   "summary": "The Indian rupee strengthened notably from ninety-seven per dollar toward ninety-two per dollar in recent currency trades. This significant rebound was driven by renewed foreign capital inflows into domestic markets alongside a steep retreat in international crude oil prices. As a major importer of energy resources, India benefits directly from falling crude costs through reduced trade deficits. The strengthening local currency provides relief to domestic importers while easing foreign exchange volatility.",
+   "why": "The exchange rate influences imported inflation, import costs for businesses, and the returns foreign institutional investors realize on domestic assets.",
+   "source": "NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnNlMGF2V1d0SkNGSzFlNkNzUnpPajBKU1h1a1hNa0RfSTdZSjVleWNRdXo1N09DbFhyU0VNWUhGaFc0QUZKT2FuMUw1XzFaeHZreU1hMy1wZjJxYkI2ek1OQ0tvdVVyU2JuX1I0czZtR08wem1mNFNLU216N05ORldEeEZsRkdxTU5VQk1VS2JUc043TVdxbDdxdXR4NjB5M1pYNEQxV3U0OXh5UnVjS0NFOHZIX1o3WG9IVDdRUzjSAcgBQVVfeXFMUDZLaW9RcF82TmUwaVZJa2NGQlJucDRxcUdDT1A1WmsyVExnQ2lvdkFDbU1XcU96bUp2SVdLb0lqcWw2eDlsZ0RoV2NmQWlSVV81dE1HMklVNnFYWXVfejdNbVotVktESGU2UERUamdRUEYxLUZrYms0YUtjamJxOVg0RmptTjdaS3lySUNKME13d1JCZUEySmZmV0tIVEk5cmQtdHF3dVZkRHc3bExOZEd1dHVJV1VGZ2YzN0NaUm9RZkZMTjItLTE?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Focuses on Major Corporate Earnings and Key Inflation Releases",
-   "summary": "United States financial markets are monitoring quarterly corporate scorecards from prominent corporations such as Oracle, Micron, Nike, BlackBerry, and Accenture. Alongside these corporate announcements, market observers are awaiting fresh Producer Price Index numbers and upcoming addresses from Federal Reserve leadership. These updates offer critical perspectives on business spending, technological manufacturing, and lingering wholesale inflationary pressures across the American landscape. For introductory investors, such scheduled data points regularly guide broad institutional sentiment and influence international investment allocations.",
-   "why": "Wholesale inflation statistics and technology earnings indicate corporate health and shape expectations around future central bank interest rate decisions.",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVJybGhsckR5X09DOFhPc1dBM09EXzNpS0oyc29sZFR3NXRHZDRtN3ZjZ1JDNDl0WUtEM2hJVWxpMWY3bXViZ0xfX2dVX1ktbVVEVGloN3oxWlJCM3BkWjUwYzUzMkhMakpCa1MxU0NzekdwVHd4X3BNS3YycV8weXhURXIyMUc0U1B4Vkc3MWp3c2JlZ3pz?oc=5"
+   "title": "US Futures Rebound Following Tech Declines Amid Year-End Rate Scrutiny",
+   "summary": "United States equity index futures recovered following a steep pullback in technology shares driven by artificial intelligence concerns. The previous downturn was triggered by regulatory scrutiny surrounding major chipmakers such as Nvidia alongside lingering expectations of Federal Reserve policy tightening. Despite the early morning recovery, investors remain cautious regarding tech sector valuations toward the close of the calendar year. Broader market sentiment continues to fluctuate between earnings prospects and persistent interest rate pressures.",
+   "why": "Developments in the US technology industry often set the risk appetite for global markets, directly impacting IT services exporters worldwide.",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oUjJrOUNDMVJVbllpaWx1ZmR6NDNyOE5PQmtQSE9WWXVla21HSDhfRlJDenJWbzNQdnhva05ZaGxoRXc5N25VUTM0cFQ0WndsT01ld2Y3WTNmbk5RaUZqc0lRU3V6bloxay04VkpLOW5UWnVxTHc?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "American Stock Indices Retract Over Persistent Inflation and Monetary Policy Fears",
-   "summary": "Equities on Wall Street experienced a steep downward correction driven by ongoing worries regarding stubborn inflation and potential Federal Reserve policy moves. Market participants expressed concern over the possibility of prolonged elevated borrowing costs dampening broader economic activity. The sharp sell-off illustrates how sensitive equity valuations remain to shifting expectations around central bank tightening. New market participants should recognize that sustained inflation often prompts monetary authorities to restrain money supply, which can compress equity multiples.",
-   "why": "Expectations of restrictive central bank actions can reduce corporate profit margins and prompt investors to shift capital toward lower-risk assets.",
+   "title": "Wall Street Declines as Stubborn Inflation Stirs Rate Hike Concerns",
+   "summary": "Major United States equity benchmarks dropped sharply as concerns over persistent inflation rattled investor sentiment across Wall Street. Traders grew anxious that sticky inflation readings would force the Federal Reserve to maintain elevated borrowing costs or execute additional interest rate hikes. Higher interest rates typically reduce equity valuations by raising borrowing expenses for corporations and dampening consumer spending. Market participants are closely watching macroeconomic gauges to evaluate future monetary decisions by American policymakers.",
+   "why": "Rising interest rates in the world's largest economy raise global capital costs and often trigger foreign fund outflows from emerging markets.",
    "source": "Crowdfund Insider",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3hIbHRGUnozQ1FaTS1WWFhDM1MtcGNuY3QxTDNRbi1oRXlDNXRUVm5hbjVPUFRRQkRFNXNOUWZYelI0c0ZJS2ltWjIzZDZnQWJpZzZuazliREY2YWRzZFZaSU5SZjUxbndiNTJPWVowLWVJUHhsOUkxNm1GMmtBdzJyYUFtYVVDSE1CTHQwRmdTU0lGa2h3bFVKU2FVYldvdGFwNTZCZmVxbGMwb2FmaEhUQ21KeU9yTE1IMWxqWE1LRmRlUmVBNTVuRmROWGR4ZDVYSG1hU2dnODBLcHc?oc=5"
   }
