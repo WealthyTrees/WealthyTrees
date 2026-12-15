@@ -3,28 +3,28 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,932",
-   "change": 0.04
+   "value": "25,901",
+   "change": -0.08
   },
   {
    "name": "SENSEX",
-   "value": "84,350",
-   "change": -0.3
+   "value": "84,603",
+   "change": -0.0
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,692",
-   "change": 0.07
+   "value": "3,729",
+   "change": 1.07
   },
   {
    "name": "CRUDE WTI",
-   "value": "$77.4",
-   "change": -0.17
+   "value": "$77.0",
+   "change": -0.72
   },
   {
    "name": "USD/INR",
-   "value": "92.17",
-   "change": 0.0
+   "value": "91.99",
+   "change": -0.2
   },
   {
    "name": "S&P 500",
@@ -44,76 +44,84 @@
  ],
  "items": [
   {
-   "category": "Commodity",
-   "title": "Crude Oil Prices Decline on Future Surplus Expectations",
-   "summary": "International crude oil prices softened during Tuesday trading, with Brent dipping 69 cents to trade at $84.09 per barrel. The decline occurred because market participants focused on projections of an emerging global supply surplus by 2027. This oversupply expectation countered the impact of recent Saudi Arabian output curbs alongside shipping disruptions reported near the Strait of Hormuz. Energy markets frequently weigh long-range supply forecasts against immediate geopolitical disruptions when establishing baseline commodity values.",
-   "why": "Energy costs directly influence India's import expenses, domestic fuel inflation, and the national trade balance.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output/articleshow/136744395.cms"
+   "category": "Economy",
+   "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five",
+   "summary": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15  NDTV Profit",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "India’s WPI inflation eases to 11.92% - News Today | First with",
+   "summary": "India’s WPI inflation eases to 11.92% - News Today | First with the news  News Today",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "News Today",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lMmxValU3T1VTU1d6Z0djR1B5UF94N0FGZWRRV2NBMUxJcnZod1dNVWFqZjlRa0xzQndmMTBkNndDaFJFRHJCbzYzS240dG1QR2tmckNCZ09zdVdZSUhYOEVUX0R1dXpFOWoyWkQ3aWhyMEp3eFc4QXhnQnU?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Gold Stays Subdued Ahead of United States Inflation Figures",
-   "summary": "Bullion prices traded in a tight, muted range on Tuesday morning as market participants weighed expectations of further US interest rate hikes. Because gold does not pay any interest or regular dividends, higher interest rates tend to diminish its appeal relative to interest-bearing assets. Traders kept a close watch on the impending release of the US producer price index report to assess underlying inflationary trends. The broader dollar performance also continued to dictate near-term sentiment across precious metals.",
-   "why": "For new investors, gold serves as a traditional portfolio hedge whose valuation strongly reacts to real interest rates and currency movements.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-muted-as-rate-hike-bets-weigh-us-inflation-report-in-focus/articleshow/136744316.cms"
+   "title": "Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual",
+   "summary": "Silver has plunged about 65% from its January 2026 record, with prices near $42.58 an ounce and domestic futures down 64.67% from their peak. Higher-rate expectations, a stronger dollar, market…",
+   "why": "Energy and metal prices move first, and the rest follows.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/silver-price-forecast-white-metal-tanks-42-in-2026-ytd-worst-annual-fall-since-1981-can-silver-rate-recover-in-2027-11797322082214.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Stock Of The Day Buy HDFC Bank Futures: SL 865 Tgt 883,",
+   "summary": "Stock Of The Day \n\nBuy HDFC Bank Futures:\nSL 865 Tgt 883, 890, 898\nFIIs favourite stock\n\nBuy Bajaj Finance Futures:\nSL 1090 Tgt 1114, 1125, 1135\nAnother FIIs favourite stock\n\nSell Muthoot Fin…",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmh6YVNmblNtMnJGNE1laThMUHhkYnVYbVB1d2pidHZuZzNKeUpMYUotVnNHMXMwZXFhZVF4aGpsMGJoOHRrbEJRbHBfRkl1M1ZJWWF1aWhTTVd5bTkyTG5fMVg5aDZOaGFoY1V3VjZGRVY4Q3RkXzVDb3k4VTg0Z2swM0F4QWZPRE1maDJneU45N0ZYM1R1TEJWOWppS2xrTGxpci1Kc3ZaWHBKSWxpVGltejkwNW5Sb2pKTm9Nak0wOWZKcndsc1R3ZUsyUXJ2QU85ZmlabmwwS1EyLVZoNEl3?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Stock market outlook today, 15 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
+   "summary": "Stock market outlook today, 15 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNenpLUkpMUlhocnc3VFp5cnIzNldZRF9tbWtkbGF0U0VpbmpNVXp2UW1IRDRYUWxocXpKRFBmMjVfVVhaYkpCMVltOGNCc1FkUkp1VzNSdGtJSXczcUVZVWZxbFRHWEhuN1RTR1FiTTZ2bTktN0Q2RUlpbnkzN3drbTMxY0RYa2VmREFWVTBCUkRfcnZsUXdxdEtDSkFjVjNRcTMtSUpDTEhoSzk4QXVDazNzSkdJZHNiMXNiMndRTlRYc1lYTGk1cEQ5YUplQ2RUNU1ZWmV2MW9qUW04alRzQzV4R1VjLWpyeUZZdUN6R2VXX3k5ZVlsejE4M241YnZWa1QxQ9IBigJBVV95cUxQcUZhM1FmN2VzdmVfaWMzTUxaWTNrN2V0VldXSjVjUkFaS2s2alZqYUlTX1B2Q2txX1ZJUEpfM0tPa1lkRVpEYy0xVHdYQllxOUlvd3BxVFpFNzgtZ0lJaGhWNmlTdk1WY3NBQ1hSX1VaUTdyc3dFcGNTOWRlM3BqZEdaa1NMQjVQTjBqcGc1Yl8xMkpHMG9iN1gxcExXcVAzaUpKUElhbzNudjhqbEJrY2tEWlNYMGZoTG9pcTVyMm84SkJKbE56ODdDUU5OY0tDZmJORzRhTzlTUXdFSVRiank2QlF6OVNNa3lBdUhxZ3dTNlZnSTI0ai1ESC1JaGlOMmYzamJ3NklMUQ?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "U.S. Stock market down: S&P 500, Dow Jones, Nasdaq crash driven by",
+   "summary": "U.S. Stock market down: S&P 500, Dow Jones, Nasdaq crash driven by a few Wall Street stocks. Details here  The Economic Times",
+   "why": "US trading often leads the next morning in India.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRnJybHlVY3R4M2sxeEpCZTlWNy1zaHFPUGRBeDJndHNpRk82QmVoS3NXaXpRRlNnNkpUZEZQRmdINkdwVEI5UXlzdVBtVkR0cVI1NGNqRlJWS3VwSE0xOGhFME9fTjBhZVh1YjJvcHBtakdIem9BZi00ZmMyQjFPUWtwMkRyOEJ2RVFwMUF3U0RvejJXNXJhaERydW5iWGJPMzZlOTlQdF8xeHpFVTVyMnlSX0R2N3BTTktsLVpDSlpxSkpLZm9fTmpDUWh3TGx3R0FoelJoNWlCcU84Um5QU1M2OGthLU1mSllZWW5TdVhENnNCQzgwZVdzWjfSAYICQVVfeXFMUHJNSkhLV0E1M1AzYXZ4WXhmS0xSY0dSRGxieDBrc0J1UFBMUlBhS0dGczExalBENVVvcmNGZFRvN0NOTEJIUHFyaFpmM0lsU2R4YTk0RXk3NkJuTEZoU0dwODNXaEMzdVhMbmFDX0JkejBxSUtjMUFJR2xPX0NKdmo0clBJN2FubFV5TW5rTzlWZnBaQmdXc2lmME1fR25kLWdvLWxQQWVNeE9rQ18zTDJQRlRkZ3dGMjVxcmNwV3lXNUNEXzZCR0lZNDY2TzlSeGZ3TkFYM2VDVi1JRHhOZDFwX1BZYUZVb3V3YlpsVWlHM1RjUVFxdkZsWGRDSXFtRjdB?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Market Regulator Rules Out Extending Domestic Equity Trading Hours",
-   "summary": "The Securities and Exchange Board of India is not actively pursuing a proposal to lengthen daily equity trading hours on national exchanges. The capital markets regulator observed that prolonged operational windows increase systemic expenses and place heavier logistical demands on brokers and market intermediaries. Instead of matching extended overseas market schedules, regulatory authorities are focusing on deepening cash market trading liquidity. Market participants had previously debated whether extended hours would better help domestic investors react to international price developments.",
-   "why": "Trading hours directly affect broker capital requirements, risk management protocols, and overall participation by everyday retail investors.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdnoyZ3ppSU44VWRhWDdXUnNtYXBLY2pCNFp0U3djNS1ua21TSkdzc3JqXzRuTXdtRzN6bWdLWEptd19laWppRzkwdHlvVEdQbW1paVNJSF9lRExxV1owc3haNkdWTmUwVTdZVkJ1MHlMOXlsTlFtZzU0NWRFOWd5dXpOdVBCSloxQzJ3UjJzWlB3UjZjUDhkempOQVZCNGNFRjJhVEVTbTNiSUZVTkhuRVJ2R2dDdW96ek5mWWdtVjhrSHYxQnpnVkkxYXFxTmhrQW5kcFIxeTVCaWxRTWd4M012RnZXTS1rd282RFAyR3lwYkx6TDV5Z3R3WHFQb2ZVdGVTVXFSR2kzOG9LcEHSAZMCQVVfeXFMUEY0NE9VcEZ6VEdkTnllaVhzdzdVNm9sUG54UnE2ZEV6aW9ldDRoV21oTjFsT1pSUGxac2Z5eEVYOEtiU0Rhc3c1aWVJZ0hwZmpvblhadkozQWdlVExCb093a2xfR3U1eDVDZV9icFJOR3JWX3BmYVRwajlyNWdRWFhlUUFlU0NXZVg1MjJ1UEJRdWhzNnBnNUlsUlRTZklLdlFKbEFXV1VOT3NYeEFidVFNd1NvWWh5elhLMmxQWWR5ZnZIS3FfdE1CN3d1MmxUQjhscGxIREFoY2xCQmtSUUc5bEZRa3lBdlFNcFFEMWl1Sk0tZzJ1LUYyUlFhMG1adk0wR2I2ZlB4ZnQ5UWtWVkY5dEE?oc=5"
+   "title": "Pernod Ricard India likely to file papers for $1 billion IPO in",
+   "summary": "Pernod Ricard India is preparing to confidentially file draft IPO papers this month for a potential $1 billion listing, entirely through an offer for sale by its French parent.",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms"
   },
   {
-   "category": "Economy",
-   "title": "Indian Rupee Gains 30 Paise to Reach 92.21 Against Dollar",
-   "summary": "The Indian rupee registered a recovery in early currency dealings, advancing by 30 paise to trade at 92.21 against the United States dollar. The domestic unit found ground following targeted support measures and regulatory interventions designed to curb excessive exchange rate volatility. Recent strength in the greenback globally had exerted continuous pressure across emerging market foreign exchange pairs. Stability in the domestic currency helps temper imported price inflation while providing greater predictability for foreign corporate balance sheets.",
-   "why": "The exchange rate determines the domestic purchasing power of imported goods like crude oil and influences foreign portfolio investor returns.",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSU9SOGMxRkJrSVNtOHFQWTk5UmFnM2xNV25VVHZ3ZDg3SUFSR0EyLVBnM3R1WGYtNThWdlQtVUNyV1pXTU9IeFVGdzdzSHlsQjgxOElKR0xFOE8tM09mdzRzQWRtaldKRU1zbFYtX3RJTlVpcF9sUnNsV05GcUlCWDBlWFp5ZTQ5aEZJU1hRbnBtM3RQejNRV0NVeWFtdTlzWTdqYnBkbDB0TF92Q05DQzNYazUxaXh0ZkMxM21ZZ0HSAcYBQVVfeXFMTVdwbWFlaGV6czNxN0FKRHFfM1lpU1pHa2J6Tkhydm8xejIxSG42S3hiTEc4VDlIWEQydHp5UUQ3R3RGdVE1WVUyTldOOXByS0h1NTlWYnpIZWlJTkd6eGpmU2JLX2wzclpLSWZ4eTZUTjA4SFlFSzM2eV9Tc0RsVFZYYWNfZFA2Q3N3cUVwSnJzLTJENDFQZjhUbjNsLUlXN0tjRkNRaTJUX0FFTkMzNEtKa0RGNjVoak5CalRDOUVxRk9wYTlB?oc=5"
+   "category": "Equity",
+   "title": "10 fastest wealth creating smallcap multibagger stocks that delivered up to 99%",
+   "summary": "Motilal Oswal's wealth creation study identifies 10 smallcap stocks that emerged as the fastest wealth creators over five years, delivering annualised returns of up to 99%.",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/10-fastest-wealth-creating-smallcap-multibagger-stocks-that-delivered-up-to-99-return-cagr-in-5-years-do-you-own-any/slideshow/136751540.cms"
   },
   {
-   "category": "Economy",
-   "title": "India Retail Inflation Stays Above Central Bank Target at 6.17 Percent",
-   "summary": "Consumer price inflation in India stood at 6.17 percent in November, remaining outside the Reserve Bank of India's mandated comfort band. This marks the second consecutive monthly print where retail price expansion breached the central bank's upper tolerance ceiling of six percent. Elevated food costs and consumer expenses contributed to the stubborn inflation readings across the economy. Such persistent price pressures limit the central bank's room to ease monetary conditions and keep interest rates under scrutiny.",
-   "why": "Retail inflation measures household cost-of-living increases and heavily guides interest rate decisions by the central bank.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUy0zSUhRcXJFNkRjSU1iNWhYRGZYQmZYbnJVWHZLU01VX1FMdDFoWHJVek5Xc1ozWmRKdVJhVmZocFN2UFhQYTU1TlVONXhDZlc0OUlYdXZDamJ2V2FLOVotMnV5bGJGOWFfZmRUSDEweXVZZVVrRkF0cS1QZFVaRVowRENZSWRSak02dkd1QjlPdldwN2RMaFFscTN6RFJPVDhLWFZvWFVoSlpPQkdDVFppTEZMN2J5QndNejltNm5PMF9iYWpLZ2o0UW92TkFuN0tsRHZ0TdIB3AFBVV95cUxQRUFKMHp4NUVTb2stdVBUVFFZdDBKTzRNQ0xGU1p2RC1LZzNuYklacnI5ZGxScmZoRTN5cVUyMmhiWjBVeGlNQzd6aDdmbGRFWkhaUGdLUTVXUmd6RGVWMl8yMUZrTEhPR0MwcHN5QTBfdEt0UEpmVzRrbWZJRVZsNFozdWJIcHpSNTZzdklpRHlfOTJoNThQdVdGZUxvdkJSLXAza0JtM2MxaW5tQ2xnRDA4MFRtblh4Z2s1STViOGY0SHVmenFHRzFjU2ZuSjNpYnN5bk41QlVFYTVF?oc=5"
+   "category": "Equity",
+   "title": "India-US trade deal winners? 6 sectors, 50 listed companies that could become",
+   "summary": "The India-US trade agreement could benefit 48 stocks across textiles, auto components, pharma, leather, seafood and gems and jewellery through improved market access and tariff relief.",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms"
   },
   {
-   "category": "US Markets",
-   "title": "US Benchmark Indices Decline One Percent Amid AI Spending Worries",
-   "summary": "Major equity indices on Wall Street dropped by about one percent during Monday trading as technology shares retreated. Investor caution grew over the substantial capital expenditures poured into artificial intelligence hardware and data center infrastructure without immediate guaranteed returns. Heavy selling in leading technology companies pulled down broad market indicators including the Nasdaq and the S&P 500. The decline followed a volatile week where market participants grappled with shifting macroeconomic data and corporate financing conditions.",
-   "why": "Developments in the United States equity markets establish the daily sentiment and foreign institutional fund flows across global stock exchanges.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "US Treasury Yield Spread Hits Two-Year Low on Rate Fears",
-   "summary": "The difference in yields between distinct maturities of United States government bonds compressed to its lowest level in two years. This narrowing yield spread reflected intensifying expectations among bond market participants that the Federal Reserve could implement additional policy rate hikes. Elevated bond yields in the world's largest economy elevate financing costs for corporate borrowers globally while lifting foreign capital toward dollar assets. Such flattening curves historically occur when central banks aggressively tighten monetary policy to rein in stubborn inflation.",
-   "why": "The yield spread provides key insight into economic growth expectations and forms the baseline borrowing benchmark for global financial markets.",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Wholesale Inflation Moderates to 11.92 Percent in November",
-   "summary": "India’s wholesale price index eased slightly to 11.92 percent in November after recording 12.29 percent in October. The pullback came as upward price pressure across fuel and food categories showed signs of moderating from previous highs. Even with the monthly decrease, wholesale prices continue to run in double-digit territory, reflecting elevated input expenses across domestic supply chains. Tracking wholesale pricing helps economists evaluate production costs before those charges filter through into retail shop prices.",
-   "why": "The wholesale price index measures factory-gate inflation, offering early signals about cost pressures facing manufacturing and industrial companies.",
-   "source": "Fortune India",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVVsVnhRVEM5SGpYT3dfeVVyejA5ZGlRYVBfdVFER0FFQWlMVmxkT2J0WjVIWExWdk5VZ2stakl2eVZ6cU1BaURnRlJmeGpZTUY4VGQ2WDB2eG1oMlJYZU4tZkllaDRLMmgwMWg3NGNWaGtDQVJRWnBNQzFsd0UtTGh5dzBqNjBHemNwWE9iX1piWGpKemh3N0lpSkd6RXFmNkRsTDd4NWgybFJrUUHSAbsBQVVfeXFMTTBoVF8tRWtrREVpbmNBX29nbWFIZThKYjFDRDFETUIwUFl0MnNmQkp4NWlnQ2tkNjh6blJwX0loRmMwUmFOLTNhcnRUR2dfM0p5bk02a0w4cE9rMW5jTk1vQ1Z5dnNLLXVYM3o2TlgyX0pWYUg3ZW9WRS1adGJJdkYzeEVLd0VneDZYTzFzWngwdlNDX0E5dktscFlCZDlOR3hyMk9PcVBzV1EyVXR0bFZHOUUzYi1NUVgwSQ?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Commercial Banks Hike Fixed Deposit Rates Following Policy Adjustment",
-   "summary": "Commercial lenders such as Bank of Baroda and ICICI Bank adjusted their fixed deposit rates upward in response to the Reserve Bank of India’s repo rate action. When the central bank lifts its benchmark policy rate, commercial banks typically increase deposit rates to mobilize household savings and fund lending activities. These upward revisions allow bank depositors to secure higher fixed returns on their medium- and long-term savings schemes. The move highlights how central bank rate adjustments directly transmit through the formal retail banking system.",
-   "why": "Understanding how policy rates transmit to fixed deposits helps individuals choose suitable asset allocation strategies between equities and fixed-income products.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbU5ZTTFmczhaZjZ4OTExWWpWU0JhMEx3RUdCV2dPUFM1SW1udFdRR0MxaFdJSzNrLW9DS21VZGYtS1FtN1BXblVnc2xlNXhMeks5TUQxbU1FczRaRlZWVW1lUmU3X1ppeHl5M3RGRU5RMDYyVmJFWkNWNHUtS1ZhU18xZUhNUk9NaXZPOVJ0VElvUkZEMmlRNzlYMm0tU0FoVUdncUZNZXk5bHdVamhGeTFKV1h2RUhHbHIxZVlSWGkzSjZKWkpGVjRSdGtaanl0M2gtZ2QwWjbSAd4BQVVfeXFMTmg4M2ViS1FUdXNNMm5zRWhXRVNqT1lKN1NTTm5vaEF6MlM5Y0dGUVM1V3hyZHhtMnZtNmc4UFNKUFRJLW9oTlVDcFJqTTZldGFva25pNXgwWEJoVGk5QVo4bi1qWUMzc1YtdnM1aTZZYWFLVlZQaHZ2YjBSaGhvYnlqVmtoTnE4RF9nbHZ5TGl0VFFfZmlIejZfRDJORGtYM09RNXhWM1ZHRmUwaEFyNERaU3BhcFRyY0Z1QjJ5QWRNajU5YW9wWlNEckdZWElGRWtWejAydzdvcDBiRVFR?oc=5"
+   "category": "Equity",
+   "title": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal",
+   "summary": "Motilal Oswal’s ten-stock screen found October 2026 price-to-earnings ratios below each company’s ten-year average. India’s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026, with…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms"
   }
  ]
 }
