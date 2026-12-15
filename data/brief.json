@@ -1,5 +1,5 @@
 {
- "date": "Monday, 14 December 2026",
+ "date": "Tuesday, 15 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -13,115 +13,107 @@
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,718",
-   "change": -0.69
+   "value": "3,692",
+   "change": 0.07
   },
   {
    "name": "CRUDE WTI",
-   "value": "$78.1",
-   "change": 1.13
+   "value": "$77.4",
+   "change": -0.17
   },
   {
    "name": "USD/INR",
    "value": "92.17",
-   "change": -0.16
+   "change": 0.0
   },
   {
    "name": "S&P 500",
-   "value": "7,117",
-   "change": 0.72
+   "value": "6,985",
+   "change": -1.15
   },
   {
    "name": "NASDAQ",
-   "value": "23,867",
-   "change": 1.18
+   "value": "23,309",
+   "change": -1.18
   },
   {
    "name": "DOW",
-   "value": "49,035",
-   "change": 0.08
+   "value": "48,500",
+   "change": -1.01
   }
  ],
  "items": [
   {
-   "category": "Economy",
-   "title": "India WPI inflation eases to 11.9% in November; retail price risks remain",
-   "summary": "India WPI inflation eases to 11.9% in November; retail price risks remain  BusinessLine",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "BusinessLine",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONTJSU1JZWWFoZ0lVck1HUkdLR2VwZ040a2syVTdaZEJ6Q3EzTmp2dGJsNkdNVzZyaklwc1VDbkQyWldxZ0k2MUh2d3pORXpfQmsyRDRMRm5VTmVaLTRURWcwNzFFRVJ0TVlWRXplLWNYam5oTFdnTDV0eTdEX0ZfS0phNnY3WExSWUlKM1hMNG43TUJwN29KZ0Z1NHEtRWlELUw2OXJTWEYyRXRMamdhM3JBUnMzNktNV0JpUWFZM05yY1QwQkJOZ2pmSGpxWWZaQ3o3Tms3SHh4YUtOVTV6S09iUFg2OEHSAe4BQVVfeXFMT2pJaERRQS1CbGlJYy1RemVCTks5YWUxRmFMVXpTSXhRMnUyZ3JYbmhmUmJPbUNLelN4TzQ4MVpHMTBSU2o2cDhDQXptbEplZl80enNHZ1VyRHdoOWh2cUhaTEZGN2ZzTEE5NjhqWXBhUktkeGVjdFZPeFNSbEJHWlVrcmdDS2syRmhFeUMwSDNvNzA0Rjk2TDNQU3R5dTBrc2R5YWZXTmxLZ0JtMmtKX3ZEbkNUTklEY3NjMnoxdGVsbkhmSHdtXzUtSEo3QTM1S0JnWnE1azRRajBscUs5LVM1Rk5zLTdpV2hSWnBxZw?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "India bonds gain as inflation print undershoots forecasts",
-   "summary": "Indian bonds rallied Monday after November inflation came in below forecasts, easing pressure for aggressive rate hikes. Traders expect the Reserve Bank to tighten by 25 basis points, not 50, over…",
-   "why": "What the RBI and the government do reaches your money.",
+   "category": "Commodity",
+   "title": "Crude Oil Prices Decline on Future Surplus Expectations",
+   "summary": "International crude oil prices softened during Tuesday trading, with Brent dipping 69 cents to trade at $84.09 per barrel. The decline occurred because market participants focused on projections of an emerging global supply surplus by 2027. This oversupply expectation countered the impact of recent Saudi Arabian output curbs alongside shipping disruptions reported near the Strait of Hormuz. Energy markets frequently weigh long-range supply forecasts against immediate geopolitical disruptions when establishing baseline commodity values.",
+   "why": "Energy costs directly influence India's import expenses, domestic fuel inflation, and the national trade balance.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms"
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output/articleshow/136744395.cms"
   },
   {
    "category": "Commodity",
-   "title": "Gold outlook 2027: Can the yellow metal bounce back after a disappointing",
-   "summary": "Gold's 2027 outlook hinges on interest rates, the US dollar, geopolitical risks and central bank buying. The World Gold Council outlines potential bull and bear scenarios.",
-   "why": "Energy and metal prices move first, and the rest follows.",
+   "title": "Gold Stays Subdued Ahead of United States Inflation Figures",
+   "summary": "Bullion prices traded in a tight, muted range on Tuesday morning as market participants weighed expectations of further US interest rate hikes. Because gold does not pay any interest or regular dividends, higher interest rates tend to diminish its appeal relative to interest-bearing assets. Traders kept a close watch on the impending release of the US producer price index report to assess underlying inflationary trends. The broader dollar performance also continued to dictate near-term sentiment across precious metals.",
+   "why": "For new investors, gold serves as a traditional portfolio hedge whose valuation strongly reacts to real interest rates and currency movements.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms"
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-muted-as-rate-hike-bets-weigh-us-inflation-report-in-focus/articleshow/136744316.cms"
   },
   {
-   "category": "Commodity",
-   "title": "Gold, silver prices today, 14 December: Check retail rates of 24K, 22K,",
-   "summary": "Gold, silver prices today, 14 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi  Livemint",
-   "why": "Commodity prices feed into costs and inflation.",
+   "category": "Equity",
+   "title": "Market Regulator Rules Out Extending Domestic Equity Trading Hours",
+   "summary": "The Securities and Exchange Board of India is not actively pursuing a proposal to lengthen daily equity trading hours on national exchanges. The capital markets regulator observed that prolonged operational windows increase systemic expenses and place heavier logistical demands on brokers and market intermediaries. Instead of matching extended overseas market schedules, regulatory authorities are focusing on deepening cash market trading liquidity. Market participants had previously debated whether extended hours would better help domestic investors react to international price developments.",
+   "why": "Trading hours directly affect broker capital requirements, risk management protocols, and overall participation by everyday retail investors.",
    "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSUZHSGs2cGc1ZXlndUhnMWRQQ1gtdzlWZExJMGh3cndUN2hkcjBQTUUyeG1OYnAwZjRKRlVTdGp5OVR0SHM5TE1lWlJQY2RFV19qNDB2c01hZjl3QTBnODdkaGZmUlVLdFNPYng0SU5ZVWdpOGlJQldsWDV2eTc0RU82VE5KRlNUTHJKS252OTY2eEVab0VzalVnSUhHeFJkZW5kOFdBbko5RjRFZUJBVmhTNVFiR0U2VHloT2VSbUdGb0p2OHBPOE9yWVlTUzF3WW56UUtGS2R4WHFNd0pIcXh3dnNUNDRzbks2anNMS292Z285MzZ1SW1RWnpnaFBt0gGGAkFVX3lxTE1PWUtmX2lWSXhlRTYtUUJqZUtjRk45SG53TF82R0JMNTR3dDAxTXZfNE0ta3VnN0puZk9NalRpRFFlbUNuNzllTmRzSnlXTU5XMHBaNVhOZ01yUTRkOHZGRW40NFZPTzI4RjY5MzctS054bDJFM2NIQzBZQ3otWnVTbGY1a1RaaEdtU1lxUE1Wc1lQV1JNVF9RY1NWNy1BSnJBMTRYNFk5aUt0MF9GZ3NwV0ZSQnpfV041NkxWQWktOXkwZWFFQXlCbzV5M1RTTjQwTnZZMlFsR0RhRnJIdHo1UldPNW4xWHI0aHRoeTBPR2dKYWZSUWMtVklkTFlodGpsVHJzTEE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdnoyZ3ppSU44VWRhWDdXUnNtYXBLY2pCNFp0U3djNS1ua21TSkdzc3JqXzRuTXdtRzN6bWdLWEptd19laWppRzkwdHlvVEdQbW1paVNJSF9lRExxV1owc3haNkdWTmUwVTdZVkJ1MHlMOXlsTlFtZzU0NWRFOWd5dXpOdVBCSloxQzJ3UjJzWlB3UjZjUDhkempOQVZCNGNFRjJhVEVTbTNiSUZVTkhuRVJ2R2dDdW96ek5mWWdtVjhrSHYxQnpnVkkxYXFxTmhrQW5kcFIxeTVCaWxRTWd4M012RnZXTS1rd282RFAyR3lwYkx6TDV5Z3R3WHFQb2ZVdGVTVXFSR2kzOG9LcEHSAZMCQVVfeXFMUEY0NE9VcEZ6VEdkTnllaVhzdzdVNm9sUG54UnE2ZEV6aW9ldDRoV21oTjFsT1pSUGxac2Z5eEVYOEtiU0Rhc3c1aWVJZ0hwZmpvblhadkozQWdlVExCb093a2xfR3U1eDVDZV9icFJOR3JWX3BmYVRwajlyNWdRWFhlUUFlU0NXZVg1MjJ1UEJRdWhzNnBnNUlsUlRTZklLdlFKbEFXV1VOT3NYeEFidVFNd1NvWWh5elhLMmxQWWR5ZnZIS3FfdE1CN3d1MmxUQjhscGxIREFoY2xCQmtSUUc5bEZRa3lBdlFNcFFEMWl1Sk0tZzJ1LUYyUlFhMG1adk0wR2I2ZlB4ZnQ5UWtWVkY5dEE?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Indian Rupee Gains 30 Paise to Reach 92.21 Against Dollar",
+   "summary": "The Indian rupee registered a recovery in early currency dealings, advancing by 30 paise to trade at 92.21 against the United States dollar. The domestic unit found ground following targeted support measures and regulatory interventions designed to curb excessive exchange rate volatility. Recent strength in the greenback globally had exerted continuous pressure across emerging market foreign exchange pairs. Stability in the domestic currency helps temper imported price inflation while providing greater predictability for foreign corporate balance sheets.",
+   "why": "The exchange rate determines the domestic purchasing power of imported goods like crude oil and influences foreign portfolio investor returns.",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSU9SOGMxRkJrSVNtOHFQWTk5UmFnM2xNV25VVHZ3ZDg3SUFSR0EyLVBnM3R1WGYtNThWdlQtVUNyV1pXTU9IeFVGdzdzSHlsQjgxOElKR0xFOE8tM09mdzRzQWRtaldKRU1zbFYtX3RJTlVpcF9sUnNsV05GcUlCWDBlWFp5ZTQ5aEZJU1hRbnBtM3RQejNRV0NVeWFtdTlzWTdqYnBkbDB0TF92Q05DQzNYazUxaXh0ZkMxM21ZZ0HSAcYBQVVfeXFMTVdwbWFlaGV6czNxN0FKRHFfM1lpU1pHa2J6Tkhydm8xejIxSG42S3hiTEc4VDlIWEQydHp5UUQ3R3RGdVE1WVUyTldOOXByS0h1NTlWYnpIZWlJTkd6eGpmU2JLX2wzclpLSWZ4eTZUTjA4SFlFSzM2eV9Tc0RsVFZYYWNfZFA2Q3N3cUVwSnJzLTJENDFQZjhUbjNsLUlXN0tjRkNRaTJUX0FFTkMzNEtKa0RGNjVoak5CalRDOUVxRk9wYTlB?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "India Retail Inflation Stays Above Central Bank Target at 6.17 Percent",
+   "summary": "Consumer price inflation in India stood at 6.17 percent in November, remaining outside the Reserve Bank of India's mandated comfort band. This marks the second consecutive monthly print where retail price expansion breached the central bank's upper tolerance ceiling of six percent. Elevated food costs and consumer expenses contributed to the stubborn inflation readings across the economy. Such persistent price pressures limit the central bank's room to ease monetary conditions and keep interest rates under scrutiny.",
+   "why": "Retail inflation measures household cost-of-living increases and heavily guides interest rate decisions by the central bank.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUy0zSUhRcXJFNkRjSU1iNWhYRGZYQmZYbnJVWHZLU01VX1FMdDFoWHJVek5Xc1ozWmRKdVJhVmZocFN2UFhQYTU1TlVONXhDZlc0OUlYdXZDamJ2V2FLOVotMnV5bGJGOWFfZmRUSDEweXVZZVVrRkF0cS1QZFVaRVowRENZSWRSak02dkd1QjlPdldwN2RMaFFscTN6RFJPVDhLWFZvWFVoSlpPQkdDVFppTEZMN2J5QndNejltNm5PMF9iYWpLZ2o0UW92TkFuN0tsRHZ0TdIB3AFBVV95cUxQRUFKMHp4NUVTb2stdVBUVFFZdDBKTzRNQ0xGU1p2RC1LZzNuYklacnI5ZGxScmZoRTN5cVUyMmhiWjBVeGlNQzd6aDdmbGRFWkhaUGdLUTVXUmd6RGVWMl8yMUZrTEhPR0MwcHN5QTBfdEt0UEpmVzRrbWZJRVZsNFozdWJIcHpSNTZzdklpRHlfOTJoNThQdVdGZUxvdkJSLXAza0JtM2MxaW5tQ2xnRDA4MFRtblh4Z2s1STViOGY0SHVmenFHRzFjU2ZuSjNpYnN5bk41QlVFYTVF?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "SEBI not keen on extending Indian stock market trading hours like Nasdaq;",
-   "summary": "SEBI is not planning to extend stock market trading hours, prioritising better liquidity in the domestic cash market. The regulator is also reviewing margin trading rules and the securities lending…",
-   "why": "When Wall Street moves, world markets notice.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html"
+   "title": "US Benchmark Indices Decline One Percent Amid AI Spending Worries",
+   "summary": "Major equity indices on Wall Street dropped by about one percent during Monday trading as technology shares retreated. Investor caution grew over the substantial capital expenditures poured into artificial intelligence hardware and data center infrastructure without immediate guaranteed returns. Heavy selling in leading technology companies pulled down broad market indicators including the Nasdaq and the S&P 500. The decline followed a volatile week where market participants grappled with shifting macroeconomic data and corporate financing conditions.",
+   "why": "Developments in the United States equity markets establish the daily sentiment and foreign institutional fund flows across global stock exchanges.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500",
-   "summary": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027, According to Wall Street  Nasdaq",
-   "why": "US trading often leads the next morning in India.",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONFFzQ3U3RENMWTk3YkduQVJyMXRSUnloVGdVU2Z3SG15WF8yTVNPbFZtdkRsaV9qdEg5U1hick5KbE4wX2dJbUJvamlCTW9YOXFKN0ttN3dUOWwyLVk3R2ZkZkFFTjBPR3ZqSEZid2tETlVmWENMTU5BbmZSdzNYMWJ0b2dWNVNGWEV1MDNHQXFzUmwzOTkya0RiWnhzTVFmcTNr?oc=5"
+   "title": "US Treasury Yield Spread Hits Two-Year Low on Rate Fears",
+   "summary": "The difference in yields between distinct maturities of United States government bonds compressed to its lowest level in two years. This narrowing yield spread reflected intensifying expectations among bond market participants that the Federal Reserve could implement additional policy rate hikes. Elevated bond yields in the world's largest economy elevate financing costs for corporate borrowers globally while lifting foreign capital toward dollar assets. Such flattening curves historically occur when central banks aggressively tighten monetary policy to rein in stubborn inflation.",
+   "why": "The yield spread provides key insight into economic growth expectations and forms the baseline borrowing benchmark for global financial markets.",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5"
   },
   {
-   "category": "Equity",
-   "title": "US Stock Market Live: US stock futures rise as AI shares recover;",
-   "summary": "US Stock Market Live: US stock futures rise as AI shares recover; Dow, S&amp;P 500 gain ahead of key data",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms"
+   "category": "Economy",
+   "title": "Wholesale Inflation Moderates to 11.92 Percent in November",
+   "summary": "India’s wholesale price index eased slightly to 11.92 percent in November after recording 12.29 percent in October. The pullback came as upward price pressure across fuel and food categories showed signs of moderating from previous highs. Even with the monthly decrease, wholesale prices continue to run in double-digit territory, reflecting elevated input expenses across domestic supply chains. Tracking wholesale pricing helps economists evaluate production costs before those charges filter through into retail shop prices.",
+   "why": "The wholesale price index measures factory-gate inflation, offering early signals about cost pressures facing manufacturing and industrial companies.",
+   "source": "Fortune India",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVVsVnhRVEM5SGpYT3dfeVVyejA5ZGlRYVBfdVFER0FFQWlMVmxkT2J0WjVIWExWdk5VZ2stakl2eVZ6cU1BaURnRlJmeGpZTUY4VGQ2WDB2eG1oMlJYZU4tZkllaDRLMmgwMWg3NGNWaGtDQVJRWnBNQzFsd0UtTGh5dzBqNjBHemNwWE9iX1piWGpKemh3N0lpSkd6RXFmNkRsTDd4NWgybFJrUUHSAbsBQVVfeXFMTTBoVF8tRWtrREVpbmNBX29nbWFIZThKYjFDRDFETUIwUFl0MnNmQkp4NWlnQ2tkNjh6blJwX0loRmMwUmFOLTNhcnRUR2dfM0p5bk02a0w4cE9rMW5jTk1vQ1Z5dnNLLXVYM3o2TlgyX0pWYUg3ZW9WRS1adGJJdkYzeEVLd0VneDZYTzFzWngwdlNDX0E5dktscFlCZDlOR3hyMk9PcVBzV1EyVXR0bFZHOUUzYi1NUVgwSQ?oc=5"
   },
   {
-   "category": "Equity",
-   "title": "Extending equity market hours not a priority for Sebi, focus on improving",
-   "summary": "SEBI is not prioritising longer equity-market hours, citing ecosystem costs and operational demands for participants. Longer sessions could help investors track global markets, but benefits must be…",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become",
-   "summary": "Sebi is exploring a pre-IPO trading platform that would complement, not replace, public listings. It is assessing models, including multiple platforms, and expects public consultation after…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
-   "summary": "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/india-canada-50-billion-trade-deal-which-stocks-stand-to-gain-the-most/videoshow/136728288.cms"
+   "category": "Economy",
+   "title": "Commercial Banks Hike Fixed Deposit Rates Following Policy Adjustment",
+   "summary": "Commercial lenders such as Bank of Baroda and ICICI Bank adjusted their fixed deposit rates upward in response to the Reserve Bank of India’s repo rate action. When the central bank lifts its benchmark policy rate, commercial banks typically increase deposit rates to mobilize household savings and fund lending activities. These upward revisions allow bank depositors to secure higher fixed returns on their medium- and long-term savings schemes. The move highlights how central bank rate adjustments directly transmit through the formal retail banking system.",
+   "why": "Understanding how policy rates transmit to fixed deposits helps individuals choose suitable asset allocation strategies between equities and fixed-income products.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbU5ZTTFmczhaZjZ4OTExWWpWU0JhMEx3RUdCV2dPUFM1SW1udFdRR0MxaFdJSzNrLW9DS21VZGYtS1FtN1BXblVnc2xlNXhMeks5TUQxbU1FczRaRlZWVW1lUmU3X1ppeHl5M3RGRU5RMDYyVmJFWkNWNHUtS1ZhU18xZUhNUk9NaXZPOVJ0VElvUkZEMmlRNzlYMm0tU0FoVUdncUZNZXk5bHdVamhGeTFKV1h2RUhHbHIxZVlSWGkzSjZKWkpGVjRSdGtaanl0M2gtZ2QwWjbSAd4BQVVfeXFMTmg4M2ViS1FUdXNNMm5zRWhXRVNqT1lKN1NTTm5vaEF6MlM5Y0dGUVM1V3hyZHhtMnZtNmc4UFNKUFRJLW9oTlVDcFJqTTZldGFva25pNXgwWEJoVGk5QVo4bi1qWUMzc1YtdnM1aTZZYWFLVlZQaHZ2YjBSaGhvYnlqVmtoTnE4RF9nbHZ5TGl0VFFfZmlIejZfRDJORGtYM09RNXhWM1ZHRmUwaEFyNERaU3BhcFRyY0Z1QjJ5QWRNajU5YW9wWlNEckdZWElGRWtWejAydzdvcDBiRVFR?oc=5"
   }
  ]
 }
