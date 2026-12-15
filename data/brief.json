@@ -1,5 +1,5 @@
 {
- "date": "Tuesday, 15 December 2026",
+ "date": "Wednesday, 16 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -8,38 +8,38 @@
   },
   {
    "name": "SENSEX",
-   "value": "84,603",
-   "change": -0.0
+   "value": "84,489",
+   "change": -0.14
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,729",
-   "change": 1.07
+   "value": "3,735",
+   "change": 1.23
   },
   {
    "name": "CRUDE WTI",
-   "value": "$77.0",
-   "change": -0.72
+   "value": "$76.1",
+   "change": -1.78
   },
   {
    "name": "USD/INR",
-   "value": "91.99",
-   "change": -0.2
+   "value": "91.98",
+   "change": -0.21
   },
   {
    "name": "S&P 500",
-   "value": "6,985",
-   "change": -1.15
+   "value": "6,945",
+   "change": -0.57
   },
   {
    "name": "NASDAQ",
-   "value": "23,309",
-   "change": -1.18
+   "value": "23,317",
+   "change": 0.03
   },
   {
    "name": "DOW",
-   "value": "48,500",
-   "change": -1.01
+   "value": "47,947",
+   "change": -1.14
   }
  ],
  "items": [
@@ -53,27 +53,27 @@
   },
   {
    "category": "Economy",
-   "title": "India’s WPI inflation eases to 11.92% - News Today | First with",
-   "summary": "India’s WPI inflation eases to 11.92% - News Today | First with the news  News Today",
+   "title": "WPI inflation eases to 11.92 pc in November",
+   "summary": "WPI inflation eases to 11.92 pc in November  bfsi.economictimes.indiatimes.com",
    "why": "What the RBI and the government do reaches your money.",
-   "source": "News Today",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lMmxValU3T1VTU1d6Z0djR1B5UF94N0FGZWRRV2NBMUxJcnZod1dNVWFqZjlRa0xzQndmMTBkNndDaFJFRHJCbzYzS240dG1QR2tmckNCZ09zdVdZSUhYOEVUX0R1dXpFOWoyWkQ3aWhyMEp3eFc4QXhnQnU?oc=5"
+   "source": "bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObDFDc1UtTE9HVDM4OUN1d3FHcmhVdC1tdVRXWVhqRDVsUklUMmMxTDZmUElZVXZLUjFzVlliN2JHYXR1UTZiNnNrVUdRYXROYUxMVndVdTFVNnYzMkFTb2NGV2UtZWR0cUxzTE5zdzJQb3F4dnoyYmJlQVdPbFBkWWdzU1NYQ2lDakM0UHRsMk5qYVFNUFlqaW55Sml0YUlHc3YtQ3QyZ9IBrAFBVV95cUxNMEwxanlZb25VczNkNEg0NTZNeGZ3N2ZwWnhIZGkyN2p3VF9yYWpaWDF5NGVLM2pWaGVHUzFBN2tnSnR1ckZKTXdGZWdscUY3NEMtYzZpakxCWEVkUmxJdmEtUDhYTGVKR1JwYWlMSlJtcDY1YVBzOFMwS0E1bU92cE42ZS0xelJCSnVuZjk1NVF6YXEyTTExM0pnWlU2dmVOc2tqYm9UVkFoQkxG?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual",
-   "summary": "Silver has plunged about 65% from its January 2026 record, with prices near $42.58 an ounce and domestic futures down 64.67% from their peak. Higher-rate expectations, a stronger dollar, market…",
+   "title": "India 10-year bond yield at 3-week low on lower oil prices, steady",
+   "summary": "Indian government bonds rose Tuesday, with benchmark yields easing as crude and Treasury yields softened. Benchmark yield ended at 7.1934%, its lowest in three weeks after shedding six basis points.…",
    "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/silver-price-forecast-white-metal-tanks-42-in-2026-ytd-worst-annual-fall-since-1981-can-silver-rate-recover-in-2027-11797322082214.html"
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-10-year-bond-yield-at-3-week-low-on-lower-oil-prices-steady-treasury-yields/articleshow/136759062.cms"
   },
   {
    "category": "Commodity",
-   "title": "Stock Of The Day Buy HDFC Bank Futures: SL 865 Tgt 883,",
-   "summary": "Stock Of The Day \n\nBuy HDFC Bank Futures:\nSL 865 Tgt 883, 890, 898\nFIIs favourite stock\n\nBuy Bajaj Finance Futures:\nSL 1090 Tgt 1114, 1125, 1135\nAnother FIIs favourite stock\n\nSell Muthoot Fin…",
+   "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
+   "summary": "GLOBAL-PRECIOUS/ (UPDATE 8):PRECIOUS-Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
    "why": "Commodity prices feed into costs and inflation.",
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmh6YVNmblNtMnJGNE1laThMUHhkYnVYbVB1d2pidHZuZzNKeUpMYUotVnNHMXMwZXFhZVF4aGpsMGJoOHRrbEJRbHBfRkl1M1ZJWWF1aWhTTVd5bTkyTG5fMVg5aDZOaGFoY1V3VjZGRVY4Q3RkXzVDb3k4VTg0Z2swM0F4QWZPRE1maDJneU45N0ZYM1R1TEJWOWppS2xrTGxpci1Kc3ZaWHBKSWxpVGltejkwNW5Sb2pKTm9Nak0wOWZKcndsc1R3ZUsyUXJ2QU85ZmlabmwwS1EyLVZoNEl3?oc=5"
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/gold-rises-on-bargain-hunting-inflation-fears-keep-fed-hike-bets-alive-11797362406851.html"
   },
   {
    "category": "US Markets",
@@ -85,43 +85,43 @@
   },
   {
    "category": "US Markets",
-   "title": "U.S. Stock market down: S&P 500, Dow Jones, Nasdaq crash driven by",
-   "summary": "U.S. Stock market down: S&P 500, Dow Jones, Nasdaq crash driven by a few Wall Street stocks. Details here  The Economic Times",
+   "title": "S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises",
+   "summary": "S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises  Reuters",
    "why": "US trading often leads the next morning in India.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRnJybHlVY3R4M2sxeEpCZTlWNy1zaHFPUGRBeDJndHNpRk82QmVoS3NXaXpRRlNnNkpUZEZQRmdINkdwVEI5UXlzdVBtVkR0cVI1NGNqRlJWS3VwSE0xOGhFME9fTjBhZVh1YjJvcHBtakdIem9BZi00ZmMyQjFPUWtwMkRyOEJ2RVFwMUF3U0RvejJXNXJhaERydW5iWGJPMzZlOTlQdF8xeHpFVTVyMnlSX0R2N3BTTktsLVpDSlpxSkpLZm9fTmpDUWh3TGx3R0FoelJoNWlCcU84Um5QU1M2OGthLU1mSllZWW5TdVhENnNCQzgwZVdzWjfSAYICQVVfeXFMUHJNSkhLV0E1M1AzYXZ4WXhmS0xSY0dSRGxieDBrc0J1UFBMUlBhS0dGczExalBENVVvcmNGZFRvN0NOTEJIUHFyaFpmM0lsU2R4YTk0RXk3NkJuTEZoU0dwODNXaEMzdVhMbmFDX0JkejBxSUtjMUFJR2xPX0NKdmo0clBJN2FubFV5TW5rTzlWZnBaQmdXc2lmME1fR25kLWdvLWxQQWVNeE9rQ18zTDJQRlRkZ3dGMjVxcmNwV3lXNUNEXzZCR0lZNDY2TzlSeGZ3TkFYM2VDVi1JRHhOZDFwX1BZYUZVb3V3YlpsVWlHM1RjUVFxdkZsWGRDSXFtRjdB?oc=5"
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Pernod Ricard India likely to file papers for $1 billion IPO in",
-   "summary": "Pernod Ricard India is preparing to confidentially file draft IPO papers this month for a potential $1 billion listing, entirely through an offer for sale by its French parent.",
+   "title": "JP Morgan, Jefferies cut S&amp;P 500 targets as AI risks and Fed",
+   "summary": "J.P. Morgan and Jefferies have lowered their 2027 year end S&amp;P 500 targets amid growing concerns over Federal Reserve policy, AI investment risks and market valuations. While both brokerages…",
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms"
   },
   {
    "category": "Equity",
-   "title": "10 fastest wealth creating smallcap multibagger stocks that delivered up to 99%",
-   "summary": "Motilal Oswal's wealth creation study identifies 10 smallcap stocks that emerged as the fastest wealth creators over five years, delivering annualised returns of up to 99%.",
+   "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory",
+   "summary": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October. It warned that failure to pay within 15 days…",
    "why": "A company's share price reacts to its own news first.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/10-fastest-wealth-creating-smallcap-multibagger-stocks-that-delivered-up-to-99-return-cagr-in-5-years-do-you-own-any/slideshow/136751540.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms"
   },
   {
    "category": "Equity",
-   "title": "India-US trade deal winners? 6 sectors, 50 listed companies that could become",
-   "summary": "The India-US trade agreement could benefit 48 stocks across textiles, auto components, pharma, leather, seafood and gems and jewellery through improved market access and tariff relief.",
+   "title": "US stocks waver as Oracle rally offsets losses in financial and healthcare",
+   "summary": "Wall Street traded mixed Tuesday as Oracle's 9.4% rally, following an upbeat revenue outlook and $42 billion in contracts with Google and Meta, offset losses in financial and healthcare shares.…",
    "why": "News changes what investors think a business is worth.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms"
   },
   {
    "category": "Equity",
-   "title": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal",
-   "summary": "Motilal Oswal’s ten-stock screen found October 2026 price-to-earnings ratios below each company’s ten-year average. India’s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026, with…",
+   "title": "Sebi proposes uniform dormancy rules for demat, trading accounts",
+   "summary": "Sebi proposes extending demat-account dormancy from 12 to 24 months, matching trading accounts. Debit freezes could follow five years of inactivity, while credits remain allowed and investors receive…",
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms"
   }
  ]
 }
