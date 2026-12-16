@@ -3,28 +3,28 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,901",
-   "change": -0.08
+   "value": "25,783",
+   "change": -0.45
   },
   {
    "name": "SENSEX",
-   "value": "84,489",
-   "change": -0.14
+   "value": "83,979",
+   "change": -0.57
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,695",
-   "change": -1.16
+   "value": "3,702",
+   "change": -0.96
   },
   {
    "name": "CRUDE WTI",
-   "value": "$76.2",
-   "change": 0.21
+   "value": "$76.3",
+   "change": 0.32
   },
   {
    "name": "USD/INR",
-   "value": "91.98",
-   "change": 0.0
+   "value": "91.96",
+   "change": -0.02
   },
   {
    "name": "S&P 500",
@@ -44,76 +44,84 @@
  ],
  "items": [
   {
-   "category": "Equity",
-   "title": "Svatantra Microfin Secures Anchor Capital Prior to Public Share Offering",
-   "summary": "Svatantra Microfin gathered ₹631 crore from institutional backers before launching its public issue. Big institutional participants in this preliminary allocation included SBI Mutual Fund, ICICI Prudential Mutual Fund, and the International Finance Corporation. This funding was mobilized ahead of the microfinance lender's larger ₹2,115-crore primary market share sale. Anchor participation allows retail and qualified buyers to gauge early institutional demand prior to the general subscription window opening for the public.",
-   "why": "Anchor allocations give beginner investors visibility into which institutional funds are committing capital before an initial public offering officially opens.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ahead-of-ipo/articleshow/136775219.cms"
+   "category": "Economy",
+   "title": "India’s WPI inflation eases to 11.92% - News Today | First with",
+   "summary": "India’s WPI inflation eases to 11.92% - News Today | First with the news  News Today",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "News Today",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lMmxValU3T1VTU1d6Z0djR1B5UF94N0FGZWRRV2NBMUxJcnZod1dNVWFqZjlRa0xzQndmMTBkNndDaFJFRHJCbzYzS240dG1QR2tmckNCZ09zdVdZSUhYOEVUX0R1dXpFOWoyWkQ3aWhyMEp3eFc4QXhnQnU?oc=5"
   },
   {
-   "category": "Equity",
-   "title": "Market Regulator Suggests Longer Dormancy Timeline for Inactive Demat Accounts",
-   "summary": "The Securities and Exchange Board of India has recommended stretching the inactivity threshold for depository holdings from one year to two years. Under this draft rule, demat classification would synchronize directly with existing two-year standards used for broking accounts. Accounts left unattended for half a decade could face restrictions on outgoing share transfers, though incoming transactions would still function normally. These operational updates are designed to balance investor safeguards against fraud while preventing unnecessary operational hassles for long-term account holders.",
-   "why": "Standardizing dormancy definitions helps account owners avoid sudden restrictions on their holdings if they hold assets passively over multiple years.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms"
+   "category": "Economy",
+   "title": "RBI keeps repo rate unchanged; Projects India’s real GDP growth for current",
+   "summary": "RBI keeps repo rate unchanged; Projects India’s real GDP growth for current fiscal at 6.9% | Akashvani News  News On AIR",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "News On AIR",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGFSNzg0VzlJdnMwYWh2TzliX3libXhnd0pFajdsbW05R3dZU3Y5V3BjRU5uV2Q0aDVOZWZNX3dDdHpvNXpGOXRTQlNnQVRScklzNU5QdjVmV2YzOWlFVWZXMXFSZWxscFJIdFY0UHhleHZreWhkRmhqNGpCeTBYTVlpZ3AxcFN5X0h6SkFqSHJzSTBhWER6N1lkQXB3cnlLRXU4TF95ZjNWdC01XzBkTm0zOGN3RmpXc1lQSkdR?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Global Crude Benchmarks Linger at Multi-Month Lows as Maritime Shipments Persist",
-   "summary": "Crude prices hovered close to their weakest levels in four months as marine traffic persisted along essential trade passages. Market participants noted that commercial tankers continued transporting petroleum across the Strait of Hormuz regardless of localized incidents targeting sea vessels. Steady shipment volumes alleviated worries over immediate supply bottlenecks reaching worldwide import hubs. For energy-consuming nations, uninterrupted marine transport plays a vital role in dampening supply premiums that typically escalate whenever regional tensions surface in the Middle East.",
-   "why": "Lower petroleum prices reduce import costs for economies like India that purchase a significant portion of their daily fuel requirements from overseas.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/oil-holds-near-four-month-low-as-hormuz-flows-remain-resilient-11797378112348.html"
+   "title": "Indian bonds tiptoe as oil, US yields turn higher",
+   "summary": "Indian bonds halted Wednesday’s rally as rising crude prices and US Treasury yields pressured thin trading. The benchmark 2036 bond yield ticked up after dropping six basis points across the previous…",
+   "why": "Energy and metal prices move first, and the rest follows.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-tiptoe-as-oil-us-yields-turn-higher/articleshow/136778732.cms"
   },
   {
    "category": "Commodity",
-   "title": "Precious Metal Prices Weaken Following Speculation of Further American Interest Rate Increases",
-   "summary": "Bullion experienced downward price movement as participants braced for persistent monetary tightening by the United States central bank. Immediate physical gold delivery rates slipped by 0.5 percent to $3,686.46 per ounce alongside corresponding retreats across American futures contracts. Assets that do not offer regular interest or coupon disbursements generally face diminished buyer appetite when central bank lending rates remain elevated. Investors often shift toward cash equivalents and debt instruments yielding fixed returns during periods of prolonged policy tightening.",
-   "why": "Because physical gold yields zero regular income, climbing borrowing benchmarks in the United States make yield-bearing cash assets comparatively more competitive.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Indian Rupee Strengthens to Nine-Month Peak Against the US Dollar",
-   "summary": "The domestic currency concluded its session at 92 against the US greenback, establishing its firmest closing mark since March 10. Foreign exchange dealers attributed this strengthening to positive sentiment surrounding an interim bilateral commerce agreement concluded between India and the United States. A firmer domestic currency emerged alongside easing pressure from imported commodity expenses. Such bilateral trade developments frequently support currency valuations by improving the anticipated balance of goods traded and encouraging greater cross-border investment flows.",
-   "why": "Currency appreciation moderates the cost of imported raw materials for domestic manufacturers, directly influencing overall corporate expenditure and inflationary pressures.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZXE4X0RQcWRCZE13Q0hvRWpKNlZTU18ySHkxbUdsV0l5LWd0QUxOQU5SVTY2VlNOQWdUeTFwSk1xcWFiVXM0TzhmTy1hNGRPMkFSTmhmaEQtYWFHQUJ4REpaUTBMT09nSEVhUmhBTUFJcEtxc3AybXhudEJha3p2Mkp5NnpNcHFNblkyTkRLTTY0NXdDejdoaUpWZll1N2VWdmtaUVZkRVRydUZ1WXZfRzA1YjVwVE5MNjMyWmVtdWwybzhhVEE5cktrZVplc03SAdQBQVVfeXFMTmt1LS1yd1ozLWNfVXdxMXJ3ekFaWkw4aF80eFgtRlVSb1dxQjBKMS1PcTZOMjBPb0FsVnplOE9Fa0FlYU5ncEt1UW1mRVh5cGlsZnRnWk81dDZoWXhNbllobWtjNnVwUE9sRGg4RENEMGRIR3IzOXBQalRCS0loZWlJVDdxbXhVUG1WY3dBWUU1eFZvQmFILXQ2bFZENXc1S0QwMDRkSWpJSVhBVUZ3VkJLUFFPZ09WUzVOSktxaVNrV3JZSGNzaWZIM1l6NFZldjJzdjQ?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "National Joblessness Figure Drops to Twelve-Month Low in November",
-   "summary": "Official labor statistics showed that the overall domestic unemployment rate receded to 4.7 percent during November. This reading marks the lowest recorded level of joblessness in the country over the preceding twelve-month timeframe. A reduction in the percentage of citizens actively seeking work signals expanding economic absorption across various sectors. For analysts monitoring macro fundamentals, shifts in employment data offer essential perspectives on household income stability and overall consumer spending strength across urban and rural markets.",
-   "why": "Lower unemployment typically supports aggregate household consumption, which forms the underlying foundation of corporate revenue growth in domestic consumer sectors.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMGFDMFFPXzUzNDVESV9xcDQwRV9ibDhGSmdLYVhSY0F1ZGx6bE1sNFpma0dhNzBVZGZ0SnRLeDg4ZDgzTi1lZ2JuN1ZkM3NJcGFlUzNleENCaG5yWFZHQjhqWTZUR0IzNVB3djlBdFF5RTc0ZTNhek5vS2pCalBpcDFxMTNQRHZPZmFnbkFxRUJLZ0RrcFgyc3lobTE3NUlJaVJuaHVwbVVCUEZlTkdvOEp2VmgzeW0wZzhZOXdhU0dINnNyQnV2d2lzb3BXQmR4UGx2TkhtQTdHTnfSAeABQVVfeXFMUHRPcHpNUG1MZW1EY2N5RHdHUU9Dczl2bWs3QUNlMWdZRXZLZDZ6azRyMzJfSVlUQmMwSV9TLVRER1MzRVFWVEVIemJIaENxSTNEbkEyTURMdTFPWWlVeURZMmJxdDVIOGpqLTdaRE1IV1NTYzROSkp4bXg5OGpWNVNzem9TelNQeXYwVXd6eVJPbXV4cFhNS0Zqc3haVS1neWFnVkhQbl82WkVMc2pobkRQY3VnOVZEZGJidF9IMHhxUXk3NHlUVGNhT0tEM3dPd1hoLTdNdV9xcXBPS0E5NnU?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Domestic Banks Elevate Fixed Deposit Returns Amid Strong Borrowing Demand",
-   "summary": "State Bank of India along with several other financial institutions announced upward adjustments to their term deposit return rates. Commercial lenders implemented these revisions because the pace of borrowing expansion has continued to outstrip the growth of domestic savings. To support this ongoing credit uptake, banking organizations require fresh liquidity from retail and institutional savers. Consequently, financial institutions are offering higher yields to draw in steady customer deposits and maintain sufficient reserve margins for continued lending activity.",
-   "why": "When credit expansion runs faster than deposit accretion, banks raise savings rates to secure adequate funding, directly altering fixed-income returns for everyday depositors.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUHdIVHNoRF9PM2xUb1lndW5iNkxJZVlnbkpacjh1d0F2bEpsTkNiTnA2WjJFRlZEZ010NGsyb0MxSGl1WkZnOG9rUVZtMlB3OVlHZHhrSld4ZEREUEJtaGUtWlI2UTFwMVQyVEFPOWpaQTZhNG5FSmo3T2NRdGZUc0VDemVIU3QtTU1jUHZxT0tsSUdGaHdfSEZJM01jaDNSaGVHN2xYU0FFQjZ2LTNSekFqRUt5dlRzMGVmek0xejFmQjQ0XzdZN3FRRndIQVdtRFZDV9IB2gFBVV95cUxNT3dTaGVFTlV2YVlXYTUwS290cHN3RXNYcmxhdkZwOXR2V3FhajhzOGEzcEl0LWJHYjdicEtZOGlaeHVXR3lMMklPbmU3ck84MHBkbk55aTNwNjdWeGlVVVRuaUZmUzUyU1ZRTlBDM2VEUW1tbXJ4di1xN1pUQ1R4cUNGV3huWGc3c0VEQXJHRzdYcElTMHRzUDVfdElBTldOaEpleVlLaHNUY3BzRDBJYVlOQWlFZGFQWnJOUTdYakxqZk5nMms4X3Bnd3E1R1R0V1djbW5WRXZtZw?oc=5"
+   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for",
+   "summary": "In terms of GOI notification F.No. 4(4)-B(W&amp;M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may…",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Indexes Close Mixed as Cloud Gains Balance Broader Industry Declines",
-   "summary": "United States equity markets concluded Tuesday's session with mixed results across different industry sectors. Software provider Oracle surged by 9.4 percent after publishing favorable sales expectations alongside $42 billion worth of agreements signed with Meta and Google. This substantial rally in enterprise computing helped mitigate broader declines observed within healthcare and financial counters. Such divergent performances illustrate how isolated corporate achievements can buffer major indices during periods when traditional industrial and banking names face persistent selling pressure.",
-   "why": "Tracking sectoral rotation on Wall Street shows beginners how strong individual enterprise results can counterbalance widespread weakness across other key economic segments.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms"
+   "title": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
+   "summary": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUWR0S1RQeWRMRGxmX3FQZ3JIRnVONnVkcG1SSFp3Y2E4M0tzOWl3Rkw4SmpTNlRPTFNwRUc2YkpURld4bVVNZ01YOXR5UDVTdm5WYVpBRlc5alVjUmtta3FkamdtZEUzVkdYS1Y4STF3WGFUQ1pWNWdfRy1SU3FwSlBtMDQ4R2FtU1NCaEJnUnQtejEtSWlPY1Z3cm0xeWF3WDVoZllNUmg0TVlsX05aelNVa2NDc3hSZkRYblB2MXd1bG1vZEwzYVQ4NURsYjUxdjJhc3diZTJyMVp3SUJjUDhBdE5JMU1Qbi0xN21iaUdwalNiUk1IQjZ4X3pTRHlkWWhVS2RnZ2zSAY4CQVVfeXFMTTY2d0QyY3oyUTdidVV1eE5TSl91ekFjNnAydHg1Z0piSThjTGhDQlVib2k4Z0dzeUE1Sko5R2ZDSlhIYjg4T1VBd1M5NFl5T29vOVdDbFdiNGNydVNka19Lc3dzM190Ym1lUjY1T3Q2eVhqeGZ4eTdWeHRueGV1VTVodGhzVUJBN09IU0REbG5KV3BfV3VtRVJPNFk5Nm94X1RRcFk3SC1MV1NQankwQjdMS2VxZ1pNajR1V1ZxV0xvcWFPYlA2OS1CUTAyN0hkbkJpeEg5NXRhQy1Scm9IMWFTUjhhSUVHSFVrYkVOQ3FYNzI4aXFzbWRrcTNtTkZXSUp2YjhVWFJWaHRvaGZn?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Leading Global Brokerages Trim Multi-Year Expectations for Key US Benchmark",
-   "summary": "Investment banking firms J.P. Morgan and Jefferies have adjusted their long-term forecasts for the benchmark S&P 500 index through 2027. Both brokerage houses cited heightened uncertainty surrounding the Federal Reserve's monetary trajectory as a primary catalyst for the downward adjustments. Additionally, elevated equity valuation multiples and risks tied to massive corporate capital expenditures in artificial intelligence contributed to the revised assessments. These institutional recalibrations reflect growing caution regarding the sustainability of recent price advances among large-cap American corporations.",
-   "why": "Institutional target adjustments reveal how professional analysts weigh the combined impact of central bank interest rates and high technological capital spending on corporate valuations.",
+   "title": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the",
+   "summary": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.  Nasdaq",
+   "why": "US trading often leads the next morning in India.",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXJkNkc5T3FyTWlaTG9ab3VqTVE1TS1oaXk3QUNTZzFkVi1UMmxGODExWGlGWGVJbTZ2eVZkNUJwWDZjb1lkVEtVQnBWY0JOOGhIdTZ1R2x6cmdpajkyM2VPcWlheDRsemZTTHVodkhRZk41Ry1Tam45bjUwQzFkNHVSc0ZVVmNOa2pmQWVkalNFQ25rYUdpcnotQVFvaTk3ckE?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Cathie Wood buys the dip in Absci after massive stock plunge",
+   "summary": "Absci shares plunge despite promising hair-loss trial results, as limited data sparks investor concerns. ARK Invest buys $49.8 million in shares, while rival Veradermics gains.",
+   "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cathie-wood-buys-the-dip-in-absci-after-massive-stock-plunge/slideshow/136778704.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up",
+   "summary": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Data Patterns among 5 companies to raise dividend per share for three",
+   "summary": "Five Nifty 500 companies, including Abbott India and Bharti Hexacom, have increased their dividend per share every year from 2024 to 2026, rewarding shareholders with steadily rising payouts.",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in",
+   "summary": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms"
   }
  ]
 }
