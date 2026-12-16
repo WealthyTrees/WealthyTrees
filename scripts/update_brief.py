@@ -147,14 +147,61 @@ def old_ticker():
     except Exception:
         return []
 
+# --- Price-box close guard (16 Dec 2026) ---
+# The paper's price box is a LATEST CLOSE box, but ticker() used to take
+# Yahoo meta regularMarketPrice + chartPreviousClose. chartPreviousClose is
+# NOT yesterday's close (it is the close before the requested range), and
+# regularMarketPrice for ^BSESN / USDINR=X is an average/offshore snapshot,
+# not the close: Edition 36 printed Sensex 84,350 (actual close 84,602.55)
+# and rupee 92.75 "weaker" (actual 92.18, stronger); Edition 37 printed
+# Sensex 84,489 (actual 84,459.91) and rupee 92.38 (actual 91.99).
+# Guard: cross-check the snapshot against the last COMPLETED daily candle
+# closes from yahoo_rows() (which drops a still-running session, and whose
+# meta-filled rows are excluded here -- a fill is the same snapshot in
+# disguise). If they disagree beyond tolerance, the completed closes win.
+# Value and % change always come from the same two closes, so the printed
+# direction can never disagree with the printed value.
+GUARD_TOL = {"USD/INR": 0.001}   # 0.10%; everything else 0.05%
+GUARD_TOL_DEFAULT = 0.0005
+GUARD_MAX_AGE_DAYS = 5           # older than this: candle data is broken, keep snapshot
+
+def guarded_close(name, snapshot, closes):
+    """closes: [(date, close), ...] actual completed candles, oldest first.
+    Returns (value, prev, guarded) -- the pair the box must print."""
+    if len(closes) < 2:
+        return snapshot, None, False
+    (d_last, last), (d_prev, prev) = closes[-1], closes[-2]
+    tol = GUARD_TOL.get(name, GUARD_TOL_DEFAULT)
+    if snapshot and abs(snapshot / last - 1) <= tol:
+        return last, prev, False
+    print(f"price guard: {name} snapshot {snapshot} != last completed close "
+          f"{last} ({d_last}); printing completed closes {last} vs {prev} ({d_prev})",
+          file=sys.stderr)
+    return last, prev, True
+
 def ticker():
     out = []
+    today = datetime.now(timezone(timedelta(hours=5, minutes=30))).date()
     for name, sym, fmt in SYMBOLS:
         try:
             u = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym.replace('^','%5E')}?range=1d&interval=1d"
             m = json.loads(get(u))["chart"]["result"][0]["meta"]
-            p, prev = m["regularMarketPrice"], m["chartPreviousClose"]
-            out.append({"name": name, "value": fmt.format(p), "change": round((p - prev) / prev * 100, 2)})
+            p = float(m["regularMarketPrice"])
+            fill_dates, closes = [], []
+            try:
+                rows = yahoo_rows(sym, fill_dates=fill_dates)
+                closes = [(d, rows[d]["close"]) for d in sorted(rows) if d not in fill_dates]
+            except Exception as e:
+                print(f"price guard: {name} candle fetch failed ({e}); keeping snapshot", file=sys.stderr)
+            if closes and (today - datetime.strptime(closes[-1][0], "%Y-%m-%d").date()).days > GUARD_MAX_AGE_DAYS:
+                print(f"price guard: {name} last completed candle {closes[-1][0]} too old; keeping snapshot", file=sys.stderr)
+                closes = []
+            value, prev, _guarded = guarded_close(name, p, closes)
+            if prev is None:
+                # No usable completed candles: fall back to the old snapshot
+                # pair rather than printing nothing.
+                prev = float(m["chartPreviousClose"]); value = p
+            out.append({"name": name, "value": fmt.format(value), "change": round((value - prev) / prev * 100, 2)})
         except Exception as e:
             print(f"quote failed: {name}: {e}", file=sys.stderr)
     return out
@@ -212,7 +259,7 @@ def clean_rows(rows, name):
         pc = r["close"]
     return out
 
-def yahoo_rows(sym):
+def yahoo_rows(sym, fill_dates=None):
     last = None
     for host, rg in (("query1", "2y"), ("query2", "2y"), ("query1", "1y")):
         try:
@@ -241,6 +288,8 @@ def yahoo_rows(sym):
                     if sd > max(rows) and 0 < c and abs(c / pc - 1) < 0.12:
                         hi, lo = float(mt.get("regularMarketDayHigh") or c), float(mt.get("regularMarketDayLow") or c)
                         rows[sd] = {"time": sd, "open": round(pc, 2), "high": round(max(hi, c, pc), 2), "low": round(min(lo, c, pc), 2), "close": round(c, 2), "volume": int(mt.get("regularMarketVolume") or 0)}
+                        if fill_dates is not None:
+                            fill_dates.append(sd)  # meta snapshot, not a real candle
             except Exception:
                 pass
             if len(rows) > 20:
