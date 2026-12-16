@@ -3,125 +3,109 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,783",
-   "change": -0.45
+   "value": "25,667",
+   "change": -1.02
   },
   {
    "name": "SENSEX",
-   "value": "83,979",
-   "change": -0.57
+   "value": "83,528",
+   "change": -1.27
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,702",
-   "change": -0.96
+   "value": "3,738",
+   "change": 1.31
   },
   {
    "name": "CRUDE WTI",
-   "value": "$76.3",
-   "change": 0.32
+   "value": "$76.1",
+   "change": -1.86
   },
   {
    "name": "USD/INR",
-   "value": "91.96",
-   "change": -0.02
+   "value": "92.18",
+   "change": -0.22
   },
   {
    "name": "S&P 500",
-   "value": "6,893",
-   "change": -1.3
+   "value": "6,985",
+   "change": -1.15
   },
   {
    "name": "NASDAQ",
-   "value": "23,106",
-   "change": -0.87
+   "value": "23,309",
+   "change": -1.18
   },
   {
    "name": "DOW",
-   "value": "47,714",
-   "change": -1.62
+   "value": "48,500",
+   "change": -1.01
   }
  ],
  "items": [
   {
-   "category": "Economy",
-   "title": "India’s WPI inflation eases to 11.92% - News Today | First with",
-   "summary": "India’s WPI inflation eases to 11.92% - News Today | First with the news  News Today",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "News Today",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lMmxValU3T1VTU1d6Z0djR1B5UF94N0FGZWRRV2NBMUxJcnZod1dNVWFqZjlRa0xzQndmMTBkNndDaFJFRHJCbzYzS240dG1QR2tmckNCZ09zdVdZSUhYOEVUX0R1dXpFOWoyWkQ3aWhyMEp3eFc4QXhnQnU?oc=5"
+   "category": "Equity",
+   "title": "Domestic Indices Tumble as Information Technology and Banking Sectors Retreat",
+   "summary": "Indian equity markets faced a sharp sell-off, with the benchmark Sensex dropping 923 points and the Nifty falling to 25,666. The downward pressure was heavily driven by losses in IT and banking sector heavyweights. This steep correction reflects broader risk-off sentiment affecting major domestic indices during the trading session.",
+   "why": "Sectoral concentration in IT and banking means that simultaneous drops in these heavy-weight industries can pull down the entire market index significantly.",
+   "source": "The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3hwRWxSUVZiVlNkMXFNY21MNWZ0RlJfUVB4RXRCcW4tdERsbGRRRks5cENscEFmVTZYM1dSam50MWluYW1NMzcxRFBZRjNjV2pFcmhlZ2VyR25Razkzdlh6UnZBYi1hN1BVNENOZnZnc3YtZHRiQkxjaFRVZEx2R2xzZFNGQ3RUSF83dF80X0xnaEYxSlRpb3ZaLV9SbXZLSm9BQjJMSHdLbWsxVFpGT0hZNkhtWWUyNnpJeE5KSkJrd9IByAFBVV95cUxNYzI1TFZ2am5jTm1FMVJsb3YyZlkwSzdmUU41NkxkQzZ5aF91YzNCMGF3WXFnQ1hkZ1c4dzViM2dnTVZ5TkgzaFFQN19hakh6YkdhQi05MHNCazE2YzZ6elBhcVE1eTRnTy05N3JpQ3BMVUFxemcxNUM3SDBLSm5rM1N3MTRwdkFXM1dhMHhSTEZBd0lwSFJMdnVpejZ1cUlXbmNfRlBSVldvSlcwY0NaUzZtbXJKYWRXckdUVElCYmpEMk5wbm1NTQ?oc=5"
+  },
+  {
+   "category": "Commodity",
+   "title": "Precious Metals Open with Downside Gap on Multi-Commodity Exchange",
+   "summary": "Gold and silver prices on the Multi-Commodity Exchange opened lower with a downside gap during the session. Gold rates stood near ₹1.26 lakh while silver traded close to ₹1.49 lakh per standard measurements. Precious metal values faced immediate downward pressure as domestic trading commenced.",
+   "why": "MCX commodity rates reflect domestic spot and futures trends for precious metals, serving as primary benchmarks for Indian bullion investors.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-mcx-gold-rate-in-india-at-rs-1-26-lakh-silver-near-rs-1-49-lakh-is-it-a-right-time-to-buy-11797392152058.html"
   },
   {
    "category": "Economy",
-   "title": "RBI keeps repo rate unchanged; Projects India’s real GDP growth for current",
-   "summary": "RBI keeps repo rate unchanged; Projects India’s real GDP growth for current fiscal at 6.9% | Akashvani News  News On AIR",
-   "why": "What the RBI and the government do reaches your money.",
+   "title": "Indian Rupee Weakens Against US Dollar Amid Rising Oil Prices",
+   "summary": "The Indian currency depreciated by 12 paise to settle at 92.11 against the US dollar. The slip was driven by rising Brent crude prices, a firmer dollar index, and losses in domestic equities. Higher oil import bills typically weigh on the domestic currency's valuation.",
+   "why": "Crude oil imports form a massive part of India's import bill, meaning rising oil prices directly increase dollar demand and weaken the rupee.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms"
+  },
+  {
+   "category": "Economy",
+   "title": "November Wholesale Price Index Inflation Eases to 11.92 Percent",
+   "summary": "Wholesale price inflation cooled down to 11.92% for the month of November, according to official reports. This metric tracks price movements at the producer and wholesale levels across commercial goods. The moderation provides a fresh reading on factory-gate and corporate input cost pressures.",
+   "why": "WPI tracks inflation before goods reach final consumers, offering early signals on pricing trends throughout the broader supply chain.",
    "source": "News On AIR",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGFSNzg0VzlJdnMwYWh2TzliX3libXhnd0pFajdsbW05R3dZU3Y5V3BjRU5uV2Q0aDVOZWZNX3dDdHpvNXpGOXRTQlNnQVRScklzNU5QdjVmV2YzOWlFVWZXMXFSZWxscFJIdFY0UHhleHZreWhkRmhqNGpCeTBYTVlpZ3AxcFN5X0h6SkFqSHJzSTBhWER6N1lkQXB3cnlLRXU4TF95ZjNWdC01XzBkTm0zOGN3RmpXc1lQSkdR?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "Indian bonds tiptoe as oil, US yields turn higher",
-   "summary": "Indian bonds halted Wednesday’s rally as rising crude prices and US Treasury yields pressured thin trading. The benchmark 2036 bond yield ticked up after dropping six basis points across the previous…",
-   "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-tiptoe-as-oil-us-yields-turn-higher/articleshow/136778732.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for",
-   "summary": "In terms of GOI notification F.No. 4(4)-B(W&amp;M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may…",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199"
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UVXcxbklkZDRQTzd3QzNOOExMb3VXVzFFeC1QcUJXdkRtWU5lSjBmakllWVlGYXhIOU9lbVRXUmhTOV9mTklyUWVacEY2STJjdkR5QUVIb3VmbWhPb2hYb1dRaVJHbUFLSW1XTEpmMlJkUGhUSUE0QjBnNXo?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
-   "summary": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
-   "why": "When Wall Street moves, world markets notice.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUWR0S1RQeWRMRGxmX3FQZ3JIRnVONnVkcG1SSFp3Y2E4M0tzOWl3Rkw4SmpTNlRPTFNwRUc2YkpURld4bVVNZ01YOXR5UDVTdm5WYVpBRlc5alVjUmtta3FkamdtZEUzVkdYS1Y4STF3WGFUQ1pWNWdfRy1SU3FwSlBtMDQ4R2FtU1NCaEJnUnQtejEtSWlPY1Z3cm0xeWF3WDVoZllNUmg0TVlsX05aelNVa2NDc3hSZkRYblB2MXd1bG1vZEwzYVQ4NURsYjUxdjJhc3diZTJyMVp3SUJjUDhBdE5JMU1Qbi0xN21iaUdwalNiUk1IQjZ4X3pTRHlkWWhVS2RnZ2zSAY4CQVVfeXFMTTY2d0QyY3oyUTdidVV1eE5TSl91ekFjNnAydHg1Z0piSThjTGhDQlVib2k4Z0dzeUE1Sko5R2ZDSlhIYjg4T1VBd1M5NFl5T29vOVdDbFdiNGNydVNka19Lc3dzM190Ym1lUjY1T3Q2eVhqeGZ4eTdWeHRueGV1VTVodGhzVUJBN09IU0REbG5KV3BfV3VtRVJPNFk5Nm94X1RRcFk3SC1MV1NQankwQjdMS2VxZ1pNajR1V1ZxV0xvcWFPYlA2OS1CUTAyN0hkbkJpeEg5NXRhQy1Scm9IMWFTUjhhSUVHSFVrYkVOQ3FYNzI4aXFzbWRrcTNtTkZXSUp2YjhVWFJWaHRvaGZn?oc=5"
+   "title": "US Equities Close Lower as Energy Shares Weigh on Indices",
+   "summary": "Wall Street indices finished the trading day in negative territory despite strong individual stock movements. Energy sector shares acted as a major drag on the broader market averages. Investors continued to digest macroeconomic updates and commodity price shifts across major US benchmarks.",
+   "why": "US market movements set global risk sentiment, frequently influencing foreign institutional capital flows into emerging markets like India.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the",
-   "summary": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.  Nasdaq",
-   "why": "US trading often leads the next morning in India.",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXJkNkc5T3FyTWlaTG9ab3VqTVE1TS1oaXk3QUNTZzFkVi1UMmxGODExWGlGWGVJbTZ2eVZkNUJwWDZjb1lkVEtVQnBWY0JOOGhIdTZ1R2x6cmdpajkyM2VPcWlheDRsemZTTHVodkhRZk41Ry1Tam45bjUwQzFkNHVSc0ZVVmNOa2pmQWVkalNFQ25rYUdpcnotQVFvaTk3ckE?oc=5"
+   "title": "US Wholesale Inflation Dips While Core Producer Prices Rise",
+   "summary": "The US wholesale inflation metric fell 0.1% in November, driven lower by plunging energy costs. However, the core Producer Price Index rose 0.4%, coming in above economist forecasts. This mixed report highlights persistent underlying price pressures within the American producer economy.",
+   "why": "Core PPI strips out volatile food and energy items, giving central bankers a clearer view of persistent, sticky inflation trends.",
+   "source": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLXVlQU5aMWRlMldDbTdfN3JkcHFyVmpqRFVwMEpCeGJFOWVJc2FRUmJGVzVtbEZpblBPaG1EbWVyYkhDd0U2STBxUkd3VjJjSUlGR21XLWpsVzl3M01XOVJ2eXVmTU5NTHg5M1NQU0RiQU05X3h1MXFTWndWTXBlMzJUa19XUGlTMC1wbVRRcm1uRmhRRE9GdXlORjBNMTZaZkpuYnVOeDhyX0IxYjdjQWVLSkVUaGVNWjlCQ1R0WWRCNUpFUWZPMnRQOTVUNjBFYi1GRno1bDJjZ0NfUlBpYUgxRlFBMlBoV1RIZEVWUGRBcE81VlB4NdIB_gFBVV95cUxPY3JITTdKbkxsSXd3SGVmS3lCSTgxXzhzV3RrcFFRN2VpbFJob1I0VmVKYktEM3FpMWVvSEMwYjk2ZzB1OFVhZUJidENpVFBkZHBVUkxwbGZaejRVS2ppOEdJQm5iOVdsaWRKNjlFc2hkeDlJa1JBSGsxQi0yeEY5S2d3Y2FacE1HUXpmVlZMdm1JS09heXRWaFRSU2N6LWRQdTVXQk1ncFdvNjh2cGpMTTcydFVkbXFKeFhCejQ5MjR1NWRfV1NpNFRhVTZ6N1BQVGQ1UXJjeDE1bGEzM2pvTjJNS2hHdjJYZS10cG9RT2dMZFZUbmdrRHRJUEdkUQ?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Cathie Wood buys the dip in Absci after massive stock plunge",
-   "summary": "Absci shares plunge despite promising hair-loss trial results, as limited data sparks investor concerns. ARK Invest buys $49.8 million in shares, while rival Veradermics gains.",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cathie-wood-buys-the-dip-in-absci-after-massive-stock-plunge/slideshow/136778704.cms"
+   "title": "India Reportedly Considers Private Stock Lending Deals for Short Sellers",
+   "summary": "Regulatory frameworks in India are reportedly moving to permit private stock lending transactions. This policy shift aims to facilitate short selling mechanisms for market participants. Sources indicate the changes are designed to improve liquidity and hedging options in domestic equities.",
+   "why": "Stock lending and borrowing mechanisms provide essential liquidity for short sellers, helping maintain balanced price discovery in equity markets.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3YtZW9hSUVGckh4VlVLSG1nTjNjaEttMDJTV0Zya281MFBBSDlBVmR4QWRQZ0d1eXlnMmJQSVhKdDJzZ3BiR0hlQV9kNHpjQXJnZkNxS0VRcnBpMmExeHJzellMN1VEdjBFMHRwWUFpSVBrN213UEtlOHJ0WC1tYzlacC1JUlAtcTc0dG52Smgxd3dnOVVCWXVDbjZzOFBKdnBObG1Vc1JmYWQ5Q1VGRVhUeE5JVzlXcHhBRnUzaw?oc=5"
   },
   {
    "category": "Equity",
-   "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up",
-   "summary": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis…",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Data Patterns among 5 companies to raise dividend per share for three",
-   "summary": "Five Nifty 500 companies, including Abbott India and Bharti Hexacom, have increased their dividend per share every year from 2024 to 2026, rewarding shareholders with steadily rising payouts.",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in",
-   "summary": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms"
+   "title": "Report Highlights High Trading Costs for Index Futures in India",
+   "summary": "A recent analysis revealed that India remains the world's most expensive market for trading index futures. Transaction costs are reported to be significantly higher than in major global counterparts like the US and China. These elevated costs are intended to discourage excessive speculative trading among retail participants.",
+   "why": "Higher transaction costs on derivatives directly impact the profitability of high-frequency and low-margin trading firms operating in the market.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/india-is-worlds-costliest-market-for-index-futures-trading-costs-265-times-us-12-times-china-report-11797416324752.html"
   }
  ]
 }
