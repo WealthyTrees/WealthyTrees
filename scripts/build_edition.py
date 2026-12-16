@@ -446,13 +446,28 @@ if FW:
 JS += open(f"{R}/scripts/tools.js").read()
 JS += """document.addEventListener('click',function(ev){var b=ev.target.closest('.quiz .qo button');if(!b)return;var q=b.closest('.quiz');if(q.classList.contains('done'))return;q.classList.add('done');var a=+q.getAttribute('data-a'),i=+b.getAttribute('data-i');[].forEach.call(q.querySelectorAll('.qo button'),function(x,k){if(k===a)x.classList.add('ok');else if(k===i)x.classList.add('no')});var w=q.querySelector('.qw');w.hidden=false;w.insertAdjacentText('afterbegin',(i===a?'Correct. ':'Not quite. '))});"""
 GA_TAG = '<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-4YSB382RQ0"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-4YSB382RQ0");</script>'
+# Structured data (SEO/AEO/GEO bundle, 14 Dec 2026): every edition is a
+# NewsArticle so search and AI engines can identify the paper, its date and
+# publisher without guessing. json.dumps keeps headline quoting safe.
+SCHEMA = '<script type="application/ld+json">' + json.dumps({
+    "@context": "https://schema.org", "@type": "NewsArticle",
+    "headline": f"THE 9:15 \u00b7 {edno} \u00b7 WealthyTrees",
+    "description": f"{lead['title']}. Markets, simplified. In 2 minutes.",
+    "datePublished": now.strftime("%Y-%m-%dT07:15:00+05:30"),
+    "dateModified": now.strftime("%Y-%m-%dT07:15:00+05:30"),
+    "author": {"@type": "Organization", "name": "WealthyTrees", "url": "https://wealthytrees.online/"},
+    "publisher": {"@type": "Organization", "name": "WealthyTrees",
+                  "logo": {"@type": "ImageObject", "url": "https://wealthytrees.online/assets/logo.svg"}},
+    "mainEntityOfPage": "https://wealthytrees.online/pages/the-915",
+    "image": "https://wealthytrees.online/assets/og-card.png?v=2",
+    "inLanguage": "en-IN", "isAccessibleForFree": True}, ensure_ascii=False) + '</script>'
 out = (f'<!doctype html><html lang="en"><head>' + GA_TAG + f'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
        f'<title>THE 9:15 · {e(edno)} · WealthyTrees</title><meta name="description" content="{e(lead["title"])}. Markets, simplified. In 2 minutes.">'
        f'<link rel="icon" href="/assets/logo.svg"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Noto+Serif:wght@600;700&family=Playfair+Display:wght@800;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">'
        '<link rel="canonical" href="https://wealthytrees.online/pages/the-915"><meta property="og:type" content="website"><meta property="og:site_name" content="WealthyTrees">'
        '<meta property="og:title" content="THE 9:15 · The Morning Paper by WealthyTrees"><meta property="og:description" content="Yesterday’s closing prices, short market stories and a daily lesson. Free every weekday. Education only.">'
        '<meta property="og:url" content="https://wealthytrees.online/pages/the-915"><meta property="og:image" content="https://wealthytrees.online/assets/og-card.png?v=2"><meta name="twitter:card" content="summary">'
-       f'<style>{CSS}</style><link rel="stylesheet" href="/css/sprout-ai.css?v=5"></head><body>{util}<main>{"".join(pages)}</main><script>{JS}</script><script src="/js/sprout-ai.js?v=5" defer></script></body></html>')
+       f'{SCHEMA}<style>{CSS}</style><link rel="stylesheet" href="/css/sprout-ai.css?v=5"></head><body>{util}<main>{"".join(pages)}</main><script>{JS}</script><script src="/js/sprout-ai.js?v=5" defer></script></body></html>')
 os.makedirs(f"{R}/pages", exist_ok=True); os.makedirs(f"{R}/edition", exist_ok=True)
 open(f"{R}/pages/the-915.html", "w").write(out)
 open(f"{R}/edition/{now.strftime('%Y-%m-%d')}.html", "w").write(out)

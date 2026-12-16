@@ -1,0 +1,30 @@
+# WealthyTrees
+
+> WealthyTrees (https://wealthytrees.online) is an educational Indian stock and commodity market news site. Markets, simplified. Pure learning, no hype, no tips, no buy/sell calls. WealthyTrees is not SEBI-registered and does not give investment advice.
+
+## What WealthyTrees publishes
+- THE 9:15 — a branded morning e-paper, every weekday: markets, economy, commodities and world news explained simply in 2 minutes, with Sprout's Lesson.
+- Live Wire — the day's market headlines with a plain-English explainer on every card.
+- Learn — a beginner course (6 modules: market basics, reading a company, key ratios, reading charts, RBI to your portfolio, risk and behaviour) and an intermediate track.
+- Markets — live prices, charts, heatmap and screener for Indian indices, gold, crude and the rupee.
+- Calculators — SIP, lumpsum, EMI, goal planner, cost of delay, direct vs regular mutual fund.
+
+## Key pages
+- Homepage: https://wealthytrees.online/
+- THE 9:15 (today's edition): https://wealthytrees.online/pages/the-915.html
+- Learn: https://wealthytrees.online/pages/learn.html
+- Beginner Module 1, Market basics: https://wealthytrees.online/learn/beginner/module-1.html
+- Beginner Module 2, Reading a company: https://wealthytrees.online/learn/beginner/module-2.html
+- Beginner Module 3, Key ratios: https://wealthytrees.online/learn/beginner/module-3.html
+- Beginner Module 4, Reading charts: https://wealthytrees.online/learn/beginner/module-4.html
+- Beginner Module 5, From RBI to your portfolio: https://wealthytrees.online/learn/beginner/module-5.html
+- Beginner Module 6, Risk and behaviour: https://wealthytrees.online/learn/beginner/module-6.html
+- Markets: https://wealthytrees.online/pages/markets.html
+- Heatmap: https://wealthytrees.online/pages/heatmap.html
+- SIP calculator: https://wealthytrees.online/pages/sip-calculator.html
+- Tools and calculators: https://wealthytrees.online/pages/tools.html
+- About: https://wealthytrees.online/pages/about.html
+- Sitemap: https://wealthytrees.online/sitemap.xml
+
+## Editorial policy
+Education only. No stock tips, no predictions, no buy/sell ratings. News is summarised from public sources with source links; numbers are checked against official closes. Sprout is the site's mascot and explainer.

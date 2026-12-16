@@ -78,6 +78,69 @@ def headlines():
             print(f"feed failed: {name}: {e}", file=sys.stderr)
     return items
 
+
+# --- Stale inflation-print guard (14 Dec 2026, user-approved WPI picker fix) ---
+# WPI/CPI for month M are released in mid M+1 (WPI ~14th, CPI ~12th). The
+# pipeline kept picking up recirculated/preview headlines quoting an older
+# month's figure (e.g. October WPI 12.29% still being picked after the
+# November print was due), and the paper printed it as the latest number.
+# Rule: a WPI/CPI headline that names only a month older than the latest
+# expected print is dropped before the AI pick and the fallback pick, so it
+# can never reach the paper. A headline naming the latest month (even if it
+# also mentions the previous month for comparison) is kept. A headline with
+# no month named is kept -- it cannot be proved stale -- and the AI prompt
+# below tells the writer to label any previous-month figure with its month.
+MONTHS = {m: i + 1 for i, m in enumerate(
+    ("january", "february", "march", "april", "may", "june", "july",
+     "august", "september", "october", "november", "december"))}
+MONTHS.update({m[:3]: n for m, n in list(MONTHS.items())})
+# "may" is also a modal verb ("WPI may rise") -- never treat it as a month,
+# or fresh headlines would be dropped as stale. May prints simply skip the guard.
+del MONTHS["may"]
+
+def latest_print_month(today, release_day):
+    """(year, month) of the newest WPI/CPI print expected to exist today."""
+    y, m = today.year, today.month
+    # On/after the release day, last month's print exists; before it, the
+    # newest print is the month before last.
+    back = 1 if today.day >= release_day else 2
+    m -= back
+    while m < 1:
+        m += 12; y -= 1
+    return (y, m)
+
+def _named_months(text, today):
+    """Months named in text, as (year, month); a named month ahead of today
+    (e.g. 'December' read in January) belongs to the previous year."""
+    out = set()
+    for w in re.findall(r"[a-z]+", text.lower()):
+        if w in MONTHS:
+            m = MONTHS[w]
+            y = today.year - 1 if m > today.month else today.year
+            out.add((y, m))
+    return out
+
+def stale_data_print(item, today=None):
+    """True if this headline reports only a stale WPI/CPI month."""
+    today = today or datetime.now(timezone(timedelta(hours=5, minutes=30))).date()
+    text = (item.get("title", "") + " " + item.get("desc", "")).lower()
+    for keys, release_day in ((("wpi", "wholesale"), 14), (("cpi", "consumer price"), 12)):
+        if not any(k in text for k in keys):
+            continue
+        named = _named_months(text, today)
+        if named and max(named) < latest_print_month(today, release_day):
+            return True
+    return False
+
+def drop_stale_data_prints(items, today=None):
+    kept = []
+    for x in items:
+        if stale_data_print(x, today):
+            print(f"dropped stale WPI/CPI headline: {x['title'][:90]}")
+        else:
+            kept.append(x)
+    return kept
+
 def old_ticker():
     try:
         return json.load(open(OUT, encoding="utf-8")).get("ticker", [])
@@ -99,7 +162,7 @@ def ticker():
 PROMPT = """You write the daily brief for WealthyTrees, an educational site on Indian markets for students and new investors.
 From the numbered headlines below, pick the 8 to 10 most important for Indian equity, commodity, economy and US market news. Include at least 2 US items when available. Use different sources where possible.
 For each, return JSON with: "n" (the headline number), "category" (Equity, Commodity, Economy or US Markets), "title" (your own short rewrite, max 12 words), "summary" (a proper 3-4 sentence plain-English explanation in your own words: what happened, the key numbers or facts, and the context a new reader needs — about 70-90 words, not one line), "why" (one or two sentences on why it matters or the concept behind it).
-Rules: never copy wording from the headlines or descriptions; no buy/sell advice, no tips, no price targets, no predictions; neutral tone; only state facts present in the input.
+Rules: for WPI/CPI/inflation data, only the newest month's print is news; if a headline quotes an earlier month's figure, label it with that month (e.g. 'October WPI was 12.29%') and never present it as the latest number; never copy wording from the headlines or descriptions; no buy/sell advice, no tips, no price targets, no predictions; neutral tone; only state facts present in the input.
 Return ONLY a JSON array, no other text.
 
 HEADLINES:
@@ -418,7 +481,7 @@ def main():
         with open(OUT, "w", encoding="utf-8") as f:
             json.dump(d, f, ensure_ascii=False, indent=1)
     save()
-    items = headlines()
+    items = drop_stale_data_prints(headlines())
     if len(items) < 5:
         return keep_old("Too few headlines.")
     print(f"Fetched {len(items)} headlines; asking AI to summarize...")
