@@ -2,16 +2,6 @@
  "date": "Thursday, 17 December 2026",
  "ticker": [
   {
-   "name": "NIFTY 50",
-   "value": "25,660",
-   "change": -0.03
-  },
-  {
-   "name": "SENSEX",
-   "value": "83,527",
-   "change": -0.01
-  },
-  {
    "name": "GOLD $/oz",
    "value": "3,639",
    "change": -2.66
@@ -45,59 +35,83 @@
  "items": [
   {
    "category": "Economy",
-   "title": "Wholesale inflation eases to 11.92% in November",
-   "summary": "India's wholesale price index inflation decreased to 11.92% in November, compared to October WPI of 12.29%. The moderation was primarily driven by lower energy and oil costs, offering some relief to producers. However, non-food segments continued to experience elevated cost pressures, rising by 13.85%. This data helps market participants gauge broader economic price trends and raw material expenses for domestic companies.",
-   "why": "Wholesale inflation tracks raw material costs for businesses, serving as an early indicator of consumer price trends and corporate profit margins.",
+   "title": "European Central Bank raises rates by a quarter point to contain inflation",
+   "summary": "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain.…",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms"
+  },
+  {
+   "category": "Economy",
+   "title": "Wholesale inflation eases to 11.92% in November from 12.29% in October",
+   "summary": "Wholesale inflation eases to 11.92% in November from 12.29% in October  DD India",
+   "why": "What the RBI and the government do reaches your money.",
    "source": "DD India",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMS01OGVpYmhiOHYxaHhtWmtUemhzbE5SVGM2RzhIUkc0X3Y1VGcyOEtPNjFVSU1KWHhrZDN3OUZqZm03cVJMTXhSbWtwQjNod0JmRXlJTEh4d19heVpHQ0pBcEk3N2plajBCNWxjX0JvMzRpTFhPeWh4Y3MyNXpzTGptZUZsVlIydjZZYTBFRVgxNHlXZ1lDU0ZGNXdZeHpo?oc=5"
   },
   {
-   "category": "Economy",
-   "title": "Rupee weakens against US dollar amid oil price pressures",
-   "summary": "The Indian rupee closed 0.2% lower at 92.2925 against the US dollar in recent trading sessions. Currency depreciation was driven by rising international crude oil prices, steady corporate demand for foreign currency, and a firm dollar overseas. Although the dollar index pulled back slightly after approaching a 21-month peak, domestic currency volatility remained constrained.",
-   "why": "A weaker rupee makes imported commodities like crude oil and electronics more expensive, which can fuel domestic inflation and impact company import costs.",
+   "category": "Commodity",
+   "title": "US Stock Market Live: Brent crude oil price climbs 3% to $89",
+   "summary": "US Stock Market Live: Brent crude oil price climbs 3% to $89 as Iran attacks on ships threaten supplies",
+   "why": "Energy and metal prices move first, and the rest follows.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Indian benchmarks end flat following a volatile trading session",
-   "summary": "Domestic equity indices Sensex and Nifty finished flat after experiencing a choppy trading day marked by sharp intraday recoveries from early morning losses. Sectoral performance was mixed as buying support in pharma, banking, and select heavyweights like Trent and ITC countered selling pressure in IT giants such as Infosys and Wipro. The benchmark Nifty settled around the 25,660 level as cautious sentiment prevailed.",
-   "why": "Tracking benchmark index movements helps investors understand broader market sentiment and sector rotation between defensive and growth industries.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms"
   },
   {
    "category": "Commodity",
-   "title": "Indian gold ETFs attract nearly $1 billion in November",
-   "summary": "Domestic gold exchange-traded funds recorded inflows approaching $1 billion during November, defying global withdrawal trends. Local retail and institutional investors utilized falling yellow metal prices as an opportunity to accumulate holdings. This surge highlights strong domestic appetite for bullion as a portfolio diversifier during periods of market consolidation.",
-   "why": "Gold ETF flows indicate shifts in retail investor sentiment toward safe-haven assets and alternative investment channels in India.",
+   "title": "Silver Rate Today 17 Dec 2026 - Live Silver Prices Per 10gm",
+   "summary": "Silver Rate Today 17 Dec 2026 - Live Silver Prices Per 10gm & kg  Kotak Neo",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yOXc0eDJ0bDA2M2YxREVtaUl5bEZnSUFPeVNFci1tcFgtUEZZb3hZdlFpRU1JMnh2ejBseTdHaGJXd3pucV9qOUdfbC1HMTA?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip",
+   "summary": "US stocks rallied on Thursday, with the S&amp;P 500 and Nasdaq gaining over 2% as semiconductor shares extended their recovery. Nvidia surged 8.5%, while investors tracked Commerce Secretary Howard…",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms"
+  },
+  {
+   "category": "US Markets",
+   "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks",
+   "summary": "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as investors returned to AI-linked stocks. Despite the rally, the S&amp;amp;P 500 remains about 9%…",
+   "why": "US trading often leads the next morning in India.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/gold-etf-inflows-in-india-november-flows-hit-1-billion-highest-since-january-should-you-invest-in-yellow-metal-now-11797504670574.html"
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"
   },
   {
-   "category": "US Markets",
-   "title": "Wall Street stages sharp rebound powered by technology shares",
-   "summary": "United States equities advanced strongly as major Wall Street indices posted significant gains, led by heavy buying in the technology sector. Improved sentiment surrounding artificial intelligence spending announcements and anticipation of corporate earnings bolstered risk appetite. Major benchmarks recovered from recent pullbacks as investors rotated back into growth and semiconductor stocks.",
-   "why": "Wall Street trends frequently influence global equity sentiment, foreign institutional fund flows, and domestic technology stock movements in India.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Bank of England maintains benchmark interest rate at 4%",
-   "summary": "The Bank of England left its main interest rate unchanged at 4%, defying expectations from economists who had predicted a further rate hike. The central bank's decision followed a notable retreat in local energy prices, which helped alleviate near-term inflation worries despite ongoing geopolitical tensions. Financial markets closely monitor monetary policy decisions from major global central banks to gauge global liquidity conditions.",
-   "why": "Global central bank interest rate decisions influence international capital flows, currency exchange rates, and foreign investment trends in emerging markets.",
+   "category": "Equity",
+   "title": "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
+   "summary": "Brokerages recommend Shalimar Paints, forecasting roughly 18–20% upside and citing company developments, market signals and merger potential. Anand Rathi, Centrum, SafeInvex and Lakshmishree feature…",
+   "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms"
   },
   {
-   "category": "US Markets",
-   "title": "Accenture beats quarterly revenue estimates on strong consulting demand",
-   "summary": "Global technology and consulting firm Accenture reported quarterly revenue of $19.44 billion, exceeding analysts' average expectations. Consulting revenue rose 5% to reach $9.82 billion, beating estimates of $9.63 billion, while managed services revenue grew 4% to $9.62 billion. The better-than-expected financial performance drove a positive reaction in shares during pre-market trading.",
-   "why": "Earnings reports from major multinational IT service providers offer valuable insights into global technology spending trends that affect domestic IT exporters.",
+   "category": "Equity",
+   "title": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87",
+   "summary": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged…",
+   "why": "A company's share price reacts to its own news first.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/accenture-reports-19-44-billion-quarterly-revenue-beats-estimates-on-consulting-demand/articleshow/136820568.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "India-EU FTA: Key concessions, safeguards &amp; opportunities for India from the ‘mother",
+   "summary": "India and the European Union signed a landmark free trade agreement, granting preferential access across 97% of India's tariff lines. The deal offers zero tariffs on 91% of Indian exports from Day 1,…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "How the Government of India’s top 10 stock holdings performed in 2026",
+   "summary": "The President of India's portfolio spans 77 listed companies valued at over Rs 40.6 lakh crore. SBI and LIC lead the top holdings, while defence, banking, power and energy stocks dominate. Union Bank…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-the-government-of-indias-top-10-stock-holdings-performed-in-2026-so-far/slideshow/136822504.cms"
   }
  ]
 }
