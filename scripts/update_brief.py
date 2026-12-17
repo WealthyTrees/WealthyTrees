@@ -43,6 +43,39 @@ def get(url):
 # Auto-generated stock live-price pages, not news. They flood the ET markets
 # feed (all 8 slots) and would crowd real stories out of the brief.
 SKIP_PHRASES = ("share price live updates", "stock live updates", "live updates: ")
+# --- Advice-headline filter (17 Dec 2026) ---
+# WealthyTrees is not SEBI-registered: no buy/sell ratings, own or third-party.
+# Edition 38 Page 2 carried ET's "Market Trading Guide: Lupin, Allied Blenders
+# among 5 stocks to buy on..." -- the only guard was the AI prompt saying
+# "no buy/sell advice", which does not stop a raw headline being picked, and
+# the no-AI fallback had no filter at all. Drop advice headlines at fetch
+# time (headlines()), before both the AI pick and the fallback pick.
+# Patterns are deliberately narrow: "buyback", "buyers", "why India buys gold"
+# and "RBI buys dollars" are news, not advice, and must survive.
+ADVICE_RE = re.compile(
+    r"\b(stocks?|shares?|scrips?) to (buy|sell)\b"
+    r"|\b(buy|sell) (call|recommendation)s?\b"
+    r"|\btrading guide\b"
+    r"|\btop (stock )?picks?\b"
+    r"|\bprice targets?\b"
+    r"|\b(accumulate|add on dips)\b"
+    r"|\brecommends? (buying|selling|a buy|a sell)\b"
+    r"|\b(buy|sell) (now|today)\b.*\b(stock|share)s?\b", re.I)
+
+def advice_headline(title):
+    """True if this headline is third-party buy/sell advice, not news."""
+    return bool(ADVICE_RE.search(title or ""))
+
+def drop_advice_headlines(items):
+    kept = []
+    for x in items:
+        if advice_headline(x.get("title", "")):
+            print(f"dropped advice headline: {x['title'][:90]}")
+        else:
+            kept.append(x)
+    return kept
+
+
 
 def headlines():
     items, seen = [], set()
@@ -66,6 +99,9 @@ def headlines():
                     d = cut_words(re.sub(r"<[^>]+>", "", it.findtext("description") or ""), 200)
                 key = t.lower()[:60]
                 if any(p in t.lower() for p in SKIP_PHRASES):
+                    continue
+                if advice_headline(t):
+                    print(f"dropped advice headline: {t[:90]}")
                     continue
                 if t and l and key not in seen:
                     seen.add(key)
@@ -179,6 +215,62 @@ def guarded_close(name, snapshot, closes):
           file=sys.stderr)
     return last, prev, True
 
+
+# --- Price guard v2: candle-date freshness (17 Dec 2026) ---
+# v1 (16 Dec) cross-checked the snapshot against the last completed candle,
+# but never checked the candle's DATE. Edition 38 (Thu 17 Dec) printed
+# Tuesday's closes as Wednesday's: gold $3,738 +1.31%, crude $76.08 -1.86%,
+# USD/INR 92.18 "stronger" -- Yahoo's last GC=F/CL=F/USDLINR=X candle at the
+# 07:15 IST build was dated Tue 15 Dec, and a stale-but-consistent pair
+# passed every v1 check (GUARD_MAX_AGE_DAYS=5). The brief ticker even
+# printed Tue Sensex 84,460 / Nifty 25,901 as the latest close.
+# v2 rule: the last completed candle must be dated the previous weekday
+# (the close this morning's paper claims to print). If it is not, the value
+# is OMITTED and a warning printed -- stale is never dressed as fresh, and
+# the snapshot is never substituted (Editions 36/37: the Sensex/rupee
+# snapshot is an average/offshore price, not the close). A market holiday
+# on the expected day also omits + warns: safe failure, fix by hand that
+# morning, rather than a wrong direction in print.
+def expected_close_date(today):
+    """Previous weekday: the close a morning build must be printing."""
+    d = today - timedelta(days=1)
+    while d.weekday() >= 5:
+        d -= timedelta(days=1)
+    return d.isoformat()
+
+def guarded_close_v2(name, snapshot, closes, today):
+    """Returns (value, prev, status). status: 'ok' (candle fresh, snapshot
+    agrees), 'guarded' (candle fresh, snapshot disagreed, candle printed),
+    'stale' (last candle is not the expected close -- omit, value None),
+    'no_candles' (omit, value None)."""
+    if len(closes) < 2:
+        print(f"price guard v2: {name} no completed candles; omitting", file=sys.stderr)
+        return None, None, "no_candles"
+    (d_last, last), (d_prev, prev) = closes[-1], closes[-2]
+    exp = expected_close_date(today)
+    if d_last != exp:
+        print(f"price guard v2: {name} last completed candle {d_last}, expected "
+              f"{exp}; OMITTING rather than printing a stale close", file=sys.stderr)
+        return None, None, "stale"
+    tol = GUARD_TOL.get(name, GUARD_TOL_DEFAULT)
+    if snapshot and abs(snapshot / last - 1) <= tol:
+        return last, prev, "ok"
+    print(f"price guard v2: {name} snapshot {snapshot} != last completed close "
+          f"{last} ({d_last}); printing completed closes {last} vs {prev} ({d_prev})",
+          file=sys.stderr)
+    return last, prev, "guarded"
+
+def same_as_prior(value, change, prior):
+    """Stale-value tripwire: True if this pair is identical to the prior
+    edition's printed pair (the Edition 38 gold/crude/rupee signature)."""
+    if not prior:
+        return False
+    try:
+        pv = float(str(prior.get("value", "")).replace(",", "").replace("$", ""))
+    except Exception:
+        return False
+    return abs(pv - value) <= max(0.51, abs(value) * 0.0002)  # prior value is display-rounded and abs(float(prior.get("change", 999)) - change) < 0.005
+
 def ticker():
     out = []
     today = datetime.now(timezone(timedelta(hours=5, minutes=30))).date()
@@ -193,15 +285,14 @@ def ticker():
                 closes = [(d, rows[d]["close"]) for d in sorted(rows) if d not in fill_dates]
             except Exception as e:
                 print(f"price guard: {name} candle fetch failed ({e}); keeping snapshot", file=sys.stderr)
-            if closes and (today - datetime.strptime(closes[-1][0], "%Y-%m-%d").date()).days > GUARD_MAX_AGE_DAYS:
-                print(f"price guard: {name} last completed candle {closes[-1][0]} too old; keeping snapshot", file=sys.stderr)
-                closes = []
-            value, prev, _guarded = guarded_close(name, p, closes)
-            if prev is None:
-                # No usable completed candles: fall back to the old snapshot
-                # pair rather than printing nothing.
-                prev = float(m["chartPreviousClose"]); value = p
-            out.append({"name": name, "value": fmt.format(value), "change": round((value - prev) / prev * 100, 2)})
+            value, prev, status = guarded_close_v2(name, p, closes, today)
+            if value is None:
+                continue  # stale/missing candle: omit, never print stale as fresh
+            change = round((value - prev) / prev * 100, 2)
+            prior = {t.get("name"): t for t in old_ticker()}.get(name)
+            if same_as_prior(value, change, prior):
+                print(f"price guard v2: WARNING {name} {value} {change:+.2f}% identical to prior edition -- check for a stale feed", file=sys.stderr)
+            out.append({"name": name, "value": fmt.format(value), "change": change})
         except Exception as e:
             print(f"quote failed: {name}: {e}", file=sys.stderr)
     return out
@@ -551,6 +642,7 @@ def main():
                                 "why": p["why"], "source": items[n]["source"], "url": items[n]["url"]})
             except Exception:
                 continue
+    out = drop_advice_headlines(out)
     if len(out) < 3:
         return keep_old("Too few valid items.")
     ist = datetime.now(timezone(timedelta(hours=5, minutes=30)))

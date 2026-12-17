@@ -14,6 +14,17 @@ items = brief["items"]
 # Drop liveblog stubs: stories whose summary is just the headline again, so they
 # never become a story-less slot with the headline printed three times.
 items = [i for i in items if (i.get("summary") or "").strip() and i["summary"].strip() != (i.get("title") or "").strip()]
+# Drop third-party buy/sell advice (not SEBI-registered; Edition 38 Page 2
+# carried "5 stocks to buy"). Before lead/page selection, so it cannot print.
+import re as _re
+ADVICE_RE = _re.compile(r"\b(stocks?|shares?|scrips?) to (buy|sell)\b|\b(buy|sell) (call|recommendation)s?\b|\btrading guide\b|\btop (stock )?picks?\b|\bprice targets?\b|\b(accumulate|add on dips)\b|\brecommends? (buying|selling|a buy|a sell)\b", _re.I)
+_kept = []
+for _i in items:
+    if ADVICE_RE.search(_i.get("title", "")):
+        print(f"DROPPED advice headline from paper: {_i['title'][:90]}")
+    else:
+        _kept.append(_i)
+items = _kept
 DH_DATE = "2026-11-06"
 DW_DATE = "2026-11-07"  # Diwali weekend special: front page gets Diwali animation + Learn promo
 FW_DATE = "2026-12-11"  # Fed Week tab: Edition 34 only, one day (closes by itself)
@@ -35,11 +46,28 @@ def short(s, n=230):
     cut = s[:n]; m = max(cut.rfind(". "), cut.rfind("; "))
     return cut[:m + 1] if m > 80 else cut.rsplit(" ", 1)[0] + "…"
 
+_exp = now.date() - dt.timedelta(days=1)
+while _exp.weekday() >= 5: _exp -= dt.timedelta(days=1)
+EXPECTED_CLOSE = _exp.isoformat()  # the close this edition claims to print
 def lc(n):
-    """Last CLOSE only: ignores today's (still moving) row, so the paper never shows intraday prices."""
+    """Last CLOSE only, and only if it is the expected previous-weekday close.
+    Edition 38 printed Tue gold/crude/rupee as Wed because lc() took the last
+    row whatever its date. A stale row now returns None (card/row omitted,
+    warning printed) -- never stale dressed as fresh. A holiday on the
+    expected day also omits: safe failure, visible in the build log."""
     rows = [r for r in (charts.get(n) or []) if r["time"] < TODAY]
     if len(rows) < 2: return None
+    if rows[-1]["time"] != EXPECTED_CLOSE:
+        print(f"WARNING price guard v2: {n} last chart row {rows[-1]['time']}, expected {EXPECTED_CLOSE}; omitting from price box")
+        return None
     p, q = rows[-2]["close"], rows[-1]["close"]
+    if rows[-1].get("volume", 1) == 0 and rows[-1]["open"] == p and rows[-1]["high"] == p:
+        # Meta-fill row (yahoo_rows snapshot fill, not a real candle): value is
+        # regularMarketPrice. Usually exact for Nifty/Bank/IT, but Sensex
+        # printed 83,528 vs actual 83,537.32 in Edition 38. Still printed
+        # (omitting the whole Indian strip most mornings is worse), but
+        # flagged so the morning check verifies it against a live source.
+        print(f"WARNING price guard v2: {n} {rows[-1]['time']} is a meta-fill snapshot row, not a candle; verify close {q}")
     return {"v": q, "c": (q - p) / p * 100, "d": rows[-1]["time"]}
 FMT = {"Gold": "${:,.0f}", "Crude WTI": "${:,.2f}", "USD/INR": "{:,.2f}"}
 def card(n, label=None):
