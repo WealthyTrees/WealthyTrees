@@ -3,28 +3,28 @@
  "ticker": [
   {
    "name": "NIFTY 50",
-   "value": "25,901",
-   "change": -0.12
+   "value": "25,667",
+   "change": -0.9
   },
   {
    "name": "SENSEX",
-   "value": "84,460",
-   "change": -0.17
+   "value": "83,537",
+   "change": -1.09
   },
   {
    "name": "GOLD $/oz",
-   "value": "3,738",
-   "change": 1.31
+   "value": "3,639",
+   "change": -2.66
   },
   {
    "name": "CRUDE WTI",
-   "value": "$76.1",
-   "change": -1.86
+   "value": "$78.3",
+   "change": 2.97
   },
   {
    "name": "USD/INR",
-   "value": "92.18",
-   "change": -0.22
+   "value": "92.01",
+   "change": -0.18
   },
   {
    "name": "S&P 500",
@@ -45,83 +45,67 @@
  "items": [
   {
    "category": "Economy",
-   "title": "US GDP Growth Hits 4.3% in Q3: Why Are Stocks and Crypto",
-   "summary": "US GDP Growth Hits 4.3% in Q3: Why Are Stocks and Crypto Still Falling?  Coinpaper",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "Coinpaper",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYjU0ZnJGTHBabWQzTHV3cDhKbk9TeGZzZnZPbEdwYkhXRjg5M2VyS08za3ZoX0V4b0xyRnBjQWVkczdMODZHWVlyc1RhdkxnYTd6U2RncW9VVkhscXh4WGVpWVZuSEtVcmZTUG9USG40U3ZwYWxIOXFhZzFiQ1UxczJqeWVWbk1wWDN4TlVZd3BRakRQdndVX2p0N1E?oc=5"
+   "title": "November retail inflation touches 6.17% on food",
+   "summary": "India's retail inflation reached a two-year high of 6.17% in November, driven primarily by rising food prices across the country. This print exceeds the central bank's upper tolerance threshold for the second consecutive month, prompting concerns about purchasing power. New investors should monitor how persistent inflation metrics influence upcoming monetary policy decisions and broader borrowing costs.",
+   "why": "Consumer Price Index (CPI) tracking is essential because high inflation reduces the real purchasing power of money and often forces central banks to raise interest rates.",
+   "source": "The Pioneer",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTJBTklMTGhOdmlRTTM3WGN5S3ppbFRwblBCSFBuaVVERXVpTHdRa3loUWtNbVQzRzdXcE9fNy1RazZVTnRVMHIyMDhlekFHM25qSTNrZENWdlJrNklkMlRfZ1dIdmF6Z1d3b0t5OEVxUkVrMnZTbExYeTNGeGVPZnU4X1U3bDZGQmE2N0QxODhOWFRpbWVuVFdaOEU5dmJ3V2t6bGp6Vldxd09RTDBFTFVn0gG_AUFVX3lxTFA3OFNEZzNBRVczSnRmRHB3enF6YlRvU1pfbjhta1I4Mmx2SHptZnFCdTQ5VHQ0SVZaaTZaN0xuQmRWdmt6Ri1wOWRPcjNfeXRBY0Iyb3Nxbm83OWdBU3hOT0FjSkRLbGk3VUIxZGt6REJWVERFaVhSbF9lalJyUjJpYV9SRjk4TlowVVpLakpMYV9uSG94SVFmalpmVkVTQllYUllOV0YwdmpfZUZqNkdiLVo5ZGk5Q2VIeDhZSGtv?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Inflation concerns continue to drag Indian markets; Sensex plunges, Nifty loses 234",
-   "summary": "Inflation concerns continue to drag Indian markets; Sensex plunges, Nifty loses 234 points  The New Indian Express",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "The New Indian Express",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWF2eGNOejZTY3E3U0x0T2pRdmxIYkNCZVZiWlpDRldpSjgwbTRiWFlmNno3N3pyNTJaV1R6NkllTEZycWNVLWQxQjgxZlBBV2R0U1lIZjBrZlp5TzJkSXUwYmdrN1E1NEtSZVlOQ2FhY0xiaWxjdldBUVdvU0t2dDI0Y0F5Y3c2ckZKMlNxdzhMTUVnY19VRWptc1p4TGxzVTNfdHpYd05YMTU4RmVvdEFlblVFSUNQcG91VUFTUG1RRTlCTmJRMlFmenZPbUxINGEtaVB1LVB6d9IB5wFBVV95cUxNNUZqaGJWMjhyRk9tbi0zOWtBWkVPZC14eWtiWmduOFE4TXVCYzk4MVZiRUF6T2xydTdaZmZ1ZzBRVENvVDhDMHNoWVBfeFlVTmVEdmw4Z3o2cW5RVkgzN0piMEVpREtodktpWUwwX2RXTW5oajFlZXVrNUNwNUxMalFzMFVoLUpvNlI3Y1lwLURXeC1nblczQW00YUdDUjhiTjJzc2NJaXZIYTl2YzFkTU10cndOM3IyVVphQlJVMlV3dURuTXVaUy1USFdIcHU5bzU1Wlo2VDRYM2JYMkR2Mks3MjQxcGM?oc=5"
+   "title": "November wholesale inflation eases to 11.92%",
+   "summary": "Wholesale price index inflation moderated to 11.92% for the month of November, according to official government releases. Despite the overall headline easing, non-food wholesale categories remained under upward pressure, reflecting continued sectoral cost imbalances. This index measures price changes at the producer level before goods reach retail consumers.",
+   "why": "WPI tracks raw material and producer price pressures, serving as an early indicator of pipeline costs that eventually feed into retail inflation.",
+   "source": "News On AIR",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UVXcxbklkZDRQTzd3QzNOOExMb3VXVzFFeC1QcUJXdkRtWU5lSjBmakllWVlGYXhIOU9lbVRXUmhTOV9mTklyUWVacEY2STJjdkR5QUVIb3VmbWhPb2hYb1dRaVJHbUFLSW1XTEpmMlJkUGhUSUE0QjBnNXo?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Gold, silver extend slide: Four developments investors need to watch",
-   "summary": "Gold and silver prices fall sharply on Comex; silver drops nearly 3% while gold declines up to 2%",
-   "why": "Energy and metal prices move first, and the rest follows.",
+   "title": "Brent crude hits $88, pushing bond yields up",
+   "summary": "Indian government bonds declined as Brent crude oil surged to $88 a barrel following escalating tensions in the Middle East. The benchmark 2036 bond yield climbed to 7.2355% over a two-session period amid renewed fears of imported inflation. Higher energy costs directly impact India's import bill and macroeconomic stability.",
+   "why": "Oil is a major import for India, and higher crude prices widen the trade deficit while stoking domestic inflationary pressures that depress bond prices.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "JPMorgan warns on gold-loan lenders amid price drop",
+   "summary": "Financial services firm JPMorgan has cautioned that falling gold prices could pressure the growth, margins, and asset quality of Indian gold-loan providers over the next two quarters. Major lenders such as IIFL Finance, Muthoot Finance, and Manappuram Finance face near-term headwinds from the correction in bullion values. Analysts are closely watching loan-to-value ratios as collateral values fluctuate.",
+   "why": "Gold-loan companies depend heavily on the underlying market value of pledged gold to secure their lending portfolios against default risks.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-silver-extend-slide-four-developments-investors-need-to-watch-11797445247464.html"
+   "url": "https://www.livemint.com/market/stock-market-news/gold-rates-fluctuations-impact-iifl-finance-vs-muthoot-vs-manappuram-shares-jpmorgan-warns-of-worst-quarter-in-20-yrs-11797486913725.html"
   },
   {
-   "category": "Commodity",
-   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for",
-   "summary": "In terms of GOI notification F.No. 4(4)-B(W&amp;M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may…",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199"
+   "category": "Economy",
+   "title": "Rupee slides 28 paise to 92.41 per dollar",
+   "summary": "The Indian rupee weakened by 28 paise to open at 92.41 against the US dollar in early trade sessions. This depreciation was driven by surging global crude prices, a firmer US dollar index, and local equity outflows, offsetting optimism around trade pact developments. Currency movements heavily influence the cost of imported goods and foreign debt servicing.",
+   "why": "A weaker rupee increases import expenses for essential commodities like oil and electronics, importing inflation into the domestic economy.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Benchmarks slide as Nifty tests 25,500 level",
+   "summary": "Indian benchmark indices experienced a sharp downturn, with the Sensex falling significantly and the Nifty testing the 25,500 mark over consecutive sessions. Market participants attributed the correction to foreign capital outflows, a stronger US dollar, and sliding information technology stocks. Broader market sentiment reflected caution amid mixed global cues and rising bond yields.",
+   "why": "Benchmark indices reflect overall market sentiment and economic health, tracking how macroeconomic factors directly impact investor equity portfolios.",
+   "source": "The Pioneer",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTJBTklMTGhOdmlRTTM3WGN5S3ppbFRwblBCSFBuaVVERXVpTHdRa3loUWtNbVQzRzdXcE9fNy1RazZVTnRVMHIyMDhlekFHM25qSTNrZENWdlJrNklkMlRfZ1dIdmF6Z1d3b0t5OEVxUkVrMnZTbExYeTNGeGVPZnU4X1U3bDZGQmE2N0QxODhOWFRpbWVuVFdaOEU5dmJ3V2t6bGp6Vldxd09RTDBFTFVn0gG_AUFVX3lxTFA3OFNEZzNBRVczSnRmRHB3enF6YlRvU1pfbjhta1I4Mmx2SHptZnFCdTQ5VHQ0SVZaaTZaN0xuQmRWdmt6Ri1wOWRPcjNfeXRBY0Iyb3Nxbm83OWdBU3hOT0FjSkRLbGk3VUIxZGt6REJWVERFaVhSbF9lalJyUjJpYV9SRjk4TlowVVpLakpMYV9uSG94SVFmalpmVkVTQllYUllOV0YwdmpfZUZqNkdiLVo5ZGk5Q2VIeDhZSGtv?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "S&amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on",
-   "summary": "US stocks advanced Wednesday as semiconductor shares drove a tech rebound. Micron climbed after an Apple manufacturing agreement, and the chip index gained; Nvidia, AMD and Jabil rose, while Apple…",
-   "why": "When Wall Street moves, world markets notice.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-open-as-ai-sector-recovers/articleshow/136795417.cms"
+   "title": "Wall Street indices reach fresh record highs",
+   "summary": "Major US stock indexes, including the S&P 500 and the Nasdaq, climbed to new record highs driven by renewed enthusiasm for artificial intelligence and technology shares. Chipmakers and mega-cap tech stocks powered the rebound, offsetting earlier worries about Federal Reserve monetary tightening. Robust corporate sentiment in the US often sets a positive tone for global risk assets.",
+   "why": "US market movements heavily influence foreign institutional investor flows and sentiment across international equity markets, including India.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxORm9yUTFlUDlHV3BHbE9SWGVwd3Etcjc4T1B6cFNUbTdVTzEwa3VKeUpFVkZ0WklPRzYzbUlFTG9TNHJ1TUZmVGNRVlhEcFBkTjJBNkV2OWdxZ0d0Nl9lSGoyazJDS25GZ0pRMDZqLTFPTEVna0ZPTHlZSXJFX0lqcnhRTEtONno5MklScmR1czVDWkNOZ2piblh6OEhoODZYV21wa01BX0o1ZnRRQzk3Qm5wM2ZaRlJ4YUd1aFRFUHAxNXVJN0JYTm9XV2xGbWM1cTZ6TUF4Ym1hVl9jYVVFRXJHUUxDeXhxM1JzS2ZTS2drVlNCRTRJV0h2SkJMUDNNcVhySmx1aThOYWVWc0RjUHlJSXQxQkRWOFd5MVpvWnBreFpCLVF0MTlId3RyY2NVd3fSAbcCQVVfeXFMT0tIcUlCRnczYWQteWwyUDFFSkh3OUlPalM5NWpiRzNQT3JqVTR5TTBBamZuU0Q3c1pKY2M4V3hsNXRCYjRtcEJscU5ZQ1g5THNQbXRXalNuUW9HTkg0alNWbGN1eV9CLXQ3VGJVN19MQzBOYnFyM3pPSHBSVGZmd09mTnM0OFFMSFlCYWZEWEtnQTJfSXozX1pBSXNoZTMzV1VFdEtvenZQRlNmcWNXUGpBQjcyLXZMUDNUQ1R1VDd3b1JPOEgweDZMaEpERXlFOFVRU2NmMlU2eWhKUlI3bklPbWlmX3hJX09SUmQ5STBxeVEzQ0RjM1gyT3ZINE9KTnAyVy1rQUhsUXQ4U2ZIZlQ3ZUYwRlhZelVKQi1DRkkteGxGT1o1emV5X3dSb1VrYTdrem1QYTQ?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead",
-   "summary": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead  www.stonex.com",
-   "why": "US trading often leads the next morning in India.",
-   "source": "www.stonex.com",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEJhZUdHdGxXQTRmYmsyUjFpV2lQMGlETHBYSDJMVnFmWjhGTmk0XzhzaXlnYU43eDBDRzN3aTAxZ1hGWTRkUktUT09NUlE2akswQnp6ckp0c2phRUlYVFdjSFpSSDNUeTRTMDBMQWlLOFNBZXhvZm5iMWFrN0J5aXQ2bGI3ZDFJWjV1Y05fSUlyRWF6RzFqTmZOcC1LTWtsWUZTSGY0UHRzUHZMN3N0UTBTNm9QTTl4Q2kzR2lQWEx1Z1lKSUwtRjVRWUxYanc?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO",
-   "summary": "Carlsberg India has raised Rs 1,102 crore from 98 anchor investors, including BlackRock, Goldman Sachs and Morgan Stanley, ahead of its Rs 3,673-crore IPO opening December 17. The offer is entirely…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on",
-   "summary": "Indian equities corrected sharply amid global risk aversion, technology stock weakness, inflation concerns and monetary tightening fears. Against this uncertain backdrop, analysts recommend five…",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
-   "summary": "European luxury stocks sank to four-year lows on Wednesday as analyst downgrades and weakening demand dimmed hopes for a recovery. The STOXX Luxury 10 fell 2.6%, its lowest mark since November 2022.…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-luxury-stocks-hit-four-year-lows-as-2027-recovery-hopes-fade/articleshow/136793862.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "HSBC takes $8.5 billion equity hit in change to how it values",
-   "summary": "HSBC plans to cut its reported equity by $8.5 billion after changing how it accounts for its 16% stake in BoCom. From January 1, 2027, the bank will value the holding at market prices rather than…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms"
+   "title": "US economic growth prints at 4.3% for third quarter",
+   "summary": "The United States reported a robust annualized GDP growth rate of 4.3% for the third quarter, signaling continued economic resilience. However, strong growth data complicated market expectations by fueling concerns over potential Federal Reserve interest rate hikes to curb overheating. Treasury yields and currency markets reacted swiftly to the stronger-than-expected macro print.",
+   "why": "US economic data dictates global monetary policy expectations, influencing capital flows between emerging markets and developed economies.",
+   "source": "Coinpaper",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYjU0ZnJGTHBabWQzTHV3cDhKbk9TeGZzZnZPbEdwYkhXRjg5M2VyS08za3ZoX0V4b0xyRnBjQWVkczdMODZHWVlyc1RhdkxnYTd6U2RncW9VVkhscXh4WGVpWVZuSEtVcmZTUG9USG40U3ZwYWxIOXFhZzFiQ1UxczJqeWVWbk1wWDN4TlVZd3BRakRQdndVX2p0N1E?oc=5"
   }
  ]
 }
