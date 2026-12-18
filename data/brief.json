@@ -1,117 +1,119 @@
 {
- "date": "Thursday, 17 December 2026",
+ "date": "Friday, 18 December 2026",
  "ticker": [
   {
+   "name": "NIFTY 50",
+   "value": "25,660",
+   "change": -0.03
+  },
+  {
+   "name": "SENSEX",
+   "value": "83,587",
+   "change": 0.06
+  },
+  {
    "name": "GOLD $/oz",
-   "value": "3,639",
-   "change": -2.66
+   "value": "3,735",
+   "change": 2.63
   },
   {
    "name": "CRUDE WTI",
-   "value": "$78.3",
-   "change": 2.97
+   "value": "$81.5",
+   "change": 4.05
   },
   {
    "name": "USD/INR",
-   "value": "92.01",
-   "change": -0.18
+   "value": "92.10",
+   "change": 0.1
   },
   {
    "name": "S&P 500",
-   "value": "6,974",
-   "change": 1.17
+   "value": "7,197",
+   "change": 3.19
   },
   {
    "name": "NASDAQ",
-   "value": "23,448",
-   "change": 1.48
+   "value": "24,420",
+   "change": 4.14
   },
   {
    "name": "DOW",
-   "value": "47,916",
-   "change": 0.43
+   "value": "48,974",
+   "change": 2.21
   }
  ],
  "items": [
   {
    "category": "Economy",
-   "title": "European Central Bank raises rates by a quarter point to contain inflation",
-   "summary": "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain.…",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Wholesale inflation eases to 11.92% in November from 12.29% in October",
-   "summary": "Wholesale inflation eases to 11.92% in November from 12.29% in October  DD India",
-   "why": "What the RBI and the government do reaches your money.",
+   "title": "India's Wholesale Inflation Eases to 11.92 Percent in November",
+   "summary": "India's wholesale price index showed annual inflation moderating to 11.92% in November, down from 12.29% recorded in October. This indicator captures price changes across goods at the bulk producer level before reaching final consumers. While the cooling rate suggests slight relief in industrial pipeline costs, wholesale prices still reflect elevated price levels across supply chains. New investors should observe that high wholesale costs typically spill into retail consumer baskets over subsequent quarters.",
+   "why": "Wholesale inflation tracks factory-gate prices, signaling cost pressures that companies face before passing expenses on to everyday consumers.",
    "source": "DD India",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMS01OGVpYmhiOHYxaHhtWmtUemhzbE5SVGM2RzhIUkc0X3Y1VGcyOEtPNjFVSU1KWHhrZDN3OUZqZm03cVJMTXhSbWtwQjNod0JmRXlJTEh4d19heVpHQ0pBcEk3N2plajBCNWxjX0JvMzRpTFhPeWh4Y3MyNXpzTGptZUZsVlIydjZZYTBFRVgxNHlXZ1lDU0ZGNXdZeHpo?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "US Stock Market Live: Brent crude oil price climbs 3% to $89",
-   "summary": "US Stock Market Live: Brent crude oil price climbs 3% to $89 as Iran attacks on ships threaten supplies",
-   "why": "Energy and metal prices move first, and the rest follows.",
+   "title": "Crude Oil Prices Ease Slightly but Retain Gains After Tanker Attacks",
+   "summary": "Crude oil benchmarks dipped on Friday after strong upward moves during the previous two trading sessions. Despite the daily retreat, futures contracts for Brent and US crude remained positioned for weekly advances. The price pressure follows recent assaults on tankers linked to Iran, which revived worries regarding petroleum shipments through critical Middle Eastern trade waterways. Because global oil transit routes remain vulnerable, energy markets frequently attach an extra risk margin to prices during heightened geopolitical stress.",
+   "why": "Crude oil prices directly affect India's import expenditure, foreign exchange stability, and corporate operating margins across manufacturing and logistics.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms"
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms"
   },
   {
    "category": "Commodity",
-   "title": "Silver Rate Today 17 Dec 2026 - Live Silver Prices Per 10gm",
-   "summary": "Silver Rate Today 17 Dec 2026 - Live Silver Prices Per 10gm & kg  Kotak Neo",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "Kotak Neo",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yOXc0eDJ0bDA2M2YxREVtaUl5bEZnSUFPeVNFci1tcFgtUEZZb3hZdlFpRU1JMnh2ejBseTdHaGJXd3pucV9qOUdfbC1HMTA?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip",
-   "summary": "US stocks rallied on Thursday, with the S&amp;P 500 and Nasdaq gaining over 2% as semiconductor shares extended their recovery. Nvidia surged 8.5%, while investors tracked Commerce Secretary Howard…",
-   "why": "When Wall Street moves, world markets notice.",
+   "title": "Gold Heads for Weekly Drop Amid Elevated US Interest Rate Expectations",
+   "summary": "Bullion prices slid on Friday, keeping the precious metal on course for its second straight weekly decline. The downward pressure stemmed from persistent inflation figures that prompted financial markets to price in further monetary tightening from the US Federal Reserve. Derivatives pricing indicated that traders assigned an 84% probability to an interest rate hike in January. For gold, an asset offering no regular yield, higher prospective bond yields and a firmer US currency diminish its relative investment appeal.",
+   "why": "Gold traditionally moves inversely to US interest rate expectations, as non-yielding precious metals lose appeal when interest-bearing assets offer higher returns.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms"
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms"
   },
   {
-   "category": "US Markets",
-   "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks",
-   "summary": "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as investors returned to AI-linked stocks. Despite the rally, the S&amp;amp;P 500 remains about 9%…",
-   "why": "US trading often leads the next morning in India.",
+   "category": "Equity",
+   "title": "BSE Shares Jump Six Percent Following Hike in Derivatives Transaction Charges",
+   "summary": "Shares of BSE climbed 6% after the stock exchange revealed plans to increase transaction fees on its Sensex and Bankex options contracts by approximately 9.2%. The revised fee structure is scheduled to become operational starting January 1, 2027. Market participants responded favorably to the move, as fee adjustments on highly traded derivatives contracts directly enhance the exchange operator's operating revenue stream. This development highlights the growing commercial footprint of BSE within the Indian equity derivatives trading landscape.",
+   "why": "Transaction charge revisions directly influence an exchange's earning power by lifting revenue generated from active daily trading volumes.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"
+   "url": "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html"
   },
   {
    "category": "Equity",
-   "title": "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
-   "summary": "Brokerages recommend Shalimar Paints, forecasting roughly 18–20% upside and citing company developments, market signals and merger potential. Anand Rathi, Centrum, SafeInvex and Lakshmishree feature…",
-   "why": "Share prices move on news like this.",
+   "title": "IndiGo Shares Decline Over Four Percent on Crude Spike and Competition",
+   "summary": "InterGlobe Aviation, the operator of IndiGo airlines, witnessed its stock price drop by roughly 4.5% during trading. The sell-off was triggered as international crude oil climbed past $89 per barrel, raising operational expenditure fears for fuel-dependent transport companies. Aviation turbine fuel represents one of the largest single expenses for domestic carriers, eroding operating profitability when oil rallies. In addition, market reports concerning potential airline industry partnerships between the Adani Group and IndiGo co-founder Rahul Gangwal raised competitive concerns.",
+   "why": "Airlines operate with thin margins highly sensitive to jet fuel expenses, making their share prices volatile during global oil price fluctuations.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/indigo-share-price-falls-over-4-as-crude-oil-tops-89-amid-gautam-adani-rahul-gangwal-airline-talks-whats-next-11797568904390.html"
+  },
+  {
+   "category": "Economy",
+   "title": "Indian Rupee Strengthens Twelve Paise to 92.15 Against US Dollar",
+   "summary": "The Indian rupee appreciated by 12 paise to trade at 92.15 against the US dollar in Friday morning trades. Market participants attributed the currency's early strength to favorable foreign fund inflows and improving cross-border trade prospects. Nevertheless, persistent broad strength in the greenback served to cap steeper gains for the domestic unit. Currency analysts noted expectations that the USD/INR currency pair would remain within a confined trading band in the near term.",
+   "why": "Exchange rate movements influence the landed cost of imported raw materials and shape foreign institutional investment returns in Indian securities.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms"
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms"
   },
   {
    "category": "Equity",
-   "title": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87",
-   "summary": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged…",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms"
+   "title": "National Fertilizers Surges Thirteen Percent on Multi-Thousand Crore Expansion Project",
+   "summary": "National Fertilizers shares rallied by 12.7% to touch ₹69 after the public sector undertaking's board cleared an early-stage capital project. The proposed gas-based urea manufacturing facility at Nangal involves an estimated investment of ₹10,382 crore. If completed, the unit is planned to boost the company's yearly production output by 12.7 lakh metric tonnes. Despite the single-day rally, the stock had previously experienced a 25% decline over the course of 2026.",
+   "why": "Large capital expenditure plans signal long-term capacity expansion, which investors track closely against project funding needs and execution timelines.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-rs-100-national-fertilizers-shares-jump-13-on-rs-10-382-cr-project-psu-share-down-25-in-2026-11797568559872.html"
   },
   {
-   "category": "Equity",
-   "title": "India-EU FTA: Key concessions, safeguards &amp; opportunities for India from the ‘mother",
-   "summary": "India and the European Union signed a landmark free trade agreement, granting preferential access across 97% of India's tariff lines. The deal offers zero tariffs on 91% of Indian exports from Day 1,…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms"
+   "category": "US Markets",
+   "title": "Wall Street Surges as Tech Sector Drives Nasdaq Up Four Percent",
+   "summary": "United States equity markets registered sharp gains during the trading session, spearheaded by a powerful rally across major technology companies. The tech-focused Nasdaq Composite jumped more than 4%, marking one of its strongest individual performances in recent memory. Enthusiasm surrounding artificial intelligence capabilities and related chipmakers renewed investor appetite for risk assets across Wall Street. A widespread advance across large-cap tech companies helped lift the broader benchmark indexes after earlier bouts of market turbulence.",
+   "why": "Trends in major US technology benchmarks drive global risk appetite and frequently influence sentiment across global and emerging equity markets.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
   },
   {
-   "category": "Equity",
-   "title": "How the Government of India’s top 10 stock holdings performed in 2026",
-   "summary": "The President of India's portfolio spans 77 listed companies valued at over Rs 40.6 lakh crore. SBI and LIC lead the top holdings, while defence, banking, power and energy stocks dominate. Union Bank…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-the-government-of-indias-top-10-stock-holdings-performed-in-2026-so-far/slideshow/136822504.cms"
+   "category": "US Markets",
+   "title": "Nike Shares Tumble Three Percent Following Second-Quarter Financial Miss",
+   "summary": "Shares of sportswear manufacturer Nike slid by more than 3% in US trading following the release of its quarterly financial scorecard. The global athletic brand posted results for its fiscal 2027 second quarter that fell short of Wall Street financial forecasts. Nike follows an atypical financial calendar that concludes annually on May 31. This latest decline compounds a difficult operational period for the apparel titan, leaving its equity down 45% during the calendar year 2026.",
+   "why": "Quarterly earnings reports demonstrate consumer spending patterns and supply chain health, providing a window into broader discretionary consumer demand.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nike-stock-price-falls-over-3-post-q2-earnings-miss-shares-down-45-in-2026-11797565135879.html"
   }
  ]
 }
