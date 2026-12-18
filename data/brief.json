@@ -34,76 +34,84 @@
  ],
  "items": [
   {
-   "category": "US Markets",
-   "title": "Tech Rally Lifts Wall Street as Nasdaq Surges Over Four Percent",
-   "summary": "Major United States equity benchmarks recorded massive advances, driven by an aggressive rebound across technology companies. The Nasdaq Composite soared by more than 4%, while the Dow Jones Industrial Average added over 1,000 points and the S&P 500 also rose sharply. This broad rally followed renewed enthusiasm for artificial intelligence hardware and software providers. Investors stepped back into high-growth equities after a period of consolidation, pushing benchmarks near fresh monthly milestones.",
-   "why": "Technology firms carry heavy weighting in broad market indices, meaning shifts in tech sentiment can rapidly move entire global equity benchmarks.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
+   "category": "Economy",
+   "title": "BWR Upgrades FY27 GDP Growth Forecast to 7.5%; Expects RBI to Hold",
+   "summary": "BWR Upgrades FY27 GDP Growth Forecast to 7.5%; Expects RBI to Hold Repo Rate at 6.00% Through FY27  Passionate In Marketing",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "Passionate In Marketing",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTkRYVzEtQTZyYzlqaTRCTkRxTW1IcXlQUExqWUdJX0UtSk5FT1VCeFNid191d1dYaUJpS1kzaXNrdllPVWlPZVVBN3dhOWZUM2xsc2pGM3Fva1VldFFfQ2hwcHJBTkZHSENzYTlTZ1VBUWxRU1A3bjdGV3Y0emdXTTh4ZmViR2MydWRacnJiRDFKdy1PUnV6M3A2c0hzTVVSUnNwVUJUaENkOFhrOVRfaHdERzR4bkhpUkc1ZEYwNTkyUV9rSk0xNHMtSC1hRWs?oc=5"
   },
   {
-   "category": "US Markets",
-   "title": "Cyber Disruptions Skew Official United States Unemployment Claims Data",
-   "summary": "Technical disruptions caused by digital attacks have distorted recent government reporting on unemployment benefit claims across the United States. These system outages prevented several state agencies from processing and recording all newly filed jobless claims on time. Consequently, the published national figures appeared artificially healthy and lower than actual underlying labor weakness. Market observers are treating these employment statistics with caution until reporting infrastructure stabilizes across affected regional offices.",
-   "why": "Macroeconomic reports like jobless claims directly shape central bank interest rate decisions, so flawed data can misdirect investor expectations.",
-   "source": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPckc1OEdSQzN4OWxsQXZfZmZzV21GTy1PM3FDUWJscEVlU2VINGJURWJTNFE2VzdIdDBxanpjaDJDQy1vVERNUU9fcVFwbWJ1Y0F4SkstWTR2b1YzOGVpaTVfb3FFQ0ZHWnNIZXlUN0c0QmE2dnpmN3ZrblQwMHBHX1NEdTB2Ykdxa3pIZA?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Waaree Energies Drops Eight Percent After Rooftop Solar Portal Closes",
-   "summary": "Shares of Waaree Energies tumbled 8.36% on Friday to touch a fresh 52-week low. The steep decline triggered broad weakness across the solar manufacturing space following an official policy update. Authorities announced a suspension of new consumer applications under the benchmark PM Surya Ghar rooftop solar initiative. Market participants reacted cautiously to the unexpected regulatory pause, anticipating a near-term slowdown in residential installation orders and equipment procurement for manufacturers.",
-   "why": "Government subsidies and policies can heavily influence clean energy company revenues, making regulatory changes a primary driver of stock volatility.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/why-is-waaree-energies-share-price-falling-today-solar-stock-crashes-8-36-hits-52-week-low-after-pm-surya-ghar-update-11797593514504.html"
-  },
-  {
-   "category": "Equity",
-   "title": "Urban Company Hits Record High Following Heavy Trading Volumes",
-   "summary": "Urban Company shares surged 8% during Friday trade to touch a record high of ₹206.25. Investor interest accelerated sharply, pushing daily trading volumes to more than 4.5 times the weekly average. The home services platform has now appreciated by 54% over the course of 2026. This upward momentum follows the firm's successful capital raise of ₹2,500 crore, which has strengthened its balance sheet and supported its public market valuation well above its initial listing level.",
-   "why": "Large surges in trading volume alongside rising share prices indicate strong institutional accumulation and liquidity in newly listed platform businesses.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html"
+   "category": "Economy",
+   "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
+   "summary": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike  WSJ",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Domestic Gold and Silver Extend Declines on Stronger US Dollar",
-   "summary": "Precious metals recorded sharp price cuts on the Multi Commodity Exchange, heading toward their second straight weekly loss. MCX gold contracts dropped by ₹1,944, while domestic silver prices fell by ₹3,125 during the session. The downward pressure stems from an appreciating United States currency and elevated Treasury yields. Furthermore, global commodity traders are adjusting positions amid expectations that the Federal Reserve may maintain tighter monetary settings to rein in ongoing price pressures.",
-   "why": "Precious metals do not yield interest, so higher global borrowing costs and a robust greenback diminish their investment appeal.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Crude Oil Spikes Five Percent Amid Middle East Shipping Tensions",
-   "summary": "International crude prices escalated sharply, with Brent benchmark contracts climbing 4.9% following maritime conflicts. Attacks on oil tankers in the Middle East sparked renewed fears regarding regional supply interruptions during heightened US-Iran hostilities. The sudden energy price surge erased earlier gains in Indian government bonds as debt investors factored in elevated fuel import costs. Market participants remain watchful of maritime trade corridors that handle significant volumes of worldwide petroleum shipments.",
-   "why": "India imports over 80% of its crude requirements, so international oil price spikes directly widen trade deficits and fuel domestic inflation.",
+   "title": "India bonds end week flat as oil spike spooks bulls",
+   "summary": "Indian bonds lost Friday's gains as crude prices reignited inflation concerns and weakened demand. Brent rose 4.9% amid supply fears after tanker attacks in the Middle East during the US-Iran war.…",
+   "why": "Energy and metal prices move first, and the rest follows.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms"
   },
   {
-   "category": "Economy",
-   "title": "November Wholesale Inflation Eases Moderately to Around Twelve Percent",
-   "summary": "Official economic indicators revealed that India's wholesale inflation eased slightly to 11.92% for the month of November. Although the figure reflects a modest moderation from previous highs, producer price pressures continue to hover at elevated levels across primary sectors. Wholesale price index data tracks the cost of bulk goods traded between businesses before reaching retail storefronts. The sustained double-digit wholesale rate continues to impact manufacturing operating costs and corporate profit margins across the broader economy.",
-   "why": "Tracking wholesale inflation helps analysts forecast consumer price trends because producers eventually pass higher raw material expenses on to end buyers.",
-   "source": "News On AIR",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UVXcxbklkZDRQTzd3QzNOOExMb3VXVzFFeC1QcUJXdkRtWU5lSjBmakllWVlGYXhIOU9lbVRXUmhTOV9mTklyUWVacEY2STJjdkR5QUVIb3VmbWhPb2hYb1dRaVJHbUFLSW1XTEpmMlJkUGhUSUE0QjBnNXo?oc=5"
+   "category": "Commodity",
+   "title": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices",
+   "summary": "Indian equities ended the week lower after two weeks of gains, with the Nifty 50 down 0.75% and the Sensex off 1.12%. Global rate hikes, inflation worries, a stronger US dollar and geopolitical risks…",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-snap-2-week-winning-streak-as-crude-prices-rise-can-2026-returns-turn-positive-11797601340414.html"
   },
   {
-   "category": "Economy",
-   "title": "Reserve Bank Governor Dismisses Rate Reductions Amid Persistent Inflation",
-   "summary": "Reserve Bank of India Governor Sanjay Malhotra stated that the central bank will not implement interest rate reductions in the immediate future. The announcement came as headline price pressures are anticipated to persist above the central bank's medium-term statutory target of 4%. Following recent monetary tightening that pushed the benchmark repo rate to 6%, policymakers remain committed to curbing price risks. Officials highlighted that price stability remains the primary policy objective before any monetary easing can occur.",
-   "why": "The repo rate determines borrowing expenses for commercial banks, directly influencing interest rates charged on corporate, home, and personal loans.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcjRJU3IxRGd2eWl6ekpUcnlGdDdyWDJEZnNuUXpVRExkUEFhSWc1U2Rid1N2VVlNM2JUY2RYVF9lQlUzTGJJUThMLTBmUkFJUDRGRlhHSzJ0LXQ4bXJBc2dDWmhWa1F5QmdQZHJ1aU9sZ045NmNsbVUyTVI4Z240bkZTSEtfR2xHRGg1TERpWTdOWnFxaTBtMVRLYVlUX290RHVsNHEzQnNyNk9fT1hKNEJlQ3ZUM0M0TEpSeHFXRTJrRmxVMXEzbDBYSnhSTDB5QlFJWHlWd0szTUVNUzlFb3ljZ1BsQlhhblU5QUxiSmZ2eERGaXUxYjQ2ZTNnMm_SAYQCQVVfeXFMTjBWVkZOY3BTSEtpSGxrekQycnNhd0xFOWpXSFZsLUlZQVFZRmZVaU51WWNveV9FNmJhM1V1N3ZSSUgtMVktcjA4MVRKc0U1ajVBdW1HZkptZmNxZTFRMDE1R05uZEFuRGRic3NIWnk2ejZLQUwwdFU0aFBaN2JlNHlXQnI1eEVRUV9ROF9Bb25HdWJEV3l5LVdsQjhGSEJKQmVpWUZGeEd1djFpUUJPVHN3Y0pST0Zaelo5V2hfaVByY3E3cnk4NWw3eXA2Ymd6Yl9uR0loaTRBVGM0YTVlWEZqak1SMFQ3UVcxb2loTG1GQjVPMjZuclJtMGJ3NFZROVJoci0?oc=5"
+   "category": "US Markets",
+   "title": "US Markets Q1 Results Today: Carnival, Darden, Winnebago among 17 companies set",
+   "summary": "17 US-listed companies are due to report earnings Friday. Carnival, Darden Restaurants, and Winnebago Industries are among the prominent names, with results expected to shed light on travel, dining,…",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-q1-results-today-carnival-darden-winnebago-among-17-companies-set-to-report-numbers-check-full-list-11797599019888.html"
   },
   {
-   "category": "Economy",
-   "title": "Rupee Touches Weekly Low Against Dollar on Foreign Debt Outflows",
-   "summary": "The Indian rupee weakened to a one-week low during trading hours before paring losses toward the closing bell. Downward pressure on the domestic currency intensified as local corporations increased greenback purchases to service overseas borrowing obligations. Broad-based dollar strength in international markets also weighed on emerging market forex pairs. Market participants monitored potential currency market interventions by the central bank to curb excessive exchange rate volatility during periods of foreign exchange demand.",
-   "why": "Exchange rate movements affect the import bill for essential commodities and dictate the return profile for overseas investors holding local assets.",
+   "category": "US Markets",
+   "title": "S&P BSE SENSEX (^BSESN) Charts, Data & News - Yahoo Finance",
+   "summary": "S&P BSE SENSEX (^BSESN) Charts, Data & News - Yahoo Finance  Yahoo! Finance Canada",
+   "why": "US trading often leads the next morning in India.",
+   "source": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vZklsMGVMTXYxN0pQOVJGaE1ScFplNXRNTFM0Q041Y0xoWUVlNFZyaWlPSGFDZVEtUG8xbnhiUFJzRkxVT1FfY3hzX2xPNVlGMTc2bl84aw?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Aditya Birla Real Estate partners with Shipra Group to build Rs 5,300",
+   "summary": "Birla Estates, an Aditya Birla Real Estate subsidiary, has partnered with Shipra Group to build a housing project in Noida’s Sector 43. Covering 10.17 acres, the development will offer 2.2 million…",
+   "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms"
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/aditya-birla-real-estate-partners-with-shipra-group-to-build-rs-5300-cr-housing-project-in-noida/articleshow/136856268.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Celebrity endorsements in financial ads to require prior approval under Sebi's common",
+   "summary": "Sebi introduced a common advertising code requiring prior approval for celebrity-led promotions by regulated entities. Celebrities must clarify their appearance promotes a brand, not investment…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Jain Group plans Rs 900cr investment in real estate, hospitality in Bengal",
+   "summary": "Jain Group plans Rs 900 crore in West Bengal property and hospitality investment through 2030. Vision 2030 targets 20 million square feet of housing and 2,080 homes across 11 projects, focused on…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/jain-group-plans-rs-900cr-investment-in-real-estate-hospitality-in-bengal-over-four-years/articleshow/136855316.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Sun Pharma among 5 stocks that hit 52-week highs and rallied up",
+   "summary": "Five BSE 100 stocks, including Apollo Hospitals, Cipla, Eternal, Marico and Sun Pharma, hit fresh 52-week highs as Sensex gained 67 points to close at 83,654. The stocks recorded monthly gains…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms"
   }
  ]
 }
