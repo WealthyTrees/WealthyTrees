@@ -40,67 +40,75 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Indian Equities Post Weekly Losses Amid IT and Financial Drag",
-   "summary": "Indian benchmark indices finished the week lower, with the Sensex shedding 1.12% and the Nifty falling 0.75%. The correction was largely driven by weakness in the information technology and financial services sectors. Market participants noted that persistent selling pressure kept the Nifty trapped within a narrow consolidation band.",
-   "why": "Broader market indices often experience consolidation phases when key sectoral heavyweights face selling pressure, reflecting a temporary pause in momentum.",
-   "source": "Hindusthan Samachar English",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWGtaQWNlTDlLRDBmSTZXNHoxVUdKdjctUzhKSmswTG9USUN3NUxKakUwM0JKT3BEVkNYUGd0emc1OHo5elYxaDBlXzJ2WEsyUFVxTmgzelktZjJhaEM3dmhwTG1HZ2dUM0hLdWFRSXhhVG5fakZGTGN0VEh1cG5lVkhTQjFnVzRzdUJsclZGVGU?oc=5"
+   "title": "Nifty Consolidates Within Tight Range After Closing Lower for the Week",
+   "summary": "The benchmark Nifty index closed down by 0.75 percent over the week, continuing to oscillate within a defined band of 25,000 to 26,100 points. The market showed resilience across major technical measures, but lacked the momentum needed to achieve a clear directional breakout. Key sectors driving weekly activity included financial services, information technology, and public sector banks. For new investors, this price action indicates an equilibrium where buyers and sellers are closely matched without a dominant trend emerging.",
+   "why": "Consolidation phases show periods where the market pauses to absorb recent moves before deciding its next major directional path.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Tech Mahindra Surpasses Wipro in Overall Market Capitalisation",
+   "summary": "Tech Mahindra has overtaken Wipro to become a larger firm by market valuation, closing with a market capitalisation of 1.88 lakh crore rupees compared to Wipro's 1.85 lakh crore rupees. Over the preceding year, shares of Tech Mahindra showed stronger price returns relative to its peer. However, the two large information technology firms present differing performance figures when examining revenue generation and operational profitability. Market capitalisation represents the aggregate value of a listed entity's shares computed at current trading prices.",
+   "why": "Market capitalisation rankings highlight changing investor preferences and relative performance among major industry peers.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Gold Reverses Earlier Gains to End Down Six Percent in 2026",
+   "summary": "Gold experienced a pronounced downward trajectory in 2026, ending the calendar period nearly 6 percent lower overall. This decline followed a sharp retracement of roughly 30 percent from the peak levels witnessed during January. The sharp drop highlights how fast momentum can reverse in precious metals following extended price surges. Beginners should understand that commodities do not provide regular interest income, meaning their market prices are driven entirely by supply, demand shifts, and global financial sentiment.",
+   "why": "Tracking precious metals helps investors understand how safe-haven assets respond to evolving global liquidity and risk conditions.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html"
   },
   {
    "category": "Economy",
-   "title": "Wholesale Inflation Eases to 11.92% in November",
-   "summary": "Data released for November showed that wholesale inflation moderated to 11.92%. This update provides a fresh look at price pressures at the producer level across the economy. Understanding wholesale price trends helps new investors gauge input cost pressures faced by manufacturing and corporate sectors.",
-   "why": "Wholesale inflation tracks price changes before they reach consumers, acting as a crucial leading indicator for corporate profit margins and retail inflation.",
+   "title": "India's Foreign Exchange Reserves Expand as Rupee Weakens Against Dollar",
+   "summary": "Official central bank data revealed that India's foreign currency reserves rose by 3.45 billion dollars to reach a total of 702.04 billion dollars. Concurrently, the Indian rupee depreciated against the American currency, touching 92.35 per US dollar in currency markets. Foreign reserves provide a vital liquidity buffer that helps the monetary authority manage cross-border payments and exchange rate volatility. A softer home currency increases the expense of overseas imports while potentially benefiting local firms that sell goods abroad.",
+   "why": "Foreign exchange reserves indicate national financial security and determine a central bank's ability to withstand international currency pressures.",
+   "source": "IBTimes India",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHRBWHdnM0gwRnllZm0wWDFIM0YyaU4yclVWOUpZYVJKcGoydDNPVzZaOUowcnQxZkNCRzltLUM4NFhiS2IzWXNoTE54SVlDMEtTbXl5Rm5Gd2dMZ3V5QTYwSVhOVE1laEJKLS0wWmVMTVUyZHBuV2U1UEN3RjRvMWxyLWxqdHgycHNGeDdNTmNaODJhNlBoUmVEUC1kdVZFSWtjZFVSSklqXzlCRnNrTlBxZGpLdy00b2JkRnZZOXRGRTg?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "November Wholesale Inflation Drops to Eleven Point Nine Two Percent",
+   "summary": "Official macroeconomic readings revealed that wholesale inflation for November registered at 11.92 percent, moderating from earlier readings. Wholesale price tracking captures the cost movements of goods traded at bulk levels before reaching end consumers. Slowing wholesale price pressures often offers relief to manufacturing enterprises by softening raw material expenses and production inputs. For novice market observers, tracking this benchmark helps gauge underlying factory-gate price trends that eventually influence consumer retail pricing and monetary interest rate choices.",
+   "why": "Wholesale inflation acts as a leading indicator of production expenses that businesses incur before products reach consumer retail shelves.",
    "source": "News On AIR",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UVXcxbklkZDRQTzd3QzNOOExMb3VXVzFFeC1QcUJXdkRtWU5lSjBmakllWVlGYXhIOU9lbVRXUmhTOV9mTklyUWVacEY2STJjdkR5QUVIb3VmbWhPb2hYb1dRaVJHbUFLSW1XTEpmMlJkUGhUSUE0QjBnNXo?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Direct Tax Collections Rise 12.2% Up to December 17",
-   "summary": "India's direct tax collections registered a 12.2% growth up to December 17, reflecting steady economic activity. This revenue metric encompasses corporate and personal income taxes collected by the government. Consistent growth in tax collections indicates stable corporate earnings and broader economic health.",
-   "why": "Tax collection figures serve as a reliable real-time indicator of domestic economic growth and government fiscal health.",
-   "source": "The Financial Express",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGRfX3A4bG5uMW11ZDNSbW81NFVtZjBnMlFhaHd3S1d5X0FEUWJCRXotcWhZVU9zNG9xS0RycWFPTXNYWU1UT0FVWi1ScFh0bnJmUTVMOENmdzRwQk5MZG53dzJlU0VxZDVGb0g4ekRVd1l2SHQwQW41M2FWQ1c4STBoUE85VjljbmhGX3owSmJFNTNPMlEyVzc3aWRCSWx0VjJnOHVLXzJ1QdIBsAFBVV95cUxOQ1R2NUhKdjFDVGpuaUJpVGliYnhaSG00emk5VEFPV1plYXQxX2FnbWdZNTdLbWI3STQ0ZVZISmhucVJsYlVKQXJ4Y25wOEtlOUZ0dXVUS0ZlYXNISE9nY0VlWUM4MUNHUC1QQ3ByNkpPQkk0ZnlSdVRKQVNQNkhZcWl4SFBjcGVxTmRveDJKcWtXcGw1MW0yVGUxT3JpZ1RGODFmdWRjTFZQYU95dXc4YQ?oc=5"
+   "title": "Reserve Bank of India Lifts Policy Repo Rate to Six Percent",
+   "summary": "The Reserve Bank of India raised the benchmark repo rate to 6 percent during its December 2026 Monetary Policy Committee session. The repo rate represents the interest rate at which commercial banking institutions borrow temporary funds from the monetary authority. Adjustments to this benchmark ripple across the entire credit ecosystem, frequently causing lending rates and fixed deposit yields to climb. Beginners should recognise that higher policy rates are deployed to cool inflationary pressures by tempering overall borrowing demand in the broader economy.",
+   "why": "The repo rate is the central bank's primary tool to regulate credit supply, impacting retail loan EMIs and bank deposit earnings.",
+   "source": "TaxGuru",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3lXZTZuek1NN1BMZzJ2SmNpTXpSbWotWXU5MEx0MnlKQkNReVZCdzVHN2w1a3NrV3VhYkI3ZXZUQ013QlVJejA4anphd0JLTTg4Sk1qSS00YnRZdGtWVkNLb282eERvS1k1VWhVRFB0XzhYTklVck9GM04wWlluY0ZpYnZNdlYwTlByTQ?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Forex Reserves Rise as Rupee Adjusts Against Dollar",
-   "summary": "India's foreign exchange reserves increased by $3.45 billion to reach $702.04 billion, according to recent Reserve Bank of India data. Concurrently, the domestic currency adjusted to 92.35 against the US dollar. Higher foreign reserves provide a buffer against external economic shocks and currency volatility.",
-   "why": "Robust forex reserves enhance a country's financial stability and its capacity to manage external trade imbalances.",
-   "source": "IBTimes India",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHRBWHdnM0gwRnllZm0wWDFIM0YyaU4yclVWOUpZYVJKcGoydDNPVzZaOUowcnQxZkNCRzltLUM4NFhiS2IzWXNoTE54SVlDMEtTbXl5Rm5Gd2dMZ3V5QTYwSVhOVE1laEJKLS0wWmVMTVUyZHBuV2U1UEN3RjRvMWxyLWxqdHgycHNGeDdNTmNaODJhNlBoUmVEUC1kdVZFSWtjZFVSSklqXzlCRnNrTlBxZGpLdy00b2JkRnZZOXRGRTg?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "Gold Prices Experience Volatility and Record Yearly Decline",
-   "summary": "Gold prices went through a turbulent period, experiencing a sharp rally followed by a substantial correction. Prices finished nearly 6% lower for the year, retreating significantly from their January peak. Precious metal movements highlight how shifting momentum and macroeconomic factors influence safe-haven assets.",
-   "why": "Commodity price swings demonstrate how quickly market sentiment and global macroeconomic conditions can alter safe-haven valuations.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Bitcoin Faces Pressure as Safe Bonds Yield Near 5%",
-   "summary": "Cryptocurrency markets faced mounting headwinds as rising US Treasury yields and a stronger US dollar reduced the appeal of riskier assets. With government bonds offering returns near 5%, investors found traditional fixed-income instruments more attractive. This dynamic underscores the competition for capital between digital assets and risk-free government securities.",
-   "why": "Higher risk-free yields alter the opportunity cost of holding speculative or alternative assets, shifting capital allocation preferences.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms"
+   "title": "State Governments Announce Securities Auction Totalling Thirty-Six Thousand Crore",
+   "summary": "Multiple Indian state governments have announced plans to issue debt securities through an auction mechanism amounting to 36,550 crore rupees in face value. The Reserve Bank of India manages these market borrowings to assist regional administrations in funding budgetary expenditures and infrastructure development. State government securities function similarly to central government bonds, offering periodic coupons to institutional and retail lenders. Understanding debt issuance helps new market entrants see how public entities secure long-term capital from financial markets to sustain regional fiscal requirements.",
+   "why": "Government borrowing auctions reflect sovereign financing needs and set benchmark yields across domestic fixed-income markets.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Rallies as S&P 500 Reclaims Key Level",
-   "summary": "US equities extended their recovery streak, with the S&P 500 breaking past the 7,300 mark and the Dow jumping significantly. Broad sector gains and renewed buying interest supported the three-day market rebound. Investors closely monitor Wall Street movements as global equity sentiment often correlates with international market trends.",
-   "why": "US market benchmarks act as a primary barometer for global investor risk appetite and liquidity flows.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNeVh6V0o0YkpkcV9xQXlheXdja2x4S1FkVnc2YUJtTWp3SGg2dFotc1ZEWmIxR28wUXplVy1HZVZMUVNic2RhRkEyd2xDUGhGNUZrVGdKckR1SjNLTFBuMmJieW9kUlA5M3MwX1FqbXkzQXM5ZjlReDRFNzN5SXRlZXk3U3paaDV4U3ZfNVQ0Sng3ZmIzMU9qQkQzU3V3ZkVrZ0ptTmgxUkM4Ql9hMnVQT29TYmdfNEVtdTdVV1F4Z3hQT2oxOHFNMzRiR0tXa20zbFhlRVFjbm53ZzExc3ZUd1dJZ2lNR2RtMmE1R1cxSVA4WHg3ZWw1TVZNYmN4Q1Z4aVFCU3dpc0lKdnVqQldsYU9hdXEycVY3dlFMUE45Y1ZTQXlEZTBCUzlJcTTSAbICQVVfeXFMTjFzRjVJWTdxaUxHUVVLdWZVZHpPeVlnTkU3YUVnWGYxOVVmTDdxUTZCTlhjQzlFTVNwWnQ0SkpwVV9rUUhrbHQ0dkR5TVIyTmFFTlU5OEJ3aTV3TzVwTGExUWktU29kUUZ6bW9vVHVGUEpicWZiWkhweVhCb09pU3poNm9IVGJCMUtIbEw4d3R5SzBLOVRnVkZ3aV9jeDFBSmRlSmxOQTFHcnBUb01GQVp2WTRvRFJ6QUNPc29GdHhqbzVjdkp2bWRqeFBGS1VHMnp6Q0VHUG9fems4YllQUWNDZWJxa0gydkZaWlpBXzFrVkJ2RGRCSEpDbi0zTm84dmIyNXN4UVAtNDczYThTVGpIenkzb2JrUTlFSFg2WGtfV284SDFEZ01BQUFEbFdxU0V3?oc=5"
+   "title": "US Stocks Extend Gains for Third Day Despite Chipmaker Decline",
+   "summary": "Major American equity benchmarks advanced for a third consecutive trading session even as semiconductor manufacturer Micron saw its stock tumble by 6 percent following first-quarter earnings results. Broader technology names like Nvidia and AMD experienced varying investor interest as market participants absorbed corporate balance sheet results. The wider equity advance was preserved across New York trading desks despite weakness in memory chip producers. For young investors, this illustrates that index-level resilience can persist even when prominent individual hardware components suffer sharp earnings-related selloffs.",
+   "why": "Observing broad market resilience during single-stock pullbacks teaches investors the importance of market breadth and diversified exposure.",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQQ?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Micron Technology Reports Strong Q1 But Guidance Weighs",
-   "summary": "Micron Technology posted robust first-quarter results with revenue reaching $63.61 billion and adjusted earnings per share of $39.93. However, a weaker-than-expected sales outlook caused its share price to drop by 6.22% in trading. Earnings reports and forward-looking guidance from major technology firms frequently influence broader sector performance.",
-   "why": "Corporate earnings guidance provides crucial visibility into future demand trends within the global technology and semiconductor supply chain.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-micron-technology-dividend-explained-check-amount-record-date-payment-date-eligibility-11797675030407.html"
+   "title": "US Initial Jobless Claims Fall to One Hundred Eighty-One Thousand",
+   "summary": "Initial applications for unemployment assistance in the United States declined to 181,000, underscoring persistent resilience across the domestic labor environment. However, contrasting macroeconomic releases showed softer performance in the residential housing segment and weaker readings from the Philadelphia Federal Reserve survey. The weekly jobless claims metric serves as a vital barometer for monitoring layoffs and employment stability. Beginners should note that strong employment conditions can sustain broader spending, yet they also factor heavily into interest rate projections formulated by central bankers.",
+   "why": "Employment metrics provide key insights into economic health and influence the interest rate decisions of the US Federal Reserve.",
+   "source": "Tekedia",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHR5a3lMT2RLZlFxTVppaENXUVd3X0s4Z09odkVNX0FyUkJpVzlhaDRBV2FEb2gwRUpYa2ozc2FDZnFObEFObUhHV1RYenlDLTAwaWlnZldSVDhGbG94blU3T3dyTnpSNFc4NVFfMHVuUHNPYWFZdzgwMTlLUmtBeEJvNkNWOEFDeFJ0WW9hVXV1R0lGV3pFdFJYaDR6cUJiMHk5bk1sZnF4UEJLZGJwMHNOTEhMZTNtNGc?oc=5"
   }
  ]
 }
