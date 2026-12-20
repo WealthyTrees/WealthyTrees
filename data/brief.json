@@ -1,5 +1,5 @@
 {
- "date": "Saturday, 19 December 2026",
+ "date": "Sunday, 20 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -18,8 +18,8 @@
   },
   {
    "name": "CRUDE WTI",
-   "value": "$81.2",
-   "change": -0.32
+   "value": "$80.7",
+   "change": -1.01
   },
   {
    "name": "S&P 500",
@@ -40,75 +40,75 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Nifty Consolidates Within Tight Range After Closing Lower for the Week",
-   "summary": "The benchmark Nifty index closed down by 0.75 percent over the week, continuing to oscillate within a defined band of 25,000 to 26,100 points. The market showed resilience across major technical measures, but lacked the momentum needed to achieve a clear directional breakout. Key sectors driving weekly activity included financial services, information technology, and public sector banks. For new investors, this price action indicates an equilibrium where buyers and sellers are closely matched without a dominant trend emerging.",
-   "why": "Consolidation phases show periods where the market pauses to absorb recent moves before deciding its next major directional path.",
+   "title": "Nifty Consolidates Within Narrow Band After Registering Weekly Losses",
+   "summary": "The benchmark Nifty index dropped by 0.75% over the past week as trading remained restricted within a defined band of 25,000 to 26,100 points. Although underlying technical gauges demonstrate market stability, neither buyers nor sellers have driven a clear breakout in either direction. Key sectors shaping this sideways movement include public sector lenders, financial services companies, and information technology firms. Market consolidation occurs when an index moves sideways within clear support and resistance levels without establishing a directional trend.",
+   "why": "Understanding consolidation zones helps beginner investors recognize when broader market sentiment is paused between optimism and caution before establishing a clear direction.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
   },
   {
    "category": "Equity",
-   "title": "Tech Mahindra Surpasses Wipro in Overall Market Capitalisation",
-   "summary": "Tech Mahindra has overtaken Wipro to become a larger firm by market valuation, closing with a market capitalisation of 1.88 lakh crore rupees compared to Wipro's 1.85 lakh crore rupees. Over the preceding year, shares of Tech Mahindra showed stronger price returns relative to its peer. However, the two large information technology firms present differing performance figures when examining revenue generation and operational profitability. Market capitalisation represents the aggregate value of a listed entity's shares computed at current trading prices.",
-   "why": "Market capitalisation rankings highlight changing investor preferences and relative performance among major industry peers.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html"
+   "title": "Domestic Pharmaceutical Manufacturers Rally on Surging Weight Loss Medication Demand",
+   "summary": "Indian drugmakers recorded sharp advances during 2026, with select stocks jumping as much as 145%. Companies such as Laurus Labs and Divi’s Laboratories spearheaded these gains, propelled by widening commercial potential in GLP-1 weight management therapies. The broader domestic pharmaceutical industry continues to benefit from multiple patent expirations across global markets alongside strong international shipments and heightened generic requirements. These combined operational catalysts have provided sustained fundamental momentum across prominent manufacturing and export-oriented pharmaceutical firms.",
+   "why": "Patent expiries create massive commercial opportunities for Indian generic drug producers to supply active ingredients and finished formulations globally.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/slideshow/136873033.cms"
   },
   {
    "category": "Commodity",
-   "title": "Gold Reverses Earlier Gains to End Down Six Percent in 2026",
-   "summary": "Gold experienced a pronounced downward trajectory in 2026, ending the calendar period nearly 6 percent lower overall. This decline followed a sharp retracement of roughly 30 percent from the peak levels witnessed during January. The sharp drop highlights how fast momentum can reverse in precious metals following extended price surges. Beginners should understand that commodities do not provide regular interest income, meaning their market prices are driven entirely by supply, demand shifts, and global financial sentiment.",
-   "why": "Tracking precious metals helps investors understand how safe-haven assets respond to evolving global liquidity and risk conditions.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html"
+   "title": "Crude Oil Approaches Ninety Dollars While Nasdaq Records Strong Weekly Gains",
+   "summary": "Global commodity markets saw crude oil prices advance toward the threshold of $90 per barrel, presenting potential cost challenges for import-reliant economies. Concurrently, the tech-heavy Nasdaq index completed a strong weekly performance by advancing 5.51%. Elevated energy prices directly influence international trade balances, domestic transportation costs, and corporate operational margins. For Indian financial markets, tracking crude movements remains vital because rising oil valuations tend to widen the current account deficit and exert sustained pressure on domestic currency levels.",
+   "why": "India imports the vast majority of its crude oil, making international oil prices a decisive driver of domestic inflation and corporate input expenses.",
+   "source": "NiftyTrader",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGJNZzFocVB0cHpkLXRSRzN3VUl0bmkzLUE3dG1wbEdqajY1S2xTcXlndmZuTHRsd1pJUXM5alM5d3BBS0t1VFBFZGN6OEw2VVBLTXpJdUl5NTJ2MWt5X09wWlIydVRHRFJmUWdpQ0hfZ3M1VXpWZ1FEZ1FXcjJuREVB?oc=5"
   },
   {
    "category": "Economy",
-   "title": "India's Foreign Exchange Reserves Expand as Rupee Weakens Against Dollar",
-   "summary": "Official central bank data revealed that India's foreign currency reserves rose by 3.45 billion dollars to reach a total of 702.04 billion dollars. Concurrently, the Indian rupee depreciated against the American currency, touching 92.35 per US dollar in currency markets. Foreign reserves provide a vital liquidity buffer that helps the monetary authority manage cross-border payments and exchange rate volatility. A softer home currency increases the expense of overseas imports while potentially benefiting local firms that sell goods abroad.",
-   "why": "Foreign exchange reserves indicate national financial security and determine a central bank's ability to withstand international currency pressures.",
-   "source": "IBTimes India",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHRBWHdnM0gwRnllZm0wWDFIM0YyaU4yclVWOUpZYVJKcGoydDNPVzZaOUowcnQxZkNCRzltLUM4NFhiS2IzWXNoTE54SVlDMEtTbXl5Rm5Gd2dMZ3V5QTYwSVhOVE1laEJKLS0wWmVMTVUyZHBuV2U1UEN3RjRvMWxyLWxqdHgycHNGeDdNTmNaODJhNlBoUmVEUC1kdVZFSWtjZFVSSklqXzlCRnNrTlBxZGpLdy00b2JkRnZZOXRGRTg?oc=5"
+   "title": "Indian Rupee Weakens Against the US Dollar in Early Trading",
+   "summary": "The domestic currency experienced fresh downward pressure, weakening by 28 paise to reach 92.41 against the US dollar during early morning trade. Currency fluctuations reflect varying global demand for foreign exchange, cross-border capital flows, and international trade settlement requirements. A depreciating rupee increases the landed cost of critical imported items, ranging from raw materials to industrial machinery. At the same time, this currency shift can improve export competitiveness by offering higher local currency realizations for domestic businesses selling products abroad.",
+   "why": "Currency exchange rates directly affect everyday consumers by altering the cost of imported goods, fuel prices, and overseas expenditures.",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkhsSDJJdTlkQjA5SXZIY0NDa1dJRlJSVEo5TWt4TkFLMXV3ZjBtbWM3S0RhWEhwZkstWmdoQVNWSVBVTjFRdnlFQjZlR3NQOFdSa1pmNHhEakNoT1RyVFQyTGU0M2I3MFhIeFhaNGtuVXQ0a3B4QklPdkxST1dzU2J4WUgzZ1F3UGJFMXlxTmVJaXpfTm4tNnF5T25vRmowbnNJWE94RUhKR3FpR1JqcVNFWUhzRDU4TlpVODc5T1bSAcYBQVVfeXFMUEdVLV9nbGplWlhyZk9QTFBHOVR5LWxtZ3NUbHlDZlZ3T3JtT0drNTR0UVhhQjhmWUZDSFNwQUVvVk5RbUZVczROQ0JfaHNEeWVXSE1meDVQbFZkaDA5VmdTamNseUpKYlF5aERnczBwWUlwdjdCelAwYTVudmF0Z1NWZENCdDlMQkxyVGV0S1NNdF9ZYXFxSFg2endkLV9acnAyNXJRZXR4UUhZTDBuOGdxVmhxUDFPcDNnYVpZU2QtclZRMHFB?oc=5"
   },
   {
    "category": "Economy",
-   "title": "November Wholesale Inflation Drops to Eleven Point Nine Two Percent",
-   "summary": "Official macroeconomic readings revealed that wholesale inflation for November registered at 11.92 percent, moderating from earlier readings. Wholesale price tracking captures the cost movements of goods traded at bulk levels before reaching end consumers. Slowing wholesale price pressures often offers relief to manufacturing enterprises by softening raw material expenses and production inputs. For novice market observers, tracking this benchmark helps gauge underlying factory-gate price trends that eventually influence consumer retail pricing and monetary interest rate choices.",
-   "why": "Wholesale inflation acts as a leading indicator of production expenses that businesses incur before products reach consumer retail shelves.",
+   "title": "November Wholesale Inflation Drops to Nearly Twelve Percent",
+   "summary": "Official data indicates that November wholesale price inflation moderated to 11.92%. The Wholesale Price Index tracks price changes of bulk commodities traded at the wholesale level before reaching retail storefronts. Tracking this metric offers early insight into producer-level cost pressures, which typically filter down into final retail consumer pricing over subsequent months. While wholesale inflation eased during November, the elevated double-digit print indicates that manufacturing and distribution networks faced significant input price pressures throughout the supply chain during that specific month.",
+   "why": "Wholesale inflation tracks business-level production costs, which often dictate whether consumer goods will become more expensive in retail stores.",
    "source": "News On AIR",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UVXcxbklkZDRQTzd3QzNOOExMb3VXVzFFeC1QcUJXdkRtWU5lSjBmakllWVlGYXhIOU9lbVRXUmhTOV9mTklyUWVacEY2STJjdkR5QUVIb3VmbWhPb2hYb1dRaVJHbUFLSW1XTEpmMlJkUGhUSUE0QjBnNXo?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Reserve Bank of India Lifts Policy Repo Rate to Six Percent",
-   "summary": "The Reserve Bank of India raised the benchmark repo rate to 6 percent during its December 2026 Monetary Policy Committee session. The repo rate represents the interest rate at which commercial banking institutions borrow temporary funds from the monetary authority. Adjustments to this benchmark ripple across the entire credit ecosystem, frequently causing lending rates and fixed deposit yields to climb. Beginners should recognise that higher policy rates are deployed to cool inflationary pressures by tempering overall borrowing demand in the broader economy.",
-   "why": "The repo rate is the central bank's primary tool to regulate credit supply, impacting retail loan EMIs and bank deposit earnings.",
+   "title": "Reserve Bank Increases Key Repo Rate to Six Percent",
+   "summary": "The Reserve Bank of India raised its benchmark repurchase rate to 6% during its December 2026 Monetary Policy Committee review. The repo rate represents the interest benchmark at which commercial banks secure short-term borrowing from the central bank. Adjusting this benchmark directly guides lending rates across the banking ecosystem, altering borrowing expenses for corporate debt, residential mortgages, and consumer financing. The decision to tighten policy reflects the monetary authority's ongoing response to macroeconomic conditions, domestic liquidity management, and broader economic stability objectives.",
+   "why": "The repo rate acts as the foundational interest rate for the economy, directly dictating loan interest rates and returns on bank fixed deposits.",
    "source": "TaxGuru",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3lXZTZuek1NN1BMZzJ2SmNpTXpSbWotWXU5MEx0MnlKQkNReVZCdzVHN2w1a3NrV3VhYkI3ZXZUQ013QlVJejA4anphd0JLTTg4Sk1qSS00YnRZdGtWVkNLb282eERvS1k1VWhVRFB0XzhYTklVck9GM04wWlluY0ZpYnZNdlYwTlByTQ?oc=5"
   },
   {
-   "category": "Economy",
-   "title": "State Governments Announce Securities Auction Totalling Thirty-Six Thousand Crore",
-   "summary": "Multiple Indian state governments have announced plans to issue debt securities through an auction mechanism amounting to 36,550 crore rupees in face value. The Reserve Bank of India manages these market borrowings to assist regional administrations in funding budgetary expenditures and infrastructure development. State government securities function similarly to central government bonds, offering periodic coupons to institutional and retail lenders. Understanding debt issuance helps new market entrants see how public entities secure long-term capital from financial markets to sustain regional fiscal requirements.",
-   "why": "Government borrowing auctions reflect sovereign financing needs and set benchmark yields across domestic fixed-income markets.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223"
+   "category": "US Markets",
+   "title": "Leading US Technology Equities Weaken as AI Capital Outlays Surge",
+   "summary": "Shares of major technology firms including Microsoft, Nvidia, and Alphabet lost ground during 2026 as market participants grew wary of escalating capital expenditure. Heavy corporate investments in specialized data centers, artificial intelligence processors, and electrical infrastructure have expanded faster than immediate revenue generation. Investors increasingly evaluate whether these substantial capital commitments will yield sufficient, long-term commercial returns. This divergence between accelerating capital costs and near-term profitability has prompted broader institutional caution regarding high-valuation technology companies leading the artificial intelligence expansion.",
+   "why": "When companies spend aggressively on new technologies, markets demand proof that large capital investments will convert into dependable corporate cash flows.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpaces-returns-what-lies-ahead-in-2027-11797734687224.html"
   },
   {
    "category": "US Markets",
-   "title": "US Stocks Extend Gains for Third Day Despite Chipmaker Decline",
-   "summary": "Major American equity benchmarks advanced for a third consecutive trading session even as semiconductor manufacturer Micron saw its stock tumble by 6 percent following first-quarter earnings results. Broader technology names like Nvidia and AMD experienced varying investor interest as market participants absorbed corporate balance sheet results. The wider equity advance was preserved across New York trading desks despite weakness in memory chip producers. For young investors, this illustrates that index-level resilience can persist even when prominent individual hardware components suffer sharp earnings-related selloffs.",
-   "why": "Observing broad market resilience during single-stock pullbacks teaches investors the importance of market breadth and diversified exposure.",
+   "title": "Nvidia Slides Over Twenty-Four Percent Amid Trade Restrictions",
+   "summary": "Semiconductor giant Nvidia experienced a 24.28% decline year-to-date in 2026, noticeably trailing behind the broader S&P 500 benchmark. Major financial institutions including Bank of America and Wells Fargo adopted a more cautious perspective on the stock. A primary driver behind this hesitation centers on regulatory export controls targeting advanced processor shipments to China, alongside wider industry headwinds. As a central provider of hardware for advanced computing, the company's valuation remains sensitive to global trade policies and shifting international component demand.",
+   "why": "Export restrictions on sensitive technology illustrate how international geopolitical policies can restrict market access and weigh on corporate earnings.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street Advances for Third Session Despite Micron Drop",
+   "summary": "United States equities extended their upward momentum to a third consecutive session, even after Micron Technology slumped 6% following its first-quarter financial update. The decline in the memory chipmaker created headwinds across the broader semiconductor space, impacting peers like AMD and Nvidia during regular trading. Despite this sector-specific headwind, broader indices maintained their advance through strength across non-chip sectors. This trading dynamic illustrates how general market indices can continue rising when other sectors absorb the pressure of concentrated weakness in major technology stocks.",
+   "why": "Sector diversification allows broad equity indices to remain resilient even when leading components within a specific industry experience sharp sell-offs.",
    "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQQ?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "US Initial Jobless Claims Fall to One Hundred Eighty-One Thousand",
-   "summary": "Initial applications for unemployment assistance in the United States declined to 181,000, underscoring persistent resilience across the domestic labor environment. However, contrasting macroeconomic releases showed softer performance in the residential housing segment and weaker readings from the Philadelphia Federal Reserve survey. The weekly jobless claims metric serves as a vital barometer for monitoring layoffs and employment stability. Beginners should note that strong employment conditions can sustain broader spending, yet they also factor heavily into interest rate projections formulated by central bankers.",
-   "why": "Employment metrics provide key insights into economic health and influence the interest rate decisions of the US Federal Reserve.",
-   "source": "Tekedia",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHR5a3lMT2RLZlFxTVppaENXUVd3X0s4Z09odkVNX0FyUkJpVzlhaDRBV2FEb2gwRUpYa2ozc2FDZnFObEFObUhHV1RYenlDLTAwaWlnZldSVDhGbG94blU3T3dyTnpSNFc4NVFfMHVuUHNPYWFZdzgwMTlLUmtBeEJvNkNWOEFDeFJ0WW9hVXV1R0lGV3pFdFJYaDR6cUJiMHk5bk1sZnF4UEJLZGJwMHNOTEhMZTNtNGc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQdIBjwJBVV95cUxQZFBXTl9oUllsVXNWeUJLZnhMLVkyanJ1QzFYWGUycHhRbGp6dFhmb24yZ2xvbXdjMFpqWG1naWtGanBlWFlOdmhQbnR5alpIa0l4TERJcDhFYmVkd0JFa0pyQWgxMXlqdDg2WlVjZUNHWmVTdWhnZ2xtU2lPMXp4QXIyVGpfYWg5RUlHd0N2Y2xZNFJTdnV3bFEyR3I2anFmdjBNc0tTeWZnZ2JhMmx4dklsMndqUDVTTGYzSUtYbGxzcS1VbHQ2TUEwSzNzbFFNWTFjaklFb3pUVDU3N1pISTdWbE1zNDhjbHZUTHdNSC1fQzEybHNnSmxVdzJzRURmV2gxbzB1YmgwbDNWQTJZ?oc=5"
   }
  ]
 }
