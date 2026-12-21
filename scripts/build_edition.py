@@ -94,6 +94,7 @@ SPROUT_CSS = """
 .spd small{display:block;letter-spacing:.12em;font-size:.62rem;font-weight:700;color:#8a6d1f;margin-bottom:.35rem}
 .spd svg{width:100%;height:auto;display:block}
 .spd text{font-family:Inter,sans-serif;font-size:11px;fill:#24352b}
+.spd text[fill="#fff"]{fill:#fff}
 .spd .bar{transform-box:fill-box;transform-origin:50% 100%;animation:spdGrow 2.6s ease-in-out infinite alternate}
 .spd .bar2{animation-delay:.35s}.spd .bar3{animation-delay:.7s}.spd .bar4{animation-delay:1.05s}
 @keyframes spdGrow{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
