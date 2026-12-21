@@ -43,7 +43,13 @@ def get(url):
 # Auto-generated stock live-price pages, not news. They flood the ET markets
 # feed (all 8 slots) and would crowd real stories out of the brief.
 SKIP_PHRASES = ("share price live updates", "stock live updates", "live updates: ")
-# --- Advice-headline filter (17 Dec 2026) ---
+# --- Advice-headline filter (17 Dec 2026, widened 19 Dec 2026) ---
+# Widened after Edition 39's lead: a brokerage 'bullish on Shalimar Paints,
+# 18-20% upside' story passed because the vocabulary only knew buy/sell.
+# Now also: bullish/bearish on, % upside/downside, target price (either
+# order), rating words (overweight/outperform/buy rating), multibagger,
+# stock picks, brokerage/analyst recommend. Still narrow: 'RBI inflation
+# target', 'SEBI recommends disclosure', 'buyback' survive (tested).
 # WealthyTrees is not SEBI-registered: no buy/sell ratings, own or third-party.
 # Edition 38 Page 2 carried ET's "Market Trading Guide: Lupin, Allied Blenders
 # among 5 stocks to buy on..." -- the only guard was the AI prompt saying
@@ -60,6 +66,7 @@ ADVICE_RE = re.compile(
     r"|\bprice targets?\b"
     r"|\b(accumulate|add on dips)\b"
     r"|\brecommends? (buying|selling|a buy|a sell)\b"
+    r"|\b(bullish|bearish) on\b|\b\d+(\.\d+)?\s?%?\s*(upside|downside)\b|\b(upside|downside) (potential|of)\b|\btarget price\b|\b(overweight|underweight|outperform|underperform)\b|\bmultibagger\b|\bstock picks?\b|\b(buy|sell|hold) rating\b|\brated (buy|sell|hold)\b|\b(brokerage|broker|analyst)s?\b[^.]{0,40}\b(recommend\w*|bullish|bearish)\b|\bstock recommendations?\b"
     r"|\b(buy|sell) (now|today)\b.*\b(stock|share)s?\b", re.I)
 
 def advice_headline(title):

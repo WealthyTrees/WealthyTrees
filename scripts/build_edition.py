@@ -10,17 +10,167 @@ if now.weekday() >= 5 and not os.environ.get("FORCE"):
 J = lambda f, d=None: json.load(open(f"{R}/data/{f}")) if os.path.exists(f"{R}/data/{f}") else d
 brief, explain, charts, quizzes = J("brief.json"), J("explain.json"), J("charts.json", {}), J("quiz.json", [])
 e = lambda s: html.escape(html.unescape(str(s)))  # brief titles may already carry &amp; — unescape first so & is escaped exactly once
+import re as _re
+
+# --- Sprout Word/Lesson upgrade (21 Dec 2026, user) ---
+# (a) Abbreviations always carry their full form on first use in the lesson
+#     (Edition 40 printed "EPS" with no full form). Enforced in code below,
+#     not by prompt wording.
+# (b) Beginner-level common/trending words rotate daily without repeats
+#     until the pool is used up (WORDS + EXTRA_LESSONS, merged into explain).
+# (c) Sprout's Lesson carries a small animated illustrative diagram, like the
+#     Learn section diagrams: always in movement, template chosen by topic,
+#     so it changes with the daily lesson. Fallback template: growing bars.
+ABBREV = {
+ "EPS": "Earnings Per Share", "P/E": "Price-to-Earnings", "VIX": "Volatility Index",
+ "FII": "Foreign Institutional Investor", "FIIs": "Foreign Institutional Investors",
+ "DII": "Domestic Institutional Investor", "DIIs": "Domestic Institutional Investors",
+ "CPI": "Consumer Price Index", "WPI": "Wholesale Price Index",
+ "SIP": "Systematic Investment Plan", "NAV": "Net Asset Value",
+ "IPO": "Initial Public Offering", "RBI": "Reserve Bank of India",
+ "SEBI": "Securities and Exchange Board of India",
+ "NSE": "National Stock Exchange", "BSE": "Bombay Stock Exchange",
+ "GDP": "Gross Domestic Product", "FD": "Fixed Deposit", "RD": "Recurring Deposit",
+ "ETF": "Exchange-Traded Fund", "ROE": "Return on Equity",
+ "LTCG": "Long-Term Capital Gains", "STCG": "Short-Term Capital Gains",
+ "KYC": "Know Your Customer", "AMC": "Asset Management Company",
+ "NFO": "New Fund Offer", "EMI": "Equated Monthly Instalment",
+}
+def full_form(text):
+    """Expand the first use of each known abbreviation: EPS -> EPS (Earnings Per Share)."""
+    out = str(text)
+    for ab, full in ABBREV.items():
+        if full in out:
+            continue
+        pat = _re.compile(r"(?<![A-Za-z/])" + _re.escape(ab) + r"(?![A-Za-z])")
+        out = pat.sub(f"{ab} ({full})", out, count=1)
+    return out
+EXTRA_LESSONS = [
+ {"title": "What is a Demat account?", "intro": "The account where your shares live, like a bank account for shares.",
+  "steps": [["Shares are digital now", "No paper certificates; holdings sit in your Demat account."], ["A broker opens it for you", "With KYC (Know Your Customer) checks first."], ["Buy, and shares arrive", "Usually by the next working day."], ["Sell, and they leave", "Money comes to your bank account."]],
+  "oneline": "A Demat account holds your shares safely in digital form.", "learn": "/learn/beginner/module-1.html"},
+ {"title": "Bull market vs bear market", "intro": "Two animal names for the market's mood over months.",
+  "steps": [["Bull means rising", "Prices trend up; the bull attacks upward with its horns."], ["Bear means falling", "Prices trend down; the bear swipes downward."], ["It is about the trend", "One red day does not make a bear market."], ["Mood is not a signal", "Names describe the past, they do not predict."]],
+  "oneline": "Bull is a rising trend, bear is a falling trend.", "learn": "/learn/beginner/module-1.html"},
+ {"title": "What is a mutual fund?", "intro": "Many people's money, pooled and invested together by a professional.",
+  "steps": [["You buy units", "Your money joins a big pool."], ["A fund manager invests", "Across many shares or bonds, by the fund's rule."], ["NAV (Net Asset Value) is the unit price", "It moves daily with the pool's value."], ["You share gains and falls", "In proportion to your units."]],
+  "oneline": "A mutual fund pools money to invest across many securities.", "learn": "/learn/beginner/module-6.html"},
+ {"title": "What is an index fund?", "intro": "A fund that simply copies an index like the Nifty 50.",
+  "steps": [["No stock picking", "It holds the index shares in the same proportion."], ["Costs stay low", "There is no research team to pay for."], ["Returns track the index", "Minus a small fee, never exactly equal."], ["Simple, not magic", "When the index falls, the fund falls too."]],
+  "oneline": "An index fund copies the index instead of trying to beat it.", "learn": "/learn/beginner/module-6.html"},
+ {"title": "FD (Fixed Deposit) vs RD (Recurring Deposit)", "intro": "Two bank favourites: one lump sum, or monthly instalments.",
+  "steps": [["FD (Fixed Deposit) is one deposit", "Locked for a chosen period at a fixed rate."], ["RD (Recurring Deposit) is monthly", "A fixed amount every month, like a SIP (Systematic Investment Plan) in a bank."], ["Interest is known upfront", "Unlike market returns, the rate is promised."], ["Inflation still matters", "Safe does not always mean growing faster than prices."]],
+  "oneline": "FD is one lump sum; RD builds the sum month by month.", "learn": "/learn/beginner/module-6.html"},
+ {"title": "What is a bonus share?", "intro": "Free extra shares from a company, from its past profits.",
+  "steps": [["Company gives extra shares", "Say 1 free for every 1 you hold."], ["Your share count doubles", "But each share's price adjusts down."], ["Total value stays similar", "Like cutting a pizza into more slices."], ["It is not free money", "It is the same pie, more pieces."]],
+  "oneline": "Bonus shares increase your share count, not your total value by themselves.", "learn": "/learn/beginner/module-2.html"},
+ {"title": "What is a stock split?", "intro": "One share becomes many smaller shares.",
+  "steps": [["Price per share falls", "A 1-into-5 split makes five shares from one."], ["Your total value is unchanged", "Five small slices equal the old big one."], ["Shares feel more affordable", "That is usually the company's reason."], ["Nothing fundamental changes", "Profit and ownership stay the same."]],
+  "oneline": "A split changes the number of shares, not the company's value.", "learn": "/learn/beginner/module-2.html"},
+ {"title": "What is a 52-week high?", "intro": "The highest price a share touched in the last one year.",
+  "steps": [["It is a record, not a promise", "It only tells where price has been."], ["News often quotes it", "Near the high means near a one-year peak."], ["Same for 52-week low", "The lowest price of the last year."], ["Context matters", "Why it moved matters more than the record."]],
+  "oneline": "52-week high is simply the past year's highest price.", "learn": "/learn/beginner/module-4.html"},
+ {"title": "Intraday vs delivery", "intro": "Same share, two very different ways to trade it.",
+  "steps": [["Delivery means you keep it", "Shares come to your Demat account."], ["Intraday means same day", "Buy and sell within one session; nothing is delivered."], ["Intraday is riskier", "Small moves, leverage and speed can hurt beginners."], ["Investing is delivery thinking", "Owning for goals, not minutes."]],
+  "oneline": "Delivery is owning shares; intraday is same-day trading.", "learn": "/learn/beginner/module-1.html"},
+ {"title": "What is a blue-chip company?", "intro": "A large, established company with a long track record.",
+  "steps": [["Big and well known", "Usually part of Sensex or Nifty 50."], ["Steady history", "Years of profits and dividends, often."], ["Not risk-free", "Even blue chips fall in bad years."], ["Quality is not cheapness", "Price still matters."]],
+  "oneline": "Blue chip means large and established, not guaranteed.", "learn": "/learn/beginner/module-2.html"},
+ {"title": "What is a penny stock?", "intro": "A very low-priced share — and usually a warning sign.",
+  "steps": [["Price is tiny", "Often under ₹10, sometimes under ₹1."], ["Easy to manipulate", "Few buyers and sellers; prices jump on rumours."], ["Cheap is not a bargain", "A ₹2 share can be costlier than a ₹2,000 one."], ["Beginners, stay away", "Liquidity and quality matter more than price."]],
+  "oneline": "Penny stocks are low-priced and high-risk, not hidden gems by default.", "learn": "/learn/beginner/module-6.html"},
+ {"title": "What is the Union Budget?", "intro": "The government's yearly plan for income and spending.",
+  "steps": [["Presented every year", "Usually on 1 February by the Finance Minister."], ["Taxes and spending are set", "Roads, defence, subsidies, welfare."], ["Markets watch sectors", "Who gains, who pays more tax."], ["One day, long effect", "Policies shape the year ahead."]],
+  "oneline": "The Budget is the government's annual money plan.", "learn": "/learn/beginner/module-5.html"},
+]
+_extra = [x for x in EXTRA_LESSONS if x["title"] not in {y["title"] for y in explain}]
+_merged = []
+for _i, _x in enumerate(explain):
+    _merged.append(_x)
+    if _i % 2 == 1 and _extra: _merged.append(_extra.pop(0))
+explain = _merged + _extra
+SPROUT_CSS = """
+.spd{margin:1rem 0;border:1px solid #d8c690;border-radius:12px;padding:.7rem .8rem .55rem;background:#fffdf4;max-width:420px}
+.spd small{display:block;letter-spacing:.12em;font-size:.62rem;font-weight:700;color:#8a6d1f;margin-bottom:.35rem}
+.spd svg{width:100%;height:auto;display:block}
+.spd text{font-family:Inter,sans-serif;font-size:11px;fill:#24352b}
+.spd .bar{transform-box:fill-box;transform-origin:50% 100%;animation:spdGrow 2.6s ease-in-out infinite alternate}
+.spd .bar2{animation-delay:.35s}.spd .bar3{animation-delay:.7s}.spd .bar4{animation-delay:1.05s}
+@keyframes spdGrow{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.spd .line{stroke-dasharray:340;stroke-dashoffset:340;animation:spdDraw 3.2s ease-in-out infinite alternate}
+@keyframes spdDraw{to{stroke-dashoffset:0}}
+.spd .dot{animation:spdBob 1.8s ease-in-out infinite alternate}
+@keyframes spdBob{from{transform:translateY(3px)}to{transform:translateY(-4px)}}
+.spd .spin{transform-box:fill-box;transform-origin:center;animation:spdSpin 9s linear infinite}
+@keyframes spdSpin{to{transform:rotate(360deg)}}
+.spd .flow{stroke-dasharray:7 7;animation:spdFlow 1.1s linear infinite}
+@keyframes spdFlow{to{stroke-dashoffset:-14}}
+.spd .tilt{transform-box:fill-box;transform-origin:center;animation:spdTilt 3s ease-in-out infinite alternate}
+@keyframes spdTilt{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.spd .pulse{transform-box:fill-box;transform-origin:center;animation:spdPulse 2s ease-in-out infinite}
+@keyframes spdPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.09)}}
+.spd .hand{transform-box:fill-box;transform-origin:50% 100%;animation:spdSpin 6s linear infinite}
+@media (prefers-reduced-motion:reduce){.spd *{animation:none!important}}
+"""
+def sprout_diagram(lesson):
+    t = (lesson.get("title", "") + " " + lesson.get("intro", "")).lower()
+    def wrap(kind, label, inner):
+        return (f'<div class="spd" role="img" aria-label="Animated diagram: {e(label)}">'
+                f'<small>SPROUT’S DIAGRAM · {e(label.upper())}</small>'
+                f'<svg viewBox="0 0 320 150" xmlns="http://www.w3.org/2000/svg">{inner}</svg></div>')
+    G, D, Y, R = "#1e7a4f", "#0f3d2e", "#c9a227", "#b3402e"
+    if any(k in t for k in ("sip", "compounding", "dividend", "recurring")):
+        return wrap("plant", "small steps, growing", f'<line x1="20" y1="128" x2="300" y2="128" stroke="{D}" stroke-width="2"/>'
+            f'<path class="line" d="M60 128 C60 95 58 80 60 58" fill="none" stroke="{G}" stroke-width="5" stroke-linecap="round"/>'
+            f'<g class="dot"><ellipse cx="42" cy="52" rx="20" ry="11" fill="{G}" transform="rotate(-28 42 52)"/><ellipse cx="80" cy="44" rx="22" ry="12" fill="#2e9e66" transform="rotate(24 80 44)"/></g>'
+            f'<g fill="{Y}"><circle class="dot" cx="150" cy="105" r="10"/><circle class="dot" cx="185" cy="82" r="13"/><circle class="dot" cx="225" cy="55" r="17"/></g>'
+            f'<text x="118" y="145">month by month</text><text x="205" y="30">growth builds</text>')
+    if any(k in t for k in ("diversification", "mutual", "index fund", "portfolio", "gold as")):
+        return wrap("pie", "many pieces, one basket", f'<g class="spin"><circle cx="105" cy="75" r="52" fill="{G}"/>'
+            f'<path d="M105 75 L105 23 A52 52 0 0 1 150 101 Z" fill="{Y}"/><path d="M105 75 L150 101 A52 52 0 0 1 70 117 Z" fill="#7fb069"/></g>'
+            f'<text x="185" y="55">not one share</text><text x="185" y="78">many pieces</text><text x="185" y="101">one basket</text>')
+    if any(k in t for k in ("repo", "inflation", "rupee", "crude", "fii", "dii", "budget", "tax", "bank stocks")):
+        return wrap("flow", "one move, next move", f'<g fill="{D}"><rect x="18" y="52" width="78" height="44" rx="9"/><rect x="121" y="52" width="78" height="44" rx="9" fill="{G}"/><rect x="224" y="52" width="78" height="44" rx="9" fill="{Y}"/></g>'
+            f'<path class="flow" d="M98 74 H119 M201 74 H222" stroke="{D}" stroke-width="4"/>'
+            f'<g fill="#fff" text-anchor="middle"><text x="57" y="79" fill="#fff">cause</text><text x="160" y="79" fill="#fff">chain</text><text x="263" y="79" fill="#fff">effect</text></g>'
+            f'<circle class="dot" cx="160" cy="30" r="8" fill="{Y}"/><text x="105" y="128">follow the chain, step by step</text>')
+    if any(k in t for k in ("bond", "yield", "risk", "vix", "penny")):
+        return wrap("balance", "two sides, one balance", f'<g class="tilt"><line x1="45" y1="48" x2="275" y2="48" stroke="{D}" stroke-width="5" stroke-linecap="round"/>'
+            f'<path d="M45 48 L25 88 H65 Z" fill="{G}"/><path d="M275 48 L255 88 H295 Z" fill="{R}"/></g>'
+            f'<path d="M160 48 L138 128 H182 Z" fill="{Y}"/><circle class="pulse" cx="160" cy="42" r="9" fill="{D}"/>'
+            f'<text x="18" y="112">one side up</text><text x="215" y="112">other side down</text>')
+    if any(k in t for k in ("circuit", "bull", "bear", "52-week", "sensex", "nifty", "market open", "intraday", "blue-chip")):
+        return wrap("line", "the trend over time", f'<line x1="25" y1="125" x2="300" y2="125" stroke="{D}" stroke-width="2"/>'
+            f'<path class="line" d="M30 112 L85 88 L130 100 L185 58 L235 70 L292 30" fill="none" stroke="{G}" stroke-width="5" stroke-linecap="round"/>'
+            f'<circle class="dot" cx="292" cy="30" r="8" fill="{Y}"/><text x="30" y="145">days</text><text x="225" y="145">trend, not one day</text>')
+    if any(k in t for k in ("demat", "sebi", "scam", "kyc")):
+        return wrap("shield", "kept safe, in your name", f'<g class="pulse"><path d="M160 18 L225 40 V82 C225 112 196 128 160 140 C124 128 95 112 95 82 V40 Z" fill="{G}"/>'
+            f'<path d="M132 78 L153 99 L192 55" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>'
+            f'<text x="105" y="148">your holdings, protected</text>')
+    if any(k in t for k in ("bonus", "split", "face value")):
+        return wrap("split", "same pie, more slices", f'<circle class="pulse" cx="82" cy="75" r="46" fill="{Y}"/>'
+            f'<path class="flow" d="M140 75 H178" stroke="{D}" stroke-width="4"/>'
+            f'<g fill="{G}"><circle class="dot" cx="215" cy="48" r="24"/><circle class="dot" cx="262" cy="48" r="24"/><circle class="dot" cx="215" cy="102" r="24"/><circle class="dot" cx="262" cy="102" r="24"/></g>'
+            f'<text x="38" y="142">one share</text><text x="198" y="142">more shares</text>')
+    # Default / ratio lessons (EPS, P/E, market cap, NAV, dividend yield...): growing bars.
+    return wrap("bars", "compare the bars", f'<line x1="25" y1="125" x2="300" y2="125" stroke="{D}" stroke-width="2"/>'
+        f'<g><rect class="bar" x="55" y="82" width="42" height="43" rx="5" fill="#7fb069"/>'
+        f'<rect class="bar bar2" x="125" y="60" width="42" height="65" rx="5" fill="{G}"/>'
+        f'<rect class="bar bar3" x="195" y="38" width="42" height="87" rx="5" fill="{D}"/></g>'
+        f'<text x="48" y="145">small</text><text x="118" y="145">bigger</text><text x="188" y="145">biggest</text>')
 items = brief["items"]
 # Drop liveblog stubs: stories whose summary is just the headline again, so they
 # never become a story-less slot with the headline printed three times.
 items = [i for i in items if (i.get("summary") or "").strip() and i["summary"].strip() != (i.get("title") or "").strip()]
 # Drop third-party buy/sell advice (not SEBI-registered; Edition 38 Page 2
-# carried "5 stocks to buy"). Before lead/page selection, so it cannot print.
+# carried "5 stocks to buy"; Edition 39 lead was brokerage "bullish on
+# Shalimar Paints, 18-20% upside" -- widened 19 Dec to that vocabulary,
+# title+summary). Before lead/page selection, so it cannot print.
 import re as _re
-ADVICE_RE = _re.compile(r"\b(stocks?|shares?|scrips?) to (buy|sell)\b|\b(buy|sell) (call|recommendation)s?\b|\btrading guide\b|\btop (stock )?picks?\b|\bprice targets?\b|\b(accumulate|add on dips)\b|\brecommends? (buying|selling|a buy|a sell)\b", _re.I)
+ADVICE_RE = _re.compile(r"\b(stocks?|shares?|scrips?) to (buy|sell)\b|\b(buy|sell) (call|recommendation)s?\b|\btrading guide\b|\btop (stock )?picks?\b|\bprice targets?\b|\b(accumulate|add on dips)\b|\brecommends? (buying|selling|a buy|a sell)\b|\b(bullish|bearish) on\b|\b\d+(\.\d+)?\s?%?\s*(upside|downside)\b|\b(upside|downside) (potential|of)\b|\btarget price\b|\b(overweight|underweight|outperform|underperform)\b|\bmultibagger\b|\bstock picks?\b|\b(buy|sell|hold) rating\b|\brated (buy|sell|hold)\b|\b(brokerage|broker|analyst)s?\b[^.]{0,40}\b(recommend\w*|bullish|bearish)\b|\bstock recommendations?\b", _re.I)
 _kept = []
 for _i in items:
-    if ADVICE_RE.search(_i.get("title", "")):
+    if ADVICE_RE.search((_i.get("title", "") + " " + (_i.get("summary") or ""))):
         print(f"DROPPED advice headline from paper: {_i['title'][:90]}")
     else:
         _kept.append(_i)
@@ -131,6 +281,7 @@ for _k in range(max(n, 0) + 1):  # replay from Edition 0 so each day is new and 
     _c = [j for j in _pool if _mod(explain[j]) != _last] or _pool
     _j = _c[0]; _pool.remove(_j); _last = _mod(explain[_j]); _seq.append(_j)
 ex = explain[_seq[-1]]
+ex = {**ex, "title": full_form(ex["title"]), "intro": full_form(ex["intro"]), "oneline": full_form(ex["oneline"]), "steps": [[full_form(a), full_form(b)] for a, b in ex["steps"]]}
 if TODAY == DH_DATE:
     ex = next((x for x in explain if x["title"].startswith("Gold as an asset")), ex)
 
@@ -439,8 +590,34 @@ WORDS = [
  ("Nifty 50", "The fifty largest companies on the National Stock Exchange. The most-watched gauge of the Indian market.", "/learn/beginner/module-1.html"),
  ("IPO", "Initial Public Offering: the first time a company sells its shares to the public. That is when it lists on the exchange.", "/learn/beginner/module-1.html"),
 ]
+WORDS += [
+ ("Demat account", "The digital account where your shares are held, like a bank account for shares.", "/learn/beginner/module-1.html"),
+ ("Bull market", "A long rising trend in prices. The bull attacks upward with its horns.", "/learn/beginner/module-1.html"),
+ ("Bear market", "A long falling trend in prices. The bear swipes downward.", "/learn/beginner/module-1.html"),
+ ("Mutual fund", "Many investors' money pooled and invested together by a professional manager.", "/learn/beginner/module-6.html"),
+ ("Index fund", "A fund that copies an index like Nifty 50 instead of picking shares.", "/learn/beginner/module-6.html"),
+ ("NAV (Net Asset Value)", "The per-unit price of a mutual fund, calculated every market day.", "/learn/beginner/module-6.html"),
+ ("EPS (Earnings Per Share)", "A company's profit divided by its number of shares: profit for each share.", "/learn/beginner/module-3.html"),
+ ("ROE (Return on Equity)", "How much profit a company makes from shareholders' money.", "/learn/beginner/module-3.html"),
+ ("Bonus share", "Extra free shares from past profits. More slices, same pizza.", "/learn/beginner/module-2.html"),
+ ("Stock split", "One share becomes many smaller shares; total value stays the same.", "/learn/beginner/module-2.html"),
+ ("52-week high", "The highest price in the last one year. A record, not a promise.", "/learn/beginner/module-4.html"),
+ ("Blue chip", "A large, established company with a long track record. Not risk-free.", "/learn/beginner/module-2.html"),
+ ("Penny stock", "A very low-priced share, usually high-risk and easy to manipulate.", "/learn/beginner/module-6.html"),
+ ("Liquidity", "How easily you can buy or sell without moving the price much.", "/learn/beginner/module-6.html"),
+ ("Volatility", "How sharply prices swing up and down. High volatility, big swings.", "/learn/beginner/module-6.html"),
+ ("Inflation", "Prices rising over time, so the same money buys less.", "/learn/beginner/module-5.html"),
+ ("Repo rate", "The rate at which RBI (Reserve Bank of India) lends to banks. It steers all loan rates.", "/learn/beginner/module-5.html"),
+ ("Fiscal deficit", "When the government spends more than it earns in a year.", "/learn/beginner/module-5.html"),
+ ("Face value", "The original value printed on a share. It is not the market price.", "/learn/beginner/module-2.html"),
+ ("Dividend yield", "Yearly dividend divided by share price, shown as a percentage.", "/learn/beginner/module-3.html"),
+ ("Delivery trade", "Buying shares to keep them in your Demat account, not same-day trading.", "/learn/beginner/module-1.html"),
+ ("Intraday", "Buying and selling within the same day. Risky for beginners.", "/learn/beginner/module-1.html"),
+ ("Stop loss", "A pre-set price to exit and limit a loss. A seatbelt, not a strategy.", "/learn/beginner/module-6.html"),
+ ("Portfolio", "Everything you own together: shares, funds, gold, cash.", "/learn/beginner/module-6.html"),
+]
 def filler(off=0):
-    t, d, u = WORDS[(n + off) % len(WORDS)]
+    t, d, u = WORDS[(n + off) % len(WORDS)]; t, d = full_form(t), full_form(d)
     return (f'<article class="sty fill"><small class="tag">SPROUT\u2019S MARKET WORD</small><h3>{e(t)}</h3>'
             f'<p class="s-lg">{e(d)}</p><p class="src"><a href="{e(u)}">Learn \u2192</a></p></article>')
 pages.append(page(2, "MARKETS", "Markets", stories((eq[1:5] or eq[:1])) + quiz(0), "Markets"))
@@ -453,9 +630,9 @@ steps = "".join(f'<div class="st"><span>{k+1}</span><div><h3>{e(s[0])}</h3><p>{e
 if FW:
     pages.append(page(5, "FED WEEK · EK DIN KE LIYE", "Fed Week: poora hafta, ek jagah", FW_BODY, "Fed Week"))
 pages.append(page(SL_P, "SPROUT’S LESSON", e(ex["title"]),
-    f'<div class="xwrap"><div class="xl"><p class="lead">{e(ex["intro"])}</p><p class="why one"><b>THE ONE-LINE VERSION</b> {e(ex["oneline"])}</p><a class="share cta9" href="{e(ex.get("learn", "/pages/learn.html"))}">Learn this properly, free →</a> <a class="share" style="margin-top:.9rem" href="{wa}" rel="noopener">Share this paper on WhatsApp</a></div><div class="xr">{steps}</div></div>', "Sprout’s Lesson"))
+    f'<div class="xwrap"><div class="xl"><p class="lead">{e(ex["intro"])}</p>{sprout_diagram(ex)}<p class="why one"><b>THE ONE-LINE VERSION</b> {e(ex["oneline"])}</p><a class="share cta9" href="{e(ex.get("learn", "/pages/learn.html"))}">Learn this properly, free →</a> <a class="share" style="margin-top:.9rem" href="{wa}" rel="noopener">Share this paper on WhatsApp</a></div><div class="xr">{steps}</div></div>', "Sprout’s Lesson"))
 
-CSS = open(f"{R}/scripts/edition.css").read() + open(f"{R}/scripts/edition-desk.css").read() + open(f"{R}/scripts/tools.css").read() + open(f"{R}/scripts/mobile.css").read() + open(f"{R}/scripts/quiz.css").read() + (DH_CSS if TODAY == DH_DATE else "") + (DW_CSS if TODAY == DW_DATE else "") + (FW_CSS if FW else "")
+CSS = open(f"{R}/scripts/edition.css").read() + open(f"{R}/scripts/edition-desk.css").read() + open(f"{R}/scripts/tools.css").read() + open(f"{R}/scripts/mobile.css").read() + open(f"{R}/scripts/quiz.css").read() + (DH_CSS if TODAY == DH_DATE else "") + (DW_CSS if TODAY == DW_DATE else "") + (FW_CSS if FW else "") + SPROUT_CSS
 titles = ["Front Page", "Markets", "India & Economy", "Commodities & World", "Sprout’s Lesson"]
 if FW:
     titles.insert(4, "Fed Week")
