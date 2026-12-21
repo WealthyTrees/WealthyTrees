@@ -1,117 +1,94 @@
 {
- "date": "Monday, 21 December 2026",
+ "date": "Tuesday, 22 December 2026",
  "ticker": [
   {
-   "name": "GOLD $/oz",
-   "value": "3,678",
-   "change": -1.52
-  },
-  {
-   "name": "CRUDE WTI",
-   "value": "$81.2",
-   "change": -0.32
-  },
-  {
-   "name": "USD/INR",
-   "value": "92.30",
-   "change": 0.22
-  },
-  {
    "name": "S&P 500",
-   "value": "7,301",
-   "change": 1.46
+   "value": "7,349",
+   "change": 0.66
   },
   {
    "name": "NASDAQ",
-   "value": "24,888",
-   "change": 1.92
+   "value": "25,017",
+   "change": 0.52
   },
   {
    "name": "DOW",
-   "value": "49,575",
-   "change": 1.23
+   "value": "49,800",
+   "change": 0.45
   }
  ],
  "items": [
   {
-   "category": "Economy",
-   "title": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT",
-   "summary": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week  TradingView",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQ05fSVV5UFJGSnRYSWZ1VU5LLU1zNkNYNVRvZC1xeUpEUzZ3NHdwQkdWLTNTel9EYlhRSlpfdjRRNzdKVFY0d1N5dlF5bDlDRzV2cXJtYnJRM290ZWNya2RNOTl0WExNczhZdUdpeEVyWTZBMDhlaFhYN2hlUklDajg5TVFnUE8tSVRneHRWblMxZk9OWmtXNWVnQkpiTDZsdlFBTXBHZ044QTFZNl8wUi1jenVnUWZsNFJzdlR0N05Dc0V1VUFiMWtRQ0ZhMENmZ0xHRG9id21rMnBHYnd6VjAwR2NtX19TckJYSkJLdlJrVEIyd0lQQ3hYcWhFejRWRDdBSzBnRjVYOUhkX3hHNkVVZXdwcGxWOHc?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "AI Investment Slowdown Reshapes US Interest Rate Outlook",
-   "summary": "AI Investment Slowdown Reshapes US Interest Rate Outlook  cwibc.co.id",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "cwibc.co.id",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2ZVpOTWRhN19LOXU4djNOMWJzV3ZYdTV4NlJGUVJHUVJMc0ppVTlzdXJhYzdKNDdyTE5mMElDR3hXaVBYYlRRMG5Fczd1U0o3T3hSSnRZQWtGQWpWZVJ0OEE4a3Z2QzRmVGc?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "India bonds tread water; oil rally keeps traders wary",
-   "summary": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking…",
-   "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Sensex falls 377 points, Nifty slips 166 amid crude oil, cybersecurity concerns",
-   "summary": "Sensex falls 377 points, Nifty slips 166 amid crude oil, cybersecurity concerns  Telegraph India",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "Telegraph India",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVdZY214Q3RxMzdhcVhaVk5QbzFIc2phaWdpcF9Nd0pUUWJLOXRPVUc0b3huSTd1aVlsRi16MVAtSjdob3pjOFRoeGE0VTh1MkdGdEtoU0Z6aDNCQ3pTVFBWalU5cFNQTWtaaEt4WHZsakFLY1ZlQ1BmQkJpT25HaXlpT19HejdKUkVQc01fUGpsY1hiQW1xUEppbVM1QXphTmVSM3ZTR1dici1ydjEzVWV1eWdMNGNqSW41dDhOU3g1Y25xTmNMbNIBzgFBVV95cUxQeHdIZnNnd244TWVQRE1hdzRiOTNGVVBIQ1ZUeDcwdmRjMUtEWW5ZNXYzTTZQektNR3MtLWRuTUVIVHJjUFBSbTVOOXJoR0lkc0wyUk5CdmFhN29rODNkYno2bExaWWpmZzR0YzJ1VlRqaUplQlg1bWJUTmVJQlhoV0pJZ1BMek8tYlNEQUJUUmJ5ZGh1VVgtUHNwYS1CdzVyTEVZUklvT1hGNjVoV096MkNaakF0QTF5QVJIZlp3TEh0bjd5R2R3LWxrSi1WZw?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in",
-   "summary": "Anthropic shares fell 2% ahead of joining the Nasdaq 100, where the AI company is expected to attract significant passive investment. The inclusion comes as more than 1.3 billion shares are set to…",
-   "why": "When Wall Street moves, world markets notice.",
+   "category": "Equity",
+   "title": "Nifty Bank Slumps Over 1,000 Points as State-Run Lenders Slide",
+   "summary": "Indian banking stocks witnessed aggressive selling during the trading session, dragging the Nifty Bank index down by 1.57 percent to 62,906 points. The sharp decline of roughly 1,000 points marked the gauge's steepest single-day slump in four weeks, with public sector banks suffering the deepest cuts. Market participants reacted to reports suggesting a potential increase in foreign investment caps for the sector. This unexpected regulatory development prompted traders to recalibrate existing exposure across major financial institutions.",
+   "why": "Banking institutions form the largest weighting in benchmark indices, meaning sharp sectoral sell-offs typically amplify broader market volatility.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html"
-  },
-  {
-   "category": "US Markets",
-   "title": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
-   "summary": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
-   "why": "US trading often leads the next morning in India.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNa2NYTUctVkxuNmxwOU9HeXNEQnFDVGJQZzlZQml1QTBKSmRlajhJSEpkQ1hmTVdWb1VIQXRuUk9RR1NIME5ZeGE4VGNELWsxUXlkSnJCUjBSUTlTeklSZXlDSWktdlF2LVBMZk5TVU5xWDAxQmdOYUYxbXZEMER1bVdNOFhWbnRZU1E1VnVkTzBDbWhzSkRNbVRJbzd3czV3QTdlZ3VmOW1uUXVJdjNyd0dwbTB6MGd3ZHdLZ05rWG00bS01WUM2bTR5V1hQMW9PWk9PWENxN1Z6R29NVndlQXcyOHk1VmsxSlg4cDRHYTV0b0JyMTZraDN3QWg0NW92eEhQdNIBigJBVV95cUxPRGhGMUl2Mi1mZnkxdXQ5X2RXVnpIa0N1dTZKbGktSGJrZ0NGRk5RTU00Q0lzSGFyS0tDX3ZVVkgzU3g2Z0ZBeDVwNU1oYkpKWXM3NVFCWXdJa19NZnItN1NINkxvZkZXbHpDb3gzOWYwS2YtS1M5cFNBVkNUOHU0bkJxdUtWZTE0RGs2Nk5zZk1YNFNFOWZqREhyMnNIU2NuU0hkeWVjVG9xaEJ6LUY0YXBTM2lxdHl3T1NTeVY5czItejRRVndPLWhXa3psalJpbVhCYnh6TjFuVnBLdHNKZlR2Q3NRQ3IzQzVhOXFZTERid1l1UFlkTHpCSDFRXzBiNTk1TEZ1Z2g0UQ?oc=5"
+   "url": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html"
   },
   {
    "category": "Equity",
-   "title": "US Stock Market Live: US stocks rise as megacap rally offsets chip",
-   "summary": "US Stock Market Live: US stocks rise as megacap rally offsets chip weakness",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "6 IPOs to open for subscription this week to collectively raise Rs",
-   "summary": "Six IPOs across the mainboard and SME segments are set to open this week, collectively aiming to raise Rs 4,089 crore. Check issue dates, sizes and price bands.",
-   "why": "A company's share price reacts to its own news first.",
+   "title": "Primary Market Heats Up With Six Initial Offerings Worth Thousands of Crores",
+   "summary": "India's primary market is gearing up for a busy week as six companies prepare to launch public share sales across mainboard and small enterprise platforms. These issuers plan to raise an aggregate sum of 4,089 crore rupees from retail and institutional participants. The slate features issues spanning varied ticket sizes, price ranges, and subscription schedules. The heavy pipeline reflects ongoing corporate appetite to tap domestic savings for operational expansion and capital requirements.",
+   "why": "Tracking primary issuances helps beginners assess market liquidity and corporate fund-raising activity across diverse industry segments.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
   },
   {
    "category": "Equity",
-   "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up",
-   "summary": "Seven BSE 200 stocks touched fresh 52-week lows on Monday as the Sensex plunged 377 points to 83,277. Ambuja Cements, Patanjali Foods, Suzlon Energy and Waaree Energies were among stocks facing…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms"
+   "title": "Carlsberg India Finalizes Allotment After Massive Institutional Subscription",
+   "summary": "Carlsberg India prepared for its primary share allotment on December 22 following overwhelming demand for its 3,672-crore rupee public offering. The issue achieved an overall subscription rate of 64.76 times by the close of the bidding period. Qualified institutional buyers showed extraordinary enthusiasm, bidding 178 times their reserved portion. The company is now scheduled to make its formal trading debut on domestic stock exchanges on December 24.",
+   "why": "Heavy institutional bidding in large public offerings demonstrates strong appetite from professional asset managers and pension funds.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html"
   },
   {
-   "category": "Equity",
-   "title": "General Mills Stock: Is the worst behind? Analysts see value despite four",
-   "summary": "General Mills shares are down about 35% year-to-date, heading for a fourth straight annual decline as falling sales volumes, input-cost inflation and margin pressure weigh.",
-   "why": "Share prices move on news like this.",
+   "category": "Commodity",
+   "title": "Brent Crude Remains Above Ninety Dollars Amid Ongoing Regional Conflicts",
+   "summary": "International oil benchmarks maintained elevated positions, with Brent crude holding firmly above the 90-dollar per barrel threshold. Recent regional strikes and geopolitical disturbances fueled supply apprehensions, keeping energy prices strong across international commodity exchanges. Higher fuel prices simultaneously exerted pressure on Indian debt markets, keeping domestic sovereign bond yields confined within a narrow trading range. Market participants also remained cautious while assessing recent policy meeting records published by the central bank.",
+   "why": "Because India relies heavily on imported crude oil, elevated energy rates elevate import expenses and create inflationary challenges for domestic manufacturing and transport sectors.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms"
+  },
+  {
+   "category": "Economy",
+   "title": "Indian Rupee Weakens Four Paise to Settle Near Record Lows",
+   "summary": "The Indian rupee softened by four paise against the American greenback, finishing Monday's trading session at 92.42. This depreciation represented the currency's fourth consecutive day in negative territory. Downward momentum stemmed from robust international dollar strength, persistently elevated crude oil prices, and subdued sentiment in domestic equity markets. Even though ongoing foreign institutional inflows provided minor support during the day, they were insufficient to prevent the domestic currency from retreating.",
+   "why": "A declining home currency increases the price of imported goods like machinery and petroleum, while potentially benefiting local exporters.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms"
+  },
+  {
+   "category": "Economy",
+   "title": "Reserve Bank Conducts Twenty-Eight Day Liquidity Infusion Auction",
+   "summary": "The Reserve Bank of India carried out a 28-day Variable Rate Repo auction to manage liquidity within the financial system. Against a notified borrowing amount of 1,00,000 crore rupees, commercial lenders submitted bids totaling 81,949 crore rupees. The auction mechanism allows commercial banks to borrow short-term funds from the monetary authority against government securities. This operation demonstrates the central bank's active engagement in balancing cash supply to ensure stability across overnight money markets.",
+   "why": "Variable rate repo auctions are vital tools used by the central bank to calibrate cash availability and stabilize short-term borrowing costs for banks.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227"
+  },
+  {
+   "category": "Economy",
+   "title": "India Retail Inflation Stood at Over Six Percent in November",
+   "summary": "Official statistics revealed that India's retail inflation was 6.17 percent in November, touching a 25-month high. The upward movement was driven by rising costs across staple food baskets, household dining, and transportation services. These higher price tags exerted measurable pressure on daily domestic budgets across the country. The figure surpassed the central bank's medium-term tolerance band, keeping monetary policymakers attentive to persistent price pressures.",
+   "why": "Retail price indexes highlight changes in everyday living costs, which directly influence central bank interest rate decisions and loan borrowing charges.",
+   "source": "PUNE PULSE",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdzdJSmZsUnZDVW13REFRQ1lmTFpGVXdzWkZ3dmcya00tbWg2ZHVMSkNkVmt1Y0VNSUlCWEZxTGFuS1p5VEY1a2o0YW1wdDlSMTF4MWhVd2VCMTdQZ2J0T1Itc01OVmRBc2NRVEUxa0NmN3l5YVRkSU4xUkpPQVVOZEJkRXd2ZEZUYTA5WFFsRnI4cHJRT3Y4VDBKTGNXUXozbUJtbms1aHE1RFJxMkxoeWJ0YTE5ZlFSQTBObFFYMXV5ZTY3MFQyQnVFMFRUWjh4UHR2OTNHSk90NUlGU0xTZGItVDhPUmpKVkFwN2xtNW1SbEVSSHVHSFFKeWE?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Anthropic Fluctuates Ahead of Scheduled Entry Into the Nasdaq Index",
+   "summary": "Artificial intelligence developer Anthropic experienced volatile trading, falling two percent during premarket activity ahead of its inclusion in the Nasdaq 100 index. Despite the brief morning pullback, the company's valuation remains 87 percent higher than its initial public offering price. The entry into the key benchmark is slated to trigger substantial mandatory capital inflows from passive index-tracking funds. However, market attention also centered on the impending release of more than 1.3 billion shares.",
+   "why": "Inclusion in major benchmark indexes compels passive index funds to acquire shares, which can temporarily drive up trading volume and price volatility.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street Advances for Fourth Day Powered by Megacap Technology",
+   "summary": "Major United States stock benchmarks pointed higher, attempting to secure a fourth consecutive session of positive trading. Large technology giants spearheaded the morning advance, with Alphabet and Meta registering prominent gains that boosted overall market sentiment. This momentum in large-capitalization companies helped counter softer performance in other segments, including semiconductor manufacturers. Investors continued balancing enthusiasm for artificial intelligence advancements against lingering concerns regarding inflation and the path of interest rates.",
+   "why": "Because mega-cap technology corporations hold enormous weight in American indexes, their individual performance often dictates the broader direction of global equity markets.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5"
   }
  ]
 }
