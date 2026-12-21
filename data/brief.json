@@ -2,16 +2,6 @@
  "date": "Monday, 21 December 2026",
  "ticker": [
   {
-   "name": "NIFTY 50",
-   "value": "25,729",
-   "change": 0.27
-  },
-  {
-   "name": "SENSEX",
-   "value": "83,654",
-   "change": 0.08
-  },
-  {
    "name": "GOLD $/oz",
    "value": "3,678",
    "change": -1.52
@@ -44,68 +34,84 @@
  ],
  "items": [
   {
-   "category": "Equity",
-   "title": "Domestic Indices Slide as Oil Prices Surge and Stocks Drop",
-   "summary": "Benchmark indices opened lower on Monday, with the Sensex falling over 300 points and the Nifty 50 dropping below the 25,650 level during early trading hours. The downward momentum was largely driven by rising crude oil prices, which climbed past ninety dollars per barrel and weighed heavily on investor sentiment. Broad-based selling pressure across multiple sectors contributed to the negative start for the domestic equity markets at the beginning of the week.",
-   "why": "Rising crude oil costs increase import bills for India, impacting macroeconomic stability and squeezing corporate profit margins.",
-   "source": "Kotak Neo",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVTV5Qjdkc2I5SnV4Sm84MElHbml2aFoyLUxTbjFza0dGMkZXZmhnd0d6ZC1uN0tYUW4taE0xY2dLYXZMX1AzYWtFSW9XT0phS3hMNl9hdXpHZXdoalF1eGJZT1NOeHF2WDBJWGNSOGEtdUNBQ2QxWkE0RUVaZjJwWHZmeENNTngxcDNtZTlsRjlOcnBlallMY1J1UTFUS1ppcHdMclVqS2ltVkR5LVMxdlZtVldZRXZsdi1CWXZ0eEh0Y2QyU2FDYXFOcHpxN1FNRUV5cF9uVl8zdw?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Adani Enterprises Shares Plunge Following Large Block Deal",
-   "summary": "Adani Enterprises shares dropped by up to nine percent in Monday's trading session following a substantial block deal. The sharp decline quickly became a primary driver of the broader market downturn, dragging down major indices alongside it. Furthermore, the transaction sparked widespread speculation in the financial community regarding a potential stake sale by prominent institutional investor GQG Partners.",
-   "why": "Large block transactions in index heavyweight stocks can trigger sudden market volatility and prompt shifts in investor positioning.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-shares-tanks-up-to-9-after-large-block-deal-did-gqg-partners-pare-stake-buy-sell-or-hold-advice-11797827798742.html"
-  },
-  {
-   "category": "Equity",
-   "title": "HAL Shares Rally Seven Percent on Tejas Mk1A Clearance",
-   "summary": "Hindustan Aeronautics Limited shares jumped seven percent following reports that the Tejas Mk1A aircraft has been cleared for induction by the Indian Air Force. The locally manufactured fighter jet makes up nearly half of the defense enterprise's total order book. Market analysts view the official clearance as a major catalyst that could trigger a re-rating of the stock valuation.",
-   "why": "Milestone clearances and large order books validate execution capabilities and long-term revenue visibility for defense manufacturers.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/hal-shares-skyrocket-7-jefferies-sees-25-more-returns-says-tejas-mk1a-iaf-induction-key-re-rating-trigger-for-stock-11797827568872.html"
+   "category": "Economy",
+   "title": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT",
+   "summary": "Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week  TradingView",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQ05fSVV5UFJGSnRYSWZ1VU5LLU1zNkNYNVRvZC1xeUpEUzZ3NHdwQkdWLTNTel9EYlhRSlpfdjRRNzdKVFY0d1N5dlF5bDlDRzV2cXJtYnJRM290ZWNya2RNOTl0WExNczhZdUdpeEVyWTZBMDhlaFhYN2hlUklDajg5TVFnUE8tSVRneHRWblMxZk9OWmtXNWVnQkpiTDZsdlFBTXBHZ044QTFZNl8wUi1jenVnUWZsNFJzdlR0N05Dc0V1VUFiMWtRQ0ZhMENmZ0xHRG9id21rMnBHYnd6VjAwR2NtX19TckJYSkJLdlJrVEIyd0lQQ3hYcWhFejRWRDdBSzBnRjVYOUhkX3hHNkVVZXdwcGxWOHc?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Rupee Gains Fourteen Paise Against US Dollar in Early Trade",
-   "summary": "The Indian rupee appreciated by fourteen paise to reach 92.24 against the US dollar during early Monday trading. This recovery was supported by incoming financial flows despite persistent headwinds from elevated global crude prices and a robust greenback. Market participants continue to monitor currency movements amid expectations regarding future monetary policy adjustments from the Federal Reserve.",
-   "why": "Exchange rate fluctuations directly influence import costs, domestic inflation, and the profitability of companies with foreign debt.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms"
+   "title": "AI Investment Slowdown Reshapes US Interest Rate Outlook",
+   "summary": "AI Investment Slowdown Reshapes US Interest Rate Outlook  cwibc.co.id",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2ZVpOTWRhN19LOXU4djNOMWJzV3ZYdTV4NlJGUVJHUVJMc0ppVTlzdXJhYzdKNDdyTE5mMElDR3hXaVBYYlRRMG5Fczd1U0o3T3hSSnRZQWtGQWpWZVJ0OEE4a3Z2QzRmVGc?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Gold and Silver Recover as Dollar Retreats Ahead of US Data",
-   "summary": "Precious metals experienced gains as the US dollar retreated from recent highs ahead of upcoming domestic inflation statistics. Investors are closely watching incoming economic data to gauge the future trajectory of central bank interest rate decisions. Both commodities pared some of their earlier weekly losses as currency adjustments provided a supportive environment for bullion prices.",
-   "why": "Gold and silver often move inversely to the US dollar and serve as traditional hedges against macroeconomic uncertainty.",
+   "title": "India bonds tread water; oil rally keeps traders wary",
+   "summary": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking…",
+   "why": "Energy and metal prices move first, and the rest follows.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms"
   },
   {
-   "category": "Economy",
-   "title": "Reserve Bank of India Conducts Twenty-Eight Day VRR Auction",
-   "summary": "The central bank executed a twenty-eight-day Variable Rate Repo auction on Monday to manage systemic liquidity conditions. Against a notified amount of one lakh crore rupees, the institution received total bids amounting to roughly 81,949 crore rupees. These regular liquidity operations help regulate short-term funding availability across the domestic financial system.",
-   "why": "Variable Rate Repo auctions allow central banks to fine-tune banking liquidity and anchor short-term interest rates.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227"
-  },
-  {
-   "category": "US Markets",
-   "title": "Nvidia Shares Jump as Jensen Huang Resumes CEO Role",
-   "summary": "Artificial intelligence chipmaker Nvidia saw its share price rise 12.50 percent over a one-month period following the reinstatement of Jensen Huang as chief executive officer. The stock recovered from $125.53 to $141.22 per share amid renewed market confidence in the leadership transition. Technology investors continue to evaluate the sustainability of the recent rally across semiconductor equities.",
-   "why": "Leadership continuity in dominant technology firms directly influences sector-wide investor sentiment and index performance.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/nvidia-share-price-ai-stock-jumps-12-50-after-reinstatement-of-jensen-huang-as-company-ceo-will-rally-continue-11797824580822.html"
+   "category": "Commodity",
+   "title": "Sensex falls 377 points, Nifty slips 166 amid crude oil, cybersecurity concerns",
+   "summary": "Sensex falls 377 points, Nifty slips 166 amid crude oil, cybersecurity concerns  Telegraph India",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVdZY214Q3RxMzdhcVhaVk5QbzFIc2phaWdpcF9Nd0pUUWJLOXRPVUc0b3huSTd1aVlsRi16MVAtSjdob3pjOFRoeGE0VTh1MkdGdEtoU0Z6aDNCQ3pTVFBWalU5cFNQTWtaaEt4WHZsakFLY1ZlQ1BmQkJpT25HaXlpT19HejdKUkVQc01fUGpsY1hiQW1xUEppbVM1QXphTmVSM3ZTR1dici1ydjEzVWV1eWdMNGNqSW41dDhOU3g1Y25xTmNMbNIBzgFBVV95cUxQeHdIZnNnd244TWVQRE1hdzRiOTNGVVBIQ1ZUeDcwdmRjMUtEWW5ZNXYzTTZQektNR3MtLWRuTUVIVHJjUFBSbTVOOXJoR0lkc0wyUk5CdmFhN29rODNkYno2bExaWWpmZzR0YzJ1VlRqaUplQlg1bWJUTmVJQlhoV0pJZ1BMek8tYlNEQUJUUmJ5ZGh1VVgtUHNwYS1CdzVyTEVZUklvT1hGNjVoV096MkNaakF0QTF5QVJIZlp3TEh0bjd5R2R3LWxrSi1WZw?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "US Senate Approves AI Chip Export Controls Affecting Tech Giants",
-   "summary": "Major technology stocks including Nvidia, Advanced Micro Devices, and Broadcom drew intense focus following a significant legislative development over the weekend. The US Senate formally approved new artificial intelligence chip export control bills, creating fresh regulatory parameters for cross-border semiconductor trade. Market analysts are assessing the potential operational impact these legislative measures may impose on global supply chains.",
-   "why": "Regulatory and export restrictions redefine revenue growth prospects and geographical expansion strategies for global technology enterprises.",
+   "title": "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in",
+   "summary": "Anthropic shares fell 2% ahead of joining the Nasdaq 100, where the AI company is expected to attract significant passive investment. The inclusion comes as more than 1.3 billion shares are set to…",
+   "why": "When Wall Street moves, world markets notice.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-amd-in-focus-as-us-senate-clears-ai-chip-export-control-bills-what-it-means-for-ai-stocks-11797819183259.html"
+   "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
+   "summary": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
+   "why": "US trading often leads the next morning in India.",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNa2NYTUctVkxuNmxwOU9HeXNEQnFDVGJQZzlZQml1QTBKSmRlajhJSEpkQ1hmTVdWb1VIQXRuUk9RR1NIME5ZeGE4VGNELWsxUXlkSnJCUjBSUTlTeklSZXlDSWktdlF2LVBMZk5TVU5xWDAxQmdOYUYxbXZEMER1bVdNOFhWbnRZU1E1VnVkTzBDbWhzSkRNbVRJbzd3czV3QTdlZ3VmOW1uUXVJdjNyd0dwbTB6MGd3ZHdLZ05rWG00bS01WUM2bTR5V1hQMW9PWk9PWENxN1Z6R29NVndlQXcyOHk1VmsxSlg4cDRHYTV0b0JyMTZraDN3QWg0NW92eEhQdNIBigJBVV95cUxPRGhGMUl2Mi1mZnkxdXQ5X2RXVnpIa0N1dTZKbGktSGJrZ0NGRk5RTU00Q0lzSGFyS0tDX3ZVVkgzU3g2Z0ZBeDVwNU1oYkpKWXM3NVFCWXdJa19NZnItN1NINkxvZkZXbHpDb3gzOWYwS2YtS1M5cFNBVkNUOHU0bkJxdUtWZTE0RGs2Nk5zZk1YNFNFOWZqREhyMnNIU2NuU0hkeWVjVG9xaEJ6LUY0YXBTM2lxdHl3T1NTeVY5czItejRRVndPLWhXa3psalJpbVhCYnh6TjFuVnBLdHNKZlR2Q3NRQ3IzQzVhOXFZTERid1l1UFlkTHpCSDFRXzBiNTk1TEZ1Z2g0UQ?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "US Stock Market Live: US stocks rise as megacap rally offsets chip",
+   "summary": "US Stock Market Live: US stocks rise as megacap rally offsets chip weakness",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "6 IPOs to open for subscription this week to collectively raise Rs",
+   "summary": "Six IPOs across the mainboard and SME segments are set to open this week, collectively aiming to raise Rs 4,089 crore. Check issue dates, sizes and price bands.",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up",
+   "summary": "Seven BSE 200 stocks touched fresh 52-week lows on Monday as the Sensex plunged 377 points to 83,277. Ambuja Cements, Patanjali Foods, Suzlon Energy and Waaree Energies were among stocks facing…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "General Mills Stock: Is the worst behind? Analysts see value despite four",
+   "summary": "General Mills shares are down about 35% year-to-date, heading for a fourth straight annual decline as falling sales volumes, input-cost inflation and margin pressure weigh.",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms"
   }
  ]
 }
