@@ -2,16 +2,6 @@
  "date": "Tuesday, 22 December 2026",
  "ticker": [
   {
-   "name": "NIFTY 50",
-   "value": "25,563",
-   "change": -0.65
-  },
-  {
-   "name": "SENSEX",
-   "value": "83,278",
-   "change": -0.45
-  },
-  {
    "name": "GOLD $/oz",
    "value": "3,636",
    "change": -1.14
@@ -44,68 +34,84 @@
  ],
  "items": [
   {
-   "category": "Equity",
-   "title": "Indian benchmark indices record sharp losses led by banking and metal sectors",
-   "summary": "Domestic equity benchmarks faced heavy selling pressure, causing the Sensex to shed 1,484 points and the Nifty to drop below the 2,400 mark. The downturn was broadly driven by sharp declines in heavyweight banking and metal stocks. Market participants reacted to a combination of weak global cues and profit booking following recent sessions.",
-   "why": "Broad market selloffs reflect sudden shifts in investor sentiment and institutional capital outflows, impacting overall portfolio valuations across major sectors.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWks5WDVwWE9ULWNmYVItRHFralBSMTNFeEFBWXlTaFNBWnUxVkxPQnVQUTgzTlVEOE5hSzF5OUhTR1ozblZIUndqZXRCcWxJN05nd1NocTZmMVFKZGZ3emRkSXoteTlrMVB3b2FWNUpkRkc0VTRPcUZnc05ZV1o0VnR0QUdXWGJPcl8zYlBJQ1cyT2VaX19GNmZkNVpiMmxSb09hdC1hcUcwLWNMLUhQZl9rblZBX01H?oc=5"
-  },
-  {
    "category": "Economy",
-   "title": "Indian rupee weakens against the US dollar amid rising crude prices",
-   "summary": "The domestic currency depreciated by 14 paise to trade at 92.54 against the US dollar in early sessions. This downward movement was triggered by softening domestic equities, a resilient dollar index standing at 106.27, and crude oil prices hovering near USD 90 per barrel. Higher import costs for energy typically exert pressure on local currency valuations.",
-   "why": "Currency exchange rates directly influence import costs, domestic inflation levels, and foreign institutional investor returns within emerging markets.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Capri Global shares fall despite large institutional fundraising move",
-   "summary": "Shares of Capri Global Capital experienced a sharp downward correction, dropping 15.4% over a two-session span. This decline occurred despite the company successfully raising ₹3,500 crore through a Qualified Institutional Placement. Investor sentiment was dampened by growing scrutiny and apprehension surrounding gold-backed lending risks amid fluctuations in bullion prices.",
-   "why": "Large capital raises can sometimes fail to offset sector-specific regulatory or asset-quality concerns in the minds of public shareholders.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/capri-global-capital-shares-plunge-15-in-2-sessions-gold-loan-jitters-overshadow-3-500-crore-qip-fundraising-buy-11797920874124.html"
-  },
-  {
-   "category": "Economy",
-   "title": "Government bonds stabilize following recent fiscal supply worries",
-   "summary": "Indian sovereign debt prices found temporary footing after fiscal supply concerns triggered a notable selloff in the preceding session. Government securities steadied as traders digested borrowing schedules, though caution persisted regarding future debt issuance targets. Yields remain a primary focal point for participants assessing government borrowing costs.",
-   "why": "Sovereign bond yields serve as the benchmark for borrowing costs across the broader economy, influencing corporate debt pricing and banking sector portfolios.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Acko submits draft papers for an initial public offering",
-   "summary": "Digital insurer Acko has officially filed preliminary documents to launch an initial public offering on the BSE and NSE, targeting an early 2027 listing. The proposed public issue aims to raise 12.5 billion rupees through a combination of fresh equity issuance and secondary share sales. This move adds to the growing pipeline of technology-backed financial firms entering public markets.",
-   "why": "Initial public offerings provide companies with public capital for expansion while offering retail and institutional investors direct ownership stakes.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street extends winning streak driven by major technology shares",
-   "summary": "US equity markets closed higher for the fourth consecutive session, marking a strong pre-holiday recovery. Major indices climbed as heavyweights such as Alphabet and Meta posted solid gains, lifting investor sentiment. Analysts noted that this advance represents one of the strongest multi-day rallies observed in recent months.",
-   "why": "Movements in US mega-cap technology stocks frequently set the directional tone for global equity sentiment, including emerging market technology flows.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "US dollar holds steady ahead of upcoming inflation announcements",
-   "summary": "The US dollar maintained its ground in foreign exchange markets as traders awaited crucial inflation metrics and Federal Reserve commentary. Market participants monitored upcoming economic releases to gauge the central bank's future interest rate trajectory. Sustained strength in the dollar reflects ongoing evaluations of US economic resilience.",
-   "why": "Global currency valuations and US inflation data dictate capital flows between developing economies and dollar-denominated assets.",
+   "title": "Five challenges facing global central banks in 2027: Iran war inflation, AI",
+   "summary": "Five challenges facing global central banks in 2027: Iran war inflation, AI risks and political pressure  The Economic Times",
+   "why": "Policy and economic news shape rates and the rupee.",
    "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVEZDUXplcmg4cl9saUs4TTV0ZEhoLTNmLVp4cDhWUFc5VHRzbFRwVGstY0c0V21mTFAzczUteWVUdFh4bjFicnBrdmxWWmRuX1hGM2Rhc0Y1Mk9pZVItbWF4UHAtZDQ3NkQyaUo1RDR0UThrUFR3aVdJM0tUdzdSOXBHeGR6ZzFNYXE5WVcyRF9BRE9mZnR2RzZQb3NCVHJiaGw5ak1yaHRkRjhmNGowTlNyRzh4QzNOWmt0ZjNOSXhiVXlqXzVMeDIyYm_SAdIBQVVfeXFMTlgzQy1iRlUxdE5tUWhQMUNiQmN2a1Nvd0RuYnh6YTVhUkQ4WE1KNEtnbnVlMjAxamZ0Uk1ZOW5oTXlINHZRWjAwLXBSSWM5REluNFFfWUhBY0pmRWlLU2s2REprb1ZLVlVWdkhZMGxkU0ZtaXdDT3YwcmU3X0JaVjFZWHJmM3FFdC1YaDNGOF9NYmZYbzd6d0dKMUZLZEhDXzZmNUE2Y1laYW42U0dkZ25MaTRnY1N0Vm9tckcwUFJiTG1hWG40UEtjVU5kTl9xMUlR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVC1SN3FYeDdZa2tVeVBJQm1RNmFranJZTFY2dHE2VVc1dk44Ukd5cWhpbnFGempJcE9NdTBGNmVRRW1POHUtMEhGQ0U0RkdzNk1iY2IxcFNYT20tU0RRLXVxdHF1Z05MUV9fdUNNbXgycjNXSVdVeUNBVjNYVHR0R0lsSkNyUUlqcFp6a1BiNzVBbzZVekdrRmtmaWc5V1FHUHJ0dWF0OXJXN3VmRWRqdTJUeF9rdDVHRHpaZkVaVm43aWtVX2E1N3Y5S0stb0Y3U21HbVc5MHlUYmY1WDI0Z0JPVXFRdEU0UVdTNlVEbTFZS2w1RWtmMnVoLWdkTzRLQ1RMZXpEQ0tGYVXSAZACQVVfeXFMTVM0NFdzVEVEeDZLaHJGajBXV1lHSU5KM0dtanNNb0lud1l0eENiQnV1XzMzY3VtR2tobnR1NzZJVzMyWFZEdnk1aUlxcmowMnp4YmFQblkzemh5QW9nal95M0FRTWd3MmhqLUF4STJQdHllR1BmeEU0dzdBWVRTTWtTVnNfUkpTTkRfOVBDRXFTUlJTNnU0OFRJdGlOUkFFeEV3OXhteXNYRXN6OW9yeVY0MWtCV0dyMjlRUGNqMTlKWHl1SmdZSjRfQkdDVnI0OE9qNEI2aW9taWZFRmlhRlFhd1ZEeVpOdXFrUlk3bV82Y3dQbzhOQ1luXy03ZVZ0Q2RkWnRMTmxISjFQbEFRWDk?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "How US Interest Rates Affect Emerging Markets And The Gulf",
+   "summary": "How US Interest Rates Affect Emerging Markets And The Gulf  Forbes Middle East",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "Forbes Middle East",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGxXY1pCYVEwV19mVHlkcTcyd2ZkSGI5UVVLZGN2T3poaUFyUTEzckNnVGRjODE2b1hTOEhaNnlLUG92YV9CUmV6bWxLRVlGc2wyT2tzUmQtcS05NHQtbnpLd2ZkZFRnaWhJbU5nNDQ5ci1fUDlnRzc0eEdyVVhZX2VaSzNKeXdINmZqVm5reEtYNmIyOVc5MmE2ZjhlZE1sTHlIQUkzZlpDempz?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Retail gold and silver prices fluctuate across major Indian cities",
-   "summary": "Retail bullion markets recorded active price movements for various purities of gold and silver across metropolitan centres like Delhi, Mumbai, and Chennai. Precious metal rates continued to draw heavy retail attention amid shifting global commodity benchmarks and currency fluctuations. Investors frequently track these retail figures to assess physical demand trends.",
-   "why": "Precious metals function as traditional hedges against inflation and currency depreciation, making domestic retail pricing vital for household allocations.",
+   "title": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79",
+   "summary": "Pressure from global markets, a firmer dollar and rising oil prices pushed the rupee down 39 paise to 92.79 against the dollar on Tuesday, extending its losing streak to five sessions. After opening…",
+   "why": "Energy and metal prices move first, and the rest follows.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil",
+   "summary": "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil Prices and Bond Yields Climb  Kotak Neo",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeWluZFdaY085MkhVSjR1d3V6YW5hVDZDSkJPYUJuWWg0al82SVVKSklUUzQ2cjdpNm9UQVo5dVZMM202a2RxWDk4dkkzalozUWVoZGlGcEo2bl82RWdRMnBDdEdhNFM3TWZ4VjVOc1U0S2VzQ1lOVldUcy13ZXFQbno4LUdkZlliY2xFOUpjNU1qV1BDTExfZW1ySFBqYnNyYWlUbUxucVRJX19KVjlZU0FMNWpEeWpnS3E3TTZGSzJVS0h5ZWFSNmlBNXJNdzhZWWYtcw?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "Stock market outlook today, Dec 22: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
+   "summary": "Stock market outlook today, Dec 22: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
+   "why": "When Wall Street moves, world markets notice.",
    "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWGJjallBRnR2Wnp5aHJDREN2WERLaDQ3SVRoMWVLb2c2MkFHOXVBQ0x5cXluNXhvX0ZSX0F5VDBkZE0tMkxKMm9mWVdJTWlOQmROR241SmpZR2hIMUlfbENLSm02bU0wRjBxOERCUE9qYUI3TV93SksySnZETUpIdVQ3emJkdTAxbUtDQ05fM1RXY2JoV2ZZRldyUlBRdEh4Q2ZDVUk3M1pNLWtnNHJ2RVZKVl91MWNzTFZMWm1pSzlnYm9qUlJVcURSeUloUUdpSURBNEVkUU13eHFfTDRHYk94WkVQaVhPUU1PSEdGZVpwclkzVURRc29pWGpyR18t0gGGAkFVX3lxTE9UelNOXy14MkJueThDbHNNOWExWXo1NFppOG9sRW9XQnhBYTRBM3lLdWVTeWFjWjU5WURvekZvOFpYV3VPbzd1MlUza1VjYjh1VTFxY0hpU2ZfWU5aaFVULXVPVlBhaXNnMTVJOUM4OXFja1kyZmJzcFZ3QWxFdzl0R2Q2M3JuNlBFNDZ5YVRHZUJ4WlluX2pNamIxVjN1bnpJWE03LUdYcXBvYVV5U0tzR2lpUFdGT1A0ZUE3NGpHeXg5aWtwSGdSZnFQV2ZsUFBKYlVtN2lQekhpVmdlaWVLdW4wYWdWbEFVdHNGaENmWEpCTGhlR3lvNnhPczRFZ19TWHlHQlE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSXE0OUtpdmg0MkhpbFZ6cDhjLXkzdDJVWUhqUXpLOFpmUGY3SGdCTFd3aGNmYUhSNWNwb095bE1vc19MV0hhRmhxeXQzTlFLNlRRc0dqN2h6Y1lPajBxWlhNTzlnbWR6WEJzek5xck1nb0ZITzNwZVdDSVlPaFBoQ2ZEaGxxTTRRUDcwUG5jUFdoVGoxN1V4d3JMRDRNVjc1MDZWUWs4X1dxM0lnZE83dG96TXFfVG9uZDBKV0xqMjNpY3p1RjhTRDdDQnFDREVJUmRYbGw3alhURkl1X21OcXkwMGtPMDJ2SmZiSlBwVlYydXdhb0NpWmE5QXlaRUVFUUVycNIBigJBVV95cUxPQzNKU3BrM2Q2RmwwX2FGNGlZdm92a0RaSEpOWjZncFpFMWdoOVhYMHF2UDJ0TGl2SmtRRllHcmh2V0Z2NnVBdmxkamZ4Y2ZnQ1JNaTJ4QzltZ2lMWW40V2FnMnFJNUt1eUpSY3U3dERnUnJqMl9uTEFfNjlXM0c2SnQwRG5aaUsyYkhmWGxTOEZWRXduNERpcGM0ODRXd2JHTUxzX2xLbHlFUUdCc0xSN002TlJPWEtlZW05QlcwNjF0R01KQ2RsY3B4dk5fTmc2R3pkclc3NGstck9TVlAxZE0wczJhbC1HVmNkdWJoajA2blZiZzdhM09xWnJBSUxybGJJNm84OFE0QQ?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead",
+   "summary": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead  www.stonex.com",
+   "why": "US trading often leads the next morning in India.",
+   "source": "www.stonex.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEJhZUdHdGxXQTRmYmsyUjFpV2lQMGlETHBYSDJMVnFmWjhGTmk0XzhzaXlnYU43eDBDRzN3aTAxZ1hGWTRkUktUT09NUlE2akswQnp6ckp0c2phRUlYVFdjSFpSSDNUeTRTMDBMQWlLOFNBZXhvZm5iMWFrN0J5aXQ2bGI3ZDFJWjV1Y05fSUlyRWF6RzFqTmZOcC1LTWtsWUZTSGY0UHRzUHZMN3N0UTBTNm9QTTl4Q2kzR2lQWEx1Z1lKSUwtRjVRWUxYanc?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "US Stock Market live: US stock futures fall as chip export-control bill",
+   "summary": "US Stock Market live: US stock futures fall as chip export-control bill revives AI trade concerns",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Waaree Energies among 11 stocks that hit 52-week lows and slipped up",
+   "summary": "Eleven BSE 200 stocks touched fresh 52-week lows as Sensex plunged 446 points to 82,831. Ambuja Cements, Waaree Energies, Suzlon Energy and Jio Financial Services featured among the stocks facing…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "BSE, NSE trading holidays 2027: Markets to be shut on 10 weekdays;",
+   "summary": "BSE has announced its 2027 trading holiday calendar, with equity and derivatives markets closed on 10 weekdays. March and April see multiple closures, while Diwali Laxmi Pujan falls on October 29,…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-nse-trading-holidays-2027-markets-to-be-shut-on-10-weekdays-check-full-list/slideshow/136951804.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as",
+   "summary": "Vedanta Aluminium Metal has announced a Rs 3,400 crore share buyback at Rs 425 per share, with December 29, 2026, set as the record date. The company plans to repurchase up to 8 crore shares through…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-announces-rs-3400-crore-share-buyback-fixes-december-29-as-record-date/articleshow/136949130.cms"
   }
  ]
 }
