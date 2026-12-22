@@ -2,6 +2,31 @@
  "date": "Tuesday, 22 December 2026",
  "ticker": [
   {
+   "name": "NIFTY 50",
+   "value": "25,563",
+   "change": -0.65
+  },
+  {
+   "name": "SENSEX",
+   "value": "83,278",
+   "change": -0.45
+  },
+  {
+   "name": "GOLD $/oz",
+   "value": "3,636",
+   "change": -1.14
+  },
+  {
+   "name": "CRUDE WTI",
+   "value": "$81.9",
+   "change": 0.85
+  },
+  {
+   "name": "USD/INR",
+   "value": "92.30",
+   "change": 0.0
+  },
+  {
    "name": "S&P 500",
    "value": "7,349",
    "change": 0.66
@@ -20,75 +45,67 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Nifty Bank Slumps Over 1,000 Points as State-Run Lenders Slide",
-   "summary": "Indian banking stocks witnessed aggressive selling during the trading session, dragging the Nifty Bank index down by 1.57 percent to 62,906 points. The sharp decline of roughly 1,000 points marked the gauge's steepest single-day slump in four weeks, with public sector banks suffering the deepest cuts. Market participants reacted to reports suggesting a potential increase in foreign investment caps for the sector. This unexpected regulatory development prompted traders to recalibrate existing exposure across major financial institutions.",
-   "why": "Banking institutions form the largest weighting in benchmark indices, meaning sharp sectoral sell-offs typically amplify broader market volatility.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html"
+   "title": "Indian benchmark indices record sharp losses led by banking and metal sectors",
+   "summary": "Domestic equity benchmarks faced heavy selling pressure, causing the Sensex to shed 1,484 points and the Nifty to drop below the 2,400 mark. The downturn was broadly driven by sharp declines in heavyweight banking and metal stocks. Market participants reacted to a combination of weak global cues and profit booking following recent sessions.",
+   "why": "Broad market selloffs reflect sudden shifts in investor sentiment and institutional capital outflows, impacting overall portfolio valuations across major sectors.",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWks5WDVwWE9ULWNmYVItRHFralBSMTNFeEFBWXlTaFNBWnUxVkxPQnVQUTgzTlVEOE5hSzF5OUhTR1ozblZIUndqZXRCcWxJN05nd1NocTZmMVFKZGZ3emRkSXoteTlrMVB3b2FWNUpkRkc0VTRPcUZnc05ZV1o0VnR0QUdXWGJPcl8zYlBJQ1cyT2VaX19GNmZkNVpiMmxSb09hdC1hcUcwLWNMLUhQZl9rblZBX01H?oc=5"
   },
   {
-   "category": "Equity",
-   "title": "Primary Market Heats Up With Six Initial Offerings Worth Thousands of Crores",
-   "summary": "India's primary market is gearing up for a busy week as six companies prepare to launch public share sales across mainboard and small enterprise platforms. These issuers plan to raise an aggregate sum of 4,089 crore rupees from retail and institutional participants. The slate features issues spanning varied ticket sizes, price ranges, and subscription schedules. The heavy pipeline reflects ongoing corporate appetite to tap domestic savings for operational expansion and capital requirements.",
-   "why": "Tracking primary issuances helps beginners assess market liquidity and corporate fund-raising activity across diverse industry segments.",
+   "category": "Economy",
+   "title": "Indian rupee weakens against the US dollar amid rising crude prices",
+   "summary": "The domestic currency depreciated by 14 paise to trade at 92.54 against the US dollar in early sessions. This downward movement was triggered by softening domestic equities, a resilient dollar index standing at 106.27, and crude oil prices hovering near USD 90 per barrel. Higher import costs for energy typically exert pressure on local currency valuations.",
+   "why": "Currency exchange rates directly influence import costs, domestic inflation levels, and foreign institutional investor returns within emerging markets.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms"
   },
   {
    "category": "Equity",
-   "title": "Carlsberg India Finalizes Allotment After Massive Institutional Subscription",
-   "summary": "Carlsberg India prepared for its primary share allotment on December 22 following overwhelming demand for its 3,672-crore rupee public offering. The issue achieved an overall subscription rate of 64.76 times by the close of the bidding period. Qualified institutional buyers showed extraordinary enthusiasm, bidding 178 times their reserved portion. The company is now scheduled to make its formal trading debut on domestic stock exchanges on December 24.",
-   "why": "Heavy institutional bidding in large public offerings demonstrates strong appetite from professional asset managers and pension funds.",
+   "title": "Capri Global shares fall despite large institutional fundraising move",
+   "summary": "Shares of Capri Global Capital experienced a sharp downward correction, dropping 15.4% over a two-session span. This decline occurred despite the company successfully raising ₹3,500 crore through a Qualified Institutional Placement. Investor sentiment was dampened by growing scrutiny and apprehension surrounding gold-backed lending risks amid fluctuations in bullion prices.",
+   "why": "Large capital raises can sometimes fail to offset sector-specific regulatory or asset-quality concerns in the minds of public shareholders.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html"
+   "url": "https://www.livemint.com/market/stock-market-news/capri-global-capital-shares-plunge-15-in-2-sessions-gold-loan-jitters-overshadow-3-500-crore-qip-fundraising-buy-11797920874124.html"
+  },
+  {
+   "category": "Economy",
+   "title": "Government bonds stabilize following recent fiscal supply worries",
+   "summary": "Indian sovereign debt prices found temporary footing after fiscal supply concerns triggered a notable selloff in the preceding session. Government securities steadied as traders digested borrowing schedules, though caution persisted regarding future debt issuance targets. Yields remain a primary focal point for participants assessing government borrowing costs.",
+   "why": "Sovereign bond yields serve as the benchmark for borrowing costs across the broader economy, influencing corporate debt pricing and banking sector portfolios.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Acko submits draft papers for an initial public offering",
+   "summary": "Digital insurer Acko has officially filed preliminary documents to launch an initial public offering on the BSE and NSE, targeting an early 2027 listing. The proposed public issue aims to raise 12.5 billion rupees through a combination of fresh equity issuance and secondary share sales. This move adds to the growing pipeline of technology-backed financial firms entering public markets.",
+   "why": "Initial public offerings provide companies with public capital for expansion while offering retail and institutional investors direct ownership stakes.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms"
+  },
+  {
+   "category": "US Markets",
+   "title": "Wall Street extends winning streak driven by major technology shares",
+   "summary": "US equity markets closed higher for the fourth consecutive session, marking a strong pre-holiday recovery. Major indices climbed as heavyweights such as Alphabet and Meta posted solid gains, lifting investor sentiment. Analysts noted that this advance represents one of the strongest multi-day rallies observed in recent months.",
+   "why": "Movements in US mega-cap technology stocks frequently set the directional tone for global equity sentiment, including emerging market technology flows.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "US dollar holds steady ahead of upcoming inflation announcements",
+   "summary": "The US dollar maintained its ground in foreign exchange markets as traders awaited crucial inflation metrics and Federal Reserve commentary. Market participants monitored upcoming economic releases to gauge the central bank's future interest rate trajectory. Sustained strength in the dollar reflects ongoing evaluations of US economic resilience.",
+   "why": "Global currency valuations and US inflation data dictate capital flows between developing economies and dollar-denominated assets.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVEZDUXplcmg4cl9saUs4TTV0ZEhoLTNmLVp4cDhWUFc5VHRzbFRwVGstY0c0V21mTFAzczUteWVUdFh4bjFicnBrdmxWWmRuX1hGM2Rhc0Y1Mk9pZVItbWF4UHAtZDQ3NkQyaUo1RDR0UThrUFR3aVdJM0tUdzdSOXBHeGR6ZzFNYXE5WVcyRF9BRE9mZnR2RzZQb3NCVHJiaGw5ak1yaHRkRjhmNGowTlNyRzh4QzNOWmt0ZjNOSXhiVXlqXzVMeDIyYm_SAdIBQVVfeXFMTlgzQy1iRlUxdE5tUWhQMUNiQmN2a1Nvd0RuYnh6YTVhUkQ4WE1KNEtnbnVlMjAxamZ0Uk1ZOW5oTXlINHZRWjAwLXBSSWM5REluNFFfWUhBY0pmRWlLU2s2REprb1ZLVlVWdkhZMGxkU0ZtaXdDT3YwcmU3X0JaVjFZWHJmM3FFdC1YaDNGOF9NYmZYbzd6d0dKMUZLZEhDXzZmNUE2Y1laYW42U0dkZ25MaTRnY1N0Vm9tckcwUFJiTG1hWG40UEtjVU5kTl9xMUlR?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Brent Crude Remains Above Ninety Dollars Amid Ongoing Regional Conflicts",
-   "summary": "International oil benchmarks maintained elevated positions, with Brent crude holding firmly above the 90-dollar per barrel threshold. Recent regional strikes and geopolitical disturbances fueled supply apprehensions, keeping energy prices strong across international commodity exchanges. Higher fuel prices simultaneously exerted pressure on Indian debt markets, keeping domestic sovereign bond yields confined within a narrow trading range. Market participants also remained cautious while assessing recent policy meeting records published by the central bank.",
-   "why": "Because India relies heavily on imported crude oil, elevated energy rates elevate import expenses and create inflationary challenges for domestic manufacturing and transport sectors.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Indian Rupee Weakens Four Paise to Settle Near Record Lows",
-   "summary": "The Indian rupee softened by four paise against the American greenback, finishing Monday's trading session at 92.42. This depreciation represented the currency's fourth consecutive day in negative territory. Downward momentum stemmed from robust international dollar strength, persistently elevated crude oil prices, and subdued sentiment in domestic equity markets. Even though ongoing foreign institutional inflows provided minor support during the day, they were insufficient to prevent the domestic currency from retreating.",
-   "why": "A declining home currency increases the price of imported goods like machinery and petroleum, while potentially benefiting local exporters.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Reserve Bank Conducts Twenty-Eight Day Liquidity Infusion Auction",
-   "summary": "The Reserve Bank of India carried out a 28-day Variable Rate Repo auction to manage liquidity within the financial system. Against a notified borrowing amount of 1,00,000 crore rupees, commercial lenders submitted bids totaling 81,949 crore rupees. The auction mechanism allows commercial banks to borrow short-term funds from the monetary authority against government securities. This operation demonstrates the central bank's active engagement in balancing cash supply to ensure stability across overnight money markets.",
-   "why": "Variable rate repo auctions are vital tools used by the central bank to calibrate cash availability and stabilize short-term borrowing costs for banks.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64227"
-  },
-  {
-   "category": "Economy",
-   "title": "India Retail Inflation Stood at Over Six Percent in November",
-   "summary": "Official statistics revealed that India's retail inflation was 6.17 percent in November, touching a 25-month high. The upward movement was driven by rising costs across staple food baskets, household dining, and transportation services. These higher price tags exerted measurable pressure on daily domestic budgets across the country. The figure surpassed the central bank's medium-term tolerance band, keeping monetary policymakers attentive to persistent price pressures.",
-   "why": "Retail price indexes highlight changes in everyday living costs, which directly influence central bank interest rate decisions and loan borrowing charges.",
-   "source": "PUNE PULSE",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdzdJSmZsUnZDVW13REFRQ1lmTFpGVXdzWkZ3dmcya00tbWg2ZHVMSkNkVmt1Y0VNSUlCWEZxTGFuS1p5VEY1a2o0YW1wdDlSMTF4MWhVd2VCMTdQZ2J0T1Itc01OVmRBc2NRVEUxa0NmN3l5YVRkSU4xUkpPQVVOZEJkRXd2ZEZUYTA5WFFsRnI4cHJRT3Y4VDBKTGNXUXozbUJtbms1aHE1RFJxMkxoeWJ0YTE5ZlFSQTBObFFYMXV5ZTY3MFQyQnVFMFRUWjh4UHR2OTNHSk90NUlGU0xTZGItVDhPUmpKVkFwN2xtNW1SbEVSSHVHSFFKeWE?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "Anthropic Fluctuates Ahead of Scheduled Entry Into the Nasdaq Index",
-   "summary": "Artificial intelligence developer Anthropic experienced volatile trading, falling two percent during premarket activity ahead of its inclusion in the Nasdaq 100 index. Despite the brief morning pullback, the company's valuation remains 87 percent higher than its initial public offering price. The entry into the key benchmark is slated to trigger substantial mandatory capital inflows from passive index-tracking funds. However, market attention also centered on the impending release of more than 1.3 billion shares.",
-   "why": "Inclusion in major benchmark indexes compels passive index funds to acquire shares, which can temporarily drive up trading volume and price volatility.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html"
-  },
-  {
-   "category": "US Markets",
-   "title": "Wall Street Advances for Fourth Day Powered by Megacap Technology",
-   "summary": "Major United States stock benchmarks pointed higher, attempting to secure a fourth consecutive session of positive trading. Large technology giants spearheaded the morning advance, with Alphabet and Meta registering prominent gains that boosted overall market sentiment. This momentum in large-capitalization companies helped counter softer performance in other segments, including semiconductor manufacturers. Investors continued balancing enthusiasm for artificial intelligence advancements against lingering concerns regarding inflation and the path of interest rates.",
-   "why": "Because mega-cap technology corporations hold enormous weight in American indexes, their individual performance often dictates the broader direction of global equity markets.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5"
+   "title": "Retail gold and silver prices fluctuate across major Indian cities",
+   "summary": "Retail bullion markets recorded active price movements for various purities of gold and silver across metropolitan centres like Delhi, Mumbai, and Chennai. Precious metal rates continued to draw heavy retail attention amid shifting global commodity benchmarks and currency fluctuations. Investors frequently track these retail figures to assess physical demand trends.",
+   "why": "Precious metals function as traditional hedges against inflation and currency depreciation, making domestic retail pricing vital for household allocations.",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWGJjallBRnR2Wnp5aHJDREN2WERLaDQ3SVRoMWVLb2c2MkFHOXVBQ0x5cXluNXhvX0ZSX0F5VDBkZE0tMkxKMm9mWVdJTWlOQmROR241SmpZR2hIMUlfbENLSm02bU0wRjBxOERCUE9qYUI3TV93SksySnZETUpIdVQ3emJkdTAxbUtDQ05fM1RXY2JoV2ZZRldyUlBRdEh4Q2ZDVUk3M1pNLWtnNHJ2RVZKVl91MWNzTFZMWm1pSzlnYm9qUlJVcURSeUloUUdpSURBNEVkUU13eHFfTDRHYk94WkVQaVhPUU1PSEdGZVpwclkzVURRc29pWGpyR18t0gGGAkFVX3lxTE9UelNOXy14MkJueThDbHNNOWExWXo1NFppOG9sRW9XQnhBYTRBM3lLdWVTeWFjWjU5WURvekZvOFpYV3VPbzd1MlUza1VjYjh1VTFxY0hpU2ZfWU5aaFVULXVPVlBhaXNnMTVJOUM4OXFja1kyZmJzcFZ3QWxFdzl0R2Q2M3JuNlBFNDZ5YVRHZUJ4WlluX2pNamIxVjN1bnpJWE03LUdYcXBvYVV5U0tzR2lpUFdGT1A0ZUE3NGpHeXg5aWtwSGdSZnFQV2ZsUFBKYlVtN2lQekhpVmdlaWVLdW4wYWdWbEFVdHNGaENmWEpCTGhlR3lvNnhPczRFZ19TWHlHQlE?oc=5"
   }
  ]
 }

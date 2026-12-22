@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:12:53+00:00",
+ "updated": "2026-12-22T06:55:54+00:00",
  "charts": {
   "Nifty 50": {
    "yahoo": "ok",
@@ -47,31 +47,31 @@
   },
   "Gold": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Silver": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Crude WTI": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Brent": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Natural Gas": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Copper": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "USD/INR": {
    "yahoo": "ok",
-   "rows": 515
+   "rows": 516
   }
  }
 }
