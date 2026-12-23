@@ -3,115 +3,84 @@
  "ticker": [
   {
    "name": "GOLD $/oz",
-   "value": "3,636",
-   "change": -1.14
+   "value": "3,607",
+   "change": -0.79
   },
   {
    "name": "CRUDE WTI",
-   "value": "$81.9",
-   "change": 0.85
+   "value": "$84.3",
+   "change": 2.93
   },
   {
    "name": "USD/INR",
-   "value": "92.30",
-   "change": 0.0
-  },
-  {
-   "name": "S&P 500",
-   "value": "7,349",
-   "change": 0.66
-  },
-  {
-   "name": "NASDAQ",
-   "value": "25,017",
-   "change": 0.52
-  },
-  {
-   "name": "DOW",
-   "value": "49,800",
-   "change": 0.45
+   "value": "92.38",
+   "change": 0.09
   }
  ],
  "items": [
   {
-   "category": "Economy",
-   "title": "How US Interest Rates Affect Emerging Markets And The Gulf",
-   "summary": "How US Interest Rates Affect Emerging Markets And The Gulf  Forbes Middle East",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "Forbes Middle East",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGxXY1pCYVEwV19mVHlkcTcyd2ZkSGI5UVVLZGN2T3poaUFyUTEzckNnVGRjODE2b1hTOEhaNnlLUG92YV9CUmV6bWxLRVlGc2wyT2tzUmQtcS05NHQtbnpLd2ZkZFRnaWhJbU5nNDQ5ci1fUDlnRzc0eEdyVVhZX2VaSzNKeXdINmZqVm5reEtYNmIyOVc5MmE2ZjhlZE1sTHlIQUkzZlpDempz?oc=5"
+   "category": "Equity",
+   "title": "Indian benchmark indices record sharp declines in trade",
+   "summary": "Domestic stock markets experienced a heavy sell-off, with the Sensex plunging sharply and the Nifty 50 index retreating significantly toward the 25,300 zone. Market participants pointed to multiple headwinds including rising crude oil costs and persistent outflows by foreign institutional investors. This downturn highlights how external macroeconomic pressures can swiftly trigger broader volatility across local bourses.",
+   "why": "A rapid market drop erodes portfolio values overnight and teaches new investors about the speed of sentiment shifts.",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQN1c2TE52eUdpMU10eXRRVTZpeXdIWUwyeHVvZHc5bEFJSjA4U1ZsQWt3Um9lUmdCakNrc2pTOHdkOG85Y0p3NXJmUWkyOVZDU3hLcmRKbFM5eFNEd2VNSDlLQWl0SjZMV29JTXRjdzNYQVVGTS1RSEZ6MkRiUU1WejFRNlpJQXdNTkxLN254dExxd29reHRiVktwY1RkU1ZUTllTZzBZOHh2Tk9KSjdHZTBYcGJlcG1laFlFZmQ3cTI4QTcxR2ZNR3cxUGVKTDBidkRWOUEtZ3N6MzhzcGE2bW9Dc3QwSnBTc0pETkFsaVFjY2M4VWl2dnp1Yy0tVXN3OThoby1KWjEyd1nSAZACQVVfeXFMTWw5ZUtCVVFuaGpoN0pxNEszS1VTQmVjVnJRZEQ0OFU1b2xlMUljblFPSFFDSFB3MTZhTGZYUTZjbm1ZdlRKYTBkUm4xdlVmTDRhVEJHWkxCNjZyZXh3ZEd0NUpaRkRYRWR4ejVjOWRpQzlFOFQwTGpOTllFX2p0OGNCMWR3Q1FTVzl0Z01MZEYwd2hKTWEwLWdqWWtIWFUtaDRKUHFLdmp1czNVd1BLcEtmRXFPTklqVEFYYTBUc2E2V0pGUkJWN1E4QVNSb2x0YUZwTjRES29HeWppWXY5ZzBxdWt5R01zMEstSW90ME5KMGdSaVRUUFQ2U3JSVnBOc0VJMWVlX0NMeXU4ckpqbFQ?oc=5"
   },
   {
-   "category": "Economy",
-   "title": "Global Economy 2026: Interest Rates, Conflict and Debt Put Markets to the",
-   "summary": "Global Economy 2026: Interest Rates, Conflict and Debt Put Markets to the Test  BigGo Finance",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HdnB4SDhLVks4bGxScEJpSjJIanBjbGU2WGJ1cGtGallPclppV2ZqS1VuWUhiLVBzYUNjNDIwVXYzZzJvOEh3SVl1b2VDWEs1bmdXOXc2aXBPU0hDUWt3cTR2aURUc0d6Y1p0b2FuUGt1Z0NrQnc?oc=5"
+   "category": "Equity",
+   "title": "Vedanta Aluminium announces major share buyback proposal",
+   "summary": "The metal producer unveiled a plan to repurchase up to eight crore shares amounting to 3,400 crore rupees through a tender offer. The company set the buyback price at 425 rupees per share, which represents a substantial premium over its previous closing market price. Such corporate actions allow firms to return surplus cash to shareholders while signaling management's confidence in the underlying business.",
+   "why": "Buybacks reduce total shares outstanding, potentially boosting per-share metrics like earnings over time.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-3-400-cr-buyback-anil-agarwal-led-firms-shares-fall-3-from-days-high-offer-price-record-date-11797998604589.html"
   },
   {
    "category": "Commodity",
-   "title": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79",
-   "summary": "Pressure from global markets, a firmer dollar and rising oil prices pushed the rupee down 39 paise to 92.79 against the dollar on Tuesday, extending its losing streak to five sessions. After opening…",
-   "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"
+   "title": "Crude oil prices ease following reduced geopolitical tension",
+   "summary": "Petroleum benchmarks retreated after political leaders indicated an absence of immediate plans for military action in the Middle East. This diplomatic signal helped ease fears of sudden supply disruptions from a critical oil-producing region. Energy markets remain extremely sensitive to geopolitical headlines, which frequently cause sudden intraday price swings.",
+   "why": "Oil is a major import for India, and lower crude prices help ease domestic inflation and fiscal pressures.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran-11797998909688.html"
   },
   {
    "category": "Commodity",
-   "title": "Gold, silver prices fall on MCX: Why are bullion rates declining? Key",
-   "summary": "Market participants attributed the decline to rising bond yields, concerns over US monetary policy and reduced demand for safe-haven assets. Silver also faced additional pressure from concerns…",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-silver-prices-fall-on-mcx-why-are-bullion-rates-declining-key-factors-investors-should-watch-11797958398424.html"
+   "title": "Precious metals pull back in international trading sessions",
+   "summary": "COMEX gold prices traded below the 3,607 dollar per ounce mark while silver recorded losses exceeding two percent during recent sessions. Investors closely monitor these global spot figures as they directly influence domestic retail bullion prices across Indian cities. Precious metals often react inversely to shifts in global currency strength and upcoming economic data releases.",
+   "why": "Tracking global bullion helps investors understand domestic pricing trends for safe-haven assets.",
+   "source": "Upstox",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVnZGSGdEMXNUMjRXOUJrMDZMLVhUU3dxRkNkTm5BNUJYZ2xEZFg5eTRtWWZsV0U0RVZmNDBmN3ZJUTE3YVRuYWpTbDZqTVJKN0J4M2ZyRkNWNmtmalFtNGluYUxaUDFHUHhIOFFfaWlMUHlOdFBQR0lJeGJUcjAxMFE0czQ2ZU9MWDVBT0NMMHhYTkNsRmh0Y2xtMkxvMFlSZUFDOF9fLXd1U1RrNjdzbHBqOFlFTTVUQTl2M1QzRGdZWGwxdURoeVU0a1M0d08xXzczWDR4dUJFMEVCX3k4dE8yZEtTV0FrVUpBanZWcGROOGc5NDIxRHZB?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Government schedules upcoming security underwriting auction",
+   "summary": "The central bank announced a scheduled underwriting auction for government securities worth 33,000 crore rupees to be held on December 24. Underwriting ensures that government debt issuances are fully subscribed by primary dealers who commit to buying any unsold portions. This mechanism is a vital part of the sovereign borrowing calendar that helps manage government finances smoothly.",
+   "why": "Government bond auctions influence broader interest rates and provide benchmark yields for the economy.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243"
+  },
+  {
+   "category": "Economy",
+   "title": "Central bank conducts variable rate repo liquidity operations",
+   "summary": "The Reserve Bank of India carried out a 14-day variable rate repo auction to manage prevailing liquidity conditions within the domestic banking system. Banks participated by bidding for funds against eligible collateral to meet their short-term financial requirements. These liquidity management tools help the monetary authority regulate short-term interest rates effectively.",
+   "why": "VRR operations show how the central bank fine-tunes money supply and banking liquidity between policy meetings.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239"
   },
   {
    "category": "US Markets",
-   "title": "US stocks fall as chip export bill revives AI trade concerns, Nasdaq",
-   "summary": "Wall Street stocks fall as fresh US chip export restrictions revive concerns over the AI trade. Nvidia, AMD and Broadcom lead semiconductor losses, dragging the Nasdaq down 1.4%. Investors also…",
-   "why": "When Wall Street moves, world markets notice.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms"
+   "title": "Wall Street closes lower due to chip export curbs",
+   "summary": "Major US indices including the S&P 500 and the Nasdaq finished in negative territory following regulatory updates regarding technology export restrictions. Sentiment was further dampened by a rating downgrade affecting prominent semiconductor giant Nvidia, impacting the broader artificial intelligence sector. These developments broke a previous multi-day winning streak for US equities.",
+   "why": "US market movements often dictate opening trends and sentiment for Asian markets the following morning.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export",
-   "summary": "Major chip stocks fell on December 22 after the US House approved legislation to tighten controls on advanced semiconductor exports to China. Nvidia dropped 5.3%, while AMD, Broadcom, Intel, and…",
-   "why": "US trading often leads the next morning in India.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html"
-  },
-  {
-   "category": "Equity",
-   "title": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
-   "summary": "India's market regulator, SEBI, is investigating the resignation of SpiceJet's auditors, who said they struggled to obtain sufficient evidence. The watchdog is also reviewing the airline's accounts,…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "US Stock Market live: US stocks fall as chip export curbs trigger",
-   "summary": "US Stock Market live: US stocks fall as chip export curbs trigger AI trade selloff",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Waaree Energies among 11 stocks that hit 52-week lows and slipped up",
-   "summary": "Eleven BSE 200 stocks touched fresh 52-week lows as Sensex plunged 446 points to 82,831. Ambuja Cements, Waaree Energies, Suzlon Energy and Jio Financial Services featured among the stocks facing…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "BSE, NSE trading holidays 2027: Markets to be shut on 10 weekdays;",
-   "summary": "BSE has announced its 2027 trading holiday calendar, with equity and derivatives markets closed on 10 weekdays. March and April see multiple closures, while Diwali Laxmi Pujan falls on October 29,…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-nse-trading-holidays-2027-markets-to-be-shut-on-10-weekdays-check-full-list/slideshow/136951804.cms"
+   "title": "Market volatility impacts US consumer confidence recovery",
+   "summary": "Recent financial market turbulence has disrupted the upward trajectory of consumer confidence measures in the United States. Economic reports highlighted how shifting asset prices and heightened uncertainty can alter household sentiment and spending outlooks. Consumer confidence remains a critical gauge for economists evaluating broader economic resilience.",
+   "why": "Consumer sentiment in the US affects global demand patterns and influences Federal Reserve policy decisions.",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmFYdVpSenJfZ2d0Y0wzemVrSWhPYXAxN1gzeGI0WS1fcmdrMjFobUp0Q3N1bS1GMkJaVEd0TTFFc3JmeEJpb2dvZ2pKbFRkQTNtTlByYm9XbU1vTkdwZjY0X0h1cXhiSXVUcXJ3cVZfLTc4bHhGZDlmVjd6NlpTMGNaOFdBY2htcG5XNVhKZnJPYXZwMkRFeXF4WF9acTgwRVNkSjlIdkJxUUpf?oc=5"
   }
  ]
 }
