@@ -1,5 +1,5 @@
 {
- "date": "Wednesday, 23 December 2026",
+ "date": "Thursday, 24 December 2026",
  "ticker": [
   {
    "name": "GOLD $/oz",
@@ -19,60 +19,84 @@
  ],
  "items": [
   {
-   "category": "Equity",
-   "title": "Domestic Indices Snap Losing Streak",
-   "summary": "Indian benchmark indices rebounded on Wednesday, ending a brief two-day downward trend. The Sensex advanced by 134 points, while the Nifty managed to climb back above the 25,500 threshold. Market participants welcomed this recovery after initial cautious trading sessions driven by external pressures.",
-   "why": "Index rebounds reflect changing market sentiment and short-term bargain hunting following consecutive losses.",
-   "source": "Kotak Neo",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVHBOQk5VRWxWbTRNS0tzZ2gzVGRKLWV0bUVJLWFnVUJZbVFYaW12OTlsMkxvbkkzYUVXZmxETEdfWVM0Wm4wMTZZQUZEODJwZTNma2ZjcVpXejF2ZG9Sdm5uaTRkUDBGMDBMNlg0WFlFR1FRTDV1TTJybEpDRWhtTDBRZlEweFRrTDFMbjAtdllfWW1TSGtwSzZ6dDZqRFZjRVpCM2RrLWVKRXV4NDRLWXdvRW50Ymdxc1VFbC10dWlfbW9EN2ttTXc0UW9EbHlXLXpUSVJHNFd0dw?oc=5"
-  },
-  {
    "category": "Economy",
-   "title": "Current Account Deficit Stays at 2.0 Percent",
-   "summary": "Data released by the Reserve Bank of India indicates that India's current account deficit stood at 2.0 percent of the gross domestic product during the second quarter of financial year 2027. This metric gauges the balance of trade in goods, services, and net transfers with foreign economies. Maintaining a moderate deficit is critical for currency stability and overall macroeconomic health.",
-   "why": "The current account deficit measures a nation's trade balance and its reliance on external financing.",
+   "title": "India Current Account Deficit at 2.0% of GDP in Q2 FY27: RBI",
+   "summary": "India Current Account Deficit at 2.0% of GDP in Q2 FY27: RBI  Univest",
+   "why": "Policy and economic news shape rates and the rupee.",
    "source": "Univest",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZPTnNicWl0YlVvMGdraUI3dTNSczFJZHhLQnhDaVhCbW9rVzBJM0hJTVF5akRYaE1Ocy1hUkVKV2lrTDc2b183YkNWczU1UWszeUxFWGMxLXNhY09NVFh1Wm1JbWd5RnAzZE94Zk1UMy1IVW5ia3lwTVZUUUF4bzdoTlYxcnZwWW9reFQyMnpRYUhXTmVOSTlRbEctM0VLUlQ3YjBoTDI2LS1fcDg2NlktbDk1VUJ5SmtXcA?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Indian Rupee Slips Amid Year-End Flows",
-   "summary": "The Indian currency weakened toward the end of the session, trading around 92.84 against the US dollar. This move extended a multi-day slide, pushed lower by seasonal year-end dollar demand from importers and persistent worries over elevated global crude oil prices. A softer currency increases the cost of imported goods, particularly energy.",
-   "why": "Currency depreciation impacts import costs and influences imported inflation within the domestic economy.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms"
+   "title": "US Inflation Exceeds Forecasts as Robust GDP Growth Reinforces January Fed Rate",
+   "summary": "US Inflation Exceeds Forecasts as Robust GDP Growth Reinforces January Fed Rate Hike  kaohoon international",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "kaohoon international",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tUUZRSkE4WGJMY0hmSzZ3X0dVTlZGRFhIMjBMcEdVU3lSanVkUUcxR2dGTFA2a1ZFQmMzaTlWbWhMSHVnYUdIOU1jbWNtakpwRVVCUTB2TEV6WEVlZjhrOWxaSQ?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Bond Yields Fall as Crude Prices Decline",
-   "summary": "Government bond prices gained ground on Wednesday as declining international crude oil prices triggered bargain buying among fixed-income investors. The yield on the 2036 benchmark bond decreased by four basis points, while longer-duration debt instruments also recovered. Lower crude prices alleviate fiscal pressures related to energy imports.",
-   "why": "Bond prices and yields move inversely; falling crude prices reduce inflationary concerns, pushing bond prices up and yields down.",
+   "title": "India bonds climb as oil slide sparks bargain buying",
+   "summary": "Indian government bonds advanced Wednesday as cheaper crude encouraged buying and pushed benchmark yields lower. The 2036 bond yield declined four basis points, while longer-dated debt rebounded…",
+   "why": "Energy and metal prices move first, and the rest follows.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms"
   },
   {
    "category": "Commodity",
-   "title": "Crude Oil May Ease to 70 Dollars",
-   "summary": "A recent analysis by the State Bank of India suggests that international crude oil prices could potentially moderate to 70 dollars per barrel through 2027 as external market conditions improve. Lower energy prices benefit oil-importing nations like India by narrowing trade deficits and easing domestic fuel cost burdens.",
-   "why": "Crude oil is a primary macroeconomic input that heavily influences domestic inflation, currency strength, and trade balances.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTNNcTBLbGNEOHQxX01DU2N1VGc5N3JPeS1tdlR2RmY1UzlLdnBHa2lXX2pzWFBKeWg4NVA3VFNZek41a3BHTmNVSWozRzNFLTR3N0k1YjRoRjdrdzYxWTFDODkxVWdiRllVZjU1dklGRmVabElsMm92S3hWd01BVllyRnkxdERObmRRSkxXb2NaRjBZcnpnck5UZldnbWp4UnBOdmFRdnZuM1FPZ3Z0eklpUzE?oc=5"
+   "title": "Rupee dips as year-end flows, oil worries pinch",
+   "summary": "The rupee ended Wednesday at 92.8450 per dollar after briefly slipping to a three-week low, extending a one-percent decline across six sessions. Year-end dollar buying and elevated oil prices weighed…",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Tech Stocks Drop on Export Curbs",
-   "summary": "Major US indices including the S&P 500 and Nasdaq closed lower following the implementation of fresh government restrictions on technology exports to China. Semiconductor giants such as Intel and AMD experienced steep share price declines alongside a ratings downgrade for Nvidia. These trade measures directly impacted investor sentiment across the technology sector.",
-   "why": "US export controls on high-tech hardware can disrupt global supply chains and heavily impact multinational technology valuations.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+   "title": "Up 70%: AI stock frenzy puts Asia neck and neck with Americas",
+   "summary": "AI-driven trading is turning Asia into a Wall Street profit hub, with hedge-fund revenues projected to reach $18.8 billion this year.",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/up-70-per-cent-ai-stock-frenzy-puts-asia-neck-and-neck-with-the-americas-for-wall-street-s-hedge-fund-riches-11798032030414.html"
   },
   {
    "category": "US Markets",
-   "title": "US GDP Steady While Core PCE Rises",
-   "summary": "Economic reports from the United States indicated that real GDP growth held steady at an annualized rate of 4.3 percent. Meanwhile, the core Personal Consumption Expenditures price index reached a three-year high, reflecting persistent underlying inflation pressures. These figures are closely monitored by global investors to gauge the trajectory of future monetary policy.",
-   "why": "Core PCE is the US Federal Reserve's preferred inflation gauge, directly influencing global interest rate expectations.",
-   "source": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51YWJQY1NhMVNZRWVtMDFVZjNUaDRyLTJEb2EzaGY2VHRCMmdYZnRDbUtiVU1USUxSVG0w?oc=5"
+   "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
+   "summary": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
+   "why": "US trading often leads the next morning in India.",
+   "source": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHBybVZOZHQ4Q21BYnc3MzA1WFBQZEJwM19DVGVTcmJBNUFaQUU0WGU3akd5NEJuWk0zU0dwRHVnUXlzM2EwRE9mM2ZxaGdJcGY3OGhNQ1MzNnVnaEx2blBBZG4tZTNZQlBkUC1YMnlldDFNVGhGOVdkVVY1bFBuZHhMWUlZNV9EMGplUEMxdjZOeDZBYUVheDNOM3lvQlYtR3NvUUJDaE9telNuLUdscjFWM3FKbWdvb1ZZdzU3ZHhGc1hMZEJYWVRhSWJkUUM5eW43U01BSS1BR2hCbzNoMV9JNElrNXlvWUJ5czVNRlJPUUliR2lVRko2SU5nMl8yS2xSUNIBigJBVV95cUxPX2lCZHczX0R6Z0ZocUhKTS05VF8wZzZGbkFldXUxTlZEVnlSQkdraVJldndLTVpkUnFGSFBHaDNzRmM4TnV0MWlVSmVpRGpwbzVhTzIyYWxwa0JXdVF6d3M5QVd3LS1lb0twNWp5MVdRSXdzdW52R1did0RrNF9xR2NuNzVxVjFfMjRLZ1FzZ29RUnRoYkpxem1xOGpza29PNXNqQjh3c29ITHNwOEdmSTYtU3ZsNVgxNFJxWjByclM4eGNtSlRkanpRd0dROXVON0ZkdGo4VU1Jb3NnWUxXdllnaE9FeHlmQk9uU25VRkRqNzdmWTFuWkg4UUtZdWZPQVZQSUxvd3Jrdw?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key",
+   "summary": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain",
+   "summary": "Wall Street indexes traded unevenly Wednesday as technology losses offset gains across the market sectors. November inflation and economic growth reinforced expectations that Federal Reserve rates…",
+   "why": "A company's share price reacts to its own news first.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33%",
+   "summary": "127 NSE 500 stocks gained over 20% in 2026, with earnings growth driving outperformance. What does this mean for investors as Emkay sees Nifty at 29,500 in 2027?",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya",
+   "summary": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms"
   }
  ]
 }
