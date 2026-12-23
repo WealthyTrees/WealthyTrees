@@ -20,67 +20,59 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Indian benchmark indices record sharp declines in trade",
-   "summary": "Domestic stock markets experienced a heavy sell-off, with the Sensex plunging sharply and the Nifty 50 index retreating significantly toward the 25,300 zone. Market participants pointed to multiple headwinds including rising crude oil costs and persistent outflows by foreign institutional investors. This downturn highlights how external macroeconomic pressures can swiftly trigger broader volatility across local bourses.",
-   "why": "A rapid market drop erodes portfolio values overnight and teaches new investors about the speed of sentiment shifts.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQN1c2TE52eUdpMU10eXRRVTZpeXdIWUwyeHVvZHc5bEFJSjA4U1ZsQWt3Um9lUmdCakNrc2pTOHdkOG85Y0p3NXJmUWkyOVZDU3hLcmRKbFM5eFNEd2VNSDlLQWl0SjZMV29JTXRjdzNYQVVGTS1RSEZ6MkRiUU1WejFRNlpJQXdNTkxLN254dExxd29reHRiVktwY1RkU1ZUTllTZzBZOHh2Tk9KSjdHZTBYcGJlcG1laFlFZmQ3cTI4QTcxR2ZNR3cxUGVKTDBidkRWOUEtZ3N6MzhzcGE2bW9Dc3QwSnBTc0pETkFsaVFjY2M4VWl2dnp1Yy0tVXN3OThoby1KWjEyd1nSAZACQVVfeXFMTWw5ZUtCVVFuaGpoN0pxNEszS1VTQmVjVnJRZEQ0OFU1b2xlMUljblFPSFFDSFB3MTZhTGZYUTZjbm1ZdlRKYTBkUm4xdlVmTDRhVEJHWkxCNjZyZXh3ZEd0NUpaRkRYRWR4ejVjOWRpQzlFOFQwTGpOTllFX2p0OGNCMWR3Q1FTVzl0Z01MZEYwd2hKTWEwLWdqWWtIWFUtaDRKUHFLdmp1czNVd1BLcEtmRXFPTklqVEFYYTBUc2E2V0pGUkJWN1E4QVNSb2x0YUZwTjRES29HeWppWXY5ZzBxdWt5R01zMEstSW90ME5KMGdSaVRUUFQ2U3JSVnBOc0VJMWVlX0NMeXU4ckpqbFQ?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Vedanta Aluminium announces major share buyback proposal",
-   "summary": "The metal producer unveiled a plan to repurchase up to eight crore shares amounting to 3,400 crore rupees through a tender offer. The company set the buyback price at 425 rupees per share, which represents a substantial premium over its previous closing market price. Such corporate actions allow firms to return surplus cash to shareholders while signaling management's confidence in the underlying business.",
-   "why": "Buybacks reduce total shares outstanding, potentially boosting per-share metrics like earnings over time.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-3-400-cr-buyback-anil-agarwal-led-firms-shares-fall-3-from-days-high-offer-price-record-date-11797998604589.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Crude oil prices ease following reduced geopolitical tension",
-   "summary": "Petroleum benchmarks retreated after political leaders indicated an absence of immediate plans for military action in the Middle East. This diplomatic signal helped ease fears of sudden supply disruptions from a critical oil-producing region. Energy markets remain extremely sensitive to geopolitical headlines, which frequently cause sudden intraday price swings.",
-   "why": "Oil is a major import for India, and lower crude prices help ease domestic inflation and fiscal pressures.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/oil-declines-after-trump-says-no-immediate-plan-to-strike-iran-11797998909688.html"
-  },
-  {
-   "category": "Commodity",
-   "title": "Precious metals pull back in international trading sessions",
-   "summary": "COMEX gold prices traded below the 3,607 dollar per ounce mark while silver recorded losses exceeding two percent during recent sessions. Investors closely monitor these global spot figures as they directly influence domestic retail bullion prices across Indian cities. Precious metals often react inversely to shifts in global currency strength and upcoming economic data releases.",
-   "why": "Tracking global bullion helps investors understand domestic pricing trends for safe-haven assets.",
-   "source": "Upstox",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVnZGSGdEMXNUMjRXOUJrMDZMLVhUU3dxRkNkTm5BNUJYZ2xEZFg5eTRtWWZsV0U0RVZmNDBmN3ZJUTE3YVRuYWpTbDZqTVJKN0J4M2ZyRkNWNmtmalFtNGluYUxaUDFHUHhIOFFfaWlMUHlOdFBQR0lJeGJUcjAxMFE0czQ2ZU9MWDVBT0NMMHhYTkNsRmh0Y2xtMkxvMFlSZUFDOF9fLXd1U1RrNjdzbHBqOFlFTTVUQTl2M1QzRGdZWGwxdURoeVU0a1M0d08xXzczWDR4dUJFMEVCX3k4dE8yZEtTV0FrVUpBanZWcGROOGc5NDIxRHZB?oc=5"
+   "title": "Domestic Indices Snap Losing Streak",
+   "summary": "Indian benchmark indices rebounded on Wednesday, ending a brief two-day downward trend. The Sensex advanced by 134 points, while the Nifty managed to climb back above the 25,500 threshold. Market participants welcomed this recovery after initial cautious trading sessions driven by external pressures.",
+   "why": "Index rebounds reflect changing market sentiment and short-term bargain hunting following consecutive losses.",
+   "source": "Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVHBOQk5VRWxWbTRNS0tzZ2gzVGRKLWV0bUVJLWFnVUJZbVFYaW12OTlsMkxvbkkzYUVXZmxETEdfWVM0Wm4wMTZZQUZEODJwZTNma2ZjcVpXejF2ZG9Sdm5uaTRkUDBGMDBMNlg0WFlFR1FRTDV1TTJybEpDRWhtTDBRZlEweFRrTDFMbjAtdllfWW1TSGtwSzZ6dDZqRFZjRVpCM2RrLWVKRXV4NDRLWXdvRW50Ymdxc1VFbC10dWlfbW9EN2ttTXc0UW9EbHlXLXpUSVJHNFd0dw?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Government schedules upcoming security underwriting auction",
-   "summary": "The central bank announced a scheduled underwriting auction for government securities worth 33,000 crore rupees to be held on December 24. Underwriting ensures that government debt issuances are fully subscribed by primary dealers who commit to buying any unsold portions. This mechanism is a vital part of the sovereign borrowing calendar that helps manage government finances smoothly.",
-   "why": "Government bond auctions influence broader interest rates and provide benchmark yields for the economy.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243"
+   "title": "Current Account Deficit Stays at 2.0 Percent",
+   "summary": "Data released by the Reserve Bank of India indicates that India's current account deficit stood at 2.0 percent of the gross domestic product during the second quarter of financial year 2027. This metric gauges the balance of trade in goods, services, and net transfers with foreign economies. Maintaining a moderate deficit is critical for currency stability and overall macroeconomic health.",
+   "why": "The current account deficit measures a nation's trade balance and its reliance on external financing.",
+   "source": "Univest",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZPTnNicWl0YlVvMGdraUI3dTNSczFJZHhLQnhDaVhCbW9rVzBJM0hJTVF5akRYaE1Ocy1hUkVKV2lrTDc2b183YkNWczU1UWszeUxFWGMxLXNhY09NVFh1Wm1JbWd5RnAzZE94Zk1UMy1IVW5ia3lwTVZUUUF4bzdoTlYxcnZwWW9reFQyMnpRYUhXTmVOSTlRbEctM0VLUlQ3YjBoTDI2LS1fcDg2NlktbDk1VUJ5SmtXcA?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Central bank conducts variable rate repo liquidity operations",
-   "summary": "The Reserve Bank of India carried out a 14-day variable rate repo auction to manage prevailing liquidity conditions within the domestic banking system. Banks participated by bidding for funds against eligible collateral to meet their short-term financial requirements. These liquidity management tools help the monetary authority regulate short-term interest rates effectively.",
-   "why": "VRR operations show how the central bank fine-tunes money supply and banking liquidity between policy meetings.",
-   "source": "RBI",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239"
+   "title": "Indian Rupee Slips Amid Year-End Flows",
+   "summary": "The Indian currency weakened toward the end of the session, trading around 92.84 against the US dollar. This move extended a multi-day slide, pushed lower by seasonal year-end dollar demand from importers and persistent worries over elevated global crude oil prices. A softer currency increases the cost of imported goods, particularly energy.",
+   "why": "Currency depreciation impacts import costs and influences imported inflation within the domestic economy.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Bond Yields Fall as Crude Prices Decline",
+   "summary": "Government bond prices gained ground on Wednesday as declining international crude oil prices triggered bargain buying among fixed-income investors. The yield on the 2036 benchmark bond decreased by four basis points, while longer-duration debt instruments also recovered. Lower crude prices alleviate fiscal pressures related to energy imports.",
+   "why": "Bond prices and yields move inversely; falling crude prices reduce inflationary concerns, pushing bond prices up and yields down.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Crude Oil May Ease to 70 Dollars",
+   "summary": "A recent analysis by the State Bank of India suggests that international crude oil prices could potentially moderate to 70 dollars per barrel through 2027 as external market conditions improve. Lower energy prices benefit oil-importing nations like India by narrowing trade deficits and easing domestic fuel cost burdens.",
+   "why": "Crude oil is a primary macroeconomic input that heavily influences domestic inflation, currency strength, and trade balances.",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTNNcTBLbGNEOHQxX01DU2N1VGc5N3JPeS1tdlR2RmY1UzlLdnBHa2lXX2pzWFBKeWg4NVA3VFNZek41a3BHTmNVSWozRzNFLTR3N0k1YjRoRjdrdzYxWTFDODkxVWdiRllVZjU1dklGRmVabElsMm92S3hWd01BVllyRnkxdERObmRRSkxXb2NaRjBZcnpnck5UZldnbWp4UnBOdmFRdnZuM1FPZ3Z0eklpUzE?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street closes lower due to chip export curbs",
-   "summary": "Major US indices including the S&P 500 and the Nasdaq finished in negative territory following regulatory updates regarding technology export restrictions. Sentiment was further dampened by a rating downgrade affecting prominent semiconductor giant Nvidia, impacting the broader artificial intelligence sector. These developments broke a previous multi-day winning streak for US equities.",
-   "why": "US market movements often dictate opening trends and sentiment for Asian markets the following morning.",
+   "title": "Wall Street Tech Stocks Drop on Export Curbs",
+   "summary": "Major US indices including the S&P 500 and Nasdaq closed lower following the implementation of fresh government restrictions on technology exports to China. Semiconductor giants such as Intel and AMD experienced steep share price declines alongside a ratings downgrade for Nvidia. These trade measures directly impacted investor sentiment across the technology sector.",
+   "why": "US export controls on high-tech hardware can disrupt global supply chains and heavily impact multinational technology valuations.",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Market volatility impacts US consumer confidence recovery",
-   "summary": "Recent financial market turbulence has disrupted the upward trajectory of consumer confidence measures in the United States. Economic reports highlighted how shifting asset prices and heightened uncertainty can alter household sentiment and spending outlooks. Consumer confidence remains a critical gauge for economists evaluating broader economic resilience.",
-   "why": "Consumer sentiment in the US affects global demand patterns and influences Federal Reserve policy decisions.",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmFYdVpSenJfZ2d0Y0wzemVrSWhPYXAxN1gzeGI0WS1fcmdrMjFobUp0Q3N1bS1GMkJaVEd0TTFFc3JmeEJpb2dvZ2pKbFRkQTNtTlByYm9XbU1vTkdwZjY0X0h1cXhiSXVUcXJ3cVZfLTc4bHhGZDlmVjd6NlpTMGNaOFdBY2htcG5XNVhKZnJPYXZwMkRFeXF4WF9acTgwRVNkSjlIdkJxUUpf?oc=5"
+   "title": "US GDP Steady While Core PCE Rises",
+   "summary": "Economic reports from the United States indicated that real GDP growth held steady at an annualized rate of 4.3 percent. Meanwhile, the core Personal Consumption Expenditures price index reached a three-year high, reflecting persistent underlying inflation pressures. These figures are closely monitored by global investors to gauge the trajectory of future monetary policy.",
+   "why": "Core PCE is the US Federal Reserve's preferred inflation gauge, directly influencing global interest rate expectations.",
+   "source": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51YWJQY1NhMVNZRWVtMDFVZjNUaDRyLTJEb2EzaGY2VHRCMmdYZnRDbUtiVU1USUxSVG0w?oc=5"
   }
  ]
 }
