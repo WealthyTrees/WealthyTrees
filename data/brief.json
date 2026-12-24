@@ -2,101 +2,110 @@
  "date": "Thursday, 24 December 2026",
  "ticker": [
   {
+   "name": "NIFTY 50",
+   "value": "25,526",
+   "change": 0.24
+  },
+  {
+   "name": "SENSEX",
+   "value": "82,965",
+   "change": 0.16
+  },
+  {
    "name": "GOLD $/oz",
-   "value": "3,607",
-   "change": -0.79
+   "value": "3,619",
+   "change": 0.31
   },
   {
    "name": "CRUDE WTI",
-   "value": "$84.3",
-   "change": 2.93
+   "value": "$81.3",
+   "change": -3.62
   },
   {
    "name": "USD/INR",
-   "value": "92.38",
-   "change": 0.09
+   "value": "92.75",
+   "change": 0.4
+  },
+  {
+   "name": "S&P 500",
+   "value": "7,378",
+   "change": 0.82
+  },
+  {
+   "name": "NASDAQ",
+   "value": "25,029",
+   "change": 1.14
+  },
+  {
+   "name": "DOW",
+   "value": "50,106",
+   "change": 0.65
   }
  ],
  "items": [
   {
    "category": "Economy",
-   "title": "India Current Account Deficit at 2.0% of GDP in Q2 FY27: RBI",
-   "summary": "India Current Account Deficit at 2.0% of GDP in Q2 FY27: RBI  Univest",
-   "why": "Policy and economic news shape rates and the rupee.",
+   "title": "India Records 2.0% Current Account Deficit in Q2 FY27",
+   "summary": "According to Reserve Bank of India data, India's current account deficit stood at 2.0% of the gross domestic product during the second quarter of fiscal year 2027. This metric measures the difference between the value of the goods and services a country exports versus what it imports, along with international transfer payments. Understanding the current account helps investors gauge external economic stability and foreign currency demand.",
+   "why": "A widening or shrinking current account deficit directly impacts the stability of the domestic currency and overall macroeconomic health.",
    "source": "Univest",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZPTnNicWl0YlVvMGdraUI3dTNSczFJZHhLQnhDaVhCbW9rVzBJM0hJTVF5akRYaE1Ocy1hUkVKV2lrTDc2b183YkNWczU1UWszeUxFWGMxLXNhY09NVFh1Wm1JbWd5RnAzZE94Zk1UMy1IVW5ia3lwTVZUUUF4bzdoTlYxcnZwWW9reFQyMnpRYUhXTmVOSTlRbEctM0VLUlQ3YjBoTDI2LS1fcDg2NlktbDk1VUJ5SmtXcA?oc=5"
   },
   {
    "category": "Economy",
-   "title": "US Inflation Exceeds Forecasts as Robust GDP Growth Reinforces January Fed Rate",
-   "summary": "US Inflation Exceeds Forecasts as Robust GDP Growth Reinforces January Fed Rate Hike  kaohoon international",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "kaohoon international",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tUUZRSkE4WGJMY0hmSzZ3X0dVTlZGRFhIMjBMcEdVU3lSanVkUUcxR2dGTFA2a1ZFQmMzaTlWbWhMSHVnYUdIOU1jbWNtakpwRVVCUTB2TEV6WEVlZjhrOWxaSQ?oc=5"
+   "title": "October Retail Inflation Print Reaches 6.09 Percent",
+   "summary": "Government data shows that October retail inflation reached 6.09 percent, driven heavily by food inflation printing at 8.94 percent. Retail inflation tracks the change in prices for a basket of everyday consumer goods and services over time. Monitoring these monthly figures helps new market participants understand cost-of-living pressures and how central banks might shape monetary policy.",
+   "why": "Consumer inflation prints dictate central bank rate decisions, which subsequently ripple through borrowing costs and equity valuations.",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEdTT2Y1Ukdubnl3MndIVEJGN2tjanpjNVBwTEFNbkx5SnlTVG5DaXo4aWhtcmxmNmNmdmFLUmdOcEUwN0tQVURHYjdVSUFDZktSeElqMXdEaEhYYms4cHpuNW1COV90UURuc3p1aHBJenJVczB5Q09aWjhCZGJnUG4xOE1zWnZoVjRubHQ3LVVyLTZXaVozRm51MXl0OVJscUROM0NHSW03NTh1cjFMV0ttdm50RWFWRWJkVDJn?oc=5"
   },
   {
-   "category": "Commodity",
-   "title": "India bonds climb as oil slide sparks bargain buying",
-   "summary": "Indian government bonds advanced Wednesday as cheaper crude encouraged buying and pushed benchmark yields lower. The 2036 bond yield declined four basis points, while longer-dated debt rebounded…",
-   "why": "Energy and metal prices move first, and the rest follows.",
+   "category": "Equity",
+   "title": "Rupee Rises Against Dollar as Crude Oil Prices Drop",
+   "summary": "The Indian rupee appreciated slightly against the US dollar in early trading after Brent crude dropped 3.5 per cent. The decline in oil prices followed signals that there would be no immediate geopolitical intervention involving Iran, easing supply fears. Cheaper crude reduces import bills for net importers like India, relieving broader economic pressure.",
+   "why": "Lower crude prices reduce import expenses, which supports the domestic currency and helps control domestic inflationary pressures.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms"
-  },
-  {
-   "category": "Commodity",
-   "title": "Rupee dips as year-end flows, oil worries pinch",
-   "summary": "The rupee ended Wednesday at 92.8450 per dollar after briefly slipping to a three-week low, extending a one-percent decline across six sessions. Year-end dollar buying and elevated oil prices weighed…",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms"
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms"
   },
   {
    "category": "US Markets",
-   "title": "Up 70%: AI stock frenzy puts Asia neck and neck with Americas",
-   "summary": "AI-driven trading is turning Asia into a Wall Street profit hub, with hedge-fund revenues projected to reach $18.8 billion this year.",
-   "why": "When Wall Street moves, world markets notice.",
+   "title": "Wall Street Finishes Higher Led by Nvidia Rebound",
+   "summary": "Major US indices closed higher as technology bellwether Nvidia rebounded and drove a broader recovery in chipmakers. However, trading remained choppy as sticky inflation data continued to fuel investor caution regarding future monetary tightening. Understanding US market movements provides valuable global context for domestic investors tracking international capital flows.",
+   "why": "Global technology trends and US Federal Reserve policy expectations heavily influence foreign institutional flows into emerging markets like India.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "US Economic Growth Accelerates to 4.3 Percent",
+   "summary": "Recent economic reports revealed that US economic growth gained solid momentum, with GDP expanding at a 4.3 per cent rate while jobless claims remained low. This stronger-than-expected economic resilience prompted market participants to re-evaluate potential central bank actions for the coming year. Robust growth data from the world's largest economy often sets the tone for global risk sentiment.",
+   "why": "Strong US economic indicators alter global interest rate expectations, influencing asset allocation across international equity and debt markets.",
+   "source": "MarketPulse",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFZhU09pRjRXOVBCU2Z2ZEtVV1RYZHdTVGpSX2hhMl9qMlJMNmYwVnhwVUxvTVhna1Vac1IyQjd3N3dCeGtzdFkxcXFJYms3d05adzdnaTYzUkpwaXlvTTdqbFd1VUJxSy1qamwtM1labTRsaFV2RFh0b3M3QjFGQ3VsVFJYUTkzRTBaY05CZXhFNFVy?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "GMDC Signs MoU to Explore Coal-to-Chemicals Value Chain",
+   "summary": "Gujarat Mineral Development Corporation shares rallied after signing a memorandum of understanding with GNFC to explore the coal-to-chemicals sector. Earlier financial reports indicated that GMDC posted a Q2 FY27 revenue of ₹902.97 crore with a profit before tax of ₹234.60 crore, supported by stronger lignite pricing. Strategic partnerships in industrial value chains often capture investor interest by pointing toward future diversification.",
+   "why": "Corporate partnerships and memorandum signings provide insights into how firms plan to expand their operational footprint and revenue streams.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/up-70-per-cent-ai-stock-frenzy-puts-asia-neck-and-neck-with-the-americas-for-wall-street-s-hedge-fund-riches-11798032030414.html"
+   "url": "https://www.livemint.com/market/stock-market-news/shares-of-gmdc-rally-over-10-on-the-news-that-gnfc-signs-mou-with-it-to-explore-coal-to-chemicals-value-chain-11798091038908.html"
   },
   {
-   "category": "US Markets",
-   "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
-   "summary": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
-   "why": "US trading often leads the next morning in India.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHBybVZOZHQ4Q21BYnc3MzA1WFBQZEJwM19DVGVTcmJBNUFaQUU0WGU3akd5NEJuWk0zU0dwRHVnUXlzM2EwRE9mM2ZxaGdJcGY3OGhNQ1MzNnVnaEx2blBBZG4tZTNZQlBkUC1YMnlldDFNVGhGOVdkVVY1bFBuZHhMWUlZNV9EMGplUEMxdjZOeDZBYUVheDNOM3lvQlYtR3NvUUJDaE9telNuLUdscjFWM3FKbWdvb1ZZdzU3ZHhGc1hMZEJYWVRhSWJkUUM5eW43U01BSS1BR2hCbzNoMV9JNElrNXlvWUJ5czVNRlJPUUliR2lVRko2SU5nMl8yS2xSUNIBigJBVV95cUxPX2lCZHczX0R6Z0ZocUhKTS05VF8wZzZGbkFldXUxTlZEVnlSQkdraVJldndLTVpkUnFGSFBHaDNzRmM4TnV0MWlVSmVpRGpwbzVhTzIyYWxwa0JXdVF6d3M5QVd3LS1lb0twNWp5MVdRSXdzdW52R1did0RrNF9xR2NuNzVxVjFfMjRLZ1FzZ29RUnRoYkpxem1xOGpza29PNXNqQjh3c29ITHNwOEdmSTYtU3ZsNVgxNFJxWjByclM4eGNtSlRkanpRd0dROXVON0ZkdGo4VU1Jb3NnWUxXdllnaE9FeHlmQk9uU25VRkRqNzdmWTFuWkg4UUtZdWZPQVZQSUxvd3Jrdw?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key",
-   "summary": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms"
+   "category": "Commodity",
+   "title": "Gold Bullion Faces Weekly Loss Amid Firm Dollar",
+   "summary": "Gold prices recorded a daily uptick of 1.11% but remained on track for a weekly loss due to persistent US inflation and a firm dollar. Higher Treasury yields and expectations of further Federal Reserve rate hikes also weighed on the precious metal. Commodity prices frequently fluctuate based on currency strength and prevailing global interest rate projections.",
+   "why": "Precious metals often trade inversely to the US dollar and sovereign bond yields, acting as a barometer for global macroeconomic anxiety.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-price-forecast-bullion-heads-for-weekly-loss-is-the-worst-over-or-another-crash-coming-before-2026-ends-outlook-11798090869414.html"
   },
   {
    "category": "Equity",
-   "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain",
-   "summary": "Wall Street indexes traded unevenly Wednesday as technology losses offset gains across the market sectors. November inflation and economic growth reinforced expectations that Federal Reserve rates…",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33%",
-   "summary": "127 NSE 500 stocks gained over 20% in 2026, with earnings growth driving outperformance. What does this mean for investors as Emkay sees Nifty at 29,500 in 2027?",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya",
-   "summary": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms"
+   "title": "Decision on UPI MDR Rollout Temporarily Deferred",
+   "summary": "Stock prices of digital payment firms such as Paytm, Pine Labs, and Mobikwik dropped up to 6% following the decision to defer the Unified Payments Interface merchant discount rate rollout. Market experts noted that while the delay disappointed firms anticipating fee structures, the fundamental impact on business models depends on future regulatory clarity. Regulatory updates regarding transaction fees directly affect fintech revenue projections.",
+   "why": "Fintech regulations and merchant fee frameworks dictate the profitability margins of digital payment service providers.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/upi-mdr-rollout-decision-deferred-paytm-pine-labs-mobikwik-shares-crash-up-to-6-what-experts-flagged-11798087066412.html"
   }
  ]
 }

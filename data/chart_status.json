@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:12:59+00:00",
+ "updated": "2026-12-24T06:33:54+00:00",
  "charts": {
   "Nifty 50": {
    "yahoo": "ok",
@@ -19,31 +19,31 @@
   },
   "Nifty Pharma": {
    "yahoo": "ok",
-   "rows": 492
+   "rows": 491
   },
   "Nifty Auto": {
    "yahoo": "ok",
-   "rows": 491
+   "rows": 490
   },
   "Nifty Metal": {
    "yahoo": "ok",
-   "rows": 491
+   "rows": 490
   },
   "India VIX": {
    "yahoo": "ok",
-   "rows": 491
+   "rows": 490
   },
   "S&P 500": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Nasdaq": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Dow": {
    "yahoo": "ok",
-   "rows": 500
+   "rows": 501
   },
   "Gold": {
    "yahoo": "ok",
