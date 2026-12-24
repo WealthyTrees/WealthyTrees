@@ -1,101 +1,96 @@
 {
- "date": "Thursday, 24 December 2026",
+ "date": "Friday, 25 December 2026",
  "ticker": [
   {
    "name": "GOLD $/oz",
-   "value": "3,619",
-   "change": 0.31
+   "value": "3,647",
+   "change": 0.78
   },
   {
    "name": "CRUDE WTI",
-   "value": "$81.3",
-   "change": -3.62
-  },
-  {
-   "name": "USD/INR",
-   "value": "92.75",
-   "change": 0.4
+   "value": "$80.9",
+   "change": -0.44
   },
   {
    "name": "S&P 500",
-   "value": "7,378",
-   "change": 0.82
+   "value": "7,431",
+   "change": 0.71
   },
   {
    "name": "NASDAQ",
-   "value": "25,029",
-   "change": 1.14
+   "value": "25,187",
+   "change": 0.63
   },
   {
    "name": "DOW",
-   "value": "50,106",
-   "change": 0.65
+   "value": "50,539",
+   "change": 0.86
   }
  ],
  "items": [
   {
+   "category": "US Markets",
+   "title": "Wall Street Gains on Christmas Eve Amid Trade Optimism",
+   "summary": "Major US stock indexes advanced during a holiday-shortened trading session, supported by megacap gains and an extension of the US-China trade truce. Wall Street sentiment remained upbeat as investors looked toward year-end market trends. The S&P 500, Nasdaq, and Dow Jones all posted positive finishes despite underlying concerns regarding upcoming interest rate paths.",
+   "why": "US market movements significantly influence global investor sentiment and dictate institutional capital flows into emerging markets like India.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Indian Benchmarks Post Worst Week in Two Months",
+   "summary": "Domestic equity benchmarks faced heavy selling pressure, dragging the Sensex and Nifty lower and resulting in the worst weekly performance in two months. Selling was particularly pronounced in IT and FMCG stocks, while foreign institutional investors turned net sellers. Elevated crude oil prices and global bond yield pressures further dampened local market sentiment.",
+   "why": "Foreign investor outflows and weak sectoral performance directly impact the overall market valuation and direction of domestic indices.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5"
+  },
+  {
    "category": "Economy",
-   "title": "Rupee Hits Sixteen-Week Low on Oil Pressures",
-   "summary": "The Indian rupee closed the week at 92.93 per US dollar, registering its sharpest weekly decline in sixteen weeks with a 0.7% drop. Currency traders pointed to firm international oil prices, a strengthening greenback, and corporate demand for foreign exchange—such as royalty and dividend payments—as the primary drivers behind the depreciation. This movement highlights how external energy costs and corporate outflows directly pressure domestic currency stability.",
-   "why": "Exchange rates reflect a country's economic strength relative to others. A falling rupee makes imported goods and oil more expensive, potentially fueling domestic inflation.",
+   "title": "Rupee Slips on Oil Prices and Corporate Dollar Demand",
+   "summary": "The Indian currency weakened against the greenback, registering its sharpest weekly fall in sixteen weeks to close at 92.93 per dollar. Market participants noted that firm international crude oil prices, a stronger US dollar, and robust corporate demand for dividend and royalty payments drove the depreciation. Central bank intervention metrics also highlighted ongoing efforts to manage extreme volatility.",
+   "why": "A depreciating currency increases the cost of imported goods like crude oil, contributing to domestic inflationary pressures and influencing monetary policy decisions.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms"
   },
   {
-   "category": "Economy",
-   "title": "RBI Sells $23.8 Billion in October Forex Market",
-   "summary": "Official data revealed that the Reserve Bank of India operated as a net seller of US dollars in October, offloading $23.8 billion in the foreign exchange market. This intervention occurred as the Indian rupee approached record lows due to mounting external pressures. Additionally, the central bank's forward short position saw a decline, dropping to $231 billion. Central banks utilize their foreign exchange reserves in this manner to smooth out extreme volatility and support the local currency.",
-   "why": "Forex reserves are a crucial buffer for an economy, and central bank interventions demonstrate active management to protect the national currency from sharp, destabilizing drops.",
-   "source": "Moneycontrol.com",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYVBKaFFQOXU4SXN0RTBBOGpOVHBrYUpsLXE3cFdFem51LW5lUGNITjYxWmxPYjVkZWoyMm0teWNjUkhVV1pndFZ0azRWMW9tc3JkdDlONU9JeTFKa2JlcDZzNkdSYUU5Rjd5UTFkUjZjcmowVjYtdTRoc3JLMV9qc01wV1hLWHhGVUZYZUl3LTRVMHRZQVVvaHZUckhXNHNreXBKMU1jem9uXzJoMjdCR0g0enp3bGpHaVMyRUlUR2RFUGdVc0RScFYzZ0FHUlV1SDJ5RmFlRGF6MHhPanVVTWxQVjBTLWk1U2RwTHJBb9IB9AFBVV95cUxQLWpxZTAtMi1EUnp1MUIyM1doUy1BRDB0NUxaTkFDZU83WXhucjVhR2NhS3d4dEdhdWlWUjE3bGt5MGxCSEtCNUVLSWFRM2wzZGZDN3pkUUlUdlhUWHpLbUxmYUFkam1sYWdlQ3l5clJ2dHd0TWMwcmlsbUp5Zktnckt5cE1hWTFRVzdnck1WZC15NTRLLWJ5elRsb29TMWNfTnBmb3NCNE16REdSaGtIak83WUlNTTVxWGpBOU5aUlE3a01laGV2cVdfSlF0YTZJMzFCdkYzNTk0b3plbXVBSmZOSkN2ZXdaZE0tam9yYjg3Qk9z?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Fitch Raises India Inflation Forecast to 6.4%",
-   "summary": "Global rating agency Fitch has sharply increased its inflation projection for India to 6.4%, while anticipating that the central bank may implement an additional interest rate hike. This upward revision reflects persistent price pressures impacting the broader economy. Elevated inflation reduces household purchasing power and often prompts monetary authorities to tighten borrowing costs to cool demand.",
-   "why": "Inflation erodes the real value of money over time. Tracking inflation forecasts helps investors understand potential shifts in monetary policy and interest rates.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU192WHdPZlVsc2cwZDk1aTV2Z1FZa21lOTVuMVA5WlBGWmFzVXBHcnc5NV9rWURsamFTT0tNb21WOUVCN1BUYnNYNVY1TEVlWnc0b0d4Z2RQSXJGZXc3YzAzampCOHhKcGZzaUZRYW53aFp6VVRJUGZkVmNvYi1UNTY4SzJLM3MxNWt6MzYwakhSemJlUGlCUzJna1ZlcTd3WGtXa3dFV1JmSU9oelQ1UTltbXdUUjU1NTdBNkpGTFBlUkHSAcsBQVVfeXFMT0VJdjlaQnFoaldxcnEteFZFVGx3X2VaSnQ2SjA0X2JYZGxkRFFJby1ES2JyNUt1Tk5IWDVDTldvQ1Q1UjROOEhobklic1ZwTkhEc0lOWGQ1M2ZoTklROU9UVHhFeVpGRFB2clVJY2FQUG5Ud2NhdElqWFoxMVlGZWxFXzhZMFB5WlFEVFdYZVJueE82UlVCckNVRVJ3N05PY2tJWHdZZGR1M1pSS2E2T3NqTEVCZEdoTENnMGtXZE5FTU5PU3hQam1XVWM?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Sensex Tumbles 786 Points on IT and Banking Drag",
-   "summary": "Indian benchmark equity indices experienced a sharp sell-off, with the Sensex falling 786 points and the Nifty approaching a one-month low. Heavy selling pressure was heavily concentrated in the information technology and public sector banking segments. Market participants attributed the downward trend to a mix of global yield pressures, elevated crude prices, and caution ahead of policy outcomes.",
-   "why": "Market indices measure the overall health and direction of the stock market. Broad sell-offs driven by institutional selling signal shifting risk sentiment among investors.",
-   "source": "LinkedIn",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRzl3bkItTExPaW85dUM1b0o3bnl1a0lNRTBBTUFtZXdDa3NjaVdHdVJYQTJZRG1Vb0tuRDRjRmowUllxdWF0X1E4UXkzSGFpa3NicHJFaTc3T21BbTlTVWVTYzVoT1lIRUpTZ0hLV1gxVDZXUkgtVWZPaUZxVHNpSmkxa1B3RTNPcEFsQVJKbVdFcEdFQkktV2RSWXFlVE9XMWtLTHRUNDExSmIwd3BJV1MwSGlydkhy?oc=5"
-  },
-  {
    "category": "Commodity",
-   "title": "Precious Metals Surge in India Amid Weak Rupee",
-   "summary": "Retail prices for gold and silver moved sharply higher across major Indian cities, supported by a depreciating domestic currency and international market cues. The combination of a weaker rupee—which makes dollar-denominated imports costlier—and global economic uncertainties boosted local bullion demand. Investors traditionally gravitate toward precious metals during periods of currency weakness and macroeconomic uncertainty.",
-   "why": "Commodity prices in India are influenced by both international spot prices and the exchange rate between the rupee and the US dollar.",
-   "source": "Rediff Money",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0VNV3czN09VRU5lZ3Z1OFo2LWQ2dGM5LXJOeG54MjRTLWlLS1J5cUZvNi1pUFU5OXdqYk9fQkh6cng4N3c3Q2tpQWJzQjBLc2FJd1RSRnp6MUtNYzN4NzBOVVAwMFk2MGhOR1pHMTl1dVVQM0tHQ3NqVG93bGFpblRmMWdTX3dQXzZ0Yl9pMVlxb0lOQ0NIY1V1bnd0bTRqNWlrOXR5ZWlLaGNJWWE3cNIBtgFBVV95cUxObEFCQU5rVGJBbTdjbF9MdUpscVhRZlVwWFR4bHFSN0lqc3ZjclZSem40WV9LMEl0WVU0YWdjb1BNQnNTWjJqdlZfemtRVU9TRER6ZDY1clMyaDN5NzczOWMyQl93b2VpWVlQZzgybnNXTU5xQ3JXS1RlYmZ1S3ktUDJYOEJWTVBwendXeWdrbmV1SWZVQVpBMnd0VENLR012QkJFenpqR3lxSE84ZVpUVm96X2NIZw?oc=5"
+   "title": "Government Bonds Decline Following Oil and Fiscal Pressures",
+   "summary": "Indian sovereign debt prices dropped, resulting in the first weekly loss in three weeks as a spike in crude oil prices weighed on fixed-income assets. The benchmark 2036 bond yield rose by five basis points to 7.2706% during the holiday-shortened trading week. Fiscal concerns and global yield movements added to the downward pressure on government securities.",
+   "why": "Bond yields move inversely to prices, and rising yields increase borrowing costs for both the government and corporations across the economy.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
+  },
+  {
+   "category": "Economy",
+   "title": "RBI Reports Record Dollar Sales in October to Defend Rupee",
+   "summary": "Data released by the Reserve Bank of India revealed that the central bank net sold a record $48.79 billion in the foreign exchange market during October. The massive intervention occurred as the rupee faced sustained downward pressure near historical lows. These strategic currency sales help smooth out extreme volatility and manage external sector stability.",
+   "why": "Central bank foreign exchange reserves are vital tools used to maintain currency stability during periods of intense global capital outflows.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzVURldZTUlnRHNQZW1QS1BQMEJyVjZ2dVZQTG9GTEp0Y1p6NWVOVnFjZ183VW9zb1VJai10TmRwN3RFekc5RjdlcjctN28tZTNWb3RLT3FrbEJvV0pLOHFYdG1pVVA1NzFVY0tjYjZrRlFMODBLSmlwMEVyVWJSTnBGdWtaelRTVnFyUW5kYlh6c2k4RkZVMDJqc1NCbmNRTDJMZXBBcExXcWszT1VkeTA3LTY1cTZyMk45ZnYwSUxPZmFhODRoM0N30gHPAUFVX3lxTE8xQUlUTmp5d3drelRacE1xR1lXY3FmOUVCak52TkRsTmt4RTRwVWx5ZHJSOGpxVjhmNnJwZEg0TzJBMFpJV0d6d2dPMmlNUUVBZHdUb2UyLUFsODZpLUtCU2hpYVZLT25ISTNWRmpVcnFKVTRTWURCWHFjWkw0bkZENGljSnlHMHF6X1psbG5MS2lwQUZuVU84bUhWTjJQX2t5dUZsVHBaZUZadmpHaVh2S3o2RUU3OG5EOFRud2RiV09nWkZuZi1ZSnppTGh2QQ?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "October Retail Inflation Prints at 6.09 Percent",
+   "summary": "Official government data indicated that India's retail inflation for October stood at 6.09 percent, breaching the upper tolerance limit set by the central bank. Food inflation remained a significant driver, registering at 8.94 percent due to broad-based price pressures spreading across multiple states. Policymakers closely monitor these consumer price metrics to determine future interest rate trajectories.",
+   "why": "Inflation erodes consumer purchasing power and directly dictates whether the central bank raises, lowers, or maintains key lending rates.",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEdTT2Y1Ukdubnl3MndIVEJGN2tjanpjNVBwTEFNbkx5SnlTVG5DaXo4aWhtcmxmNmNmdmFLUmdOcEUwN0tQVURHYjdVSUFDZktSeElqMXdEaEhYYms4cHpuNW1COV90UURuc3p1aHBJenJVczB5Q09aWjhCZGJnUG4xOE1zWnZoVjRubHQ3LVVyLTZXaVozRm51MXl0OVJscUROM0NHSW03NTh1cjFMV0ttdm50RWFWRWJkVDJn?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Gold Financier Stocks Face Pressure in 2026",
-   "summary": "Prominent gold financing companies, including Muthoot Finance, Manappuram Finance, and IIFL Finance, witnessed corrections of up to 35% over the course of 2026. This downturn in their share prices was closely tied to prevailing weakness in underlying gold prices during the period. These non-banking financial companies rely heavily on the market value of the yellow metal pledged by borrowers for their loan portfolios.",
-   "why": "Sectoral performance often correlates with the underlying asset class. For gold loan companies, fluctuations in gold prices directly impact their business valuations and loan security.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html"
+   "title": "Carlyle-Backed Quest Global Files for Major IPO",
+   "summary": "Engineering services provider Quest Global has submitted draft papers to market regulators for an initial public offering to raise up to Rs 10,766 crore. Backed by private equity firm Carlyle, the proposed public issue comprises both a fresh share sale and an offer for sale. This listing adds to the robust pipeline of upcoming public market debuts in the country.",
+   "why": "Large initial public offerings provide liquidity to early investors and expand the investment choices available to retail and institutional participants.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Rallies as Nvidia and Trade Truce Lift Tech",
-   "summary": "US stock indices, including the S&P 500 and the Nasdaq, finished higher following a rebound in technology bellwether Nvidia and positive sentiment from an extended US-China trade truce. Wall Street experienced choppy trading sessions earlier as persistent inflation data sparked caution among investors regarding future monetary policy. Despite these economic headwinds, optimism surrounding artificial intelligence and trade stability helped sustain the positive momentum.",
-   "why": "As the world's largest equity market, Wall Street trends heavily influence global investor sentiment and cross-border capital flows into emerging markets like India.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFE5UExGdV81WUtfUHlVX3liVVdGa2hHSnZCdHpwQ2oxdkFrVnBUVlZRYTRfdFVFdjdXQmVyVVZhUUp6WlN3U1dxbFJhbklkRjZBLWhhV2VsemgzSjFBNFpnaXZ4aXEtTGRCY3hIUF9VVWhVNGFlZTlUSW00MkhCTnZLeVJZM1JQdmxSU2p6VlVtM2Z0WnFKUDlDSVBrck8wZUVWQk9ZbFp0cTh4eGtIRXNyVHJDOVRXZEhZV2R3U0swLWVJRTY3UEI1VHJEZ9IB1gFBVV95cUxOamtuQVlJUGo3UExydFctb0U0VmdJbGN0Y3ljejFyQTJtWmxKWHRobDI3ZjhBcUFaNTJ4LUktZ2hOWHVfNjBCRl85aWtqeENiaGdrWm51WW9OR1ItcHJHUVFWTzI5RGI5akdpWWFOd1ZpQV9ZS1AyZVQwcWc3VDFqc25JUllEMU1aZ2NiMEF4azFzX3dpMHRvcGxXU3o0UHdMWFR2V3psTzlUYnVYbTVPOHFjY3NVdE9ScDdwOWxQM2VNOG1INmsxd3F4TVpQdXVBa3NRMTZB?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "US Economy Grows at 4.3% Amid Low Jobless Claims",
-   "summary": "Recent economic data indicated that the United States economy expanded at an annualized rate of 4.3%, accompanied by steady jobless claims that remained low. This stronger-than-expected growth momentum fueled ongoing discussions regarding the Federal Reserve's future interest rate trajectory. While robust economic expansion signals business health, it can also complicate central bank efforts if persistent growth sustains inflationary pressures.",
-   "why": "US economic indicators dictate the Federal Reserve's interest rate decisions, which in turn affect global liquidity, foreign institutional investor flows, and currency markets worldwide.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajhtcGVRNnNrQ1lqdzhTQ3FnYUYxTmhuSFRGakg0dXJQUWtJb25RMENnVDZpN0x0RUNHUHdCVjJsTHBtdW9DUFVLWFRPUzl3ZHFRLW4yMG0wZTZLbnRsWkFqLUhSb0NUaHJiRklsbVM0X0ZPM3lZQU52bXEzOEdNc1V2aVdWeDZvbUY3bmlGbFZZeE9CQUctNmJEQ0tRdm5MeGwzZ00weWxBTkN6OHEwUThuTi1fS25CYTFSeFJ6enZiSmxx0gHMAUFVX3lxTFBlaVp1SEZGYy1lRDF4b2Rmcl9tYTNKaU4teXNFOWE5RFBHdHFWYm1UNWxtSTlPdTRfZ2JkQVpUeWs4ODU3MGxjOU9LNlZlMTR1dkVacEtGXzhtS2dzRkdrbndua1ZNYVNFWVhXSkxHVl82SndmYzhUdDZJNVRXYnpqZE1lODViR0JxemdVVWlsVlVWQTJhUk1RQWdsSTFzRG1zbFFROEZQSlNxM3d1RkhPZmd1eGhXaHB4cDlGaFpoNEkxbjdQamZ5RFBBWg?oc=5"
+   "title": "Sticky US Inflation Keeps Federal Reserve Rate Path in Focus",
+   "summary": "Persistent inflation readings in the United States have forced market participants to reprice expectations for future monetary policy adjustments by the Federal Reserve. Analysts note that ongoing economic resilience keeps the central bank on track regarding its projected rate path. These global monetary policy expectations heavily dictate foreign institutional capital flows into emerging markets.",
+   "why": "Higher US interest rates often make emerging market assets less attractive to foreign investors, triggering capital outflows and currency depreciation.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5"
   }
  ]
 }
