@@ -2,6 +2,16 @@
  "date": "Friday, 25 December 2026",
  "ticker": [
   {
+   "name": "NIFTY 50",
+   "value": "25,280",
+   "change": -0.96
+  },
+  {
+   "name": "SENSEX",
+   "value": "82,179",
+   "change": -0.95
+  },
+  {
    "name": "GOLD $/oz",
    "value": "3,647",
    "change": 0.78
@@ -10,6 +20,11 @@
    "name": "CRUDE WTI",
    "value": "$80.9",
    "change": -0.44
+  },
+  {
+   "name": "USD/INR",
+   "value": "92.85",
+   "change": 0.11
   },
   {
    "name": "S&P 500",
@@ -29,68 +44,60 @@
  ],
  "items": [
   {
-   "category": "US Markets",
-   "title": "Wall Street Gains on Christmas Eve Amid Trade Optimism",
-   "summary": "Major US stock indexes advanced during a holiday-shortened trading session, supported by megacap gains and an extension of the US-China trade truce. Wall Street sentiment remained upbeat as investors looked toward year-end market trends. The S&P 500, Nasdaq, and Dow Jones all posted positive finishes despite underlying concerns regarding upcoming interest rate paths.",
-   "why": "US market movements significantly influence global investor sentiment and dictate institutional capital flows into emerging markets like India.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms"
+   "category": "Equity",
+   "title": "Domestic Indices Rally Sharply on Foreign Inflows",
+   "summary": "Indian equity benchmark indices registered strong gains, propelled by robust buying from foreign portfolio investors and a supportive decline in international crude oil prices. The Sensex jumped 1,502 points while the Nifty advanced to reach 25,819. Market participants responded enthusiastically to the renewed capital inflows after a period of volatile trading sessions.",
+   "why": "Foreign institutional flows heavily dictate large-cap stock momentum and overall market liquidity in Indian equities.",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtmOU9XenIta2tRbTRFci0xcnB6UmVNSGJfQlczNFdsaFJEenYwaURWMV9ILUdTLUhESFp5ZHYwYlNvbS0tRkljTUt4ZWlwSzF4RnFCcTlheHZSRXg1WFUyWlhueTE5eXJrSEgtOXY5NkdkenI3YXZlc2hUM0h4N1p5cEVLSXZERkRQN2ZvUTg0YkNwN3pRZXItdS1TaTFOWFU2VzFXVTR3Q3FqUWxpWW5R?oc=5"
   },
   {
    "category": "Equity",
-   "title": "Indian Benchmarks Post Worst Week in Two Months",
-   "summary": "Domestic equity benchmarks faced heavy selling pressure, dragging the Sensex and Nifty lower and resulting in the worst weekly performance in two months. Selling was particularly pronounced in IT and FMCG stocks, while foreign institutional investors turned net sellers. Elevated crude oil prices and global bond yield pressures further dampened local market sentiment.",
-   "why": "Foreign investor outflows and weak sectoral performance directly impact the overall market valuation and direction of domestic indices.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Rupee Slips on Oil Prices and Corporate Dollar Demand",
-   "summary": "The Indian currency weakened against the greenback, registering its sharpest weekly fall in sixteen weeks to close at 92.93 per dollar. Market participants noted that firm international crude oil prices, a stronger US dollar, and robust corporate demand for dividend and royalty payments drove the depreciation. Central bank intervention metrics also highlighted ongoing efforts to manage extreme volatility.",
-   "why": "A depreciating currency increases the cost of imported goods like crude oil, contributing to domestic inflationary pressures and influencing monetary policy decisions.",
+   "title": "Carlyle-Backed Engineering Firm Files for IPO",
+   "summary": "Engineering services provider Quest Global has submitted preliminary paperwork to the market regulator to raise up to Rs 10,766 crore through an initial public offering. Backed by private equity firm Carlyle, the proposed public issue consists of a fresh issuance of shares alongside an offer for sale. This listing adds to the growing pipeline of large corporate share offerings in the domestic market.",
+   "why": "Initial public offerings allow private companies to raise public capital while giving early investors an exit route.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms"
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms"
   },
   {
    "category": "Commodity",
-   "title": "Government Bonds Decline Following Oil and Fiscal Pressures",
-   "summary": "Indian sovereign debt prices dropped, resulting in the first weekly loss in three weeks as a spike in crude oil prices weighed on fixed-income assets. The benchmark 2036 bond yield rose by five basis points to 7.2706% during the holiday-shortened trading week. Fiscal concerns and global yield movements added to the downward pressure on government securities.",
-   "why": "Bond yields move inversely to prices, and rising yields increase borrowing costs for both the government and corporations across the economy.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
+   "title": "Precious Metals Cool Down from Record Highs",
+   "summary": "Gold prices have retreated significantly, trading nearly 30 percent lower compared to the peak of Rs 1.75 lakh recorded earlier in January 2026. Market analysts suggest that retail participants should approach the precious metal with a long-term horizon rather than expecting immediate speculative gains. Despite the steep correction, structural demand for bullion remains a focal point for diversified portfolios.",
+   "why": "Commodity price corrections test retail investor sentiment and alter asset allocation strategies between equities and bullion.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/mcx-gold-rate-today-in-india-down-nearly-30-from-record-high-experts-unveil-this-strategy-for-investors-in-2027-11798172483868.html"
   },
   {
    "category": "Economy",
-   "title": "RBI Reports Record Dollar Sales in October to Defend Rupee",
-   "summary": "Data released by the Reserve Bank of India revealed that the central bank net sold a record $48.79 billion in the foreign exchange market during October. The massive intervention occurred as the rupee faced sustained downward pressure near historical lows. These strategic currency sales help smooth out extreme volatility and manage external sector stability.",
-   "why": "Central bank foreign exchange reserves are vital tools used to maintain currency stability during periods of intense global capital outflows.",
+   "title": "Central Bank Intervenes Heavily to Defend Rupee",
+   "summary": "The Reserve Bank of India undertook substantial foreign exchange interventions, net selling a record 48.79 billion dollars in the spot market during the month of October to stabilize the domestic currency. The local unit faced persistent depreciation pressures stemming from capital outflows and shifting global financial conditions. These market operations reflect the central bank's active management of currency volatility.",
+   "why": "Central bank foreign exchange reserves are deployed to cushion local currency volatility against external shocks.",
    "source": "Business Standard",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzVURldZTUlnRHNQZW1QS1BQMEJyVjZ2dVZQTG9GTEp0Y1p6NWVOVnFjZ183VW9zb1VJai10TmRwN3RFekc5RjdlcjctN28tZTNWb3RLT3FrbEJvV0pLOHFYdG1pVVA1NzFVY0tjYjZrRlFMODBLSmlwMEVyVWJSTnBGdWtaelRTVnFyUW5kYlh6c2k4RkZVMDJqc1NCbmNRTDJMZXBBcExXcWszT1VkeTA3LTY1cTZyMk45ZnYwSUxPZmFhODRoM0N30gHPAUFVX3lxTE8xQUlUTmp5d3drelRacE1xR1lXY3FmOUVCak52TkRsTmt4RTRwVWx5ZHJSOGpxVjhmNnJwZEg0TzJBMFpJV0d6d2dPMmlNUUVBZHdUb2UyLUFsODZpLUtCU2hpYVZLT25ISTNWRmpVcnFKVTRTWURCWHFjWkw0bkZENGljSnlHMHF6X1psbG5MS2lwQUZuVU84bUhWTjJQX2t5dUZsVHBaZUZadmpHaVh2S3o2RUU3OG5EOFRud2RiV09nWkZuZi1ZSnppTGh2QQ?oc=5"
   },
   {
    "category": "Economy",
-   "title": "October Retail Inflation Prints at 6.09 Percent",
-   "summary": "Official government data indicated that India's retail inflation for October stood at 6.09 percent, breaching the upper tolerance limit set by the central bank. Food inflation remained a significant driver, registering at 8.94 percent due to broad-based price pressures spreading across multiple states. Policymakers closely monitor these consumer price metrics to determine future interest rate trajectories.",
-   "why": "Inflation erodes consumer purchasing power and directly dictates whether the central bank raises, lowers, or maintains key lending rates.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEdTT2Y1Ukdubnl3MndIVEJGN2tjanpjNVBwTEFNbkx5SnlTVG5DaXo4aWhtcmxmNmNmdmFLUmdOcEUwN0tQVURHYjdVSUFDZktSeElqMXdEaEhYYms4cHpuNW1COV90UURuc3p1aHBJenJVczB5Q09aWjhCZGJnUG4xOE1zWnZoVjRubHQ3LVVyLTZXaVozRm51MXl0OVJscUROM0NHSW03NTh1cjFMV0ttdm50RWFWRWJkVDJn?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Carlyle-Backed Quest Global Files for Major IPO",
-   "summary": "Engineering services provider Quest Global has submitted draft papers to market regulators for an initial public offering to raise up to Rs 10,766 crore. Backed by private equity firm Carlyle, the proposed public issue comprises both a fresh share sale and an offer for sale. This listing adds to the robust pipeline of upcoming public market debuts in the country.",
-   "why": "Large initial public offerings provide liquidity to early investors and expand the investment choices available to retail and institutional participants.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms"
+   "title": "RBI Bulletin Flags Broad-Based Inflation Pressures",
+   "summary": "The latest Reserve Bank of India bulletin indicates that domestic price pressures are becoming increasingly entrenched and broad-based across various sectors. At the same time, the broader macroeconomic indicators continue to display underlying resilience against external headwinds. Policymakers are closely monitoring these evolving inflationary trends to calibrate future monetary policy adjustments.",
+   "why": "Persistent inflation erodes consumer purchasing power and heavily influences central bank interest rate decisions.",
+   "source": "Goa Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOalAzUnRBZElxd01xN3FvY3pKODc2aXc5M2tTbjQwN0tiemdSdllsWTU0X3Iyb0hUbmREbXVwZVZad3Nfd0xnUlVwU3ZBZkJnaHpScmsyZC1TTklGTWNLMmI1YThGb25uR0YxNHpuSVZVcnc4bmtLZ1RzMUlRV1NIeFNpRDdLZmVrbTZaWHViR2NwX0Y1Q0ZVVWNERGIya2JfMEtQVVZZUmd2Y05TcUZYazByY2xfbUVuOEF3X1Rn?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Sticky US Inflation Keeps Federal Reserve Rate Path in Focus",
-   "summary": "Persistent inflation readings in the United States have forced market participants to reprice expectations for future monetary policy adjustments by the Federal Reserve. Analysts note that ongoing economic resilience keeps the central bank on track regarding its projected rate path. These global monetary policy expectations heavily dictate foreign institutional capital flows into emerging markets.",
-   "why": "Higher US interest rates often make emerging market assets less attractive to foreign investors, triggering capital outflows and currency depreciation.",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5"
+   "title": "Wall Street Gains on Christmas Eve Trade Optimism",
+   "summary": "United States equity markets closed higher in a shortened trading session ahead of the Christmas holiday. Major indices including the Dow Jones, S&P 500, and Nasdaq posted positive returns, supported by an extension of the trade truce between the US and China. Megacap stock gains further lifted investor sentiment during the holiday-truncated week.",
+   "why": "US market movements and macroeconomic data releases frequently set the directional tone for global equity sentiment.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms"
+  },
+  {
+   "category": "US Markets",
+   "title": "Federal Reserve Projected to Raise Rates in 2027",
+   "summary": "Financial analysts anticipate that the US Federal Reserve may implement two additional interest rate hikes in early 2027 as domestic inflation remains stubbornly elevated. The prospect of tighter monetary policy has forced markets to reprice the expected interest rate path for the coming year. Elevated borrowing costs in advanced economies often influence capital allocation toward emerging markets.",
+   "why": "Expectations of US monetary tightening directly impact global bond yields, currency exchange rates, and foreign portfolio flows.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV1BXNllXVlFxRG1ncHotMjJYSi1rU0RUa3hzN3FEZi1aU1F0b3Bvbk5JSTRwRUxGeGNaUEFyVGd5TnNsZzVPcXk2T2NOVURucXJLYVcxb2ppQWVXdXVfU2FULXlOVTVQWFBSdV9sUU1OTnlPcVYzNkoyaFB1NzZIcGdGMEU1UEE4LWVuMldPSTVVOXhfRkZvb1RJZzNNWnZycDdZODBhcnRXYjgxVmhHeFNqYkV3c3FCbDk2Y0xjdWRQOTlWQnZPM3dMZjZyYzBObHBtRzB4d0FOTWE2a1B3dzBJZGRKNi1lcUZKa1V0X3FkaGxPTVZF0gH8AUFVX3lxTE5sOW1yaDRfMkZ3aVlveUtxWTl3UFNXNkdWQm9xMXJtRC1kajVhT3NRUXNUOVhsNy13ODRTMlZ6TDlRNWxJNVVlRU5ySVVvZHU3ajVHSFdKMnl5emNvMlZoVlowTEpKb29nM0huV194dEh0SVd2bzNOMzNSN0lYbVA2MXFFbm1QSmNrU3B2THdQWldRd2RyWjR2N1d6aUh1WTl2YTJCLWR2aGdpb2Nuc3VGNGgybU1NdlNFZEQ5OWZyU3dfUjNTWnhmN3pVVkNtQndBa3Z6anBkV29vWkpVRlZOM1JrVGhIbVdybGJYdzI1c0xMVFN0dkhlaC1xZw?oc=5"
   }
  ]
 }
