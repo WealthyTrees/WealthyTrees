@@ -45,67 +45,59 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Indian Benchmark Indices Post Steepest Weekly Losses in Two Months",
-   "summary": "Domestic equity benchmarks Sensex and Nifty experienced their sharpest weekly declines in two months, with the Nifty falling 448 points to close near its weekly low. The market downturn was driven by continuous foreign institutional investor selling and rising global bond yields that squeezed liquidity. Trading volumes showed resistance near record highs, while the India VIX volatility gauge softened by 5.45 percent to 12.66.",
-   "why": "Tracking benchmark index movements helps new investors understand broader market sentiment and how external factors like foreign fund flows impact domestic valuations.",
+   "title": "Nifty Faces Downward Pressure as Bulls Lose Grip",
+   "summary": "The Indian equity benchmark Nifty encountered heavy selling pressure, plunging 448 points during the truncated trading week. Persistent resistance near record highs limited any upward momentum, pushing the index down to close near its weekly lows. Meanwhile, the India VIX dropped 5.45 percent to settle at 12.66, reflecting shifting market sentiment as participants navigated macroeconomic headwinds.",
+   "why": "Tracking benchmark index movements and volatility indices helps investors understand broad market trends and sentiment shifts.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms"
   },
   {
+   "category": "Economy",
+   "title": "India's Foreign Exchange Reserves Slide on Lower Gold Valuations",
+   "summary": "India's total forex reserves contracted by $1.17 billion to reach $700.87 billion during the reporting period. This reduction was primarily driven by a $2.1 billion decrease in the central bank's gold holdings, which completely offset minor gains recorded in foreign currency assets. Such fluctuations reflect the ongoing valuation adjustments and management strategies employed by the Reserve Bank of India.",
+   "why": "Forex reserves act as a crucial financial cushion for the country, shielding the domestic economy from external currency shocks.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"
+  },
+  {
    "category": "Commodity",
-   "title": "Crude Oil Prices Climb Above $93 as Domestic Stocks Extend Losses",
-   "summary": "Global benchmark Brent crude oil prices advanced past the $93 per barrel threshold during the week, putting additional pressure on equity markets. The rise in energy prices contributed to widespread losses across Indian indices as domestic companies faced higher input cost pressures. Higher crude costs typically widen the country's import bill and affect macroeconomic stability.",
-   "why": "Crude oil is a vital macro indicator for India since the nation imports a large majority of its energy requirements, directly influencing inflation and currency values.",
+   "title": "Crude Oil Prices Climb Past $93, Pressuring Indian Equities",
+   "summary": "Domestic stock indices extended their losing streak as international crude oil benchmarks moved higher, with Brent crossing the $93 per barrel mark. Higher energy prices typically inflate import bills for net importers like India, weighing heavily on corporate margins and macroeconomic stability. This commodity spike compounded existing pressures from foreign institutional investor outflows.",
+   "why": "Crude oil prices directly influence India's import costs, inflation trajectory, and corporate profitability across various sectors.",
    "source": "BW Businessworld",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOenBkRkVNaDFkc3gwR2xTN0dINkg4MjFFckFNOS04d0E5RzZCM2p2OEY0R2VhSFhNampQZ29xam00VmdHTmxrMnVZcGU2SWd1LVE1X2ZIRm8tbkJpRGtEa0pRR3I5d0o2Rm9BSHNtbGVZVWEzYkliUHlwb2thTEJfVzVaTjdqNDNhRzdUM2NVQXFsQWhYbkdJNkxVeE41MnNZcURJ?oc=5"
   },
   {
    "category": "Economy",
-   "title": "November Wholesale Price Index Eases to 11.92 Percent",
-   "summary": "India's wholesale price inflation moderated to 11.92 percent for the month of November, coming down from the 12.29 percent print recorded in October. The slight cooling in wholesale price pressures occurred even as specific segments like non-coking coal and power maintained high inflation rates. This official data tracks factory-gate price movements before goods reach retail consumers.",
-   "why": "Monitoring the Wholesale Price Index helps economists gauge pipeline inflationary pressures that eventually filter down to retail goods and services.",
+   "title": "November Wholesale Price Inflation Cools Down to 11.92%",
+   "summary": "India's wholesale price index inflation eased to 11.92 percent for November, retreating from the 12.29 percent print recorded in October. This moderation offers some relief to policymakers monitoring raw material and factory-gate price pressures across industrial sectors. However, specific segments such as non-coking coal and power continue to exhibit elevated price growth.",
+   "why": "Wholesale inflation data provides early insights into pricing pressures before they reach retail consumers and impact monetary policy.",
    "source": "DD News",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQemNzVWJENk1mMW1IQmlkcWVTWnprOXRocWdmSUJkZGhydk55ODFSR3c1VWJwTU9sNFZkUGZVUExhdmlqRUxfRWE1WHNvS0cxNXh3TmJwUmpQTnRGTUFoQlMxQ2dIRy13NWpxcS1rNkpZVHpQYzJMbU9tN0lobzBwWHN5MG9GM0Z4UkJ5SWROblpnQnMxYUowRExB?oc=5"
   },
   {
    "category": "Economy",
-   "title": "Reserve Bank of India Turns Net Dollar Seller in October",
-   "summary": "Data released for October showed that the Reserve Bank of India operated as a net seller of US dollars, offloading $23.84 billion during the month. Central banks typically intervene in foreign exchange markets by selling dollars from their reserves to curb excessive depreciation of the domestic currency. This strategic intervention helps manage volatility in foreign exchange reserves.",
-   "why": "Central bank foreign exchange interventions are crucial for maintaining currency stability and managing India's external trade balances.",
-   "source": "India's News.Net",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbTZybkotalFLTktRdjRoeGZVSEFUd3EwNWxiS1ByQThpa2NpTmxqN3VudFh3eFl1Vlpac1VVYTlzcVpkdXRZb2N6MTdCS3FOMWlEZjhGeEJTTEJKQXY2YnJOVHRJZnI3SXVoSy10cHdBQTFWV1pGb1pVUEhqVjl4U3hFLUcwYkczTkFHbjNWampiV1lPNkJTSGNkTHViYWljN1lyeDlMaXdfemc?oc=5"
-  },
-  {
-   "category": "Commodity",
-   "title": "Domestic Gold and Silver Prices Register Weekly Gains",
-   "summary": "Retail prices for precious metals in domestic bullion markets recorded upward movement over the week, with gold prices increasing by 478 rupees to reach 1.25 lakh rupees. Silver prices also experienced strong buying momentum, climbing 470 rupees to trade at 1.48 lakh rupees per kilogram across major metropolitan retail centers. These retail rates reflect physical demand trends and international bullion market movements.",
-   "why": "Precious metals are traditionally viewed as safe-haven assets, and tracking their physical retail prices provides insight into domestic investor sentiment.",
-   "source": "Bhaskar English",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelJmbTBJdVBDLThJQnpsVWRON3ZKemtEUW5OdVdHanFiT1hJRTFCeFMtOTdPcUtyZVY3MTNNS3Q3TzJueWJVdTRfVkota2pwRFRKVjFfYW5CY0JHSmQwQ0hicjM1Wl9JOXRFQVlyblNmSVNMajVQclotZ3RFZmpDRHUxQXVqODNaNGJzRl9SZGpzQXJ4UnZ2MmZ1Y3hva3hsMUNYeFBoOThxdkVkUnBKdl9mUTDSAboBQVVfeXFMUFYyWkh3Ym9nbXd5Y3pxQXlXdmw3U21ZeGdMMGJSQVBDRksxMmdXYWxhTjVKRkJLZjJFMExYLUpNVkpMTFhYUEVxRlN0TDNxYW9uNUFqM3FfRXlkTDh5aEZNM0xBOTRSRDlfWmVRUjBqTy1MSUgzd3VzUThvWEJDdUFkb3hJeGhad1NPeXpwQUdHOXJzTm5jZ0ljM0x5NXFxYWs5R3R5SGMyUFJJdjJza083WDM1VTY2cmNn?oc=5"
+   "title": "RBI Bulletin Hints at Potential Repo Rate Hike to Combat Inflation",
+   "summary": "The Reserve Bank of India released its December bulletin, indicating that the repo rate could potentially be raised further to 6.50 percent to rein in persistent inflationary pressures. Policymakers remain vigilant regarding ongoing food inflation risks, which could eventually translate into higher borrowing costs for consumers. Such monetary tightening measures aim to anchor medium-term price stability.",
+   "why": "Changes in the repo rate dictate overall borrowing costs in the economy, directly affecting loan EMIs and corporate credit growth.",
+   "source": "News9live",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc1JiV1U1Mlp4OHFGNW85aXA5cVVFd1BfWC1JQkFiRGJGM1lYbkx2UHFzR0lySmxxMWhtWEtzd00tTTlsWkVRWEZxVFNhWXViN1BOMTNtclRmTXZZZ3dwS3FBOGlvVjR5RnJiNVo3eGVjWXpybEE1c0p0eTVkU3FnOHBKMUlFeExWTFQ3Q3pEMlR4YWVZUFk2QnRhVTYtTUdNbGF5clpGVUx0V2drejBzT3lYeV9ZdFdJYXNWSTl3VXV5Unk2azR5cV9JTFN1bkXSAdQBQVVfeXFMT0ctOERJR2labkRtSW1HRldyUWh1VE04dnp0SVBaS0pfd2pmSGdOZ3ptNV9LMUJwUGRUOUJKcDNEdG1JamhCUlA2VUdwOVUwMjZIb3JwU0NyZlVOT3dMa2NvQXhnZFJZUXdBU0tPeVpFVl93VHByczRCSWNnZk8xWXJKR0VpaHJpX0NHbE9VbURHdENQN2Y0YVk3ZGtGeVMzcDlCakpINmxqV2hWZkRxWTNWV05JcXcwS1pENG1UR0IzSC1pckpqLVpVZDZFRzk4VEVTTjQ?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Emerging Markets Rally as US-China Trade Truce Extended",
-   "summary": "Global equity markets and currencies received a boost after authorities extended the ongoing US-China trade truce, easing persistent worries over international commerce. Following the announcement, MSCI’s emerging-market index posted a 1 percent gain, while Taiwan’s regional shares advanced by 2 percent. The development reduced trade friction fears that typically disrupt global supply chains.",
-   "why": "Global trade policy updates directly influence foreign institutional capital flows entering and leaving emerging markets like India.",
+   "title": "Global Equities Rally as US and China Extend Trade Truce",
+   "summary": "International equity markets and emerging-market currencies experienced a notable relief rally following the extension of the trade truce between the United States and China. The prolongation of this agreement successfully eased immediate global commerce anxieties and boosted investor risk appetite worldwide. Consequently, MSCI's emerging-market index advanced by one percent, while regional counterparts like Taiwan saw stronger gains.",
+   "why": "Global trade developments significantly dictate cross-border capital flows and sentiment in emerging markets like India.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms"
   },
   {
    "category": "US Markets",
-   "title": "Persistent US Inflation Keeps Federal Reserve on Rate Hike Path",
-   "summary": "Persistent inflationary pressures in the United States have kept the Federal Reserve firmly on track to consider further interest rate adjustments. Minutes from recent central bank discussions and ongoing economic data point toward continued monetary tightening measures to cool consumer demand. These policy expectations have driven shifts in global bond yields and currency valuations.",
-   "why": "US monetary policy actions dictate global liquidity cycles, influencing foreign investor capital allocations across international equity markets.",
+   "title": "Persistent US Inflation Keeps Federal Reserve on Track for Rate Hikes",
+   "summary": "Economic reports from the United States highlight stubborn and persistent inflation figures, keeping the Federal Reserve firmly on track for further interest rate hikes. Elevated price pressures have forced central bankers to maintain a restrictive monetary stance to cool down domestic economic activity. These persistent policy adjustments continue to influence global bond yields and foreign capital flows.",
+   "why": "US monetary policy dictates global liquidity conditions, heavily influencing foreign institutional investor allocations in emerging markets.",
    "source": "Anadolu Ajansı",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRThoSUdGbHJhUlRJOTFURnRJQTJEVUk1WTRhT2pIV2VNRnkxZGZYWGdLZ2xVajRJNHBnQTJJTVJkcUZlLTFWcFdWS0MxVERnS0E1dnctZUhJSnZrZHB1ODRad0FqZmRtVjhPZWJ1SUlYN1FKOFpKQ2VNUnFRZlVONFpJbjdoM3hmWU1WUVJlM0hvel83TmI1Tk1GUjktdmJRV0NVR25iS2ExSnM?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "Fiscal Deficit Target Remains Within Reach as Outlook Improves",
-   "summary": "Recent economic assessments indicate that India's targeted fiscal deficit of 4.3 percent remains achievable, with projections pointing toward a further reduction to 4 percent subsequently. The fiscal deficit measures the gap between the government's total expenditure and its total revenue receipts. Maintaining fiscal discipline is considered vital for containing government borrowing costs and macroeconomic stability.",
-   "why": "Fiscal deficit numbers dictate government borrowing requirements, which subsequently influence domestic bond yields and overall economic growth.",
-   "source": "informeia.com",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6M2FWM3NMdnFiODJyMVdhOGlfSklXWlhDeDVCWGNLQ0t0SnNQOUlQX3dLTEZnWE9CZ0EwQ01ZMjZtN29hN19QQ2U2aXFfZldkNW1oVlk0VHBIdw?oc=5"
   }
  ]
 }
