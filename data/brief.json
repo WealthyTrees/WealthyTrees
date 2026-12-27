@@ -1,5 +1,5 @@
 {
- "date": "Saturday, 26 December 2026",
+ "date": "Sunday, 27 December 2026",
  "ticker": [
   {
    "name": "NIFTY 50",
@@ -45,59 +45,67 @@
  "items": [
   {
    "category": "Equity",
-   "title": "Nifty Faces Downward Pressure as Bulls Lose Grip",
-   "summary": "The Indian equity benchmark Nifty encountered heavy selling pressure, plunging 448 points during the truncated trading week. Persistent resistance near record highs limited any upward momentum, pushing the index down to close near its weekly lows. Meanwhile, the India VIX dropped 5.45 percent to settle at 12.66, reflecting shifting market sentiment as participants navigated macroeconomic headwinds.",
-   "why": "Tracking benchmark index movements and volatility indices helps investors understand broad market trends and sentiment shifts.",
+   "title": "Nifty Slips as Resistance Caps Gains",
+   "summary": "The domestic equity index ended a truncated trading week lower, shedding 448 points as overhead resistance near record highs continued to restrict upward movement. The benchmark finished near its lowest levels for the week. Meanwhile, the volatility gauge, India VIX, declined by 5.45 percent to settle at 12.66. This type of market action highlights how approaching historical peaks often triggers profit booking among traders.",
+   "why": "Tracking benchmark indices and volatility helps investors gauge overall market sentiment and near-term direction.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms"
   },
   {
+   "category": "Equity",
+   "title": "Large-Cap Multibaggers Defy Market Slump",
+   "summary": "Even though major indices remained down by over three percent for the year, a select group of large-cap enterprises with valuations exceeding Rs 50,000 crore delivered exceptional multi-fold returns. Companies such as Laurus Labs, Ather Energy, and Welspun Corp outperformed the broader weakness. Such divergent performances demonstrate that fundamentally strong industry leaders can thrive independently of general market trends.",
+   "why": "Studying outlier performers teaches investors about stock selection beyond broad market movements.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "Reliance to Acquire Majority Stake in Hathway",
+   "summary": "Reliance Industries has announced plans to secure a 52.86 percent majority holding in Hathway Cable and Datacom. The transaction will be executed through an inter-se transfer involving nearly 93.57 crore shares sourced from three promoter-group entities. Corporate restructuring of this scale often impacts service integration and competitive dynamics within the digital and broadband sectors.",
+   "why": "Large corporate acquisitions provide insights into industry consolidation and strategic business expansions.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/reliance-to-acquire-52-stake-in-hathway-how-has-the-cable-and-broadband-stock-performed-over-years-check-returns-11798281544848.html"
+  },
+  {
+   "category": "Commodity",
+   "title": "Precious Metals React to Dollar Fluctuations",
+   "summary": "Gold and silver experienced upward price movement following a softening of the US dollar. Despite the late gains, their weekly performance showed divergent outcomes, with gold managing a modest positive return while silver registered a slight decline. Precious metals frequently inverse currency strength, making them sensitive barometers for global macroeconomic shifts.",
+   "why": "Commodity price movements reflect currency trends and serve as traditional hedges against macroeconomic uncertainty.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html"
+  },
+  {
    "category": "Economy",
-   "title": "India's Foreign Exchange Reserves Slide on Lower Gold Valuations",
-   "summary": "India's total forex reserves contracted by $1.17 billion to reach $700.87 billion during the reporting period. This reduction was primarily driven by a $2.1 billion decrease in the central bank's gold holdings, which completely offset minor gains recorded in foreign currency assets. Such fluctuations reflect the ongoing valuation adjustments and management strategies employed by the Reserve Bank of India.",
-   "why": "Forex reserves act as a crucial financial cushion for the country, shielding the domestic economy from external currency shocks.",
+   "title": "India Forex Reserves Decline on Gold Drop",
+   "summary": "The country's total foreign exchange reserves contracted to $700.87 billion during the reporting period. This reduction was primarily driven by a $2.1 billion decrease in the central bank's gold holdings, which outweighed gains recorded in foreign currency assets. Central banks routinely revalue these reserve components based on international market valuations.",
+   "why": "Forex reserves are crucial indicators of a nation's external economic stability and currency defense capacity.",
    "source": "Mint",
    "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"
   },
   {
-   "category": "Commodity",
-   "title": "Crude Oil Prices Climb Past $93, Pressuring Indian Equities",
-   "summary": "Domestic stock indices extended their losing streak as international crude oil benchmarks moved higher, with Brent crossing the $93 per barrel mark. Higher energy prices typically inflate import bills for net importers like India, weighing heavily on corporate margins and macroeconomic stability. This commodity spike compounded existing pressures from foreign institutional investor outflows.",
-   "why": "Crude oil prices directly influence India's import costs, inflation trajectory, and corporate profitability across various sectors.",
-   "source": "BW Businessworld",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOenBkRkVNaDFkc3gwR2xTN0dINkg4MjFFckFNOS04d0E5RzZCM2p2OEY0R2VhSFhNampQZ29xam00VmdHTmxrMnVZcGU2SWd1LVE1X2ZIRm8tbkJpRGtEa0pRR3I5d0o2Rm9BSHNtbGVZVWEzYkliUHlwb2thTEJfVzVaTjdqNDNhRzdUM2NVQXFsQWhYbkdJNkxVeE41MnNZcURJ?oc=5"
-  },
-  {
    "category": "Economy",
-   "title": "November Wholesale Price Inflation Cools Down to 11.92%",
-   "summary": "India's wholesale price index inflation eased to 11.92 percent for November, retreating from the 12.29 percent print recorded in October. This moderation offers some relief to policymakers monitoring raw material and factory-gate price pressures across industrial sectors. However, specific segments such as non-coking coal and power continue to exhibit elevated price growth.",
-   "why": "Wholesale inflation data provides early insights into pricing pressures before they reach retail consumers and impact monetary policy.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQemNzVWJENk1mMW1IQmlkcWVTWnprOXRocWdmSUJkZGhydk55ODFSR3c1VWJwTU9sNFZkUGZVUExhdmlqRUxfRWE1WHNvS0cxNXh3TmJwUmpQTnRGTUFoQlMxQ2dIRy13NWpxcS1rNkpZVHpQYzJMbU9tN0lobzBwWHN5MG9GM0Z4UkJ5SWROblpnQnMxYUowRExB?oc=5"
-  },
-  {
-   "category": "Economy",
-   "title": "RBI Bulletin Hints at Potential Repo Rate Hike to Combat Inflation",
-   "summary": "The Reserve Bank of India released its December bulletin, indicating that the repo rate could potentially be raised further to 6.50 percent to rein in persistent inflationary pressures. Policymakers remain vigilant regarding ongoing food inflation risks, which could eventually translate into higher borrowing costs for consumers. Such monetary tightening measures aim to anchor medium-term price stability.",
-   "why": "Changes in the repo rate dictate overall borrowing costs in the economy, directly affecting loan EMIs and corporate credit growth.",
-   "source": "News9live",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc1JiV1U1Mlp4OHFGNW85aXA5cVVFd1BfWC1JQkFiRGJGM1lYbkx2UHFzR0lySmxxMWhtWEtzd00tTTlsWkVRWEZxVFNhWXViN1BOMTNtclRmTXZZZ3dwS3FBOGlvVjR5RnJiNVo3eGVjWXpybEE1c0p0eTVkU3FnOHBKMUlFeExWTFQ3Q3pEMlR4YWVZUFk2QnRhVTYtTUdNbGF5clpGVUx0V2drejBzT3lYeV9ZdFdJYXNWSTl3VXV5Unk2azR5cV9JTFN1bkXSAdQBQVVfeXFMT0ctOERJR2labkRtSW1HRldyUWh1VE04dnp0SVBaS0pfd2pmSGdOZ3ptNV9LMUJwUGRUOUJKcDNEdG1JamhCUlA2VUdwOVUwMjZIb3JwU0NyZlVOT3dMa2NvQXhnZFJZUXdBU0tPeVpFVl93VHByczRCSWNnZk8xWXJKR0VpaHJpX0NHbE9VbURHdENQN2Y0YVk3ZGtGeVMzcDlCakpINmxqV2hWZkRxWTNWV05JcXcwS1pENG1UR0IzSC1pckpqLVpVZDZFRzk4VEVTTjQ?oc=5"
+   "title": "States Announce Aggregate Debt Auction",
+   "summary": "Several state governments have collectively offered to raise funds by auctioning state-level securities amounting to an aggregate face value of Rs 24,800 crore. These periodic debt issuances allow sub-national governments to finance fiscal requirements through institutional participation. Bond auctions provide yields that reflect prevailing interest rate environments.",
+   "why": "State government debt auctions highlight public borrowing trends and domestic debt market activity.",
+   "source": "RBI",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255"
   },
   {
    "category": "US Markets",
-   "title": "Global Equities Rally as US and China Extend Trade Truce",
-   "summary": "International equity markets and emerging-market currencies experienced a notable relief rally following the extension of the trade truce between the United States and China. The prolongation of this agreement successfully eased immediate global commerce anxieties and boosted investor risk appetite worldwide. Consequently, MSCI's emerging-market index advanced by one percent, while regional counterparts like Taiwan saw stronger gains.",
-   "why": "Global trade developments significantly dictate cross-border capital flows and sentiment in emerging markets like India.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms"
+   "title": "Apple Leads Magnificent Seven Through 2026",
+   "summary": "American equity markets navigated a year of intense scrutiny surrounding artificial intelligence investments. Among the prominent tech giants, Apple emerged as the top performer within the elite group, posting a gain of approximately 27.6 percent, followed by Amazon and Meta Platforms. These dominant corporations continue to heavily influence broader US market benchmarks.",
+   "why": "Monitoring US mega-cap technology trends offers perspective on global capital flows and tech sector sentiment.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html"
   },
   {
    "category": "US Markets",
-   "title": "Persistent US Inflation Keeps Federal Reserve on Track for Rate Hikes",
-   "summary": "Economic reports from the United States highlight stubborn and persistent inflation figures, keeping the Federal Reserve firmly on track for further interest rate hikes. Elevated price pressures have forced central bankers to maintain a restrictive monetary stance to cool down domestic economic activity. These persistent policy adjustments continue to influence global bond yields and foreign capital flows.",
-   "why": "US monetary policy dictates global liquidity conditions, heavily influencing foreign institutional investor allocations in emerging markets.",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRThoSUdGbHJhUlRJOTFURnRJQTJEVUk1WTRhT2pIV2VNRnkxZGZYWGdLZ2xVajRJNHBnQTJJTVJkcUZlLTFWcFdWS0MxVERnS0E1dnctZUhJSnZrZHB1ODRad0FqZmRtVjhPZWJ1SUlYN1FKOFpKQ2VNUnFRZlVONFpJbjdoM3hmWU1WUVJlM0hvel83TmI1Tk1GUjktdmJRV0NVR25iS2ExSnM?oc=5"
+   "title": "Legacy Equities Rally Amid Market Shifts",
+   "summary": "Certain historical equities experienced sharp upward price movements across multiple consecutive trading sessions in the US. Notably, one legacy brand logged a triple-digit percentage surge over a compressed timeframe, while another appreciated by 25 percent across six straight days. Such sudden rallies in older, non-tech equities frequently capture retail trading interest.",
+   "why": "Unusual price movements in legacy stocks highlight shifting speculative trends in international markets.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anti-ai-stock-xerox-jumps-138-kodak-rises-25-in-6-straight-sessions-will-rally-continue-explained-11798288984688.html"
   }
  ]
 }
