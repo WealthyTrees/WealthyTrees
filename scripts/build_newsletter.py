@@ -45,15 +45,45 @@ def get_quotes():
         keymap = {"NIFTY 50": "Nifty 50", "SENSEX": "Sensex", "BANK NIFTY": "Bank Nifty",
                   "CRUDE WTI": "Crude WTI", "USD/INR": "USD/INR"}
         out = []
+        _exp = datetime.date.today() - datetime.timedelta(days=1)
+        while _exp.weekday() >= 5:
+            _exp -= datetime.timedelta(days=1)
         for name, key in keymap.items():
             bars = charts.get(key)
             if not bars or len(bars) < 2:
                 continue
+            # Price guard v3 (23 Dec 2026), same rule as the paper: the last
+            # bar must be the previous weekday's close -- or, after a market
+            # holiday, the previous trading day's candle within 4 calendar
+            # days before it (28 Dec 2026; Mon after a Fri holiday -> Thu
+            # candle). A meta-fill snapshot row (volume 0, open == prev
+            # close) is not a settled close for Sensex/USD-INR (Ed41/42
+            # printed 83,166/82,756 vs settled 83,277.82/82,831.56). Omit
+            # those rows; never fall through to live quotes just because a
+            # row was omitted -- the live snapshot is the same wrong number.
+            try:
+                _last = datetime.date.fromisoformat(bars[-1].get("time"))
+            except (TypeError, ValueError):
+                _last = None
+            # Holiday window only for Indian indices (shared NSE/BSE
+            # calendar); crude/rupee candles lag on other calendars
+            # (Edition 38), so they keep the exact-date rule.
+            if _last is None or _last.weekday() >= 5 or not 0 <= (_exp - _last).days <= (4 if key in ("Nifty 50", "Sensex", "Bank Nifty") else 0):
+                print("price guard v3: %s last bar %s, expected %s (Indian indices: or a trading day within 4 days before it); omitting from newsletter" % (name, bars[-1].get("time"), _exp))
+                continue
+            if _last != _exp:
+                print("price guard v3: %s last close %s is before expected %s (holiday?); using the previous trading day" % (name, _last, _exp))
+            if key in ("Sensex", "USD/INR") and bars[-1].get("volume", 1) == 0 and bars[-1].get("open") == bars[-2]["close"]:
+                print("price guard v3: %s meta-fill snapshot row; omitting from newsletter" % name)
+                continue
             price, prev = bars[-1]["close"], bars[-2]["close"]
             pct = (price - prev) / prev * 100
             out.append((name, price, pct))
-        if len(out) == len(keymap):
-            return out
+        # charts.json loaded: its guarded rows are the answer even when
+        # every row was omitted. Falling through to live quotes here would
+        # print the same wrong Sensex/rupee snapshot the guard just
+        # rejected; an empty snapshot is honest, a wrong close is not.
+        return out
     except Exception as e:
         print("charts.json closes unavailable (%s); falling back to live quotes" % e)
     import time
@@ -88,11 +118,24 @@ def get_quotes():
         keymap = {"NIFTY 50": "Nifty 50", "SENSEX": "Sensex", "BANK NIFTY": "Bank Nifty",
                   "CRUDE WTI": "Crude WTI", "USD/INR": "USD/INR"}
         out = []
+        _exp = datetime.date.today() - datetime.timedelta(days=1)
+        while _exp.weekday() >= 5:
+            _exp -= datetime.timedelta(days=1)
         for name, key in keymap.items():
             bars = charts.get(key)
             if not bars or len(bars) < 2:
                 continue
-            price, prev = bars[-1][4], bars[-2][4]
+            # Same price guard v3 as the primary path above: this fallback
+            # must never print a stale or meta-fill snapshot close either.
+            try:
+                _last = datetime.date.fromisoformat(bars[-1].get("time"))
+            except (TypeError, ValueError, AttributeError):
+                continue
+            if _last.weekday() >= 5 or not 0 <= (_exp - _last).days <= (4 if key in ("Nifty 50", "Sensex", "Bank Nifty") else 0):
+                continue
+            if key in ("Sensex", "USD/INR") and bars[-1].get("volume", 1) == 0 and bars[-1].get("open") == bars[-2]["close"]:
+                continue
+            price, prev = bars[-1]["close"], bars[-2]["close"]
             pct = (price - prev) / prev * 100
             out.append((name, price, pct))
         return out

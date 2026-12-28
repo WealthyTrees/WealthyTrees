@@ -200,24 +200,58 @@ def short(s, n=230):
 _exp = now.date() - dt.timedelta(days=1)
 while _exp.weekday() >= 5: _exp -= dt.timedelta(days=1)
 EXPECTED_CLOSE = _exp.isoformat()  # the close this edition claims to print
+# Holiday tolerance (28 Dec 2026): when the expected day was a market holiday
+# there is no candle for it, and the previous TRADING day's candle is the
+# latest close (Mon edition after a Fri holiday -> Thu candle; a Thu+Fri
+# holiday pair -> Wed). Accept a weekday candle up to this many calendar
+# days before EXPECTED_CLOSE; the "Closing prices" stamp is built from the
+# Nifty row's own date, so an older session is labelled with its real date,
+# never dressed as the expected day. Older than the window is stale data,
+# not a holiday: omit. (No holiday calendar is wired in, so a candle that
+# simply has not landed yet is indistinguishable from a holiday and is
+# likewise printed under its true date; the meta-fill rule below still
+# omits snapshot Sensex/USD-INR rows outright.)
+MAX_CLOSE_AGE_DAYS = 4
+# Only Indian equity indices get the holiday window: they share the NSE/BSE
+# calendar, so a missing expected-day candle means the exchange was shut.
+# Gold/crude/USD-INR/S&P trade on other calendars and their Yahoo candles
+# routinely lag a day (Edition 38) -- for them a missing expected-day candle
+# is stale data, not a holiday, so they keep the exact-date rule.
+HOLIDAY_WINDOW = {"Nifty 50", "Sensex", "Bank Nifty", "Nifty IT",
+                  "Nifty Pharma", "Nifty Auto", "Nifty Metal", "India VIX"}
 def lc(n):
-    """Last CLOSE only, and only if it is the expected previous-weekday close.
-    Edition 38 printed Tue gold/crude/rupee as Wed because lc() took the last
-    row whatever its date. A stale row now returns None (card/row omitted,
-    warning printed) -- never stale dressed as fresh. A holiday on the
-    expected day also omits: safe failure, visible in the build log."""
+    """Last CLOSE only: the expected previous-weekday close, or -- after a
+    market holiday -- the previous trading day's candle within
+    MAX_CLOSE_AGE_DAYS of it (see above). Edition 38 printed Tue
+    gold/crude/rupee as Wed because lc() took the last row whatever its
+    date. A row outside the window returns None (card/row omitted, warning
+    printed) -- never stale dressed as fresh."""
     rows = [r for r in (charts.get(n) or []) if r["time"] < TODAY]
     if len(rows) < 2: return None
-    if rows[-1]["time"] != EXPECTED_CLOSE:
-        print(f"WARNING price guard v2: {n} last chart row {rows[-1]['time']}, expected {EXPECTED_CLOSE}; omitting from price box")
+    _last = dt.date.fromisoformat(rows[-1]["time"])
+    _age = (_exp - _last).days
+    if _last.weekday() >= 5 or not 0 <= _age <= (MAX_CLOSE_AGE_DAYS if n in HOLIDAY_WINDOW else 0):
+        print(f"WARNING price guard v3: {n} last chart row {rows[-1]['time']}, expected {EXPECTED_CLOSE} (Indian indices: or a trading day within {MAX_CLOSE_AGE_DAYS} days before it); omitting from price box")
         return None
+    if _age:
+        print(f"price guard v3: {n} last close {rows[-1]['time']} is {_age} day(s) before expected {EXPECTED_CLOSE} (holiday?); printing it under its own date")
     p, q = rows[-2]["close"], rows[-1]["close"]
-    if rows[-1].get("volume", 1) == 0 and rows[-1]["open"] == p and rows[-1]["high"] == p:
-        # Meta-fill row (yahoo_rows snapshot fill, not a real candle): value is
-        # regularMarketPrice. Usually exact for Nifty/Bank/IT, but Sensex
-        # printed 83,528 vs actual 83,537.32 in Edition 38. Still printed
-        # (omitting the whole Indian strip most mornings is worse), but
-        # flagged so the morning check verifies it against a live source.
+    if rows[-1].get("volume", 1) == 0 and rows[-1]["open"] == p:
+        # Meta-fill row (yahoo_rows snapshot fill, not a real candle): close is
+        # Yahoo regularMarketPrice. For Nifty/Bank/IT that equals the settled
+        # close, but for Sensex and USD/INR it is an average/offshore snapshot
+        # and is WRONG as a close, repeatedly: Ed38 Sensex 83,528 vs settled
+        # 83,537.32; Ed41 (22 Dec) 83,166 vs 83,277.82; Ed42 (23 Dec) 82,756
+        # vs 82,831.56. A real Yahoo candle close is exact (Mon 21 Dec candle
+        # 83,277.82 = settled), so print Sensex/USD-INR only from a real
+        # candle; a meta-fill row omits the card/row (visible gap beats a
+        # wrong close) until a settled-close source is wired in. Detection is
+        # volume==0 + open==prev close; the old test also required high==prev
+        # close, which a fill row's day-high almost never satisfies, so the
+        # warning never fired on Ed41/42.
+        if n in ("Sensex", "USD/INR"):
+            print(f"WARNING price guard v3: {n} {rows[-1]['time']} is a meta-fill snapshot row ({q}), not a settled close; OMITTING from price box")
+            return None
         print(f"WARNING price guard v2: {n} {rows[-1]['time']} is a meta-fill snapshot row, not a candle; verify close {q}")
     return {"v": q, "c": (q - p) / p * 100, "d": rows[-1]["time"]}
 FMT = {"Gold": "${:,.0f}", "Crude WTI": "${:,.2f}", "USD/INR": "{:,.2f}"}
@@ -268,7 +302,7 @@ if TODAY == DW_DATE:
 _n = lc("Nifty 50")
 _wd = now.date() - dt.timedelta(days=1)
 while _wd.weekday() >= 5: _wd -= dt.timedelta(days=1)
-if _n and _n["d"] < _wd.isoformat(): print(f"WARNING: latest Nifty close is {_n['d']}, expected {_wd.isoformat()} unless that day was an NSE holiday. Re-run the Daily brief workflow, then this one.")
+if _n and _n["d"] < _wd.isoformat(): print(f"NOTE: latest Nifty close is {_n['d']}, before expected {_wd.isoformat()} -- printed under its own date (holiday, or candle not landed yet; if the latter, re-run the Daily brief workflow, then this one).")
 stamp = "Closing prices · " + (dt.date.fromisoformat(_n["d"]).strftime("%a %d %b") if _n else "last close")
 eq, ec, cm, us = by("Equity"), by("Economy"), by("Commodity"), by("US Markets")
 lead = eq[0] if eq else items[0]
@@ -678,10 +712,16 @@ os.makedirs(f"{R}/pages", exist_ok=True); os.makedirs(f"{R}/edition", exist_ok=T
 open(f"{R}/pages/the-915.html", "w").write(out)
 open(f"{R}/edition/{now.strftime('%Y-%m-%d')}.html", "w").write(out)
 # Sitemap: keep the new edition listed (idempotent — skips if already there).
-_ed_url = f"https://wealthytrees.online/edition/{TODAY}.html"
+_ed_url = f"https://wealthytrees.online/edition/{TODAY}"
 _sm_p = f"{R}/sitemap.xml"
 _sm = open(_sm_p).read()
-if _ed_url not in _sm:
-    open(_sm_p, "w").write(_sm.replace("</urlset>", f"<url><loc>{_ed_url}</loc></url>\n</urlset>"))
+# Clean URLs only (21 Dec 2026 SEO cleanup): the server 308-redirects every
+# .html URL to its clean form, so sitemap/canonicals must list the clean form
+# or Google files them under redirect/canonical-alternate buckets.
+_sm_clean = _re.sub(r"(https://wealthytrees\.online/[A-Za-z0-9/._-]*?)\.html(?=</loc>)", r"\1", _sm)
+if _ed_url not in _sm_clean:
+    _sm_clean = _sm_clean.replace("</urlset>", f"<url><loc>{_ed_url}</loc></url>\n</urlset>")
     print("sitemap: added", _ed_url)
+if _sm_clean != _sm:
+    open(_sm_p, "w").write(_sm_clean)
 print("built edition", n, now.isoformat())

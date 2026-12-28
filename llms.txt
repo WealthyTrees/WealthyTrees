@@ -11,19 +11,19 @@
 
 ## Key pages
 - Homepage: https://wealthytrees.online/
-- THE 9:15 (today's edition): https://wealthytrees.online/pages/the-915.html
-- Learn: https://wealthytrees.online/pages/learn.html
-- Beginner Module 1, Market basics: https://wealthytrees.online/learn/beginner/module-1.html
-- Beginner Module 2, Reading a company: https://wealthytrees.online/learn/beginner/module-2.html
-- Beginner Module 3, Key ratios: https://wealthytrees.online/learn/beginner/module-3.html
-- Beginner Module 4, Reading charts: https://wealthytrees.online/learn/beginner/module-4.html
-- Beginner Module 5, From RBI to your portfolio: https://wealthytrees.online/learn/beginner/module-5.html
-- Beginner Module 6, Risk and behaviour: https://wealthytrees.online/learn/beginner/module-6.html
-- Markets: https://wealthytrees.online/pages/markets.html
-- Heatmap: https://wealthytrees.online/pages/heatmap.html
-- SIP calculator: https://wealthytrees.online/pages/sip-calculator.html
-- Tools and calculators: https://wealthytrees.online/pages/tools.html
-- About: https://wealthytrees.online/pages/about.html
+- THE 9:15 (today's edition): https://wealthytrees.online/pages/the-915
+- Learn: https://wealthytrees.online/pages/learn
+- Beginner Module 1, Market basics: https://wealthytrees.online/learn/beginner/module-1
+- Beginner Module 2, Reading a company: https://wealthytrees.online/learn/beginner/module-2
+- Beginner Module 3, Key ratios: https://wealthytrees.online/learn/beginner/module-3
+- Beginner Module 4, Reading charts: https://wealthytrees.online/learn/beginner/module-4
+- Beginner Module 5, From RBI to your portfolio: https://wealthytrees.online/learn/beginner/module-5
+- Beginner Module 6, Risk and behaviour: https://wealthytrees.online/learn/beginner/module-6
+- Markets: https://wealthytrees.online/pages/markets
+- Heatmap: https://wealthytrees.online/pages/heatmap
+- SIP calculator: https://wealthytrees.online/pages/sip-calculator
+- Tools and calculators: https://wealthytrees.online/pages/tools
+- About: https://wealthytrees.online/pages/about
 - Sitemap: https://wealthytrees.online/sitemap.xml
 
 ## Editorial policy
