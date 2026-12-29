@@ -2,6 +2,31 @@
  "date": "Tuesday, 29 December 2026",
  "ticker": [
   {
+   "name": "NIFTY 50",
+   "value": "25,391",
+   "change": 0.44
+  },
+  {
+   "name": "SENSEX",
+   "value": "82,519",
+   "change": 0.41
+  },
+  {
+   "name": "GOLD $/oz",
+   "value": "3,603",
+   "change": -1.2
+  },
+  {
+   "name": "CRUDE WTI",
+   "value": "$79.9",
+   "change": -1.29
+  },
+  {
+   "name": "USD/INR",
+   "value": "92.84",
+   "change": -0.01
+  },
+  {
    "name": "S&P 500",
    "value": "7,419",
    "change": -0.16
@@ -19,68 +44,84 @@
  ],
  "items": [
   {
-   "category": "US Markets",
-   "title": "US Equities Decline Over Chip Export Restrictions and Geopolitical Escalation",
-   "summary": "Major United States share indices ended lower following fresh geopolitical developments and proposed export limits. Tech sector sentiment turned fragile as prospective Chinese curbs on sophisticated microchips dampened enthusiasm for artificial intelligence hardware. Consequently, shares of semiconductor producers including Nvidia, Intel, and Micron retreated during Monday's trading session. At the same time, geopolitical tensions elevated following reports of American strikes against locations in Havana, which curtailed overall market appetite for equities.",
-   "why": "For equity investors, technological trade policies and overseas conflicts frequently influence multinational earnings expectations and broader market risk tolerance.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms"
+   "category": "Economy",
+   "title": "RBI Repo Rate Forecast 2027: Economists See Rates at 6% to 6.25%",
+   "summary": "RBI Repo Rate Forecast 2027: Economists See Rates at 6% to 6.25% Amid Inflation  Howl.Link",
+   "why": "Policy and economic news shape rates and the rupee.",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hZkVTeF9ZMWdBa29vejdUR2NkbG1DVnA4bVdtZWJqNmNVa1dNV1lySzZDd2lrWmtuLVdv?oc=5"
   },
   {
-   "category": "US Markets",
-   "title": "Apple Tops Mega-Cap US Tech Stocks While Nvidia Trails in 2026",
-   "summary": "Diverging fortunes emerged across the prominent group known as the Magnificent Seven during the calendar year 2026. Apple finished at the front of the cohort, registering an advance of nearly twenty-eight percent over the period. Conversely, chipmaker Nvidia posted the weakest record within the pack, suffering a decline of twenty-four percent. This wide performance dispersion occurred as market participants redirected their capital and reassessed overall corporate expenditure tied to artificial intelligence initiatives.",
-   "why": "Tracking mega-cap leaders illustrates how institutional sentiment can shift across market cycles even among dominant technology corporations.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-apple-to-nvidia-how-magseven-companies-fared-in-2026/slideshow/137111954.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Domestic Benchmark Indices Recover on Value Buying to Close Higher",
-   "summary": "Indian equities bounced back from daytime declines as domestic investors stepped in with value-oriented purchases. The benchmark BSE Sensex climbed 340 points by the end of the session, reversing earlier negative momentum. Meanwhile, the NSE Nifty index finished close to the 25,400 mark to mirror the recovery across key sectors. The upward reversal indicated strong dip-buying interest among market participants after benchmark indices faced selling pressure in initial trading hours.",
-   "why": "Dip-buying helps new investors understand that intraday volatility often attracts long-term buyers looking for attractive entry valuations.",
-   "source": "The Hindu",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVDd0anQzcnNaZHlORjExX1JuYkhCUDFaQV9fTmt2WmtUczg3V3FSbnFQLWtUM0lRNXNxWFdlNUZsXzdBdWZTYzFQZXJKMFRhdktzN3JyMS1TcnlmQ0F0Szc1M3hLYmJJRmdtaEUyQlhwM1NJaHNNYUJ2NkY0R1oyNUlDemtOekt5MTYtaTBEZkd4NWpjaGtvR1F2SGpVcUZQN2ZnRXNyNkdPNjY3U1B6dWhmLVpIOEQ1VXlmcS1Oa0VtaS0xQkJYOEs5d1Y2V01EMnZZOG1pWlNxQmhKd2hB0gHmAUFVX3lxTE5DaXNYR3ptTHp1UjlHUjNEa1RlT090RDB4MmRUZVJwblVGcDVqRXBqQUpveDlhaTZoS0dIX3UyckhOeUt1MlFuMDRaeW1PVGxsMEVEV0xZQXgxVEIwN2lIX0lIX3cxYXMydjUybk9VQUpZMWtlaHU1eFc2NnhYUWo2RERVVEVzNnB1WjJNdGlqRzdxUDJmcnNuSGNwR2NEN3BUX3Izb2NTNXJ5OXhmWEdCcFFlOEo1M1Y3NXJHU1EwTVFCLWNHX2o2dk8ycThwbWpvaTJsbXZyY2NPV0F5TThTLTlYUjNn?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Vedanta Aluminium Sets Share Buyback Details Ahead of Record Date",
-   "summary": "Vedanta Aluminium Metal has drawn market attention after establishing the terms for its planned share repurchase. The enterprise declared a buyback price of ₹425 per equity share, planning to reacquire eight crore shares in total. The designated record date to determine eligible participating shareholders was set for December 29. In addition to the buyback, the company achieved recognition after securing five-star export house status from the Indian government.",
-   "why": "Share buybacks are corporate actions where companies use cash reserves to purchase their own shares, altering equity share supply and returning capital.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/share-buyback-vedanta-aluminium-stock-in-focus-record-date-tomorrow-vaml-gets-govts-5-star-export-house-status-11798469013965.html"
+   "category": "Economy",
+   "title": "RBI set to announce repo rate decision amid geopolitical tensions",
+   "summary": "RBI set to announce repo rate decision amid geopolitical tensions  DD News",
+   "why": "What the RBI and the government do reaches your money.",
+   "source": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTRHOVQyMkdXS1E4eG9mVEozXzZCdUZQWlJPSUpwMDJQT3RzbjdMVjJXUV9QZE9NMFRfdllGWlQ1NVZMZUlGTk9lX1dGeWtSYmd1NVFYUm5scjk4NFJRVGtxYlJZR3VPcXV3Y2xLODljeWdYajNJMko4SUh3dHRZOEs0NjFRcFo3RElBTDd5enBUZ21jblE?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Precious Metals Weaken as Domestic Gold and Silver Slide on MCX",
-   "summary": "Domestic precious metal rates witnessed downward movements during trading on the Multi Commodity Exchange. Gold contracts dropped by one percent, sliding to ₹1.24 lakh per 10 grams. Concurrently, silver contracts moved lower to touch ₹1.48 lakh per kilogram during the same period. The price retreat came as traders closely evaluated prevailing support and resistance thresholds across bullion contracts amid shifting broader market conditions in the closing week.",
-   "why": "Gold and silver serve as defensive assets, and tracking commodity movements helps investors assess portfolio diversification during periods of broader financial volatility.",
+   "title": "Higher US yields, oil drag India bonds in muted trade",
+   "summary": "Indian government bonds weakened early Tuesday as rising US Treasury yields and crude oil prices pressured markets. Monday’s trading volume fell to a four-year low, with 118 billion rupees exchanged,…",
+   "why": "Energy and metal prices move first, and the rest follows.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms"
+  },
+  {
+   "category": "Commodity",
+   "title": "Gold vs silver price prediction 2027: Which precious metal to buy for",
+   "summary": "Gold vs silver price prediction 2027: Experts believe gold and silver prices are expected to remain sideways to positive througout the year",
+   "why": "Commodity prices feed into costs and inflation.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/commodities/gold-vs-silver-price-prediction-2027-which-precious-metal-to-buy-for-higher-returns-rate-forecast-by-experts-11798518440402.html"
+  },
+  {
+   "category": "US Markets",
+   "title": "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
+   "summary": "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
+   "why": "When Wall Street moves, world markets notice.",
    "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUWFXYndSdXZNWjZCaTdubTA3T1hZdGh4VGdtaXpndkxuekw5aTM1Mmw4cjZRQVlZaWVpbWc0clJ1dWZ2SGZkbUJjX0dKTVd2eTNGV3dISTVXNC1uQ0UtZUxIcmxrai1kR3kyZEpMUHJBTDZRcGR5YURSZ0YzV21WUGkzZG44Sk9LR1BYeTY2SjhtZTM0RnZMNnhHQkJaVU1Ed2dzTWlfQ1FSQnNvTjYzOXlHUUFxcXJSbDM1Rnp2RW5XVVdrSjRiRVFLMFBkY0lhdVN0UlV3R2tWTVVUN1Fta3JHc0N1dVlEMElZRnBIcHJWcW16ZkpicE9iRnJUOHlkQmp5Mi1VOW03M1B10gGSAkFVX3lxTE0wNWYzbTlpdnl1amxQYktjbEVNVjFnTC0xZ3NmY2RkU2FTYTdQT2FkWUV2VHVNdEgzRnh6LThjUFBqaS1lb2JmVTZZclpzT3o3RTZJekJNWE1iVWt4UzFUNFlabDlkUEF4S1RpWGFGUjRqMmJhTXBtUzlMVnJEOUticnppZ3VwczVvSEFZTzV2V3dyQjJ3bUt5X1pNZ3FHenZsUUtEYzYzYkY1SEl5cGc2Ykx3d1R2QWRaWWVnOEJxcGhnWEgwYTVCMkZpSVI1amVHWGZqYjlvNXdkcFJTVXl1RENqT3BqZXJOT0xyQlNpSndrczMtVHFLUkxzR2FfVjJHZ0xYMS1QWGl6VU0ydEEwT2c?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS0pPM3RGNk1VVU91NkdMT0FmSWNIaVRXVEF4RDFZUExzV1RTQjV6QkxjNWlzM2poeUNoQmx3MnNMemdMem9pT2FhOHBSck9XRFpXZ05HellvbjNHMzVtc2p2Y0lWeGo0UFp2c0daZ1c0aU51Ulg0QndVMUxUdHVuUmhvSDdvM25GZlY5NDl3WVZDZmtfcjlOY3ZJZTJpMDJQQnU2Y0VnRDA2NGY2QlJNUUdkZnhCdnRRQnh4c1h3LUFLdzNMVXlmemFrdURGWEJJc1lFN3JiRFoyLTkwanFpSkYwTUhvYTh1MHprVzlES1pZamZScU9ndFQwRW5sU0dXREZ2RdIBigJBVV95cUxPM1VhSkJycXZVX3hQdjBNcldpemNRNHBKYmlTbjZnZ19yY2EyNHN2NVFqVE4xcU1hV3N6ejRvbEUybXBDX3F3dTJJdVdWQk1ITzhrWko0NWtLNHIwekRTQ3ViaHVpNXVBLTc5S1pYMjNiTEx1U21EeUdOOXEtbjBFUVJXS2h0Q1dHZG96UXdvakxKZ3JsTF9aOHh3ZGI3Y2NudENkUllNQnJfNTU1OEZHX29kdWRMOXZncnBGbklYNjRsUDdQRC1VazRVSGdCZ2Y5dWFwRzJTUko4OHNUeWJXUndFNnppcE8zMklHYUJyNV9ZM2VELXkzR3Jyb3ZiemRBdmdJNl9CZF9FZw?oc=5"
   },
   {
-   "category": "Economy",
-   "title": "Indian Rupee Drops to One-Month Low Amid Surging US Dollar",
-   "summary": "The Indian rupee experienced a notable drop on Monday, weakening by 0.6 percent to settle at 93.4950 against the American currency. This marked the currency's steepest single-day reduction since July, alongside downward movement in forward currency premiums. A stronger dollar driven by safe-haven buying weighed heavily on emerging market units following announcements regarding US military action in Havana. Heightened demand for the greenback exacerbated pressure on the local currency.",
-   "why": "Currency fluctuations affect import expenses, foreign fund flows, and corporate borrowing costs for domestic enterprises exposed to global trade.",
+   "category": "US Markets",
+   "title": "Wall Street Highlights: S&P 500, Nasdaq Slip As Trump Says He Won't",
+   "summary": "Wall Street Highlights: S&P 500, Nasdaq Slip As Trump Says He Won't Veto Curbs On Chip Exports  NDTV Profit",
+   "why": "US trading often leads the next morning in India.",
+   "source": "NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVE5Gb3FXYktIM2FlTEZnOHVlRkNRbU5nMTNTM2wxeXkzU3poVEhjRDNmQ2lTSVhhUDU3cXlFQzN5RldMdEstcDl2UU42ZmlFQWE0d1puU3A5ZUNjaFNxVGtsWF9fZDVVZ0REUWhPU19Ga2ZiUHRBa0RQQk5sZmxfVU5HQ1BhT2dIVnB1WUR6Q2U3dGVrUHBSaUJ5XzJ6RTV3NFFIRzcyNFM1TE85MTBaekwwMHozT3VBTW9lMDIxMUdlNktxZnN1SVIwU1p5YXNS0gHYAUFVX3lxTFBydnRQZlcxekRmSkF2dzc4T25LeFE2MURtQkp5SFA3aGJZQlhJSV84NDB1RndDM1doNDc4TXZjTHN5LTZMSGVDNVc0UV9TUHR4VnNmc1lKXzBJZWRVSjhZS2ZhVUFzUWhpa3lTMFdLTEtTRS1uMVZIdlU2S1hCcDJRWHZVTml2eVMwREZKcHJZRHBiZkpiSzZUSGRkQ1BEeTJDX3FzM3l2SW5wQU1fTmgwSG4wbm12RE9vclFHbFU3V016b3J3YTdlcG5HcXFGMU92dWMxcXVFTQ?oc=5"
+  },
+  {
+   "category": "Equity",
+   "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across",
+   "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten…",
+   "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/upbeat-dollar-drags-rupee-to-one-month-low-forward-premiums-slide/articleshow/137107008.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms"
   },
   {
-   "category": "Economy",
-   "title": "Indian Sovereign Bonds Stagnate Amid Crude Pressure and Cash Squeeze",
-   "summary": "Trading activity in Indian government securities remained subdued at the start of the week. Fixed-income investors maintained caution as elevated international Brent crude benchmarks persisted. In addition, the domestic banking framework grappled with tight cash conditions, recording a liquidity shortage of 3.53 trillion rupees. These combined factors restrained bond price movement as market participants assessed potential pressures stemming from higher energy valuations alongside local liquidity shortfalls.",
-   "why": "Bond prices reflect liquidity in the banking system and inflation pressures, providing a gauge for borrowing costs across the broader economy.",
+   "category": "Equity",
+   "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January.",
+   "summary": "Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion.…",
+   "why": "A company's share price reacts to its own news first.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms"
   },
   {
-   "category": "Economy",
-   "title": "Ficci Survey Estimates FY27 Indian Economic Expansion at 7.5 Percent",
-   "summary": "Economists participating in an economic survey conducted by Ficci projected India's growth path for the financial year 2027. The findings estimated that gross domestic product will expand by 7.5 percent over the fiscal year. Alongside growth estimates, the survey indicated that retail inflation is expected to average 5.3 percent. The survey offers a broad snapshot of expert expectations regarding domestic economic momentum and persistent price pressures that policy makers must navigate.",
-   "why": "Macroeconomic projections help new investors gauge overall commercial growth, consumer demand prospects, and the potential direction of national interest rates.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObERFcGw3SENZbnNwT2tMbGZfN25KcERYTjVmQ0RoVWtxeWlSSjNYVlZ3bWd2aHR2a3Z2WWZmS2kyZW1LaHhaVjZwei1EUGYwS0wyREs5Rm81OEJSdHUyS013VE9JWnBaUFdtaFgyejZtYVIwS1RJNURobDhEcmtIMVdTdS1lSXppcll6YlUtcG9FYk9kNTFHMGlFTmhnS2VWWjI5eE40Y2tIN2RfbTU3QWV5SXEzbGFCWEhDbExVX3ZiSEhuYTBNZW9NbXozNnVYLTk40gHYAUFVX3lxTFBNRDVFQXgyM00xcmRfQTQxaHJVc1M2dWZhRlJCS3Z2ZHNCN3BqVjdCcDRLZ2hfSzBFajktUkk3aGp5bTBEVHRid2VGVkZDaFlQajQ5NF9qdzEzdzA5T2dxZG93VDEwUXlmWm5KMnpkcTBmTmJibm9sVElIdjZYZVBfSGhMZlRUWFQwU19VY1Ztd19tM1RHbTdHdWFDS1p2N2hrYTFLOFg0TVpkNnNJSEtUOFlqcXFNVFpnZkF0WkM1SXZ1NWVmcWNRZkY2M1VBQlBPMWZsMWxoNA?oc=5"
+   "category": "Equity",
+   "title": "Alphabet Stock: Why Google parent shares are under pressure",
+   "summary": "Alphabet shares fell as investors questioned the returns on its heavy AI spending, with capital expenditure of roughly $200 billion weighing on free cash flow. Tighter US curbs on AI chip exports,…",
+   "why": "News changes what investors think a business is worth.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "USA Rare Earth stock jumps: What's driving the rally?",
+   "summary": "USA Rare Earth shares surged 13% amid renewed US-China trade tensions and potential Chinese export restrictions, boosting investor interest despite weak earnings, production challenges and ongoing…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms"
   }
  ]
 }
