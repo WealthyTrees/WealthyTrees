@@ -1,5 +1,5 @@
 {
- "date": "Tuesday, 29 December 2026",
+ "date": "Wednesday, 30 December 2026",
  "ticker": [
   {
    "name": "GOLD $/oz",
@@ -43,11 +43,11 @@
   },
   {
    "category": "Economy",
-   "title": "India's Wholesale Inflation Hits Record as Jobs and Stocks Rebound",
-   "summary": "India's Wholesale Inflation Hits Record as Jobs and Stocks Rebound  Industry Odisha",
+   "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest",
+   "summary": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates  CBS News",
    "why": "What the RBI and the government do reaches your money.",
-   "source": "Industry Odisha",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVV2MVlReVd5VEZQX2JaMjc3d3RUaHd5d0owU0ZCSHRXT25HdFpBUDNpbU9fZVlNRDFjTnlObnphTjI3dUMwRlI0dkRTSTVnUlkyaWRUSW0ydWtwaXhxTjJXZDJ5VURrd1pIZnRpR3NQTmlwVFNLYzlPWEprTlFxYmlfNTNLYW9PRmxuRlBBd1VQOFlkMzQ4N21uaW5lbzBTQUhtSTJ3?oc=5"
+   "source": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5"
   },
   {
    "category": "Commodity",
@@ -67,25 +67,33 @@
   },
   {
    "category": "US Markets",
+   "title": "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24%",
+   "summary": "Nvidia shares were flat on December 29 and are down about 24% in 2026, putting their three-year winning streak at risk. Higher Treasury yields, uncertainty over US-China chip restrictions and doubts…",
+   "why": "When Wall Street moves, world markets notice.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-shares-struggle-to-stage-year-end-rebound-down-24-in-2026-whats-weighing-on-the-chip-stock-11798556064935.html"
+  },
+  {
+   "category": "US Markets",
    "title": "US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises",
    "summary": "US markets: Xerox shares have surged 245% in eight sessions, while Eastman Kodak has rallied 45% over past two weeks. What is driving the sharp rally in these traditional printing stocks, and can the…",
-   "why": "When Wall Street moves, world markets notice.",
+   "why": "US trading often leads the next morning in India.",
    "source": "Mint",
    "url": "https://www.livemint.com/market/stock-market-news/why-xerox-shares-rally-245-in-8-days-eastman-kodak-stock-rises-45-experts-weigh-in-11798550508382.html"
   },
   {
-   "category": "US Markets",
-   "title": "US markets today: Meta shares fall continues in pre-market session; Facebook parent",
-   "summary": "Meta’s layoffs may modestly reduce operating costs, but they offer limited relief as AI-related capital spending surges and free cash flow falls. Analyst Gaurav Sharma says Meta’s stock and the…",
-   "why": "US trading often leads the next morning in India.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/us-markets-today-meta-shares-fall-continues-in-pre-market-session-facebook-parent-doubles-ai-investment-opting-layoffs-11798537174823.html"
+   "category": "Equity",
+   "title": "8 remarkable trades in global markets in 2026",
+   "summary": "Global markets witnessed extraordinary trades in 2026 as geopolitical conflicts, inflation and the AI boom reshaped investment trends. From South Korea's spectacular stock rally and oil trading…",
+   "why": "Share prices move on news like this.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms"
   },
   {
    "category": "Equity",
    "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for",
    "summary": "Five leading brokerages have picked 15 stocks for 2027, with potential upside ranging from 21% to over 127%. Here are their top bets across sectors.",
-   "why": "Share prices move on news like this.",
+   "why": "A company's share price reacts to its own news first.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms"
   },
@@ -93,7 +101,7 @@
    "category": "Equity",
    "title": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed",
    "summary": "From April 8, 2027, SEBI will require online bond platforms to warn investors that fixed debt returns are not guaranteed. Under the revised advertising rules, every ad must carry a risk warning, and…",
-   "why": "A company's share price reacts to its own news first.",
+   "why": "News changes what investors think a business is worth.",
    "source": "Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms"
   },
@@ -101,17 +109,9 @@
    "category": "Equity",
    "title": "India bonds slide as US debt selloff compounds supply pain",
    "summary": "Indian government bonds fell on Tuesday as rising US Treasury yields pushed domestic yields higher. The 2036 benchmark yield climbed nearly three basis points to 7.3025%, its highest level since…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11%",
-   "summary": "Four BSE 100 stocks, including Ashok Leyland, Coal India, Indus Towers and Tata Motors Passenger Vehicles, hit fresh 52-week lows on Tuesday amid weakness in the broader market.",
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms"
   }
  ]
 }
