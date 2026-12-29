@@ -2,16 +2,6 @@
  "date": "Tuesday, 29 December 2026",
  "ticker": [
   {
-   "name": "NIFTY 50",
-   "value": "25,391",
-   "change": 0.44
-  },
-  {
-   "name": "SENSEX",
-   "value": "82,519",
-   "change": 0.41
-  },
-  {
    "name": "GOLD $/oz",
    "value": "3,603",
    "change": -1.2
@@ -45,83 +35,83 @@
  "items": [
   {
    "category": "Economy",
-   "title": "RBI Repo Rate Forecast 2027: Economists See Rates at 6% to 6.25%",
-   "summary": "RBI Repo Rate Forecast 2027: Economists See Rates at 6% to 6.25% Amid Inflation  Howl.Link",
+   "title": "India's GDP growth to slow to 7% in Q4 FY27, inflation at",
+   "summary": "India's GDP growth to slow to 7% in Q4 FY27, inflation at 5.9%  Rediff.com",
    "why": "Policy and economic news shape rates and the rupee.",
-   "source": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hZkVTeF9ZMWdBa29vejdUR2NkbG1DVnA4bVdtZWJqNmNVa1dNV1lySzZDd2lrWmtuLVdv?oc=5"
+   "source": "Rediff.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHF0MXhHRlg3X0ltLUhpSGRqQ3Y4eDhGbTN3S0xlMkt1c1BQVXg0dFpZb2FYWlNjeGUxejdoUGRvWUw2WHU5Tm42Ynlremh6SEdUUkNkOGxod0pvZ2g4SHJQdmVwMFlWX3lzTmxhdXRXSVF4bnc5bmpWZHdXX3I1X2x6aDlIeDVWSjhfVmkzVEtOS1cyM2N3OHJNRmx0QmN4WmRBZ1JYVTQ0a0ZGWjE3em5fd00teTU4UVpaVnhsV1dIS0JqSElzUU00MVcyTEY2TTFoUjhjN20zZw?oc=5"
   },
   {
    "category": "Economy",
-   "title": "RBI set to announce repo rate decision amid geopolitical tensions",
-   "summary": "RBI set to announce repo rate decision amid geopolitical tensions  DD News",
+   "title": "India's Wholesale Inflation Hits Record as Jobs and Stocks Rebound",
+   "summary": "India's Wholesale Inflation Hits Record as Jobs and Stocks Rebound  Industry Odisha",
    "why": "What the RBI and the government do reaches your money.",
-   "source": "DD News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTRHOVQyMkdXS1E4eG9mVEozXzZCdUZQWlJPSUpwMDJQT3RzbjdMVjJXUV9QZE9NMFRfdllGWlQ1NVZMZUlGTk9lX1dGeWtSYmd1NVFYUm5scjk4NFJRVGtxYlJZR3VPcXV3Y2xLODljeWdYajNJMko4SUh3dHRZOEs0NjFRcFo3RElBTDd5enBUZ21jblE?oc=5"
+   "source": "Industry Odisha",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVV2MVlReVd5VEZQX2JaMjc3d3RUaHd5d0owU0ZCSHRXT25HdFpBUDNpbU9fZVlNRDFjTnlObnphTjI3dUMwRlI0dkRTSTVnUlkyaWRUSW0ydWtwaXhxTjJXZDJ5VURrd1pIZnRpR3NQTmlwVFNLYzlPWEprTlFxYmlfNTNLYW9PRmxuRlBBd1VQOFlkMzQ4N21uaW5lbzBTQUhtSTJ3?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Higher US yields, oil drag India bonds in muted trade",
-   "summary": "Indian government bonds weakened early Tuesday as rising US Treasury yields and crude oil prices pressured markets. Monday’s trading volume fell to a four-year low, with 118 billion rupees exchanged,…",
+   "title": "Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or",
+   "summary": "MCX gold rose  ₹1,098 to  ₹1,25,689 per 10 grams, while silver gained  ₹3,376 to  ₹1,51,990 per kg. A slight dollar retreat and a weaker rupee supported domestic prices, but traders remain cautious…",
    "why": "Energy and metal prices move first, and the rest follows.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms"
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/gold-silver-rate-forecast-will-us-fed-minutes-trigger-fresh-rally-or-extend-correction-price-prediction-levels-11798542708346.html"
   },
   {
    "category": "Commodity",
-   "title": "Gold vs silver price prediction 2027: Which precious metal to buy for",
-   "summary": "Gold vs silver price prediction 2027: Experts believe gold and silver prices are expected to remain sideways to positive througout the year",
+   "title": "India gold rate forecast 2027: After 33% correction from peak, is a",
+   "summary": "Gold prices have corrected 33% from their peak, but SBI Funds Management sees 15% upside in a year. Should you buy gold on dips in 2027? Experts share their outlook",
    "why": "Commodity prices feed into costs and inflation.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/commodities/gold-vs-silver-price-prediction-2027-which-precious-metal-to-buy-for-higher-returns-rate-forecast-by-experts-11798518440402.html"
+   "url": "https://www.livemint.com/market/commodities/india-gold-rate-forecast-2027-after-33-correction-from-peak-is-gold-set-for-a-rebound-next-year-experts-weigh-in-11798544945172.html"
   },
   {
    "category": "US Markets",
-   "title": "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
-   "summary": "Stock market outlook today, Dec 29: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
+   "title": "US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises",
+   "summary": "US markets: Xerox shares have surged 245% in eight sessions, while Eastman Kodak has rallied 45% over past two weeks. What is driving the sharp rally in these traditional printing stocks, and can the…",
    "why": "When Wall Street moves, world markets notice.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS0pPM3RGNk1VVU91NkdMT0FmSWNIaVRXVEF4RDFZUExzV1RTQjV6QkxjNWlzM2poeUNoQmx3MnNMemdMem9pT2FhOHBSck9XRFpXZ05HellvbjNHMzVtc2p2Y0lWeGo0UFp2c0daZ1c0aU51Ulg0QndVMUxUdHVuUmhvSDdvM25GZlY5NDl3WVZDZmtfcjlOY3ZJZTJpMDJQQnU2Y0VnRDA2NGY2QlJNUUdkZnhCdnRRQnh4c1h3LUFLdzNMVXlmemFrdURGWEJJc1lFN3JiRFoyLTkwanFpSkYwTUhvYTh1MHprVzlES1pZamZScU9ndFQwRW5sU0dXREZ2RdIBigJBVV95cUxPM1VhSkJycXZVX3hQdjBNcldpemNRNHBKYmlTbjZnZ19yY2EyNHN2NVFqVE4xcU1hV3N6ejRvbEUybXBDX3F3dTJJdVdWQk1ITzhrWko0NWtLNHIwekRTQ3ViaHVpNXVBLTc5S1pYMjNiTEx1U21EeUdOOXEtbjBFUVJXS2h0Q1dHZG96UXdvakxKZ3JsTF9aOHh3ZGI3Y2NudENkUllNQnJfNTU1OEZHX29kdWRMOXZncnBGbklYNjRsUDdQRC1VazRVSGdCZ2Y5dWFwRzJTUko4OHNUeWJXUndFNnppcE8zMklHYUJyNV9ZM2VELXkzR3Jyb3ZiemRBdmdJNl9CZF9FZw?oc=5"
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/why-xerox-shares-rally-245-in-8-days-eastman-kodak-stock-rises-45-experts-weigh-in-11798550508382.html"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Highlights: S&P 500, Nasdaq Slip As Trump Says He Won't",
-   "summary": "Wall Street Highlights: S&P 500, Nasdaq Slip As Trump Says He Won't Veto Curbs On Chip Exports  NDTV Profit",
+   "title": "US markets today: Meta shares fall continues in pre-market session; Facebook parent",
+   "summary": "Meta’s layoffs may modestly reduce operating costs, but they offer limited relief as AI-related capital spending surges and free cash flow falls. Analyst Gaurav Sharma says Meta’s stock and the…",
    "why": "US trading often leads the next morning in India.",
-   "source": "NDTV Profit",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVE5Gb3FXYktIM2FlTEZnOHVlRkNRbU5nMTNTM2wxeXkzU3poVEhjRDNmQ2lTSVhhUDU3cXlFQzN5RldMdEstcDl2UU42ZmlFQWE0d1puU3A5ZUNjaFNxVGtsWF9fZDVVZ0REUWhPU19Ga2ZiUHRBa0RQQk5sZmxfVU5HQ1BhT2dIVnB1WUR6Q2U3dGVrUHBSaUJ5XzJ6RTV3NFFIRzcyNFM1TE85MTBaekwwMHozT3VBTW9lMDIxMUdlNktxZnN1SVIwU1p5YXNS0gHYAUFVX3lxTFBydnRQZlcxekRmSkF2dzc4T25LeFE2MURtQkp5SFA3aGJZQlhJSV84NDB1RndDM1doNDc4TXZjTHN5LTZMSGVDNVc0UV9TUHR4VnNmc1lKXzBJZWRVSjhZS2ZhVUFzUWhpa3lTMFdLTEtTRS1uMVZIdlU2S1hCcDJRWHZVTml2eVMwREZKcHJZRHBiZkpiSzZUSGRkQ1BEeTJDX3FzM3l2SW5wQU1fTmgwSG4wbm12RE9vclFHbFU3V016b3J3YTdlcG5HcXFGMU92dWMxcXVFTQ?oc=5"
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/us-markets-today-meta-shares-fall-continues-in-pre-market-session-facebook-parent-doubles-ai-investment-opting-layoffs-11798537174823.html"
   },
   {
    "category": "Equity",
-   "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across",
-   "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten…",
+   "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for",
+   "summary": "Five leading brokerages have picked 15 stocks for 2027, with potential upside ranging from 21% to over 127%. Here are their top bets across sectors.",
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms"
   },
   {
    "category": "Equity",
-   "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January.",
-   "summary": "Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion.…",
+   "title": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed",
+   "summary": "From April 8, 2027, SEBI will require online bond platforms to warn investors that fixed debt returns are not guaranteed. Under the revised advertising rules, every ad must carry a risk warning, and…",
    "why": "A company's share price reacts to its own news first.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms"
   },
   {
    "category": "Equity",
-   "title": "Alphabet Stock: Why Google parent shares are under pressure",
-   "summary": "Alphabet shares fell as investors questioned the returns on its heavy AI spending, with capital expenditure of roughly $200 billion weighing on free cash flow. Tighter US curbs on AI chip exports,…",
+   "title": "India bonds slide as US debt selloff compounds supply pain",
+   "summary": "Indian government bonds fell on Tuesday as rising US Treasury yields pushed domestic yields higher. The 2036 benchmark yield climbed nearly three basis points to 7.3025%, its highest level since…",
    "why": "News changes what investors think a business is worth.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms"
   },
   {
    "category": "Equity",
-   "title": "USA Rare Earth stock jumps: What's driving the rally?",
-   "summary": "USA Rare Earth shares surged 13% amid renewed US-China trade tensions and potential Chinese export restrictions, boosting investor interest despite weak earnings, production challenges and ongoing…",
+   "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11%",
+   "summary": "Four BSE 100 stocks, including Ashok Leyland, Coal India, Indus Towers and Tata Motors Passenger Vehicles, hit fresh 52-week lows on Tuesday amid weakness in the broader market.",
    "why": "Share prices move on news like this.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms"
   }
  ]
 }
