@@ -2,16 +2,6 @@
  "date": "Wednesday, 30 December 2026",
  "ticker": [
   {
-   "name": "NIFTY 50",
-   "value": "25,275",
-   "change": -0.46
-  },
-  {
-   "name": "SENSEX",
-   "value": "82,182",
-   "change": -0.41
-  },
-  {
    "name": "GOLD $/oz",
    "value": "3,564",
    "change": -1.08
@@ -44,84 +34,68 @@
  ],
  "items": [
   {
-   "category": "Economy",
-   "title": "India's GDP growth to slow to 7% in Q4 FY27, inflation at",
-   "summary": "India's GDP growth to slow to 7% in Q4 FY27, inflation at 5.9%  Rediff.com",
-   "why": "Policy and economic news shape rates and the rupee.",
-   "source": "Rediff.com",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHF0MXhHRlg3X0ltLUhpSGRqQ3Y4eDhGbTN3S0xlMkt1c1BQVXg0dFpZb2FYWlNjeGUxejdoUGRvWUw2WHU5Tm42Ynlremh6SEdUUkNkOGxod0pvZ2g4SHJQdmVwMFlWX3lzTmxhdXRXSVF4bnc5bmpWZHdXX3I1X2x6aDlIeDVWSjhfVmkzVEtOS1cyM2N3OHJNRmx0QmN4WmRBZ1JYVTQ0a0ZGWjE3em5fd00teTU4UVpaVnhsV1dIS0JqSElzUU00MVcyTEY2TTFoUjhjN20zZw?oc=5"
+   "category": "Equity",
+   "title": "Indian benchmark indices drop sharply as year-end caution prevails",
+   "summary": "Indian equity markets closed lower on Wednesday, with the Sensex falling 0.78% and the Nifty 50 dropping 0.38%. The downturn was driven by investor caution ahead of the US Federal Reserve's upcoming policy minutes. Late selling erased earlier gains and pushed major indices toward their first annual decline in a decade.",
+   "why": "Market direction is heavily influenced by global central bank actions and liquidity shifts, which often override domestic triggers during volatile periods.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-today-sensex-falls-635-points-nifty-slips-0-78-dalal-street-stares-at-first-annual-loss-in-a-decade-11798625199955.html"
+  },
+  {
+   "category": "Equity",
+   "title": "Japan's SMBC to acquire majority stake in Yes Bank",
+   "summary": "Japan’s Sumitomo Mitsui Banking Corporation is set to become Yes Bank’s promoter through a Rs 69,928 crore transaction. The board approved an amalgamation plan that includes raising SMBC's stake to 62% and merging four Indian branches. This massive capital infusion and ownership change will completely reshape the private lender's capital base and operational control.",
+   "why": "Strategic foreign investments in banking institutions highlight global confidence in India's financial sector and can drastically alter a lender's competitive positioning.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms"
   },
   {
    "category": "Economy",
-   "title": "India inflation outlook: Food prices and West Asia risks to cloud 2027",
-   "summary": "India inflation outlook: Food prices and West Asia risks to cloud 2027 trajectory  Rediff.com",
-   "why": "What the RBI and the government do reaches your money.",
-   "source": "Rediff.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVdldnYxRW10R3libGtEWnNZOW9ZZlVtMUUyUGIwQlNvaVE4R20tdm1KenowNWlySkthYmdna0ZYa2F4WjNsZTBxb21RWWVlRkp0MlZOZ2tERFVvcm00REtfZkRzZEtQV2I3Y05CZF9ST2UwMzAxRlpKZGRvenZQeUZ0VkNEWGlSV1loYldSZGNvLXRKRVVqWTFfQ0R5S0M0RzhScmN2YXlQdUE5c21hNDl0Zmw1VUJydGc3V2ctbVrSAcMBQVVfeXFMTUZPRDVadF9UVW9zWWtrNU9HWjVxckw5bEN3bXM5SmZCWFRUX2gzTURBeXRXazlPX0tCeXYzSWl5MDdEeVVPSVhIMGVKZ0hHZndWbng2c1pVeDI4OWR1WlVwVzZnaHhyOHJWVnNfUF8xVFBnOG5LdThFeUVhY1pYVkYxbV9TelVoUEZweEE3RFdwSE52YzV1T0lta1NaYTY4WHJYUXNnOHJLOFJURldjNnpLRlFlcUU5Rm9TNldwZVFOVFpF?oc=5"
+   "title": "RBI eases dollar purchase curbs for state-run oil refiners",
+   "summary": "The Reserve Bank of India has relaxed strict dollar-buying rules for state-owned oil refiners, allowing them to source roughly 70% of their dollar requirements directly from open markets. Previously, the central bank absorbed much of this demand via direct reserve sales. This policy shift follows a stabilization in the domestic currency.",
+   "why": "Central bank interventions in foreign exchange markets directly impact national foreign exchange reserves and dictate how smoothly domestic importers handle commodity price shocks.",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRTRMSFhraW9SdjY0Mlc3NUJvdFFXNXRzZEtPTUVrNXl4Q2lKQTZjWUxBSEhJQWM0ODZHTW0tZVpXM1Q2OWJpenA2NDdFYnFGWDNYT1h6NmJ0Unc0ME9xU0RLNTBrVGl1NS1EQWpSQnpiNTNqeGI3VUZudzBiMkMtcVU2ZkViVDFRc3NuM0pxS0R5aFFNcTQ4QmZlNkE5UUo1U1E1WnpLLUpyUVFqcGc4Y0ZCSW44ZDdGVmdyTzYtclAyc0Q5NDNoWFg4TVVEbTVYZlZDN1pTRmQyMTF6TjBwUEozZ3VCbHBqbjJXempTUXY3Mm04cWpXOGtmeGVKQXZvc1FaamhxQjHSAY4CQVVfeXFMTjZCUEdoN1A0SS0zT0JpUlhBWFFmRGxzaWphRjByVDQ1OXBMVG5ZLURubzVKeERuTUNoSU8yYjdtNEhWUFN2ZXlFN0Q5UjVBRzR5eFNob1JKbm1OT0tlY2NKZGM3TlFDNUhzUzlFZUpiTEo5SS1jWWJBQ2FTQXlFTXU3MDhOMGZOcDBjTEpPbVBvSlFtSDBXSEdrS0hZTkpfQmFTQ1YxWWRFdjlGYTR1Y1ppMHEzOC02eFZtQmpSQnk0ajlQa0didndjRXNwcWF1ei05U1Y2S0ZRV211OWhfTW4zSWxzRElOVjlVMjU1Q3FLTFM3eHJhVkx1X0t3dUpvNVVIWW9kZXZQbXRQQ29n?oc=5"
   },
   {
    "category": "Commodity",
-   "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-   "summary": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent…",
-   "why": "Energy and metal prices move first, and the rest follows.",
+   "title": "Indian government bonds advance on retreating global oil prices",
+   "summary": "Indian government bonds rallied on Wednesday, recording their best performance in a week. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest level in days. Lower international crude oil prices and falling US Treasury yields provided strong support to year-end debt market sentiment.",
+   "why": "Bond yields move inversely to prices, and declining yields indicate rising demand for sovereign debt, often triggered by easing macroeconomic headwinds like cheaper imported fuel.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms"
   },
   {
    "category": "Commodity",
-   "title": "Gold holds steady as markets await Fed minutes for rate clues",
-   "summary": "Gold prices steadied in Asian trading after falling more than 1%, as investors awaited Federal Reserve meeting minutes. Spot bullion was nearly unchanged, while February US futures slipped and gold…",
-   "why": "Commodity prices feed into costs and inflation.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
+   "title": "Precious metals trade lower across domestic retail markets",
+   "summary": "Retail prices for precious metals saw a downward correction in India, with silver dropping by Rs 2,168 to trade at Rs 1.46 lakh per kilogram. Gold prices also fell by Rs 739 to reach Rs 1.24 lakh, marking consecutive days of losses. Spot rates and futures displayed mixed movements amid shifting global cues.",
+   "why": "Precious metal prices in India are influenced by international spot trends, domestic currency fluctuations, and seasonal investment demand.",
+   "source": "Bhaskar English",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTG5BMVpjUlFYVHcxck1hR2Q4VkRKXzBaZnZCMU5vei01T1cyNmJJYUJnTjN3NEJaSFF0UG9aRlh4Yy1IeGNDRFZKVmVBd0F3V0RFV0JWZFQ1TlNRVThEdnFVTjJCTmNhRzd1NHdhOC1jRFJlb21YVXZkdFFSV3NaVkJ2S3JabkRhMWo4OUxEZEU1aVczdXhPWFJVWG43VmtXNG9MNlRYS3B5YjNlTXE0TWlhaWHSAboBQVVfeXFMTUw4NC05TWZIbUpxWm1pZDhMSzNBRUNiMTZKcHFFd09ZVEItNzJ1eGw1LTZSS1hGOWd2dkluM3VpRTNpYVBPYXZzcWhiNDQwQkJDeVRZMm53eklta2dNNnlPQ2JjdDVTYnpSelV1OHotdE42UUgyQTZTZFhUVnRvNzlvYTJKbDI2WUhlWU5EVS04SDBWQktSd3Nac1ZKZ0o2NEdpNzBGNUZnTllDbkZrMEE4Yy1KTW5jRy1n?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT",
-   "summary": "Stock market outlook today, Dec 30: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  Livemint",
-   "why": "When Wall Street moves, world markets notice.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5"
+   "title": "Wall Street equities close lower amid tech sell-off and rising yields",
+   "summary": "US stock markets ended lower as lingering worries regarding artificial intelligence valuations and climbing Treasury yields dampened sentiment. The 10-year Treasury yield climbed past 5.1%, putting pressure on risk assets. Investors remained cautious and refrained from aggressive year-end buying ahead of crucial Federal Reserve meeting minutes.",
+   "why": "US market movements and Treasury yield shifts set the tone for global risk appetite, frequently driving foreign institutional capital flows out of emerging markets like India.",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "US stock market today: Will there be Santa Claus rally to cheer",
-   "summary": "US stock market today: Will there be Santa Claus rally to cheer S&P 500, Nasdaq, Dow Jones? Check top gain  The Economic Times",
-   "why": "US trading often leads the next morning in India.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOenkyX1hqbjZqT1I3WEpKbUtGUHlRX3hoMHRFVkJfVXhXTy1JR3ZLU2hLNHVZcmZfcHBORVpna3l3MGJMZU1vMUZrdlVvM1BwOUkxV0tSN2hOMkpQMVgwbXdfQS1Vc3Q5RElxT3JHcXk1dmZyUkl0UnY5YWxwNUgzcWc2cnotQmVIZ1prb2F0YlZ4UW5uamxLLUFDQU9oMlVLWUZOdmFfRi1WLUhDaFBvcUlsNHVtazgzSWlCLUtxYUFWY1BrNU1yb3NhR3J6TXVuZGpqZV9OSlk3ajgzM2RFS3NZMWVibGNJVWFJRzQ3aHBVbXJ2MndRdTJ1MjNHYmJva0p3OUZkQ0RMNG95UHBGSE1IVHYzelN2UUNwR2hVdENoQlZUaWtzcjNn0gGvAkFVX3lxTE1PVFZuNmJocjhseUpPTWVrbmdSUkE5SEpjOEtKUTc2RE9rLWJxTXJuMHlYdVBYRmZ3cTdpdGh3QUI0cU1tbFpRVWNIRDNKNHBLNFJKUGl0WTNvNkdTM1doY1AwWHVoeW9VNnk1WUk2ZEd6VW5uZzk5MngxNHhVRW4zcmNidFNUbFJYMENjQzdrTkFMVlNKNkFrWnBveFFJMV92SlFILUdUdlRMZFNCSE84RWVuMWdwclpWSFJBR0FaWXZWYTRlRmh4dXZDbGxEZ2lCQXpGZ0dMWDU3eTQtWUhueVJRZ3FNcGRFZVJ6QzJGbDBoaGVaSVAwRzREaU9wUV9aZ1VUYldiZHdJdkR0TnlKYjVhWGZsRmlaMjNlWmJUVGV2Ry15eGxMRlJlcEpBSQ?oc=5"
+   "title": "US stock index futures stabilize as chip stocks attempt recovery",
+   "summary": "Nasdaq and S&P 500 futures edged slightly higher during early trading sessions as beaten-down semiconductor stocks tried to recover. Market participants closely monitored these tech movements while awaiting the release of Federal Reserve minutes for clues on future monetary policy paths. Trading volumes remained thin due to the holiday-shortened week.",
+   "why": "Index futures provide early indicators of institutional sentiment and point to how domestic technology counters might open in subsequent trading sessions.",
+   "source": "Investing.com South Africa",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSWY4QmtEMm8xSFYtZk15SDI5TGZiREoyZnp1eElWcld5QU5KVTdVcWZ1cUN0c2JhTkVPcTdkVnFEV1JaZUo2clYtTVRiZ2llUnFFaktudGFZRWdTMGMyamV3clNFamtGbGgzSzNEc2hFSzlQYzd4LXAxWFVsbXpSV1JIWVp4enc2QjdDU0FpQ0lpcXNXWjZtT1dfMzZyRFFuWGpHWXdIb0ZzZTVHbTI5Z3dPU0FVdw?oc=5"
   },
   {
-   "category": "Equity",
-   "title": "Investors seek new winners on D-Street as blue-chip bets unravel",
-   "summary": "Indian equities enter 2027 amid shifting investment trends, with pharmaceuticals, AI-linked hardware and stock exchanges emerging as top performers in 2026. Meanwhile, IT, infrastructure and Reliance…",
-   "why": "Share prices move on news like this.",
+   "category": "Economy",
+   "title": "China issues billions in special bonds for consumer trade-ins",
+   "summary": "China has issued 40 billion yuan worth of special bonds designated for 2027 to finance consumer-goods replacement programs, industrial equipment upgrades, and public infrastructure projects. The fiscal package provides initial capital for trade-in incentives designed to stimulate domestic consumption. This policy action forms part of broader measures to support economic growth.",
+   "why": "Fiscal stimulus by major global economies directly influences international commodity demand, global supply chains, and cross-border trade dynamics.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own",
-   "summary": "Five Nifty500 stocks closed more than 2% below their VWAP on December 29, according to StockEdge's technical scan, a sign of selling pressure into the close.",
-   "why": "A company's share price reacts to its own news first.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "HUDCO among 6 stocks showing RSI Trending Up",
-   "summary": "Six Nifty500 stocks gained over 3% and featured in the RSI Trending Up scan on December 30, according to StockEdge data. The scan identifies stocks whose Relative Strength Index (RSI) crosses above…",
-   "why": "News changes what investors think a business is worth.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/hudco-among-6-stocks-showing-rsi-trending-up/slideshow/137157556.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "ET Markets Poll: How high can Nifty go in 2027? Here's what",
-   "summary": "Survey expectations for 2027 are broadly positive: Nine of 16 participants predict Nifty50 returns of 10–15%, while others see gains above 15% or between 5% and 10%. Ten expect large-cap stocks to…",
-   "why": "Share prices move on news like this.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms"
+   "url": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms"
   }
  ]
 }
