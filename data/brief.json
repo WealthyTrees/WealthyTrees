@@ -2,16 +2,6 @@
  "date": "Thursday, 31 December 2026",
  "ticker": [
   {
-   "name": "NIFTY 50",
-   "value": "25,079",
-   "change": -0.78
-  },
-  {
-   "name": "SENSEX",
-   "value": "81,546",
-   "change": -0.77
-  },
-  {
    "name": "GOLD $/oz",
    "value": "3,534",
    "change": -0.86
@@ -44,68 +34,76 @@
  ],
  "items": [
   {
-   "category": "US Markets",
-   "title": "US Federal Reserve Signals Potential Rate Hikes for 2027",
-   "summary": "The US Federal Reserve released its December meeting minutes, revealing that policymakers believe additional interest rate hikes may be necessary in the coming year. Officials expressed concerns that progress on lowering inflation has stalled significantly. This hawkish stance follows a period of persistent price pressures in the American economy. As a result, global financial markets have reacted with heightened volatility and caution.",
-   "why": "US monetary policy directly impacts global liquidity, foreign institutional investments in India, and international currency exchange rates.",
-   "source": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1YZ0RhR28yY00yZm93U0doZFZmY1FOcDZlbU82U3VlMmRPekw3b2h4RXc5QlotV2tNQ1A0NS1TSE5jSzVueDFGaU80UE10c2ZMdWszRm9TaXI0eGZSR2U5YThrNUxLOGd2b1REWmxvelJnLVRLTWR0WmhnX29lSVNaYnVEQTdGX29qRXR1bE5NYXBhdVg3bTJ5TGJCM0xON2dZQlJ2VmVBaF9xdnZTajMxTndPb2dvdGplb09jbER2dXdUbThxWTNyUE1KZWJwelRYZllSZlZwX3hnYWFlWXdoQXlhS1BhanI3ZUhlWWhmUTZnemgzLUN4VGHSAYICQVVfeXFMT3B0akdnY1g2ZDg2cEJhb01lT0FxSDR3YUk0UXE3MDFIT2dWNHRUS284eGFMOWQwUlFCa1pFejRWZnptbGRNQkJSeWFORndQY2JtLUIxb1FONmVZcTg0T0ppMzhManppM0hTVkRPMG1YdW0yT0R2b3VPSnVacjcxZFJpVUN0dzI0VGNxQ0RVQWE2cXNMeVFCTHRYRkhLbW1vRnhpX21XUXd0VnlUTURkRjBFWENaaDI1eElTb2Y5d2RVMzdEU3owTVRYMkl3QTRMUi1aSml6UXpxcGxEUDdRRjhGSHdDZ1lCbldvRFVxaEVfbzZGTEM4cVZYc3lxcklmaFdn?oc=5"
-  },
-  {
-   "category": "US Markets",
-   "title": "US Equities Decline Amid Technology Weakness and Rate Concerns",
-   "summary": "American stock indices experienced a downturn as the Nasdaq 100 and S&P 500 dropped 0.7% and 0.8% respectively. The losses were primarily driven by weakness in technology shares and growing expectations of future monetary tightening by the central bank. Despite the negative session, markets are scheduled to operate normal trading hours on New Year's Eve. Investors globally are closely monitoring these developments for spillover effects into Asian equities.",
-   "why": "Wall Street trends heavily influence risk sentiment across emerging markets, dictating short-term capital flows and equity valuations in India.",
+   "category": "Equity",
+   "title": "Indian Benchmark Indices Close 2026 Lower, Snapping Long Winning Run",
+   "summary": "India's major equity benchmarks concluded 2026 in negative territory, halting an extended multiannual winning streak. Over the full year, the BSE Sensex dropped by 3.6% to finish at 82,253.23, while the Nifty 50 decreased by 3.33% to settle at 25,259.50. Market sentiment faced persistent pressure throughout the period from geopolitical tensions, expensive energy imports, and sustained selling by overseas institutions. This year-end decline marks a shift for domestic equities after a prolonged period of continuous annual advances.",
+   "why": "Benchmark indices show the general direction of the domestic market, helping new investors evaluate overall portfolio health against broader economic trends.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html"
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html"
   },
   {
-   "category": "Economy",
-   "title": "Indian Rupee Slips Against the US Dollar in Early Trade",
-   "summary": "The domestic currency depreciated by 14 paise to reach 93.85 against the greenback during morning trading sessions. Market participants attributed the decline to a strengthening US dollar, elevated Treasury yields, and rising crude oil prices. Additional pressure stemmed from ongoing geopolitical uncertainties and shifting macroeconomic forecasts. The local unit has faced considerable volatility amid changing external sector dynamics.",
-   "why": "A weaker rupee increases import bills for energy and raw materials, potentially stoking domestic inflation and influencing central bank interventions.",
+   "category": "Equity",
+   "title": "SEBI Revises Rules for Small and Medium Enterprise Public Offerings",
+   "summary": "The Securities and Exchange Board of India altered the participation guidelines for small and medium enterprise initial public offerings. Under the refreshed framework, the baseline application threshold has been halved to one lakh rupees from the previous two lakh rupees. Retail participants will now submit bids across four distinct lots, with every lot valued at twenty-five thousand rupees or more. SEBI also instituted operating track record criteria for issuing firms to improve the overall caliber of listings on junior trading platforms.",
+   "why": "Lower entry amounts broaden access for smaller investors, while stricter listing conditions help shield them from risky or unproven businesses.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Indian Government Bonds Decline Amid Hawkish Fed Outlook",
-   "summary": "Sovereign debt prices dropped on the final trading day of a challenging year for fixed-income markets. The benchmark 6.94% 2036 bond yield advanced by 2.5 basis points to reach 7.2964%. This downward pressure was triggered by hawkish signals from US monetary authorities, which heightened expectations of further overseas rate hikes. Domestic participants faced a combination of volatile crude pricing and shifting domestic liquidity conditions throughout the session.",
-   "why": "Bond yields move inversely to prices and serve as the benchmark for borrowing costs across the wider economy, affecting corporate loans and mortgages.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms"
   },
   {
    "category": "Commodity",
-   "title": "Precious Metals Mixed as Silver Hits Milestone on New Year's Eve",
-   "summary": "Gold prices edged slightly lower on the final trading session of the year across major metropolitan retail markets. Conversely, silver prices recorded strong upward momentum, touching ₹1.45 lakh on New Year's Eve. Retail buyers and investors tracked shifting rates for 24K and 22K gold alongside silver benchmarks in cities like Delhi, Mumbai, and Kolkata. These movements reflect changing safe-haven demand as market participants close out their yearly positions.",
-   "why": "Precious metals act as traditional hedges against inflation and currency depreciation, making their price trends vital for retail sentiment.",
-   "source": "Business Today",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVWRoTS1tZDFyWDBNOFdCUldwNmpXTDlDVHdCb1BGdG5jRWZWN2ZRbmRvclRnU29iSTRuYTdZb1U4Tl9Pb2h0Xzg1eEJjNU9iX3J3RlgxQ2d3LTlKQVh3aXdJXzdSNjh0LW1ScU9naUcwZS1FRGVDSVJnQ0NsdmtpY3BRVGxJa0FqRDhUaXNMWnhMMUd1R3FFZWhjWnJUWHNCUE1zdzBKb2Vna0ZmZmd2OE5GOURHeUhabjJHd3dqQ1k4c2IxaEpicjg5RGd6QjAtbnMxeURHcUJmbGZ5SVBHaFBKQ01PVFVlRTNUQmhieXVFcUwwRUNkN3llOXlZeTVfdDg4LURFMVBheU1aalVOblNOS3RSckJFaVZDbWxR0gGjAkFVX3lxTE4tblptdk5oV1ctajlFeVJ0NWdKT3ozQnd5bkNyamwtOXpXcWx6NnJMZmtnLUpqdi16T1V1VmlaNGw1R3YtY2kzT2h1dDdhbjJtcTZQQVd6YjdWenpfQmtzLTdYSjZOaVIxeHpsa0dGU0lhT2gwU1hPSzdwWjk0NExSYVRNZUtDUjItSFIzQndMSmVLMVFWTVRBU3E5XzkySGpEYWhuSWMtVmV2WWNuSk1uWTdxZWxtZ1F5dGxRUnlMODB4RHlSUlpyV3lwNHRoaWtPeWN4a21WLWczbnFtSU1uV2JaZGVfUWIzcnFVU2NDVUdKMWdrM0V3aDNTcEtfeFl5cHc2bEp0QjlQVWJKRmU5Z2NhT3Z0R1RpdFF2b24wM3FoRQ?oc=5"
-  },
-  {
-   "category": "Equity",
-   "title": "Smallcap Index Outperforms Broader Market Segment in 2026",
-   "summary": "India's Nifty Smallcap 250 registered a 6% rebound over the course of the year, recovering from previous losses. This performance outpaced larger counterparts, as the Nifty 50 and Nifty Midcap 150 indices declined by 4% and 1% respectively through December 30. Several individual equities within the smallcap basket delivered substantial multi-fold returns to investors. The recovery highlights localized buying interest despite a broader challenging macroeconomic backdrop.",
-   "why": "Smallcap stocks carry higher risk and volatility compared to blue-chip companies, making their relative performance a key indicator of retail risk appetite.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-stocks-strike-back-10-multibaggers-that-doubled-investors-money-in-2026/slideshow/137188174.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "NTPC Green Energy Prepares Secondary Debt Issuance for FY27",
-   "summary": "The renewable energy firm is reportedly organizing its second debt fundraising initiative of the financial year. According to merchant bankers, the company aims to secure approximately 30 billion rupees through a 10-year bond sale scheduled for January. This capital mobilization forms part of the entity's broader strategy to fund its expanding green energy projects. Institutional investors are expected to review the pricing and coupon details ahead of the launch.",
-   "why": "Large debt issuances by major public sector enterprises provide insight into capital expenditure trends and infrastructure financing costs.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "IRCON and RVNL Announce Final Dividend Record Dates",
-   "summary": "Public sector railway entities IRCON International and RVNL finalized December 31 as the record date for their respective interim dividend payouts. IRCON declared a dividend of ₹2 per share, while RVNL announced ₹1 per share. Both corporations indicated that the distributed funds would be credited to eligible shareholders within 30 days. These announcements mark the conclusion of corporate dividend actions for the calendar year.",
-   "why": "Dividend announcements provide cash returns to shareholders and serve as an important metric for income-focused equity investors.",
+   "title": "Copper Markets Advance Following New Import Tariffs Announced by Washington",
+   "summary": "Global copper prices climbed after the United States unveiled a 15% tariff on imports of refined copper. The policy development triggered immediate moves across related equity counters, causing shares of domestic wire manufacturer RR Kabel to rise 5.68% to ₹1,573. Higher prices for industrial metals can expand gross realisations for finished cable manufacturers, though they also inflate fundamental raw material expenses. Shifts in international duties directly influence price trajectories for base metals and alter inventory costs across manufacturing supply chains.",
+   "why": "Industrial metals serve as key inputs for global manufacturing, so trade policies and tariffs can directly shift production costs and corporate margins.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/last-dividend-stock-record-date-of-2026-ircon-rvnl-check-amount-payout-timeline-railway-psu-dividend-11798692838003.html"
+   "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-rally-5-after-trump-s-tariff-order-can-copper-rally-revive-the-stock-after-37-slump-in-3-months-11798716510615.html"
+  },
+  {
+   "category": "Economy",
+   "title": "Indian Sovereign Debt Faces Toughest Year Since 2022 on Rising Yields",
+   "summary": "Indian government securities endured their steepest annual decline in four years during 2026, pressured by elevated domestic inflation and rising yields in global debt markets. Sovereign bond yields climbed consistently as crude oil prices surged by 47% across the calendar year, propelled by fears of conflict involving Iran. Costlier imported fuel compounded price pressures at home while complicating monetary policy. Higher debt yields depressed bond prices, leaving sovereign debt instruments with their weakest annual performance in several years.",
+   "why": "Bond yields dictate borrowing costs for governments and corporations, directly influencing interest rates available to bank depositors and loan borrowers.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms"
+  },
+  {
+   "category": "Economy",
+   "title": "Reserve Bank Lifts Ways and Means Advance Limit for States",
+   "summary": "The Reserve Bank of India announced an 11.2% increase in the Ways and Means Advances limit for state governments and Union Territories. Starting January 1, 2027, the aggregate ceiling will expand to ₹67,839 crore, up from the prior allocation of ₹61,008 crore. This short-term financing mechanism provides temporary financial accommodation to help regional administrations manage temporary mismatches in their revenue receipts and day-to-day expenditures. The upward revision gives regional authorities greater financial headroom to execute planned disbursements smoothly.",
+   "why": "Ways and Means Advances ensure that state governments can maintain operational liquidity during temporary cash flow gaps without destabilising broader debt markets.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb2h5eEVFVEtpNlJaQzV1cUNYaDhwLVRoaFNOUkZxZS00dFdWSWRmQWhlUjFkMDF4Szc4eG54Z19TRHpTUlhRV3hjU1Nha0M2YVFCdkotTS15OFVZd2dzdHZKd1pXa3JwNkY5LW9ZTFI3a1E0TFc4ZVhtbTlIeVpCSHEwNjZ2Q3RPV1UyTk1xYlFpeWo3NGcxcGJZd1habWUxc1dnOHdNSUxOLXhESGpxWlhwSHBCdXlGdEN2QlVjTDByVTZXbmhTYUFjT3I4dWRvb0dtYdIB2gFBVV95cUxOYzM1eC1ncEtMcjNvTHdyQWt2Rjh5eXFBZ0ZwRzduRTlmSmJPUzFKQ2NoN2RURVZwbEtYeVlsZ2ttdC02V2ZvaWxfcG9sYkRhazZNWFg2T2w4UGdzRVpySUVfMXkwR1BIdXh2ZnQtcnVKZmh2dEhzaEpTYmphbi1vZ2xKV1NPcEpVLU1ydkdhak1lMDU3bGdEbjFDUEl3V2dSaEd1d2YwR2w4U3I5X0gwbURtZVhXYmdodXEtZ0VkOXNHZnZ6MkxXcjlNUUozckpSNHBrd2FuRl9LZw?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Bank Deposit Rates Surge in November Outpacing Increases in Fresh Loans",
+   "summary": "Data released by the Reserve Bank of India revealed that scheduled commercial banks raised fixed deposit interest rates by 35 basis points during November 2026. In contrast, interest rates charged on newly sanctioned loans inched up by merely 6 basis points over the identical timeframe. This diverging trend highlights how lenders aggressively lifted deposit rates to attract retail savings amid intense competition for funding. For borrowers, fresh credit costs remained relatively sticky despite the broader rise in institutional liabilities.",
+   "why": "Tracking deposit and lending rate spreads helps investors understand bank profit margins and indicates how effectively central bank monetary policies transmit to the public.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSHg2a1pjeUFSMmt5TnkzLVY3d2tpQWh0U0pkbTFzYzNvbDdMa1FkWXY0SDFYSDRPNF9oMFMxNWZsdFl4YVhQSlNsZDd0RHpBR2FNbmlSZVNHVmQ1Y253Smk4RFJNa0lQQWd3S01QdmNZVk1haFoxTHNCU2g4T0JadlFiblV3NmVESE1sY0YxaUprR3ZDWDJQa1F0QlV0TDdXQnFPcGN5cGVpWndYQUhTTko2cmJtalhkVVFlZzc3WkZ6TloxdU8wTUlJdDJhRnJxSEI3T2l4SjVHeUVlREZFSW56dF9QcENpWERpOHJFNE9lekczVUVVWFhmUl9xa2ZOcDRZcTd4NkdqbUpqQU9VLUI3YU9Yd9IBmwJBVV95cUxOMkhmc2NKZS1vWmpUR085R3BwemZuYzdQQkFJV1pyWmZqNHdrTF9vWURVMlZkZFNTZEJ4Z2VHZG5pUnF2ZzNtdjV0UkszRHBYRWcxNWNBaHg1TTlUYV9Xa1RINFI2encxR0pPRU1TQnBkcFQ2OVFyR1JoZnhBUkQzRmNoaHU1V3EzNEViS3pCUFZDX3ZjQ3Jid2ROSXlOckE1eHZjVjhlX1ZqaXFFR1JzNG00UVM4ZFROQXFMZWRXdWQ5UXl4Ulc2cmN0cmtOMzhMbjNucWVrNnAzZ05mTUJfV2dnR2RwSWMzU29wZGNjWlFGSHZ3S0FzcHhFNFB2eTkzekxmQkxnR0xiYk8zQ3pQdDh3eEFoNE93SDlB?oc=5"
+  },
+  {
+   "category": "Economy",
+   "title": "Rupee Weakens to Six-Week Low Pressured by Rising Crude Prices",
+   "summary": "The Indian rupee depreciated by 14 paise to reach 93.85 against the US dollar during the final trading session of 2026. Upward pressure on foreign exchange stems from expensive international crude oil imports, which heighten demand for foreign currency among domestic oil refiners. Sustained capital outflows from domestic financial assets also created persistent headwinds for the currency, challenging central bank support operations. A weaker home currency raises the import bill for crucial commodities, adding imported inflation into the domestic economy.",
+   "why": "Currency movements affect the national import bill and foreign exchange reserves, directly impacting domestic inflation and the spending power of consumers.",
+   "source": "The New Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0p5Z3RHTElHbVluWW90eGRtd3VaOHhIMjhPcEhGcEI2TU5xUmFSLWplSzY4S0pZeFc1WEM5Mzh2aXFPNHI2QnBwMkl6YVhBTUc5cnlPWEhqbTdXU2E5YTFPNS0xd3FZNjQ4bmdkS19tQmpqY0NHc1FrZFhZZ3FEM18wbHgzdjM5a2xsTUlNeklvWlFuZGd3WFBPZ3p3MTZNQ3F0LWRwQ19VWmxZZDg3YnE4cWIyQU91QVFibGxB0gHLAUFVX3lxTFBDZUZrUHhyYzdoMmVKRktOWnVxSF8zcm5IaXlGMjF6eko1TFhTcTA4NVFsaFlRVzZHdlFUT3hHc0w1bFVHZGxnQ3V3ajlzczJDVHJCWE5oeE1NdzBDZlVDdnlEeV83SlphR3BHOVoyUUw4bzNkQi1pdF9lblpQaUZ1UTNSYnF1WHhQanUzQ001TmU3bEQ5VlNFR1h0LTkzdFQ3Z3pEWHVhdHpnSWJXd1pCVDVLVVNDY0lnZmtHODROQmJvaG1BZWZkejlR?oc=5"
+  },
+  {
+   "category": "US Markets",
+   "title": "US Stocks Head for Softest Annual Performance Since 2022",
+   "summary": "Wall Street equities moved toward their weakest annual showing since 2022, burdened by elevated borrowing costs and shifting sentiment around artificial intelligence valuations. Investors turned cautious across major American exchanges as persistent policy rate hikes weighed heavily on corporate earnings multiples. In addition, growing skepticism regarding corporate returns on massive artificial intelligence investments moderated the momentum of large-cap technology leaders. The combination of restrictive monetary conditions and premium valuations capped market performance throughout the concluding year.",
+   "why": "US market trends often set the direction for global capital flows, influencing international institutional investments into emerging markets like India.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms"
+  },
+  {
+   "category": "US Markets",
+   "title": "Federal Reserve Minutes Highlight Prospect of Additional Rate Hikes",
+   "summary": "Meeting minutes released by the US Federal Reserve showed that central bank policymakers contemplate further interest rate increases in 2027. Officials pointed to persistent inflationary pressures that remain well above long-term targets as the primary motivation for maintaining a restrictive monetary stance. The hawkish dialogue suggests that borrowing costs in the world's largest economy may stay elevated longer than investors previously hoped. Continued monetary tightening by the Fed typically strengthens the US dollar while exerting downward pressure on risk assets globally.",
+   "why": "Decisions by the US Federal Reserve influence global interest rates, currency exchange values, and foreign institutional investments entering developing markets.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEVzUURjOXVYNGFCUUYyYURjejVCVnlxLTVuZ1JmZ0FlZUlaVjQ0ek0yalJiMVRqQjR1MGpqa09kOXlvNTJQT3NMN1pyRkNGV3ItYjFsVjB1bFVjMkxfZEg1dDRsTEt6UXgxR2U5amowS3RVRF9JYkI4WVNacXl0UXpMNGIzdGNlZDlpd2xNTHE0dGwyYlNPejlmMHBucnk2WlBGQXJQM3ZDazM0clJCZ0R6U2hjOE15c2JCUHdjUTAydHp5QXJrLXVfNmlGRUN6TzB6QlBIYWNNcTROeVhsWVJmSFpmTEhXdVpmRTU3MXhWM1JSVmxKZklxTXg3Z044VHp4Ym1xelBwOU1vdUxrWnRySk1XUdIBmwJBVV95cUxOdWthM2ZsUXEycTBZVHNDVjBCamFvQTF0LWxXYTl6ckxVNEVWUGJ2b0U4d0ZBTEt2RW1NWUMyRFgxWkZzdmNGX1lXSGtQT2NXSFhNRXZMNHlTSmN5TFFtZ3dKQWpfbldEWlA2Y1FWb0NZdHhfSVFITXZWYmI5RDFibVFLSmFQRFVrYzJ5ajBhYjdqOEpTeXg5MHY1TlhkNEpVVG9za0lwSy1IVEN3MXAyTXVURUd4ejhxZHBEVWN0RTNSNnNUYU5xd2RHb3dHeFNnMG10YjRrdkY0OWxVcGxmaTZDcjd6a0U5Wkg5UjRQSnRTSG52Nk5pdWRrV1ZoN04wT0lJRXR6VHZvcHBsMGhuTFh6emE4dlNZY3JN?oc=5"
   }
  ]
 }
