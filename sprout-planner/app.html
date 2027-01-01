@@ -1007,6 +1007,36 @@ html[data-theme="dark"] .diary-sproutrow .dp-micstatus{color:#D8E8DC}
 .scene-copy>.eyebrow{font-size:1.06rem!important;margin:.9rem 0 0}
 .scene[data-mood="night"] .scene-copy>.eyebrow,.scene[data-mood="evening"] .scene-copy>.eyebrow{color:#F3DC96}
 @media(max-width:919px){.grid2>*{min-width:0}.glass,.card{min-width:0}.scene-copy>.eyebrow{font-size:.94rem!important}.page>.eyebrow{font-size:.94rem!important}.page>h1{font-size:2.25rem!important}.page>h1.vision-title{font-size:2.4rem!important}.finhead h1{font-size:2.25rem!important}.scene h1{font-size:2.25rem!important}}
+
+/* ===== 1 Jan corrections: Financier Sprout, Ask Sprout, big window, flip diary ===== */
+#sproutFab{top:auto;bottom:calc(6.6rem + env(safe-area-inset-bottom));right:.8rem;transform:none;flex-direction:row;gap:.55rem;border-radius:999px;padding:.42rem 1rem .42rem .45rem;font-size:.92rem}
+#sproutFab:hover{transform:translateY(-2px) scale(1.03)}
+#sproutFab img{width:46px;height:46px;border-radius:16px;object-position:center 34%}
+@media(min-width:920px){#sproutFab{bottom:1.4rem;right:1.4rem}}
+#sproutPanel{right:.7rem;bottom:calc(6.2rem + env(safe-area-inset-bottom));width:min(560px,calc(100vw - 1.4rem));height:min(78dvh,760px);max-height:calc(100dvh - 7rem)}
+@media(min-width:720px) and (max-width:1100px){#sproutPanel{width:min(640px,calc(100vw - 2rem));height:min(82dvh,820px)}}
+@media(min-width:1101px){#sproutPanel{width:580px;height:min(84dvh,820px);bottom:1.4rem;right:1.4rem}}
+.sp-ava{border-radius:16px;object-position:center 34%}.sp-ava-lg{width:58px;height:58px}
+.sp-headtext b{font-size:1.45rem}.sp-headtext span{font-size:.9rem}
+.dp-mic .sp-dp-ava{width:38px;height:38px;object-position:center 28%}
+/* Calendar polish */
+.deskcal{max-width:960px}.deskcal-quote{font-size:clamp(1.12rem,2.7vw,1.45rem);line-height:1.55}
+.deskcal-monthprogress{height:8px;border-radius:999px;background:rgba(201,162,39,.22);overflow:hidden;margin:0 auto 1rem;max-width:620px;position:relative}
+.deskcal-monthprogress i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#159B6B,#C9A227)}
+/* Two-page flip diary */
+.diarybook{max-width:1120px;padding:16px}
+.diaryspread{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0;perspective:1800px}
+.diaryspread:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:34px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(15,61,46,.28),rgba(0,0,0,.34),rgba(15,61,46,.24),transparent);z-index:4;pointer-events:none}
+.diarypage.left{border-radius:22px 6px 6px 22px;box-shadow:inset -22px 0 30px -20px rgba(15,61,46,.5)}
+.diarypage.right{border-radius:6px 22px 22px 6px;box-shadow:inset 22px 0 30px -20px rgba(15,61,46,.5);transform-origin:left center}
+.diarypage .readonly{flex:1;white-space:pre-wrap;line-height:36px;font-size:1.08rem;color:#3E5A4E;padding:.4rem .2rem;margin:.7rem 0 .4rem;min-height:330px;font-family:Georgia,"Playfair Display",serif;background:transparent repeating-linear-gradient(180deg,transparent 0 35px,rgba(21,155,107,.20) 35px 36px)}
+.diaryflip-sheet{position:absolute;top:0;bottom:0;left:50%;width:50%;z-index:6;pointer-events:none;background:linear-gradient(90deg,rgba(15,61,46,.18),#FFFDF6 18%,#FBF6EA);border-radius:6px 22px 22px 6px;transform-origin:left center;backface-visibility:hidden;box-shadow:-18px 0 30px -18px rgba(15,61,46,.55)}
+.diaryflip-sheet.next{animation:diarySheetNext .72s cubic-bezier(.35,.05,.25,1) forwards}
+.diaryflip-sheet.prev{left:0;transform-origin:right center;border-radius:22px 6px 6px 22px;background:linear-gradient(270deg,rgba(15,61,46,.18),#FFFDF6 18%,#FBF6EA);animation:diarySheetPrev .72s cubic-bezier(.35,.05,.25,1) forwards}
+@keyframes diarySheetNext{0%{transform:rotateY(0)}100%{transform:rotateY(-178deg);opacity:.92}}
+@keyframes diarySheetPrev{0%{transform:rotateY(0)}100%{transform:rotateY(178deg);opacity:.92}}
+@media(max-width:760px){.diaryspread:before{display:none}.diaryspread{grid-template-columns:1fr}.diarypage.left{display:none}.diarypage.right{border-radius:18px}.diaryflip-sheet{left:0;width:100%}.diarybook{padding:10px}}
+@media(prefers-reduced-motion:reduce){.diaryflip-sheet{display:none}}
 </style>
 </head>
 <body>
@@ -1143,7 +1173,7 @@ function dailyPlannerHTML(){
   var moods=FEELS.map(function(f){return '<button type="button" data-feel="'+f[0]+'" aria-pressed="'+(feel===f[0])+'" aria-label="Mood: '+f[2]+'" title="'+f[2]+'">'+f[1]+'</button>'}).join('');
   var micSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5"/></svg>';
   return '<section class="dp" aria-label="My Daily Planner"><div class="dp-head"><div><h2>My Daily Planner</h2>'+
-  '<div class="dp-microw"><button type="button" class="dp-mic" data-dp-mic aria-label="Sprout ko bolo — voice se likho"><img class="sp-dp-ava" src="assets/sprout-face.png" alt="">Sprout ko bolo</button><span class="dp-micstatus" data-dp-mic-status>Sprout sunega aur sahi box me likh dega. “Schedule list mein…”, “Priority task mein…” — jaise bolo, waisa likhega.</span></div></div>'+
+  '<div class="dp-microw"><button type="button" class="dp-mic" data-dp-mic aria-label="Ask Sprout — speak and I will write"><img class="sp-dp-ava" src="assets/financier-sprout.webp" alt="">Ask Sprout</button><span class="dp-micstatus" data-dp-mic-status>Your voice planner — you speak, I write in the right box. Try “Add gym to my schedule list” or “Priority task: pay the fees”.</span></div></div>'+
   '<div class="dp-side"><div class="dp-moodlabel">Mood meter · tap yours</div><div class="dp-moods" role="group" aria-label="Mood meter">'+moods+'</div>'+
   '<div class="dp-date">'+esc(now.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}))+'</div>'+
   '<div class="dp-datetime"><span class="dp-clock">🕐 <span data-dp-clock>'+esc(now.toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit',second:'2-digit'}))+'</span></span><span class="dp-weather">'+esc(wlabel)+'</span></div></div></div>'+
@@ -1185,18 +1215,18 @@ function renderGoals(){
 }
 var HOLIDAYS={'2027-01-01':['Market open','New Year — normal trading day in India'],'2027-01-26':['Market holiday','Republic Day']};
 var CAL_QUOTES=[
- 'Naya saal, nayi subah — pehla kadam hi sabse bada kadam hota hai.',
- 'Pyaar aur sabr se badi koi taakat nahi; dil shaant rakho, raasta khud banta hai.',
- 'Jo aaj boya hai, wahi kal phool banega. Bas rukna mat.',
- 'Garmi kitni bhi ho, ped apni chhaon dena nahi bhoolta. Tum bhi waise hi bano.',
- 'Baarish har boond ko mauka deti hai; zindagi bhi har din ek mauka deti hai.',
- 'Aadha saal beet gaya, aadha abhi baaki hai — kahani abhi khatm nahi hui.',
- 'Dheere chalna kamzori nahi hai; ruk jana hi haar hai.',
- 'Azaadi ka matlab hai apne waqt ka malik banna — ek din, ek aadat se.',
- 'Seekhna kabhi band mat karo; ped bhi har mausam me kuch naya seekhta hai.',
- 'Roshni andhere se ladti nahi, bas jal jaati hai. Tum bhi bas jalte raho.',
- 'Shukriya kehna seekho — jo hai, wahi kaafi se zyada hai.',
- 'Saal ka aakhri panna hai; agla panna tumhare haath me hai. Achha likho.'];
+ 'January is for beginnings that last: choose a direction for the whole month, then walk it patiently, one honest day at a time.',
+ 'February teaches that love is not a moment but a practice — kindness repeated quietly becomes the character of a life.',
+ 'March is a season of preparation: what you tend in silence this month will speak for you when the time is right.',
+ 'April reminds us that growth is rarely loud; roots deepen in the dark long before branches reach the light.',
+ 'May asks for steadiness in the heat: protect your peace, keep your promises small, and let consistency do the heavy work.',
+ 'June is the middle of the story, not the end — review the road behind you, then choose the next mile with a clear mind.',
+ 'July belongs to those who continue: rain may slow the journey, but it also teaches the earth how to receive.',
+ 'August is a month for freedom of mind — free yourself from hurry, comparison, and yesterday, and your days will feel larger.',
+ 'September is for learning again: a curious mind stays young, because every month can become a classroom if you let it.',
+ 'October teaches balance — light and shadow both have their place, and wisdom is knowing when to rest and when to shine.',
+ 'November is gratitude in practice: notice what remains, honour what was given, and let thankfulness soften the whole month.',
+ 'December is for gentle endings: forgive the year its unfinished pages, keep its lessons, and enter the next chapter lighter.',];
 var calTearIn=false;
 function renderCalendar(){
   var y=calCursor.getFullYear(),mo=calCursor.getMonth();
@@ -1215,9 +1245,9 @@ function renderCalendar(){
   '<div class="deskcal-head"><button class="deskcal-nav" data-cal="-1" aria-label="Previous month">‹</button>'+
   '<h2 class="deskcal-month">'+esc(first.toLocaleDateString('en-IN',{month:'long'}))+'<small>'+y+'</small></h2>'+
   '<button class="deskcal-nav" data-cal="1" aria-label="Next month">›</button></div>'+
-  '<p class="deskcal-quote">“'+esc(CAL_QUOTES[mo])+'”</p>'+
+  '<p class="deskcal-quote">“'+esc(CAL_QUOTES[mo])+'”</p><div class="deskcal-monthprogress" aria-hidden="true"><i style="width:'+(y===2027&&mo===new Date().getMonth()?Math.round(new Date().getDate()/days*100):(new Date(y,mo,1)<new Date()?100:0))+'%"></i></div>'+
   '<div class="deskcal-grid">'+cells+'</div>'+
-  '<div class="deskcal-legend"><span><i style="background:#C0392B"></i>Sunday</span><span><i style="background:var(--gold)"></i>Khaas din</span><span><i style="background:var(--emerald)"></i>Tumhara plan</span></div>'+
+  '<div class="deskcal-legend"><span><i style="background:#C0392B"></i>Sunday</span><span><i style="background:var(--gold)"></i>Special day</span><span><i style="background:var(--emerald)"></i>Your plan</span></div>'+
   '</div><div class="deskcal-stand" aria-hidden="true"></div></div></div>'+
   '<section class="card" style="margin-top:1rem"><p class="eyebrow">'+esc(sel.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}))+'</p>'+
   (hol2?'<p><b>'+esc(hol2[1])+'</b></p>':'')+
@@ -1246,18 +1276,21 @@ function renderDiary(){
   var isToday=dk===todayKey();
   var flipCls=diaryFlip?' flip-'+diaryFlip:'';diaryFlip='';
   var past=Object.keys(diary).filter(function(k){return diary[k]&&k!==dk}).sort().reverse().slice(0,10);
+  var pk=diaryShift(dk,-1),pdt=new Date(pk+'T00:00:00'),pNo=dayNo-1;
   return '<p class="eyebrow">Diary</p><h1>One honest page a day.</h1>'+
-  '<div class="diarybook-wrap"><div class="diarybook"><div class="diarypage'+flipCls+'" id="diaryPage">'+
-  '<div class="diarypage-head"><div class="diarypage-date">'+esc(dt.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}))+'<small>'+esc(dt.toLocaleDateString('en-IN',{weekday:'long'}))+(isToday?' · Aaj':'')+'</small></div>'+
+  '<div class="diarybook-wrap"><div class="diarybook"><div class="diaryspread">'+(diaryFlip?'<div class="diaryflip-sheet '+diaryFlip+'" aria-hidden="true"></div>':'')+
+  '<div class="diarypage left" aria-label="Previous diary page"><div class="diarypage-head"><div class="diarypage-date">'+esc(pdt.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}))+'<small>'+esc(pdt.toLocaleDateString('en-IN',{weekday:'long'}))+'</small></div><div class="diarypage-brand">'+esc(plannerName())+'<small>Digital Diary · 2027</small></div></div><div class="readonly">'+esc(diary[pk]||'This page is still blank. Every story has a quiet page. 🌱')+'</div><div class="diarypage-foot"><span class="pageno">'+(pNo>0&&pNo<=365?'Page '+pNo+' / 365':'')+'</span><img src="assets/logo.svg" alt="WealthyTrees"></div></div>'+
+  '<div class="diarypage right'+flipCls+'" id="diaryPage">'+
+  '<div class="diarypage-head"><div class="diarypage-date">'+esc(dt.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}))+'<small>'+esc(dt.toLocaleDateString('en-IN',{weekday:'long'}))+(isToday?' · Today':'')+'</small></div>'+
   '<div class="diarypage-brand">'+esc(plannerName())+'<small>Digital Diary · 2027</small></div></div>'+
   '<label class="sr-only" for="diaryText" style="position:absolute;left:-9999px">Diary page '+esc(dk)+'</label>'+
-  '<textarea id="diaryText" data-diary-text placeholder="Aaj dil me jo hai, yahan likho… bina soche, bina roke. 🌱">'+esc(diary[dk]||'')+'</textarea>'+
-  '<div class="diarypage-foot"><span class="pageno">'+(dayNo>0&&dayNo<=365?'Page '+dayNo+' / 365':'')+'</span><span class="small" style="color:#7A6A3A;font-weight:700" data-diary-status>'+(diary[dk]?'Saved on this device ✓':'Khali panna — pehli line tumhari.')+'</span><img src="assets/logo.svg" alt="WealthyTrees"></div>'+
-  '</div></div></div>'+
-  '<div class="diary-navrow"><button type="button" class="btn" data-diary-nav="-1">‹ Pichhla din</button><button type="button" class="btn btn-gold" data-diary-today>Aaj ka panna</button><button type="button" class="btn" data-diary-nav="1">Agla din ›</button></div>'+
-  '<div class="diary-sproutrow"><button type="button" class="dp-mic" data-diary-mic aria-label="Sprout ko bolo — diary me likho"><img class="sp-dp-ava" src="assets/sprout-face.png" alt="">Sprout ko bolo</button><span class="dp-micstatus" data-diary-mic-status>Bolke likho — jo dil me hai, Sprout is panne par likh dega. Type bhi kar sakte ho, apne aap save hota hai.</span></div>'+
-  '<div class="grid2" style="margin-top:1.4rem"><section class="glass"><h3>Save entry</h3><p class="muted">Panna apne aap save hota hai jab tum likhte ho. Chaho to yahan se pakka save kar do.</p><button class="btn btn-gold" data-diary-save>Save entry</button><p class="small muted" style="margin-top:.8rem">Stick to your goal till the new financial year and the Founder\'s Diary hard copy can be yours — terms finalised at launch.</p>'+
-  (past.length?'<h3 style="margin-top:1.1rem">Pichhle panne</h3>'+past.map(function(k){return '<div class="item"><button type="button" class="item-text" data-diary-open="'+k+'" style="background:none;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer"><b>'+esc(new Date(k+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'long'}))+'</b><br>'+esc(String(diary[k]).slice(0,110))+'</button><button class="iconbtn" data-diary-del="'+k+'" aria-label="Delete entry">×</button></div>'}).join(''):'<p class="muted">No entries yet — today can be the first page. 🌱</p>')+'</section>'+
+  '<textarea id="diaryText" data-diary-text placeholder="Write what is in your heart today… freely, without holding back.">'+esc(diary[dk]||'')+'</textarea>'+
+  '<div class="diarypage-foot"><span class="pageno">'+(dayNo>0&&dayNo<=365?'Page '+dayNo+' / 365':'')+'</span><span class="small" style="color:#7A6A3A;font-weight:700" data-diary-status>'+(diary[dk]?'Saved on this device ✓':'A blank page — the first line is yours.')+'</span><img src="assets/logo.svg" alt="WealthyTrees"></div>'+
+  '</div></div></div></div>'+
+  '<div class="diary-navrow"><button type="button" class="btn" data-diary-nav="-1">‹ Previous day</button><button type="button" class="btn btn-gold" data-diary-today>Today’s page</button><button type="button" class="btn" data-diary-nav="1">Next day ›</button></div>'+
+  '<div class="diary-sproutrow"><button type="button" class="dp-mic" data-diary-mic aria-label="Ask Sprout — write in your diary"><img class="sp-dp-ava" src="assets/financier-sprout.webp" alt="">Ask Sprout</button><span class="dp-micstatus" data-diary-mic-status>Your daily planner — speak from the heart and Sprout will write it on this page. You can also type; it saves automatically.</span></div>'+
+  '<div class="grid2" style="margin-top:1.4rem"><section class="glass"><h3>Save entry</h3><p class="muted">Your page saves automatically as you write. You can also save it firmly from here.</p><button class="btn btn-gold" data-diary-save>Save entry</button><p class="small muted" style="margin-top:.8rem">Stick to your goal till the new financial year and the Founder\'s Diary hard copy can be yours — terms finalised at launch.</p>'+
+  (past.length?'<h3 style="margin-top:1.1rem">Previous pages</h3>'+past.map(function(k){return '<div class="item"><button type="button" class="item-text" data-diary-open="'+k+'" style="background:none;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer"><b>'+esc(new Date(k+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'long'}))+'</b><br>'+esc(String(diary[k]).slice(0,110))+'</button><button class="iconbtn" data-diary-del="'+k+'" aria-label="Delete entry">×</button></div>'}).join(''):'<p class="muted">No entries yet — today can be the first page. 🌱</p>')+'</section>'+
   '<section class="card"><h3>Sticky notes</h3><form data-form="sticky" class="row"><input class="field grow" name="text" placeholder="Pin a reminder…" required><button class="btn btn-green" type="submit">Pin</button></form><div class="stickies" style="margin-top:1rem">'+
   (stickies.length?stickies.map(function(n,i){return '<div class="sticky"><button data-sticky-del="'+i+'" aria-label="Delete note">×</button>'+esc(n.text)+'</div>'}).join(''):'<p class="muted">No sticky notes yet.</p>')+'</div></section></div>';
 }
@@ -1899,7 +1932,7 @@ function sproutEl(html){var d=document.createElement('div');d.innerHTML=html;ret
 function sproutSay(text,opts){
   opts=opts||{};
   var box=document.getElementById('sproutMsgs');if(!box)return;
-  var row=sproutEl('<div class="sp-row sp-sprout"><img class="sp-ava" src="assets/sprout-face.png" alt="Sprout"><div class="sp-bubble"></div></div>');
+  var row=sproutEl('<div class="sp-row sp-sprout"><img class="sp-ava" src="assets/financier-sprout.webp" alt="Sprout"><div class="sp-bubble"></div></div>');
   row.querySelector('.sp-bubble').textContent=text;
   if(opts.undoable&&sproutLastSnap){
     var ub=document.createElement('button');ub.type='button';ub.className='sp-undo';ub.textContent='↩ Undo';
@@ -1998,18 +2031,18 @@ function sproutListen(onText,onInterim,onError){
 }
 function sproutBuildUI(){
   if(document.getElementById('sproutFab'))return;
-  var fab=sproutEl('<button type="button" id="sproutFab" aria-label="Sprout se baat karo"><img src="assets/sprout-face.png" alt=""><span>Sprout</span></button>');
+  var fab=sproutEl('<button type="button" id="sproutFab" aria-label="Ask Sprout"><img src="assets/financier-sprout.webp" alt=""><span>Ask Sprout</span></button>');
   var panel=sproutEl('<section id="sproutPanel" aria-label="Sprout companion" hidden>'+
-    '<header class="sp-head"><img class="sp-ava sp-ava-lg" src="assets/sprout-face.png" alt="Sprout"><div class="sp-headtext"><b>Sprout</b><span>Tumhara planner dost — bolo, main likh dunga 🌱</span></div>'+
+    '<header class="sp-head"><img class="sp-ava sp-ava-lg" src="assets/financier-sprout.webp" alt="Sprout"><div class="sp-headtext"><b>Ask Sprout</b><span>Your voice planner — you speak, I write.</span></div>'+
     '<button type="button" class="sp-lang" id="sproutLang" aria-label="Voice language"></button>'+
-    '<button type="button" class="sp-close" id="sproutClose" aria-label="Band karo">✕</button></header>'+
+    '<button type="button" class="sp-close" id="sproutClose" aria-label="Close">✕</button></header>'+
     '<div class="sp-msgs" id="sproutMsgs"></div>'+
     '<div class="sp-chips">'+
-      ['Aaj ka din batao','Din plan karo','Schedule list mein gym jana hai','Ek glass paani piya','Help'].map(function(c){return '<button type="button" class="sp-chip">'+c+'</button>'}).join('')+
+      ['Show my day','Plan my day','Add gym to my schedule list','I drank a glass of water','Help'].map(function(c){return '<button type="button" class="sp-chip">'+c+'</button>'}).join('')+
     '</div>'+
-    '<form class="sp-form" id="sproutForm"><button type="button" class="sp-mic" id="sproutMic" aria-label="Bolke batao">🎙️</button>'+
-    '<input class="sp-input" id="sproutInput" placeholder="Sprout ko bolo ya likho…" autocomplete="off">'+
-    '<button type="submit" class="sp-send" aria-label="Bhejo">➤</button></form></section>');
+    '<form class="sp-form" id="sproutForm"><button type="button" class="sp-mic" id="sproutMic" aria-label="Speak">🎙️</button>'+
+    '<input class="sp-input" id="sproutInput" placeholder="Ask Sprout, or type here…" autocomplete="off">'+
+    '<button type="submit" class="sp-send" aria-label="Send">➤</button></form></section>');
   document.body.appendChild(fab);document.body.appendChild(panel);
   var langBtn=panel.querySelector('#sproutLang');
   function langLabel(){var l=sproutLang();langBtn.textContent=l==='en'?'EN':l==='hi'?'हिं':'Auto'}
@@ -2022,7 +2055,7 @@ function sproutBuildUI(){
   fab.addEventListener('click',function(){
     panel.hidden=!panel.hidden;
     if(!panel.hidden&&!panel.dataset.greeted){panel.dataset.greeted='1';
-      sproutSay('Namaste'+(profile.name?', '+profile.name:'')+'! 🌱 Main Sprout hoon. Bolo ya likho — "Schedule list mein gym jana hai", "Ek glass paani piya", ya "Aaj ka din batao". Main planner me likh dunga.');}
+      sproutSay('Hello'+(profile.name?', '+profile.name:'')+'! 🌱 I am Sprout, your voice planner. Speak or type — “Add gym to my schedule list”, “I drank a glass of water”, or “Show my day”. I will write it in your planner.');}
     if(!panel.hidden){var inp=panel.querySelector('#sproutInput');if(inp)inp.focus()}
   });
   panel.querySelector('#sproutClose').addEventListener('click',function(){panel.hidden=true});
@@ -2033,10 +2066,10 @@ function sproutBuildUI(){
   });
   panel.querySelector('#sproutMic').addEventListener('click',function(){
     var btn=this,inp=panel.querySelector('#sproutInput');
-    btn.classList.add('sp-listening');inp.placeholder='Sun raha hoon… bolo 🌱';
-    sproutListen(function(text){inp.placeholder='Sprout ko bolo ya likho…';sproutUserSay(text);sproutHandle(text,'chat')},
+    btn.classList.add('sp-listening');inp.placeholder='Listening… please speak';
+    sproutListen(function(text){inp.placeholder='Ask Sprout, or type here…';sproutUserSay(text);sproutHandle(text,'chat')},
       function(interim){inp.value=interim},
-      function(err){inp.placeholder='Sprout ko bolo ya likho…';sproutSay(err)});
+      function(err){inp.placeholder='Ask Sprout, or type here…';sproutSay(err)});
   });
 }
 /* Daily Planner mic spot: Sprout sirf likhta hai, chat nahi */
@@ -2044,7 +2077,7 @@ document.addEventListener('click',function(e){
   var btn=e.target.closest&&e.target.closest('[data-dp-mic]');
   if(!btn)return;
   btn.classList.add('sp-listening');
-  sproutDictStatus('Sun raha hoon… bolo, sahi box me likh dunga 🌱');
+  sproutDictStatus('Listening… speak, and I will write it in the right box.');
   sproutListen(function(text){sproutHandle(text,'dictate')},
     function(interim){var s=document.querySelector('[data-dp-mic-status]');if(s)s.textContent='“'+interim+'”'},
     function(err){sproutDictStatus(err)});
@@ -2067,12 +2100,12 @@ document.addEventListener('click',function(e){
   var btn=e.target.closest&&e.target.closest('[data-diary-mic]');if(!btn)return;
   var status=document.querySelector('[data-diary-mic-status]');
   btn.classList.add('sp-listening');
-  if(status)status.textContent='Sun raha hoon… jo dil me hai, bolo 🌱';
+  if(status)status.textContent='Listening… speak from the heart.';
   sproutListen(function(text){
     var diary=load(DIARY_KEY,{});
     diary[diaryCursor]=(diary[diaryCursor]?diary[diaryCursor].replace(/\s+$/,'')+' ':'')+text;
     save(DIARY_KEY,diary);render();
-    var st2=document.querySelector('[data-diary-mic-status]');if(st2)st2.textContent='✓ Panne par likh diya: '+text;
+    var st2=document.querySelector('[data-diary-mic-status]');if(st2)st2.textContent='✓ Written on this page: '+text;
   },function(interim){if(status)status.textContent='“'+interim+'”'},
     function(err){if(status)status.textContent=err});
 });
