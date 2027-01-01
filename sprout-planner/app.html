@@ -482,11 +482,11 @@ html[data-theme="dark"] .menu button[aria-current="page"]{background:rgba(251,24
  .shell{padding:.65rem .65rem 2rem}
  .topbar{display:flex;align-items:center;gap:.6rem;position:sticky;top:.55rem;z-index:70;background:rgba(255,252,244,.88);backdrop-filter:blur(8px) saturate(1.4);-webkit-backdrop-filter:blur(8px) saturate(1.4);border:1px solid rgba(255,255,255,.85);border-radius:999px;padding:.42rem .55rem;box-shadow:0 16px 34px -18px rgba(15,61,46,.5);margin-bottom:.8rem}
  html[data-theme="dark"] .topbar{background:rgba(18,60,46,.9)}
- .burger{width:42px;height:42px;flex:0 0 42px;border-radius:50%;border:0;background:var(--green);color:var(--cream);display:grid;place-items:center;box-shadow:0 8px 18px -8px rgba(15,61,46,.7)}
+ .burger{width:48px;height:48px;flex:0 0 48px;border-radius:50%;border:0;background:var(--green);color:var(--cream);display:grid;place-items:center;box-shadow:0 8px 18px -8px rgba(15,61,46,.7)}
  .burger svg{width:20px;height:20px}
- .topbrand{font-family:"Playfair Display",Georgia,serif;font-weight:800;color:var(--green);font-size:1.12rem;display:flex;align-items:center;gap:.45rem;min-width:0;white-space:nowrap}
+ .topbrand{font-family:"Playfair Display",Georgia,serif;font-weight:800;color:var(--green);font-size:1.5rem;display:flex;align-items:center;gap:.6rem;min-width:0;white-space:nowrap;letter-spacing:.01em}
  html[data-theme="dark"] .topbrand{color:var(--gold-l)}
- .topbrand img{width:26px;height:26px}
+ .topbrand img{width:42px;height:42px;flex:0 0 42px}
  .topclock{margin-left:auto;font-weight:800;font-size:.86rem;color:var(--green);background:rgba(201,162,39,.18);border:1px solid rgba(201,162,39,.45);padding:.42rem .7rem;border-radius:999px;white-space:nowrap}
  html[data-theme="dark"] .topclock{color:var(--gold-l)}
  .side{position:fixed;left:.6rem;top:.6rem;bottom:.6rem;width:min(272px,84vw);z-index:90;overflow:auto;transform:translateX(calc(-100% - 1.2rem));transition:transform .45s cubic-bezier(.32,1.25,.4,1);will-change:transform}
@@ -531,7 +531,7 @@ html[data-theme="dark"] .habitcard{color:#0E1F1A}
  body{padding-bottom:96px}
  .pillnav{display:flex;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(.7rem + env(safe-area-inset-bottom));z-index:80;gap:.2rem;padding:.38rem;border-radius:999px;background:rgba(255,252,244,.82);backdrop-filter:blur(14px) saturate(1.6);-webkit-backdrop-filter:blur(14px) saturate(1.6);border:1px solid rgba(255,255,255,.85);box-shadow:0 22px 44px -18px rgba(15,61,46,.55),inset 0 1px 0 #fff;max-width:calc(100vw - 1.2rem)}
  html[data-theme="dark"] .pillnav{background:rgba(18,60,46,.85);border-color:rgba(224,176,79,.35)}
- .pillnav button{border:0;cursor:pointer;display:flex;align-items:center;gap:.42rem;height:48px;padding:0 .78rem;border-radius:999px;background:transparent;color:var(--ink);font:inherit;font-weight:800;font-size:.86rem;transition:flex-grow .5s cubic-bezier(.34,1.45,.4,1),background .35s,transform .18s;flex:0 1 auto;min-width:0}
+ .pillnav button{border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.42rem;height:52px;min-width:52px;padding:0 .62rem;border-radius:999px;background:transparent;color:var(--ink);font:inherit;font-weight:800;font-size:.86rem;transition:flex-grow .5s cubic-bezier(.34,1.45,.4,1),background .35s,transform .18s;flex:0 1 auto;min-width:0}
  .pillnav button:active{transform:scale(.94)}
  .pillnav .mic{width:26px;height:26px;flex:0 0 26px;display:grid;place-items:center}
  .pillnav .mic svg{width:24px;height:24px;display:block}
@@ -1622,7 +1622,7 @@ function renderMenus(){
     var html=MENUS.map(function(m){return '<button type="button" data-goto="'+m[0]+'" aria-current="false"><span class="mic" aria-hidden="true">'+m[1]+'</span>'+m[2]+'</button>'}).join('');
     document.getElementById('sideMenu').innerHTML=html;
     document.getElementById('bottomNav').innerHTML=html;
-    var quick=['today','health','money','vision','goals'];
+    var quick=['today','health','money','vision','calendar'];
     document.getElementById('pillNav').innerHTML=MENUS.filter(function(m){return quick.indexOf(m[0])>-1}).map(function(m){return '<button type="button" data-goto="'+m[0]+'" aria-label="'+m[2]+'" aria-current="false"><span class="mic" aria-hidden="true">'+m[1]+'</span><span class="plabel">'+m[2]+'</span></button>'}).join('')+'<button type="button" data-drawer-open aria-label="More sections"><span class="mic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#0F3D2E"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2" fill="#C9A227"/><circle cx="19" cy="12" r="2.2"/></svg></span><span class="plabel">More</span></button>';
     renderMenus.built=true;
   }
