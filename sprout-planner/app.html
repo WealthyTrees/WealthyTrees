@@ -1163,11 +1163,11 @@ html[data-theme="dark"] .trip-fuel-note{background:linear-gradient(150deg,rgba(3
 </head>
 <body>
 <div class="shell">
-  <div class="topbar"><button type="button" class="burger" data-drawer-open aria-label="Open planner menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h16"/></svg></button><span class="topbrand"><img src="assets/logo.svg" alt=""><span id="topBrandName">My Planner</span></span></div>
+  <div class="topbar"><button type="button" class="burger" data-drawer-open aria-label="Open planner menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h16"/></svg></button><span class="topbrand"><img src="https://wealthytreesplanner.online/assets/logo.svg" alt=""><span id="topBrandName">My Planner</span></span></div>
   <div class="scrim" data-drawer-close></div>
   <aside class="side" id="sidePanel" aria-label="Planner menu">
     <button type="button" class="drawerclose" data-drawer-close aria-label="Close menu">✕</button>
-    <div class="brand2027"><img src="assets/logo.svg" alt="WealthyTrees logo"><span class="yearbadge">2027</span></div><div class="brandsub" id="brandName">My Planner</div>
+    <div class="brand2027"><img src="https://wealthytreesplanner.online/assets/logo.svg" alt="WealthyTrees logo"><span class="yearbadge">2027</span></div><div class="brandsub" id="brandName">My Planner</div>
     <nav class="menu" id="sideMenu" aria-label="Planner sections"></nav>
     <p class="sidefoot">🌱 Saved on this device only.<br>Education only. No tips.<br>Not SEBI-registered.</p>
   </aside>
@@ -1403,13 +1403,13 @@ function renderDiary(){
   var pk=diaryShift(dk,-1),pdt=new Date(pk+'T00:00:00'),pNo=dayNo-1;
   return '<p class="eyebrow">Diary</p><h1>One honest page a day.</h1>'+
   '<div class="diarybook-wrap"><div class="diarybook"><div class="diaryspread">'+(diaryFlip?'<div class="diaryflip-sheet '+diaryFlip+'" aria-hidden="true"></div>':'')+
-  '<div class="diarypage left" aria-label="Previous diary page"><div class="diarypage-head"><div class="diarypage-date">'+esc(pdt.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}))+'<small>'+esc(pdt.toLocaleDateString('en-IN',{weekday:'long'}))+'</small></div><div class="diarypage-brand">'+esc(plannerName())+'<small>Digital Diary · 2027</small></div></div><div class="readonly">'+esc(diary[pk]||'This page is still blank. Every story has a quiet page. 🌱')+'</div><div class="diarypage-foot"><span class="pageno">'+(pNo>0&&pNo<=365?'Page '+pNo+' / 365':'')+'</span><img src="assets/logo.svg" alt="WealthyTrees"></div></div>'+
+  '<div class="diarypage left" aria-label="Previous diary page"><div class="diarypage-head"><div class="diarypage-date">'+esc(pdt.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}))+'<small>'+esc(pdt.toLocaleDateString('en-IN',{weekday:'long'}))+'</small></div><div class="diarypage-brand">'+esc(plannerName())+'<small>Digital Diary · 2027</small></div></div><div class="readonly">'+esc(diary[pk]||'This page is still blank. Every story has a quiet page. 🌱')+'</div><div class="diarypage-foot"><span class="pageno">'+(pNo>0&&pNo<=365?'Page '+pNo+' / 365':'')+'</span><img src="https://wealthytreesplanner.online/assets/logo.svg" alt="WealthyTrees"></div></div>'+
   '<div class="diarypage right'+flipCls+'" id="diaryPage">'+
   '<div class="diarypage-head"><div class="diarypage-date">'+esc(dt.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}))+'<small>'+esc(dt.toLocaleDateString('en-IN',{weekday:'long'}))+(isToday?' · Today':'')+'</small></div>'+
   '<div class="diarypage-brand">'+esc(plannerName())+'<small>Digital Diary · 2027</small></div></div>'+
   '<label class="sr-only" for="diaryText" style="position:absolute;left:-9999px">Diary page '+esc(dk)+'</label>'+
   '<textarea id="diaryText" data-diary-text placeholder="Write what is in your heart today… freely, without holding back.">'+esc(diary[dk]||'')+'</textarea>'+
-  '<div class="diarypage-foot"><span class="pageno">'+(dayNo>0&&dayNo<=365?'Page '+dayNo+' / 365':'')+'</span><span class="small" style="color:#7A6A3A;font-weight:700" data-diary-status>'+(diary[dk]?'Saved on this device ✓':'A blank page — the first line is yours.')+'</span><img src="assets/logo.svg" alt="WealthyTrees"></div>'+
+  '<div class="diarypage-foot"><span class="pageno">'+(dayNo>0&&dayNo<=365?'Page '+dayNo+' / 365':'')+'</span><span class="small" style="color:#7A6A3A;font-weight:700" data-diary-status>'+(diary[dk]?'Saved on this device ✓':'A blank page — the first line is yours.')+'</span><img src="https://wealthytreesplanner.online/assets/logo.svg" alt="WealthyTrees"></div>'+
   '</div></div></div></div>'+
   '<div class="diary-navrow"><button type="button" class="btn" data-diary-nav="-1">‹ Previous day</button><button type="button" class="btn btn-gold" data-diary-today>Today’s page</button><button type="button" class="btn" data-diary-nav="1">Next day ›</button><button type="button" class="dp-print" data-print-diary>🖨️ Print this page</button></div>'+
   '<div class="diary-sproutrow"><button type="button" class="dp-mic" data-diary-mic aria-label="Ask Sprout — write in your diary"><svg class="sp-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg>Ask Sprout</button><span class="dp-micstatus" data-diary-mic-status>Your daily planner — speak from the heart and Sprout will write it on this page. You can also type; it saves automatically.</span></div>'+
@@ -1627,7 +1627,7 @@ function renderMenus(){
   }
   document.querySelectorAll('[data-goto]').forEach(function(b){b.setAttribute('aria-current',b.dataset.goto===page?'page':'false')});
 }
-function render(toTop){updateBrand();recordMood();renderMenus();var y=window.scrollY||0;document.getElementById('main').innerHTML='<div class="page active'+(toTop?' page-in':'')+'">'+RENDER[page]()+'<div class="brandfoot"><img src="assets/logo.svg" alt="WealthyTrees logo"><span>WealthyTrees · wealthytrees.online</span></div></div>';if(toTop)window.scrollTo({top:0});else if(Math.abs((window.scrollY||0)-y)>1)window.scrollTo({top:y})}
+function render(toTop){updateBrand();recordMood();renderMenus();var y=window.scrollY||0;document.getElementById('main').innerHTML='<div class="page active'+(toTop?' page-in':'')+'">'+RENDER[page]()+'<div class="brandfoot"><img src="https://wealthytreesplanner.online/assets/logo.svg" alt="WealthyTrees logo"><span>WealthyTrees · wealthytrees.online</span></div></div>';if(toTop)window.scrollTo({top:0});else if(Math.abs((window.scrollY||0)-y)>1)window.scrollTo({top:y})}
 function goto(p){page=p;document.body.classList.remove('drawer-open');render(true);
   if(p==='calendar'){try{var nowC=new Date();if(nowC.getFullYear()===2027){var seen=localStorage.getItem('wt_cal_seen');var curKey=nowC.getFullYear()+'-'+nowC.getMonth();
     if(seen&&seen!==curKey){var sp=seen.split('-');var oldM=new Date(Number(sp[0]),Number(sp[1]),1);
@@ -2644,14 +2644,36 @@ function printCSS(){return '<style>'+
  '#printSheet .diarywrite{flex:1;background:repeating-linear-gradient(180deg,transparent 0 33px,rgba(21,155,107,.32) 33px 34px)}'+
  '#printSheet .diarywrite p{font-size:17px;line-height:34px}'+
  '</style>'}
-function printHead(title,sub,dateLine,small){return '<div class="ph"><div class="ptitle"><img src="assets/logo.svg" alt="WealthyTrees"><h1>'+title+'<small>'+sub+'</small></h1></div><div class="pdate">'+dateLine+(small?'<small>'+small+'</small>':'')+'</div></div>'}
-function printFoot(right){return '<div class="pf"><img src="assets/logo.svg" alt="WealthyTrees"><span>wealthytrees.online</span><span class="right">'+right+'</span></div>'}
+function printHead(title,sub,dateLine,small){return '<div class="ph"><div class="ptitle"><img src="https://wealthytreesplanner.online/assets/logo.svg" alt="WealthyTrees"><h1>'+title+'<small>'+sub+'</small></h1></div><div class="pdate">'+dateLine+(small?'<small>'+small+'</small>':'')+'</div></div>'}
+function printFoot(right){return '<div class="pf"><img src="https://wealthytreesplanner.online/assets/logo.svg" alt="WealthyTrees"><span>wealthytrees.online</span><span class="right">'+right+'</span></div>'}
+function sproutPrintOpen(inner,title){
+  printSheetEl().innerHTML=inner;
+  var old=document.getElementById('printOverlay');if(old)old.remove();
+  var ov=document.createElement('div');ov.id='printOverlay';
+  ov.setAttribute('style','position:fixed;inset:0;z-index:9999;background:rgba(10,35,26,.94);overflow:auto;-webkit-overflow-scrolling:touch;padding:0 0 28px');
+  var previewInner=inner.split('#printSheet').join('#printPreviewSheet');
+  ov.innerHTML='<div style="position:sticky;top:0;z-index:2;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px;background:#0F3D2E;border-bottom:2px solid #C9A227">'
+    +'<button type="button" data-po-print style="background:linear-gradient(140deg,#FFF8E1,#F3DC96);color:#0F3D2E;border:0;border-radius:999px;padding:12px 20px;font-weight:900;font-size:15px;cursor:pointer">🖨️ Print / Save PDF</button>'
+    +'<button type="button" data-po-download style="background:#FBF6EA;color:#0F3D2E;border:0;border-radius:999px;padding:12px 20px;font-weight:900;font-size:15px;cursor:pointer">⬇️ Download</button>'
+    +'<button type="button" data-po-close style="background:transparent;color:#FBF6EA;border:1.5px solid #C9A227;border-radius:999px;padding:12px 20px;font-weight:900;font-size:15px;cursor:pointer">✕ Close</button></div>'
+    +'<p style="color:#FBF6EA;text-align:center;font-weight:800;margin:12px 16px 0">Print preview — '+esc(title)+'</p>'
+    +'<div id="printPreviewSheet">'+previewInner+'</div>'
+    +'<style>#printPreviewSheet{width:min(188mm,96vw)!important;height:auto!important;min-height:120mm;margin:14px auto 0}#printPreviewSheet .pgrid{min-height:96mm}@media print{#printOverlay{display:none!important}}</style>';
+  document.body.appendChild(ov);
+  ov.querySelector('[data-po-close]').addEventListener('click',function(){ov.remove()});
+  ov.querySelector('[data-po-print]').addEventListener('click',function(){try{window.print()}catch(e){toast('Print blocked — Download karke kholo 🖨️')}});
+  ov.querySelector('[data-po-download]').addEventListener('click',function(){
+    var html='<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+'</title><style>@page{size:A4 portrait;margin:9mm}body{margin:0;background:#fff}</style></head><body><div id="printSheet">'+inner+'</div></body></html>';
+    try{var url=URL.createObjectURL(new Blob([html],{type:'text/html'}));var a=document.createElement('a');a.href=url;a.download=title.replace(/[^a-z0-9]+/gi,'-')+'.html';document.body.appendChild(a);a.click();a.remove();toast('Print page download ho gaya ⬇️')}catch(e){toast('Download blocked hai')}
+  });
+  toast('Print preview khul gaya 🖨️');
+}
 function sproutPrintPlanner(){
   var d=dailyToday(),t=todosToday(),now=new Date();
   var feel=state.feelByDay[todayKey()]||'';
   var list=function(items){return '<div class="ruled">'+(items.length?'<ul>'+items.map(function(i){return '<li>'+(i.done?'☑':'☐')+' '+esc(i.text)+'</li>'}).join('')+'</ul>':'')+'</div>'};
   var text=function(x){return '<div class="ruled">'+(x?'<p>'+esc(x)+'</p>':'')+'</div>'};
-  printSheetEl().innerHTML=printCSS()+
+  sproutPrintOpen(printCSS()+
     printHead('My Daily Planner','by WealthyTrees',esc(now.toLocaleDateString('en-IN',{weekday:'long'})),esc(now.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}))+(feel?' · Mood: '+esc(feel):''))+
     '<div class="pgrid">'+
     '<div class="pbox sched"><h2>Schedule list</h2>'+list(t)+'</div>'+
@@ -2659,17 +2681,15 @@ function sproutPrintPlanner(){
     '<div class="pbox"><h2>Reminder for the day</h2>'+list(d.reminders)+'</div>'+
     '<div class="pbox"><h2>I\'m grateful for</h2>'+text(d.grateful)+'</div>'+
     '<div class="pbox gold"><h2>Notes</h2>'+text(d.notes)+'</div>'+
-    '</div>'+printFoot('One day at a time 🌱');
-  setTimeout(function(){window.print()},80);
+    '</div>'+printFoot('One day at a time 🌱'),'My Daily Planner — WealthyTrees');
 }
 function sproutPrintDiary(){
   var diary=load(DIARY_KEY,{}),dk=diaryCursor||todayKey(),dt=new Date(dk+'T00:00:00');
   var dayNo=Math.round((dt-new Date(2027,0,1))/86400000)+1;
-  printSheetEl().innerHTML=printCSS()+
+  sproutPrintOpen(printCSS()+
     printHead('My Diary','by WealthyTrees · '+esc(plannerName()),esc(dt.toLocaleDateString('en-IN',{weekday:'long'})),esc(dt.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})))+
     '<div class="diarywrite">'+(diary[dk]?'<p>'+esc(diary[dk])+'</p>':'')+'</div>'+
-    printFoot((dayNo>0&&dayNo<=365?'Page '+dayNo+' / 365 · ':'')+'One honest page a day 🌱');
-  setTimeout(function(){window.print()},80);
+    printFoot((dayNo>0&&dayNo<=365?'Page '+dayNo+' / 365 · ':'')+'One honest page a day 🌱'),'My Diary — WealthyTrees');
 }
 function sproutBuildUI(){
   if(document.getElementById('sproutFab'))return;
