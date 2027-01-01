@@ -1,1 +1,32 @@
-{"background_color":"#FBF6EA","description":"Money and study planner for 2027 — 365-day savings challenge, key dates, goals and Sprout lessons. Education only, no tips.","display":"standalone","icons":[{"purpose":"any","sizes":"800x800","src":"assets/sprout.png","type":"image/png"},{"purpose":"any","sizes":"any","src":"assets/logo.svg","type":"image/svg+xml"}],"name":"Sprout Planner by WealthyTrees","scope":".","short_name":"Sprout Planner","start_url":"planner.html","theme_color":"#0F3D2E"}
+{
+ "name": "My Planner by WealthyTrees",
+ "short_name": "My Planner",
+ "description": "Your 2027, one day at a time \u2014 daily planner, health, finances, vision, calendar, diary and trip planner. Education only, no tips.",
+ "id": "./app.html",
+ "start_url": "./app.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#FBF6EA",
+ "theme_color": "#0F3D2E",
+ "icons": [
+  {
+   "src": "assets/sprout.png",
+   "sizes": "800x800",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/sprout.png",
+   "sizes": "800x800",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "assets/logo.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}

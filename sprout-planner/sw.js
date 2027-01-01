@@ -1,8 +1,7 @@
 // Sprout Planner service worker — simple offline cache for the app shell.
-var CACHE = 'sprout-planner-v38';
+var CACHE = 'sprout-planner-v39';
 var ASSETS = [
-  './', 'index.html', 'planner.html', 'app.html', 'styles.css', 'planner.js',
-  'personal.js', 'manifest.webmanifest', 'assets/logo.svg', 'assets/morning.svg', 'assets/evening.svg', 'assets/night.svg'
+  './app.html', 'app.html', 'manifest.webmanifest', 'assets/logo.svg', 'assets/sprout.png', 'assets/morning.svg', 'assets/evening.svg', 'assets/night.svg'
 ];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); })
@@ -24,8 +23,10 @@ self.addEventListener('fetch', function (e) {
         return res;
     }).catch(function () {
       return caches.match(e.request).then(function (hit) {
-        return hit || caches.match('index.html');
+        return hit || caches.match('app.html');
       });
     })
   );
 });
+
+self.addEventListener('notificationclick',function(e){e.notification.close();e.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(function(cs){for(var i=0;i<cs.length;i++){if('focus' in cs[i])return cs[i].focus();}if(clients.openWindow)return clients.openWindow('./app.html');}));});

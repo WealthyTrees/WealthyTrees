@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sprout Planner Premium — your 2027, one day at a time</title>
-<meta name="description" content="Premium Sprout Planner by WealthyTrees: today, goals, calendar, money challenge, diary and your year in dots. Saved on your device only. Education only, no tips.">
+<title>My Planner by WealthyTrees — your 2027, one day at a time</title>
+<meta name="description" content="My Planner by WealthyTrees: today, health, finances, vision, calendar, diary, trip planner and your year in dots. Saved on your device only. Education only, no tips.">
 <meta name="theme-color" content="#0F3D2E">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="canonical" href="https://wealthytreesplanner.online/app.html">
@@ -1124,6 +1124,36 @@ html[data-theme="dark"] .trip-fuel-note{background:linear-gradient(150deg,rgba(3
 .trip-modefuel{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
 @media(prefers-reduced-motion:reduce){.trip-car,.trip-route-art .dash{animation:none}}
 </style>
+<style>
+/* v39 declutter + trip subnav + challenge + install/notifications */
+.page>h1{margin:.15rem 0 .9rem}
+.page .glass{margin-bottom:1rem}
+.page .trip-grid .glass,.page .widgetgrid .glass,.page .grid2 .glass{margin-bottom:0}
+.trip-subnav{position:sticky;top:.6rem;z-index:55;display:flex;gap:.35rem;overflow-x:auto;scrollbar-width:none;padding:.4rem;border-radius:999px;background:linear-gradient(160deg,rgba(255,252,244,.92),rgba(247,232,216,.88));backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);border:1px solid rgba(201,162,39,.55);box-shadow:0 18px 36px -20px rgba(15,61,46,.55);margin:.4rem 0 1rem}
+.trip-subnav::-webkit-scrollbar{display:none}
+.trip-subnav button{flex:1 0 auto;min-height:44px;padding:0 1rem;border:0;border-radius:999px;background:transparent;color:#0F3D2E;font-weight:800;font-size:.92rem;cursor:pointer;transition:background .2s,transform .2s}
+.trip-subnav button:hover{background:rgba(201,162,39,.22)}
+.trip-subnav button.on{background:linear-gradient(150deg,#1B7A55,#0F3D2E);color:#FBF6EA}
+html[data-theme="dark"] .trip-subnav{background:linear-gradient(160deg,rgba(44,112,86,.94),rgba(28,80,64,.94))}
+html[data-theme="dark"] .trip-subnav button{color:#FBF6EA}
+html[data-theme="dark"] .trip-subnav button.on{background:linear-gradient(150deg,#E0B04F,#C9A227);color:#0B2E22}
+[id^="trip"]{scroll-margin-top:5.2rem}
+.challenge-banner{background:linear-gradient(140deg,#0F3D2E,#17604A 65%,#1B7A55);color:#FBF6EA;border-radius:26px;padding:1.25rem;margin-bottom:1rem;border:1.5px solid rgba(201,162,39,.75);box-shadow:0 26px 50px -28px rgba(15,61,46,.8)}
+.challenge-banner .cb-eyebrow{letter-spacing:.16em;font-size:.72rem;color:#E9C767;font-weight:900}
+.challenge-banner .cb-big{font-family:"Playfair Display",serif;font-size:clamp(2.2rem,6vw,3rem);line-height:1.05;color:#E9C767;font-weight:800}
+.challenge-banner .cb-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.8rem}
+.challenge-banner .cb-bar{height:12px;border-radius:999px;background:rgba(251,246,234,.22);overflow:hidden;margin-top:.7rem}
+.challenge-banner .cb-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#3ECF8E,#E9C767);transition:width .6s ease}
+.challenge-banner details{margin-top:.9rem}
+.challenge-banner summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+.cb-boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:.35rem;margin-top:.7rem;max-height:320px;overflow:auto;padding-right:.2rem}
+.cb-boxes button{min-height:44px;border-radius:12px;border:1px solid rgba(233,199,103,.55);background:rgba(251,246,234,.1);color:#FBF6EA;font-weight:800;font-size:.72rem;cursor:pointer;line-height:1.15}
+.cb-boxes button.done{background:linear-gradient(150deg,#E0B04F,#C9A227);color:#0B2E22;border-color:#E9C767}
+.cb-boxes button.next{outline:2px solid #3ECF8E;outline-offset:1px}
+.installcard .btn,.notifcard .btn{min-height:48px}
+.brandtag{font-size:.78rem;font-weight:700;opacity:.75;margin:.15rem 0 .6rem}
+@media(max-width:640px){.trip-subnav{top:.4rem}.challenge-banner{padding:1rem}}
+</style>
 </head>
 <body>
 <div class="shell">
@@ -1131,7 +1161,7 @@ html[data-theme="dark"] .trip-fuel-note{background:linear-gradient(150deg,rgba(3
   <div class="scrim" data-drawer-close></div>
   <aside class="side" id="sidePanel" aria-label="Planner menu">
     <button type="button" class="drawerclose" data-drawer-close aria-label="Close menu">✕</button>
-    <div class="brand2027"><img src="assets/logo.svg" alt="WealthyTrees logo"><span class="yearbadge">2027</span></div><div class="brandsub" id="brandName">My Planner</div>
+    <div class="brand2027"><img src="assets/logo.svg" alt="WealthyTrees logo"><span class="yearbadge">2027</span></div><div class="brandsub" id="brandName">My Planner</div><p class="brandtag">by WealthyTrees · 2027, one day at a time 🌱</p><button type="button" class="btn btn-gold" data-install-app style="width:100%;margin-bottom:.7rem">📲 Install planner app</button>
     <nav class="menu" id="sideMenu" aria-label="Planner sections"></nav>
     <p class="sidefoot">🌱 Saved on this device only.<br>Education only. No tips.<br>Not SEBI-registered.</p>
   </aside>
@@ -1354,7 +1384,7 @@ function renderMoney(){
   var saved=m.ticked.reduce(function(s,d){return s+amt(d)},0),pct=total?Math.round(saved/total*100):0;
   var next=null;for(var i=1;i<=365;i++)if(m.ticked.indexOf(i)===-1){next=i;break}
   return '<p class="eyebrow">Money</p><h1>The reverse 365 jar</h1><div class="grid2"><section class="glass"><div class="jarwrap"><div class="jar" aria-label="Savings jar '+pct+' percent full"><div class="jarfill" style="height:'+Math.max(pct,2)+'%"></div></div></div><div class="big" style="text-align:center">'+inr(saved)+'</div><p style="text-align:center" class="muted">saved of '+inr(total)+' · '+m.ticked.length+' / 365 boxes · '+pct+'%</p><div class="bar"><i style="width:'+pct+'%"></i></div></section>'+
-  '<section class="card"><h3>'+(next?'Next box: Day '+next+' — '+inr(amt(next)):'All 365 boxes done 🎉')+'</h3><p class="muted">Day 1 is ₹365, then one rupee less every day. December is the lightest month — mushkil hissa pehle, aaram baad mein.</p><p><a class="btn btn-gold" href="planner.html#challenge">Open all 365 boxes</a></p><p class="small muted">Education only, no tips. This is a saving habit, not investment advice.</p><img src="assets/photo-showroom.jpg" srcset="assets/photo-showroom-800.webp 800w, assets/photo-showroom-1400.webp 1400w" sizes="(max-width:600px) 92vw, 640px" decoding="async" alt="Sprout Planner showroom" style="width:100%;height:190px;object-fit:cover;border-radius:20px;border:2px solid var(--gold)"></section></div>';
+  '<section class="card"><h3>'+(next?'Next box: Day '+next+' — '+inr(amt(next)):'All 365 boxes done 🎉')+'</h3><p class="muted">Day 1 is ₹365, then one rupee less every day. December is the lightest month — mushkil hissa pehle, aaram baad mein.</p><p class="small muted">Education only, no tips. This is a saving habit, not investment advice.</p></section></div>';
 }
 function diaryShift(k,n){var d=new Date(k+'T00:00:00');d.setDate(d.getDate()+n);return keyOf(d)}
 function renderDiary(){
@@ -1399,9 +1429,9 @@ function tripCosts(t){
 function tripMaps(t,q){return 'https://www.google.com/maps/search/'+encodeURIComponent(q+' near '+t.to)}
 function renderTrip(){
   var t=tripActive();
-  var hero='<h1 style="margin:.2rem 0 .8rem">Trip Planner</h1>';
-  var mapTop='<section class="glass trip-mapwrap"><h2 style="margin:.2rem .4rem .6rem">🗺️ Google Map</h2><iframe class="trip-map" data-trip-map title="Google Maps route" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="'+(t&&t.from&&t.to?'https://maps.google.com/maps?saddr='+encodeURIComponent(t.from)+'&daddr='+encodeURIComponent(t.to)+'&output=embed':'https://maps.google.com/maps?q=India&z=5&output=embed')+'"></iframe><p class="small muted" style="margin:.55rem .4rem 0">From–To likhte hi map aur distance dono khud update honge.</p></section>';
-  var form='<section class="glass" style="margin-top:1rem"><h2>'+(t?'Trip details':'Apni trip banao')+'</h2><form data-form="trip" class="trip-form">'+
+  var hero='<p class="eyebrow">Trip Planner</p><h1 style="margin:.15rem 0 .4rem">Trip ek kahani hai.</h1><nav class="trip-subnav" aria-label="Trip Planner sections">'+[['tripMap','🗺️ Map'],['tripDetails','✏️ Details'],['tripDocument','📄 Document'],['tripCost','💰 Cost'],['tripStops','🛑 Stoppages'],['tripSchedule','🗓️ Schedule'],['tripPacking','🎒 Packing'],['tripTicket','🎫 Ticket']].map(function(x){return '<button type="button" data-trip-jump="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</nav>';
+  var mapTop='<section class="glass trip-mapwrap" id="tripMap"><h2 style="margin:.2rem .4rem .6rem">🗺️ Google Map</h2><iframe class="trip-map" data-trip-map title="Google Maps route" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="'+(t&&t.from&&t.to?'https://maps.google.com/maps?saddr='+encodeURIComponent(t.from)+'&daddr='+encodeURIComponent(t.to)+'&output=embed':'https://maps.google.com/maps?q=India&z=5&output=embed')+'"></iframe><p class="small muted" style="margin:.55rem .4rem 0">From–To likhte hi map aur distance dono khud update honge.</p></section>';
+  var form='<section class="glass" id="tripDetails" style="margin-top:1rem"><h2>'+(t?'Trip details':'Apni trip banao')+'</h2><form data-form="trip" class="trip-form">'+
   '<label>From<input class="field" name="from" list="tripCities" required value="'+esc(t?t.from:'')+'" placeholder="Delhi"></label>'+
   '<label>To<input class="field" name="to" list="tripCities" required value="'+esc(t?t.to:'')+'" placeholder="Jaipur"></label>'+
   '<datalist id="tripCities">'+Object.keys(TRIP_CITIES).filter(function(c){return !/\d$/.test(c)}).map(function(c){return '<option value="'+c.replace(/\b\w/g,function(ch){return ch.toUpperCase()})+'">'}).join('')+'</datalist>'+
@@ -1418,7 +1448,7 @@ function renderTrip(){
   (state.trips.length>1?'<p class="small muted">Saved trips: '+state.trips.map(function(x){return '<button type="button" class="chip" data-trip-open="'+x.id+'">'+esc(x.from)+' → '+esc(x.to)+'</button>'}).join(' ')+'</p>':'')+'</section>';
   if(!t)return hero+mapTop+form;
   var c=tripCosts(t),budget=Number(t.budget)||0;
-  var cost='<section class="glass"><h2>💰 Cost breakdown</h2><p class="big">'+inr(c.total)+' <span style="font-size:1.05rem">estimate · '+inr(c.perPerson)+' per person</span></p>'+
+  var cost='<section class="glass" id="tripCost"><h2>💰 Cost breakdown</h2><p class="big">'+inr(c.total)+' <span style="font-size:1.05rem">estimate · '+inr(c.perPerson)+' per person</span></p>'+
   (budget?'<p class="muted">'+(c.total<=budget?'✅ Budget ke andar hai — '+inr(budget-c.total)+' bachega.':'⚠️ Budget se '+inr(c.total-budget)+' zyada hai. Hotel ya din ghata kar dekho.')+'</p>':'')+
   c.rows.map(function(r){var pct=c.total?Math.round(r[1]/c.total*100):0;return '<p style="margin:.55rem 0 .25rem;font-weight:800">'+esc(r[0])+' · '+inr(r[1])+' <span class="muted">('+pct+'%)</span></p><div class="trip-bar"><i style="width:'+pct+'%"></i></div>'}).join('')+
   '<form data-form="trip-cost" class="trip-form" style="margin-top:1rem">'+
@@ -1433,7 +1463,7 @@ function renderTrip(){
   '<div style="display:flex;align-items:end"><button class="btn btn-gold" type="submit">Recalculate</button></div></form><p class="small muted">Estimate hai — fuel price tumhara, hotel/activity tumhare. Asli price booking par check karo.</p></section>';
   var dir='https://www.google.com/maps/dir/'+encodeURIComponent(t.from)+'/'+encodeURIComponent(t.to);
   var ri=tripRangeInfo(t);
-  var route='<section class="glass"><h2>🛑 Stoppages</h2>'+(t.mode==='car'?'<div class="trip-fuel-note">'+esc(tripRangeText(t))+'<div class="trip-rangebar"><i style="width:'+(ri.dist?Math.min(100,Math.round(ri.dist/Math.max(ri.usable,1)*100)):0)+'%"></i></div><span class="small">Safe range ≈ '+ri.usable+' km · Full range ≈ '+ri.range+' km · One-way ≈ '+ri.dist+' km</span></div>':'')+'<p class="muted">Raaste me rukne ki kaam ki jagahen — chai, charge, fuel, hospital:</p>'+
+  var route='<section class="glass" id="tripStops"><h2>🛑 Stoppages</h2>'+(t.mode==='car'?'<div class="trip-fuel-note">'+esc(tripRangeText(t))+'<div class="trip-rangebar"><i style="width:'+(ri.dist?Math.min(100,Math.round(ri.dist/Math.max(ri.usable,1)*100)):0)+'%"></i></div><span class="small">Safe range ≈ '+ri.usable+' km · Full range ≈ '+ri.range+' km · One-way ≈ '+ri.dist+' km</span></div>':'')+'<p class="muted">Raaste me rukne ki kaam ki jagahen — chai, charge, fuel, hospital:</p>'+
   '<div class="trip-links" style="margin-top:.8rem"><a class="btn btn-gold" target="_blank" rel="noopener" href="'+dir+'">🧭 Directions</a>'+
   '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'dhaba cafe')+'">☕ Chai / dhaba stops</a>'+
   '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'EV charging station')+'">🔌 EV chargers</a>'+
@@ -1445,11 +1475,11 @@ function renderTrip(){
   '<p class="small muted">Hotel reviews Google Maps par asli logon ke hain — hum fake rating nahi dikhate.</p></section>';
   var days='';for(var i=0;i<(Number(t.days)||1);i++){var dv=(t.itinerary&&t.itinerary[i])||(i===0?'Subah: nikalna\nDopahar: raaste me chai break\nShaam: '+t.to+' pahunchna, halki walk':i===(Number(t.days)-1)?'Subah: aakhri nazara, checkout\nDopahar: wapsi shuru\nShaam: ghar, diary me yaadein':'Subah: ghumna\nDopahar: khana + aaram\nShaam: sunset / bazaar');
     days+='<div class="trip-day"><h3>Day '+(i+1)+'</h3><textarea data-trip-day="'+i+'" aria-label="Day '+(i+1)+' plan">'+esc(dv)+'</textarea></div>';}
-  var itin='<section class="glass" style="margin-top:1rem"><h2>🗓️ Schedule — day-wise</h2><div class="trip-grid">'+days+'</div><p class="small muted">Jo likhoge, auto-save. Sprout template hai, kahani tumhari.</p></section>';
+  var itin='<section class="glass" id="tripSchedule" style="margin-top:1rem"><h2>🗓️ Schedule — day-wise</h2><div class="trip-grid">'+days+'</div><p class="small muted">Jo likhoge, auto-save. Sprout template hai, kahani tumhari.</p></section>';
   var pack=t.packing||[];
-  var packing='<section class="glass"><h2>🎒 Preparation — packing list</h2><div class="trip-pack">'+pack.map(function(x,i){return '<label><input type="checkbox" data-trip-pack="'+i+'"'+(x.done?' checked':'')+'><span style="'+(x.done?'text-decoration:line-through;opacity:.6':'')+'">'+esc(x.text)+'</span></label>'}).join('')+'</div>'+
+  var packing='<section class="glass" id="tripPacking"><h2>🎒 Preparation — packing list</h2><div class="trip-pack">'+pack.map(function(x,i){return '<label><input type="checkbox" data-trip-pack="'+i+'"'+(x.done?' checked':'')+'><span style="'+(x.done?'text-decoration:line-through;opacity:.6':'')+'">'+esc(x.text)+'</span></label>'}).join('')+'</div>'+
   '<form data-form="trip-pack" class="row" style="margin-top:.8rem"><input class="field grow" name="text" placeholder="Packing me jodo…"><button class="btn btn-gold" type="submit">Add</button></form></section>';
-  var ticket='<section class="glass trip-ticket"><h2>🎫 Ticket reminder</h2>'+(t.ticket?'<p><strong>'+esc(t.ticket.name)+'</strong>'+(t.ticket.when?' · '+esc(t.ticket.when):'')+(t.ticket.train?' · '+esc(t.ticket.train):'')+(t.ticket.pnr?' · PNR '+esc(t.ticket.pnr):'')+'</p>'+(t.ticket.img?'<img src="'+t.ticket.img+'" alt="Uploaded ticket">':'')+'<p><button type="button" class="btn" data-trip-ticket-del>Remove ticket</button></p>':'<p class="muted">Train/flight ticket ki photo lagao — Calendar + Reminder me khud entry ban jayegi.</p>')+
+  var ticket='<section class="glass trip-ticket" id="tripTicket"><h2>🎫 Ticket reminder</h2>'+(t.ticket?'<p><strong>'+esc(t.ticket.name)+'</strong>'+(t.ticket.when?' · '+esc(t.ticket.when):'')+(t.ticket.train?' · '+esc(t.ticket.train):'')+(t.ticket.pnr?' · PNR '+esc(t.ticket.pnr):'')+'</p>'+(t.ticket.img?'<img src="'+t.ticket.img+'" alt="Uploaded ticket">':'')+'<p><button type="button" class="btn" data-trip-ticket-del>Remove ticket</button></p>':'<p class="muted">Train/flight ticket ki photo lagao — Calendar + Reminder me khud entry ban jayegi.</p>')+
   '<form data-form="trip-ticket" class="trip-form"><label>Ticket photo / PDF<input class="field" type="file" accept="image/*,.pdf" data-trip-ticket-file></label><div class="trip-fetched" data-trip-fetched>Ticket lagate hi PNR, train/flight aur date khud fetch karke yahan dikha dunga — galat ho to neeche theek karke confirm kar dena.</div><label>Fetched PNR<input class="field" name="pnr" placeholder="Ticket se khud aayega"></label><label>Fetched train / flight<input class="field" name="train" placeholder="Ticket se khud aayega"></label><label>Date & time<input class="field" type="datetime-local" name="when"></label><div style="display:flex;align-items:end"><button class="btn btn-gold" type="submit">Confirm & save reminder</button></div></form></section>';
   var modeName={car:'Car',train:'Train',bus:'Bus',flight:'Flight',bike:'Bike'}[t.mode]||t.mode;
   var strategy='<section class="glass"><h2>🧭 Strategy</h2><textarea class="field" rows="5" data-trip-field="strategy" aria-label="Trip strategy">'+esc(t.strategy||(t.from+' se '+t.to+', '+t.days+' din, '+modeName+' se. Pehle din pahunchna aur settle hona, beech ke din ghumna, aakhri din aaram se wapsi. Budget '+(t.budget?inr(t.budget):'estimate ke hisaab se')+', '+(Number(t.adults)||1)+' adult'+((Number(t.children)||0)?' + '+t.children+' children':'')+'.'))+'</textarea><p class="small muted">Apni strategy likho — auto-save ho jayegi.</p></section>';
@@ -1476,8 +1506,10 @@ function renderDots(){
 function renderSettings(){
   var theme=document.documentElement.dataset.theme||'paper';
   return '<p class="eyebrow">Settings</p><h1>Make it yours.</h1><div class="grid2"><section class="glass"><h3>You</h3><form data-form="profile"><label>Your name</label><input class="field" name="name" value="'+esc(profile.name||'')+'" placeholder="Your name"><label>Your word for 2027</label><input class="field" name="word" value="'+esc(state.word||'')+'" placeholder="e.g. Steady"><button class="btn btn-gold" type="submit">Save</button></form><h3 style="margin-top:1.4rem">Theme</h3><span class="theme-switch" role="group" aria-label="Theme">'+['light','dark','paper'].map(function(t){return '<button type="button" data-theme-set="'+t+'" aria-pressed="'+(theme===t)+'">'+t[0].toUpperCase()+t.slice(1)+'</button>'}).join('')+'</span><p class="small muted">Mood is automatic — subah, dopahar, shaam, raat, baarish. No preference needed.</p></section>'+
-  '<section class="card"><h3>Your data</h3><p class="muted">Everything lives on this device only. No account, no server copy.</p><div class="row" style="flex-wrap:wrap"><button class="btn" data-export>Download backup</button><button class="btn" data-reset-app>Reset premium app</button></div><p class="small muted">Reset clears goals, habits, tasks, plans and points here. Diary, sticky notes and money boxes stay.</p><p><a href="index.html">← Showroom home</a> · <a href="planner.html">Classic planner</a></p></section></div>'+
-  '<footer><b>Sprout Planner by WealthyTrees</b><p class="small" style="margin:.4rem 0 0">For education only. Not investment advice. We are not SEBI-registered advisors. · <a href="https://wealthytrees.online">wealthytrees.online</a> · <a href="https://whatsapp.com/channel/0029VbESBbl9MF8sTPAF8P11">WhatsApp channel</a></p></footer>';
+  '<section class="card"><h3>Your data</h3><p class="muted">Everything lives on this device only. No account, no server copy.</p><div class="row" style="flex-wrap:wrap"><button class="btn" data-export>Download backup</button><button class="btn" data-reset-app>Reset premium app</button></div><p class="small muted">Reset clears goals, habits, tasks, plans and points here. Diary, sticky notes and money boxes stay.</p><p class="small muted">Yehi final planner hai — sab kuch yahin, ek hi jagah. 🌱</p></section></div>'+
+  '<div class="grid2" style="margin-top:1rem"><section class="glass installcard"><h3>📲 Install planner app</h3><p class="muted">Phone ki home screen par app jaisa icon — bina app store, bina download size. Offline bhi khulega.</p><button type="button" class="btn btn-gold" data-install-app>Install karo</button><p class="small muted" data-install-note>Android/Chrome: button dabao. iPhone Safari: Share ⬆️ → Add to Home Screen.</p></section>'+
+  '<section class="glass notifcard"><h3>🔔 Notifications</h3><p class="muted">Booking window, ticket aur roz ke planner reminder — sirf kaam ke, spam kabhi nahi.</p><div class="row" style="flex-wrap:wrap"><button type="button" class="btn btn-green" data-notif-allow>Notifications allow karo</button><button type="button" class="btn" data-notif-test>Test bhejo</button></div><p class="small muted" data-notif-status>Permission browser deta hai; planner khula ho tab reminder pakka aata hai, Calendar entry hamesha rehti hai.</p></section></div>'+
+  '<footer><b>My Planner by WealthyTrees</b><p class="small" style="margin:.4rem 0 0">For education only. Not investment advice. We are not SEBI-registered advisors. · <a href="https://wealthytrees.online">wealthytrees.online</a> · <a href="https://whatsapp.com/channel/0029VbESBbl9MF8sTPAF8P11">WhatsApp channel</a></p></footer>';
 }
 /* ---- match round: Health ---- */
 function weekKeys(){var a=[];for(var i=6;i>=0;i--){var d=new Date();d.setDate(d.getDate()-i);a.push(d)}return a}
@@ -1526,7 +1558,10 @@ function renderFinances(){
   var m=moneyState(),amt=function(dd){var f=366-dd;return m.mode==='half'?Math.round(f/2):f};
   var total365=0;for(var i=1;i<=365;i++)total365+=amt(i);
   var saved365=m.ticked.reduce(function(s,dd){return s+amt(dd)},0);
-  return '<p class="eyebrow">Finances · '+esc(moLabel)+'</p><div class="finhead"><span class="moneylogo" aria-hidden="true">₹</span><h1 style="margin:0">Paisa, saaf saaf.</h1></div>'+
+  var nextBox=null;for(var nb=1;nb<=365;nb++)if(m.ticked.indexOf(nb)===-1){nextBox=nb;break}
+  var cbBoxes='';for(var bd=1;bd<=365;bd++)cbBoxes+='<button type="button" data-ch-box="'+bd+'" class="'+(m.ticked.indexOf(bd)>-1?'done':'')+(bd===nextBox?' next':'')+'" aria-pressed="'+(m.ticked.indexOf(bd)>-1)+'" aria-label="Day '+bd+' box, '+inr(amt(bd))+'">Day '+bd+'<br>'+inr(amt(bd))+'</button>';
+  var challenge='<section class="challenge-banner" aria-label="Reverse 365 challenge"><div class="cb-eyebrow">REVERSE 365 CHALLENGE · BY WEALTHYTREES</div><div class="cb-big">'+inr(total365)+'</div><p style="margin:.35rem 0 0">Day 1: ₹365 · phir roz ₹1 kam · December sabse halka. Ek box roz, saal bhar ki aadat.</p><div class="cb-bar"><i style="width:'+(total365?Math.round(saved365/total365*100):0)+'%"></i></div><p style="margin:.55rem 0 0;font-weight:800">'+inr(saved365)+' saved · '+m.ticked.length+'/365 boxes'+(nextBox?' · Next: Day '+nextBox+' — '+inr(amt(nextBox)):' · All 365 done 🎉')+'</p><div class="cb-row">'+(nextBox?'<button type="button" class="btn btn-gold" data-ch-next>✓ Aaj ka box tick karo</button>':'')+'<button type="button" class="btn" data-ch-mode style="color:#FBF6EA;border-color:#E9C767">'+(m.mode==='half'?'Half mode on — Full karo':'Full mode — Half karo')+'</button></div><details><summary>Saare 365 boxes dekho / tick karo</summary><div class="cb-boxes">'+cbBoxes+'</div><p class="small" style="opacity:.85">Box par tap = tick, dobara tap = untick. Education only, no tips — ye bachat ki aadat hai, investment advice nahi.</p></details></section>';
+  return '<p class="eyebrow">Finances · '+esc(moLabel)+'</p><div class="finhead"><span class="moneylogo" aria-hidden="true">₹</span><h1 style="margin:0">Paisa, saaf saaf.</h1></div>'+challenge+
   '<div class="stat3" style="margin-bottom:1rem"><section class="glass"><p class="eyebrow">In</p><div class="big" style="font-size:1.7rem">'+inr(inTotal)+'</div></section><section class="glass"><p class="eyebrow">Out</p><div class="big" style="font-size:1.7rem">'+inr(outTotal)+'</div></section><section class="glass"><p class="eyebrow">Left</p><div class="big" style="font-size:1.7rem">'+inr(inTotal-outTotal)+'</div></section></div>'+
   '<div class="widgetgrid">'+
   '<section class="glass"><p class="eyebrow wtitle"><span class="moneylogo" style="width:30px;height:30px;font-size:1rem">₹</span>Savings jar</p><h2>'+inr(F.jarSaved)+' <span class="small muted">of '+inr(F.jarGoal)+'</span></h2><div class="jarwrap"><div class="jar jar2" aria-label="Savings jar '+jarPct+' percent full"><div class="jarfill" style="height:'+Math.max(jarPct,3)+'%"></div><div class="coins">'+coins+'</div><span class="jarshine" aria-hidden="true"></span><span class="jarpct numfont">'+jarPct+'%</span></div></div>'+
@@ -2816,14 +2851,63 @@ document.addEventListener('pointerdown',function(e){
   },{passive:true});
 })();
 
+
+/* v39: install, notifications, challenge boxes, trip subnav */
+var deferredInstall=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredInstall=e;});
+window.addEventListener('appinstalled',function(){deferredInstall=null;toast('🎉 Planner install ho gaya — home screen se kholo!');});
+function isIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent)}
+function isStandalone(){return window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}
+function notifyUser(title,body){
+  try{
+    if(window.Notification&&Notification.permission==='granted'){
+      if(navigator.serviceWorker&&navigator.serviceWorker.ready){navigator.serviceWorker.ready.then(function(reg){reg.showNotification(title,{body:body,icon:'assets/sprout.png',badge:'assets/sprout.png'});}).catch(function(){new Notification(title,{body:body});});}
+      else new Notification(title,{body:body});
+      return true;
+    }
+  }catch(e){}
+  toast(body);return false;
+}
+function dailyReminderCheck(){
+  try{
+    var today=todayKey(),last=localStorage.getItem('wt_daily_remind');
+    if(last===today)return;
+    var d=(state.daily&&state.daily[today])||{};
+    var hasPlan=(d.schedule&&d.schedule.length)||d.priority||d.reminder;
+    if(new Date().getHours()>=8&&!hasPlan){localStorage.setItem('wt_daily_remind',today);notifyUser('My Planner 🌱','Aaj ka plan abhi khaali hai — 2 minute me din set kar lo.');}
+  }catch(e){}
+}
+document.addEventListener('click',function(e){
+  var jump=e.target.closest('[data-trip-jump]');
+  if(jump){var el=document.getElementById(jump.dataset.tripJump);
+    document.querySelectorAll('.trip-subnav button').forEach(function(b){b.classList.toggle('on',b===jump)});
+    if(el)el.scrollIntoView({behavior:'smooth',block:'start'});else toast('Pehle trip banao — document phir aayega 🧳');return;}
+  var box=e.target.closest('[data-ch-box]');
+  if(box){var m=moneyState(),d=Number(box.dataset.chBox),i=m.ticked.indexOf(d);
+    if(i>-1)m.ticked.splice(i,1);else{m.ticked.push(d);addPoints(10);}
+    save(MONEY_KEY,m);render();toast(i>-1?'Box untick ho gaya':'🪙 Day '+d+' box tick — '+inr(m.mode==='half'?Math.round((366-d)/2):366-d)+' bacha liya!');return;}
+  if(e.target.closest('[data-ch-next]')){var m2=moneyState(),nx=null;for(var i2=1;i2<=365;i2++)if(m2.ticked.indexOf(i2)===-1){nx=i2;break}
+    if(nx){m2.ticked.push(nx);save(MONEY_KEY,m2);addPoints(10);render();toast('🪙 Day '+nx+' ka box tick — '+inr(m2.mode==='half'?Math.round((366-nx)/2):366-nx)+' bacha liya. '+m2.ticked.length+'/365!');}return;}
+  if(e.target.closest('[data-ch-mode]')){var m3=moneyState();m3.mode=m3.mode==='half'?'full':'half';save(MONEY_KEY,m3);render();toast(m3.mode==='half'?'Half mode: roz aadha amount, total ₹33,398 ke aas-paas.':'Full mode: total ₹66,795.');return;}
+  if(e.target.closest('[data-install-app]')){
+    if(isStandalone()){toast('✅ Planner pehle se installed hai — home screen se kholo.');return;}
+    if(deferredInstall){deferredInstall.prompt();deferredInstall.userChoice.then(function(c){if(c.outcome==='accepted')toast('🎉 Install ho raha hai!');deferredInstall=null;});return;}
+    if(isIOS()){toast('iPhone: Safari me Share ⬆️ dabao → Add to Home Screen.');return;}
+    toast('Browser menu (⋮) → Install app / Add to Home screen chuno.');return;}
+  if(e.target.closest('[data-notif-allow]')){
+    if(!window.Notification){toast('Is browser me notifications nahi hain — Calendar reminder hamesha rahega.');return;}
+    Notification.requestPermission().then(function(p){
+      var st=document.querySelector('[data-notif-status]');
+      if(p==='granted'){if(st)st.textContent='✅ Notifications on hain — booking window, ticket aur daily reminder aayenge.';notifyUser('My Planner 🔔','Notifications on! Sirf kaam ke reminder aayenge.');}
+      else if(st)st.textContent='Permission nahi mili — koi baat nahi, Calendar + Reminder box hamesha kaam karega.';
+    });return;}
+  if(e.target.closest('[data-notif-test]')){
+    if(window.Notification&&Notification.permission==='granted')notifyUser('My Planner 🌱','Test notification — sab sahi chal raha hai!');
+    else toast('Pehle "Notifications allow karo" dabao 🔔');return;}
+});
+setTimeout(dailyReminderCheck,4000);setInterval(dailyReminderCheck,3600000);
+
 render(true);showSetup();checkBookingReminders();setInterval(checkBookingReminders,3600000);
-})();
-</script>
-<script>
-(function(){
-// Money hero: 365 total prominent at top of Finances
-var fin=document.querySelector('[data-page="money"],#page-money,#money');
-function moneyHero(){document.querySelectorAll('.page').forEach(function(p){if(p.querySelector('.eyebrow')&&/^Finances/.test(p.querySelector('.eyebrow').textContent)&&!p.querySelector('.qp-moneyhero')){var h=document.createElement('div');h.className='qp-moneyhero';h.innerHTML='<div style="letter-spacing:.14em;font-size:.75rem;color:#E9C767;font-weight:900">REVERSE 365 CHALLENGE</div><div class="big">₹66,795</div><div>Day 1: ₹365 · phir roz ₹1 kam · December sabse halka. Ek box roz, saal bhar ki aadat.</div>';var head=p.querySelector('h1,h2');if(head&&head.nextSibling)p.insertBefore(h,head.nextSibling);else p.insertBefore(h,p.firstChild);}});}moneyHero();new MutationObserver(function(){moneyHero()}).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
 <!-- Focus Timer (freemodel) integrated -->
