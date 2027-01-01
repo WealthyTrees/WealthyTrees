@@ -1,0 +1,61 @@
+name: Deploy Sprout Planner
+
+on:
+  push:
+    branches: [sprout-planner]
+    paths:
+      - 'sprout-planner/app.html'
+      - 'sprout-planner/diary-final.html'
+      - 'sprout-planner/sw.js'
+      - 'sprout-planner/manifest.webmanifest'
+      - 'sprout-planner/assets/logo.svg'
+      - 'sprout-planner/assets/icon-192.png'
+      - 'sprout-planner/assets/icon-512.png'
+      - 'sprout-planner/assets/mountain-morning.svg'
+      - 'sprout-planner/assets/mountain-afternoon.svg'
+      - 'sprout-planner/assets/mountain-evening.svg'
+      - '.github/workflows/planner-deploy.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: planner-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble planner site (exact live file set)
+        run: |
+          mkdir -p dist/assets
+          cp sprout-planner/app.html dist/app.html
+          cp sprout-planner/app.html dist/index.html
+          cp sprout-planner/app.html dist/planner.html
+          cp sprout-planner/diary-final.html dist/diary-final.html
+          cp sprout-planner/sw.js dist/sw.js
+          cp sprout-planner/manifest.webmanifest dist/manifest.webmanifest
+          cp sprout-planner/assets/logo.svg dist/assets/logo.svg
+          # Icons are not on this branch yet (binary upload pending):
+          # fall back to the live copies so they are never dropped.
+          for i in 192 512; do
+            if [ -f "sprout-planner/assets/icon-$i.png" ]; then
+              cp "sprout-planner/assets/icon-$i.png" "dist/assets/icon-$i.png"
+            else
+              curl -fsSL "https://wealthytreesplanner.online/assets/icon-$i.png" -o "dist/assets/icon-$i.png"
+            fi
+          done
+          cp sprout-planner/assets/mountain-morning.svg dist/assets/mountain-morning.svg
+          cp sprout-planner/assets/mountain-afternoon.svg dist/assets/mountain-afternoon.svg
+          cp sprout-planner/assets/mountain-evening.svg dist/assets/mountain-evening.svg
+          # Safety: refuse to deploy a broken/garbled app file
+          head -c 15 dist/app.html | grep -qi '<!doctype html' || { echo 'app.html is not valid HTML'; exit 1; }
+          ls -R dist
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: 9b0b6aa8478f1a1044d60e36848fca12
+          command: pages deploy dist --project-name=wealthytrees-planner --branch=main
