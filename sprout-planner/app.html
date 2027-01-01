@@ -1198,9 +1198,12 @@ html[data-theme="dark"] .trip-subnav button.on{background:linear-gradient(150deg
 
 <style>
 /* ===== v42 desk scenery + smoothness ===== */
-.scene.desk-scene{min-height:440px;background:#0b2e22}
-.desk-mt{position:absolute;left:0;top:0;width:100%;height:63%;object-fit:cover;object-position:center bottom;display:none;transition:filter 1s ease}
+.scene.desk-scene{min-height:440px;background:#0b2e22;background-image:none!important}
+.desk-mt{position:absolute;left:0;top:0;width:100%;height:auto;aspect-ratio:1920/862;object-fit:cover;object-position:center top;display:none;transition:filter 1s ease}
 .desk-scene[data-view="mountain"] .desk-mt{display:block}
+.desk-scene[data-view="mountain"]{background:linear-gradient(180deg,#bcd9ea,#a8c686 55%,#557a3c)!important;background-image:linear-gradient(180deg,#bcd9ea,#a8c686 55%,#557a3c)!important}
+.desk-scene[data-view="mountain"][data-mood="evening"]{background-image:linear-gradient(180deg,#d4667f,#8a9a52 55%,#46502c)!important}
+.desk-scene[data-view="mountain"][data-mood="night"]{background-image:linear-gradient(180deg,#0d1a3d,#18302a 55%,#0d1c1a)!important}
 #deskCanvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .desk-scene .scene-copy{position:absolute;top:0;left:0;z-index:6;padding:1.15rem 1.25rem;max-width:30rem}
 .desk-scene .scene-copy h1{margin-top:.55rem;font-size:clamp(1.9rem,5vw,3rem)}
@@ -1228,11 +1231,11 @@ box-shadow:3px 2px 0 #e9dfc6,5px 4px 0 #bfb293,7px 6px 0 #08251b,10px 18px 28px 
 .desk-choice .row button:hover{transform:translateY(-2px)}
 .desk-choice .row button[aria-pressed="true"]{background:#0F3D2E;color:#F7E29A;border-color:#C9A227}
 .desk-choice .go{margin-top:18px;width:100%;padding:14px;border:0;border-radius:14px;background:linear-gradient(155deg,#F0C766,#C9A227);color:#0B2E22;font-weight:800;cursor:pointer}
-@media(max-width:919px){.scene.desk-scene{min-height:470px}.desk-book{width:min(138px,36vw);bottom:2.5%}.desk-cup{width:min(88px,23vw)}
-.desk-scene .scene-copy{max-width:82%;padding:.9rem 1rem}
-.desk-scene .scene-copy h1{font-size:1.72rem;line-height:1.08;max-width:9ch}
+@media(max-width:919px){.scene.desk-scene{min-height:452px}.desk-book{width:min(132px,35vw);bottom:2.5%}.desk-scene[data-view="mountain"] .scene-copy{margin:.55rem;padding:.65rem .8rem;max-width:74%;background:rgba(251,246,234,.82);border:1px solid rgba(255,255,255,.5);border-radius:18px}.desk-scene[data-view="mountain"] .desk-book{left:56%}.desk-scene[data-view="mountain"] .desk-cup{transform:translateX(78%)}.desk-scene[data-view="mountain"] .clockpill{font-size:.68rem;gap:.3rem;padding:.38rem .55rem}.desk-scene .scene-copy{text-shadow:0 1px 10px rgba(251,246,234,.85)}.desk-cup{width:min(88px,23vw)}
+.desk-scene .scene-copy{max-width:86%;padding:.7rem .9rem}
+.desk-scene .scene-copy h1{font-size:1.38rem;line-height:1.1;max-width:13ch;margin-top:.3rem}.desk-scene .eyebrow{margin:.35rem 0 0}
 .desk-scene .clockpill{font-size:.82rem;padding:.42rem .7rem;gap:.4rem;flex-wrap:nowrap;white-space:nowrap}
-.desk-scene .scenedate{font-size:.92rem;text-shadow:0 1px 8px rgba(251,246,234,.9)}}
+.desk-scene .scenedate{font-size:.85rem;margin-top:.3rem;text-shadow:0 1px 8px rgba(251,246,234,.9)}}
 @media(prefers-reduced-motion:reduce){.desk-cup .st{animation:none;opacity:.4}.desk-cup{transition:none}}
 /* smoothness: cheaper paint on mobile, skip offscreen work */
 .glass,.card,.dash,.dp,.habitcard{content-visibility:auto;contain-intrinsic-size:auto 320px}
@@ -1940,7 +1943,7 @@ if(navigator.permissions&&navigator.geolocation){
     },function(){},{timeout:6000});
   }).catch(function(){});
 }
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').then(function(reg){reg.update().catch(function(){})}).catch(function(){});var swReloaded=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(swReloaded)return;swReloaded=true;if(sessionStorage.getItem('wt_sw43'))return;sessionStorage.setItem('wt_sw43','1');location.reload()})}
 /* ================= Sprout companion: planner brain (local, offline) =================
    Samajh: Hindi / Hinglish / English dictation. Named section hamesha jeetega —
    "schedule list mein…" kabhi Notes me nahi jayega. Ambiguous ho to Sprout
@@ -3058,9 +3061,9 @@ function initDeskScene(){
    c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0);
    T=tod();p=P[T];beach=view!=='mountain';hz=H*.38;sh=H*.57;rl=H*.63;tb=H*.72;
    u=Math.max(.7,Math.min(W,H*1.35)/680);
-   if(!beach&&mt){var k=T==='afternoon'?'morning':T;var src='assets/'+k+'.svg';if(mt.getAttribute('src')!==src)mt.src=src;
-    mt.style.filter=T==='afternoon'?'saturate(1.2) brightness(1.08) contrast(1.04)':'none';
-    mt.style.objectPosition=T==='night'?'78% bottom':'center bottom'}
+   if(!beach&&mt){var k=T==='night'?'evening':T;var src='assets/mountain-'+k+'.svg';if(mt.getAttribute('src')!==src)mt.src=src;
+    mt.style.filter=T==='night'?'brightness(.5) saturate(.75) hue-rotate(12deg)':T==='afternoon'?'saturate(1.15) brightness(1.06)':'none';
+    mt.style.objectPosition='center top'}
    var g,lr;lr=layer(W,H);bg=lr[0];g=lr[1];
    if(beach){g.fillStyle=grad(g,0,hz,p.sky);g.fillRect(0,0,W,hz);
     var ox=p.orb[0],oy=p.orb[1],core=p.orb[2],X=W*ox,Y=H*oy,r=22*u,hc=T==='night'?'159,180,232':'255,196,100';
@@ -3111,8 +3114,8 @@ function initDeskScene(){
    poly(x,'#1b2233',[[-14,-4],[4,-6],[10,-14],[14,-6]]);
    line(x,'#162033',6,-10,-7,2,-12);line(x,'#f2a81d',9,-7,-12,0,-27);
    line(x,'#f2a81d',4,0,-24,11,-15);dot(x,'#162033',3,-33,5.5);x.restore()}
-  function frame(ms){var t=ms/1000;x.clearRect(0,0,W,H);
-   if(beach){x.drawImage(bg,0,0,W,H);var X=W*p.orb[0];
+  function frame(ms){var t=ms/1000;x.clearRect(0,0,W,H);x.drawImage(bg,0,0,W,H);
+   if(beach){var X=W*p.orb[0];
     if(T==='night'){stars.forEach(function(sv){x.globalAlpha=.45+.5*Math.sin(t*1.5+sv[3]);dot(x,'#fff',sv[0],sv[1],sv[2])});x.globalAlpha=1}
     x.globalCompositeOperation='lighter';
     var n=T==='evening'?190:T==='night'?100:60,col=T==='night'?'190,205,255':T==='evening'?'255,190,80':'255,250,225';
