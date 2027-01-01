@@ -1,5 +1,5 @@
 {
- "date": "Friday, 01 January 2027",
+ "date": "Saturday, 02 January 2027",
  "ticker": [
   {
    "name": "GOLD $/oz",
@@ -34,68 +34,76 @@
  ],
  "items": [
   {
-   "category": "Equity",
-   "title": "Domestic Indices Open Year Lower Amid Energy Concerns",
-   "summary": "Indian benchmark indices began the first trading session of the year in negative territory following global cues. Rising crude oil prices driven by geopolitical tensions in West Asia weighed heavily on market sentiment. Despite some recovery led by auto stocks during the day, indices closed lower.",
-   "why": "Equity markets are sensitive to crude oil costs because high energy prices impact corporate profit margins and drive up domestic inflation.",
-   "source": "Telegraph India",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlc4eVl6My1saWIwWUtEN2JvS1dsWmZhcXlJUmFZRVN2TVJmWmVwNlZMZzVLdlU3aHNMTUh1YV8zOEV4NnhxRkNDVk5CaWs5OHNpQzA3ODhpRmp2b3NRbWZpdEY4VnVkc05VeDhPT3lsdUlTVTF2eGdRM0FGRG5KQ3NsbE5XdWNBWGJXVmE0WUxvNUY4ZVBtQ0t0OEl2T0lGT1dkUGZDajg2MGdXQTBKUnNxY3ZMN3d4ZGdrR3ZlV1ZxUdIBxwFBVV95cUxPSE1vWmNTczNlc2ZKNi16aFdFbzgtaW5nYWxxTUs1N2FteVJZM2llUm5EVnJRbjRyMWF1UkU2Q0FHcmpETXdHdDRPNmhFVFB1Zks2NU1ld2t3MklEaklPQ3pWcDBUdFUtdlI0Qnl0Y1NlZEhrTnFMQ1BGUmhNYzBwYWpvbkNIYmRDZG9GWDh0Q1EzTHNHWUFiVGJUUDkxWUZQRGxWNGVQY0Q1ZzU2aTRlTGt0Yk81eEhVOUJ0QzdBNndZS1Vvb0tF?oc=5"
+   "category": "US Markets",
+   "title": "Wall Street Concludes 2026 With Fourth Consecutive Year of Annual Advances",
+   "summary": "Major stock indices in the United States completed 2026 with overall yearly gains, extending their winning streak to four straight years. However, trading during the final quarter proved turbulent, causing benchmarks to finish the period on a subdued note. Investors navigated fluctuating sentiment across technology and broader sectors throughout the closing months. This long stretch of yearly expansion highlights ongoing corporate resilience despite bouts of short-term volatility toward the calendar close.",
+   "why": "Understanding broad market cycles helps beginners see how multi-year bull runs can persist even when turbulence emerges near the end of a year.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms"
   },
   {
-   "category": "Economy",
-   "title": "Domestic Currency Begins New Year Softly on Dollar Strength",
-   "summary": "The local currency started the year on a defensive note, slipping against the US dollar. Thinned trading volume accompanied concerns regarding surging global petroleum prices and broader dollar strength driven by external factors. Currency traders are closely monitoring central bank support levels.",
-   "why": "A weaker currency makes essential imports like crude oil more expensive, which can widen the trade deficit and pressure macroeconomic stability.",
+   "category": "US Markets",
+   "title": "Nvidia Loses Trillion-Dollar Valuation Following Sharp Share Price Drop in 2026",
+   "summary": "Semiconductor giant Nvidia saw its market value shrink by roughly 1.3 trillion dollars after its stock tumbled 28 percent across 2026. The steep slide occurred even as the company delivered resilient financial results during the period. Investor enthusiasm was dampened by rising competition in artificial intelligence processors, tighter export barriers imposed by the United States, and governance questions. The contraction illustrates how market leadership can suddenly reverse when regulatory hurdles and industry rivalries intensify simultaneously.",
+   "why": "It teaches new investors that strong corporate earnings do not always shield leading tech companies from external regulatory and competitive headwinds.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms"
-  },
-  {
-   "category": "Equity",
-   "title": "Government Bond Yields Touch Multi-Week Highs",
-   "summary": "Domestic debt instruments opened the year under considerable selling pressure due to external headwinds. Rising sovereign debt yields in the United States and climbing energy costs pushed benchmark yields higher. The key long-term bond yield reached a multi-week peak during the session.",
-   "why": "Bond yields move inversely to prices, and rising yields reflect higher borrowing costs for the government and broader economy.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms"
   },
   {
    "category": "Commodity",
-   "title": "Petroleum Prices Cross Key Threshold on Regional Tensions",
-   "summary": "Crude oil benchmarks breached significant price ceilings as escalating conflicts in West Asia created supply concerns. The rally in energy markets offset positive inflows from foreign institutional investors into local equities. Disruptions to vital maritime shipping routes continue to trouble energy importers.",
-   "why": "Crude oil is a primary input cost for manufacturing and transportation, making its price movements crucial for overall economic health.",
+   "title": "American Copper Import Tariffs Spark Price Surge and Domestic Manufacturing Pressures",
+   "summary": "Global copper prices jumped sharply following the introduction of a 15 percent import tariff by the United States. This price spike affects Indian wire and cable manufacturers, including Polycab, KEI Industries, and RR Kabel. Although rising metal costs can temporarily lift top-line realizations and encourage distributors to rebuild inventories, elevated raw material expenses also threaten operating margins. Managing input costs becomes critical for industrial producers whenever international trade duties disrupt commodity markets.",
+   "why": "Raw material pricing directly affects industrial profit margins, demonstrating how international trade tariffs can trigger supply-chain inflation across global manufacturing sectors.",
    "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html"
+   "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html"
   },
   {
    "category": "Commodity",
-   "title": "Gas Supply Disruptions Raise Import Concerns",
-   "summary": "A major domestic energy importer invoked force majeure clauses following disruptions in overseas gas shipping corridors. Damage to critical regional production infrastructure and blocked maritime channels have cast uncertainty over natural gas imports. This situation poses challenges for domestic industries reliant on clean fuel.",
-   "why": "Force majeure is a legal clause allowing parties to miss contractual obligations due to unforeseen events, highlighting severe supply chain stress.",
+   "title": "Supply Disruptions Prompt Petronet LNG to Declare Force Majeure on Gas",
+   "summary": "Petronet LNG declared force majeure regarding fuel shipments due to severe delivery disruptions originating from Qatar. Marine transportation encountered severe obstacles across the vital Strait of Hormuz, alongside reported structural harm to Qatari natural gas facilities. These developments have heightened concerns over India's ongoing access to liquefied natural gas imports. Disruptions along key maritime corridors typically raise domestic energy worries by threatening the steady inflow of critical imported fuels.",
+   "why": "Force majeure clauses protect companies from contractual liabilities during unforeseen disasters, showing how geopolitical chokepoints can destabilize essential national energy supplies.",
    "source": "Mint",
    "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html"
   },
   {
+   "category": "Equity",
+   "title": "Market Regulator Approves Capital Raising Plans for Two Indian Initial Offerings",
+   "summary": "The Securities and Exchange Board of India granted regulatory clearance to Royal Chain and Shreejikrupa Project to launch initial public offerings. Together, the two entities aim to raise 1,500 crore rupees from public investors. Under the approved framework, Royal Chain intends to collect 850 crore rupees through fresh shares alongside a 150 crore rupee offer for sale. Receiving regulatory observation letters marks a vital milestone allowing private businesses to proceed toward listing on domestic exchanges.",
+   "why": "Initial public offerings allow expanding companies to tap public savings for expansion while providing investors with opportunities to participate in primary market listings.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms"
+  },
+  {
+   "category": "Equity",
+   "title": "IRCON International Joint Venture Clinches Major Ahmedabad Metro Construction Contract",
+   "summary": "State-owned IRCON International drew market attention after its joint venture secured an Ahmedabad Metro construction package valued at 919.62 crore rupees. IRCON holds a 51 percent majority stake in the partnership alongside Patel Infra Engineering. The announcement comes after the company's equity shares experienced a steep drawdown of nearly 70 percent from their historic highs. Winning public transport infrastructure mandates helps state-run engineering firms replenish their project order pipelines.",
+   "why": "Order book expansion is a fundamental driver for engineering and construction companies because long-term project wins underpin future revenue visibility.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html"
+  },
+  {
    "category": "Economy",
-   "title": "Financial Institutions Forecast Moderate Growth and Cooling Inflation",
-   "summary": "Industry analysts project that the nation's economic growth will moderate to a steady pace over the coming months. Meanwhile, price pressures are expected to ease gradually toward the middle of the central bank's target range by year-end. These macroeconomic projections help investors gauge future monetary policy directions.",
-   "why": "Gross domestic product growth rates and consumer price inflation metrics serve as foundational guides for institutional investment allocation.",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTUJtNHZxU2FoYkNYU25hVjg4NUpwUG9LX3lWb0FNbFZGdDdiVDN0ZkItOGdhVnVnaEoyVHpSQWY3SUdlTXlyZS1YR1JLVlpDZktFdmlpNUx6U0l6d3RHV1ZtMUppLUtMREVLWHZyQ3kyQXhoOXJyRDVqTVI5c01mem1DWWpETHkzcU5oT1lUSDItZ3BiMmRHSWZMUXEzNml1bkNBYjlEZ3Y1QUtRd0dNWUpJc2U4VWJXaGp4QVluSy14Y0ZoRWNRaEZJblBPRnY3LWY0UTZZRElxeG8wOHc1ZThDVjcyQdIB6wFBVV95cUxPbk9uSmp4ZTdtblA4bEZCbEhaYWcxeEJwQTF1a2hHbGNwRE9JNkpmU1p0YTVTa01SR1NBRmRCSkpZaldMZXdFMElnNlp6SGJmSTZSU2NJYjlVWXhhTVIwZUg1UnVlOXFtdGpJX2w0ZWxTZndtZVpQeW5QTk1ad25aejF3TXVzZExDc1FLaExGQXdkaFJpREY5MDZVVDBiT2s2Y05JbGRBRktPSk5ZRGI0QjJmWmdpRUh6Vml0RndVTVJBY3htMWJCb1dJSnNtMWhVQWZxNk5zaXVNcDdSV2t3OW9hcFpQMGh0Q0tj?oc=5"
+   "title": "Indian Government Bond Yields Rise Amid Climbing US Yields and Oil",
+   "summary": "Yields on Indian sovereign debt rose to a two-month peak at the start of 2027, pressured by rising United States Treasury yields and surging global petroleum costs. The benchmark 2036 bond yield increased to 7.3418 percent as bond prices retreated across the domestic market. Higher yields reflect weaker purchasing demand from bond investors facing international macro headwinds. Sovereign yields serve as an important baseline across the economy because they determine borrowing expenses for governments and corporations.",
+   "why": "Bond yields move inversely to bond prices, and tracking them reveals how foreign borrowing costs and global commodity spikes filter into domestic interest rates.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
   },
   {
-   "category": "US Markets",
-   "title": "Wall Street Concludes Year with Fourth Consecutive Annual Gain",
-   "summary": "Major United States stock indices finished the final session of the year lower, capping a volatile fourth quarter. Despite the weak finish, major benchmarks registered positive gains for the fourth straight year. External regulatory shifts, energy volatility, and monetary policy outlooks contributed to the year-end pullback.",
-   "why": "Performance trends in major international markets frequently influence sentiment and institutional capital flows across global exchanges.",
-   "source": "Kotak Neo",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMFlGTjdjV0t2TDFQc3hfc3J3Z1pZbHV5NFhaWXo0eEVQb1dKYWk0eWMzTl8yNE5acjVfX0R4d213aHNaQ29TNXNTbDJwaGVmNU5OMTZrMGNvNlJZZVd3SDdqYlZheUpLRFpwTWNGS1h2d1kyVFItcDRPd19XbUx4ZVVuaFRad0RpZmg3MTA2MDUwTE1lYWJtTzFacS1lcFRGNGx6SzFBcFByZFBGN1JRYU9kemVUTDVEdldHMkRoNFRJcjRTeVY0aEFUMDIwZVUyYTlSdWJSNVIxd0d0VlhoQ1Yybmh1ZHZwSHc?oc=5"
+   "category": "Economy",
+   "title": "Reserve Bank Forex Swap Mechanism Generates Substantial Foreign Currency Inflows",
+   "summary": "The Reserve Bank of India attracted almost 167 billion dollars in total capital through its dedicated foreign exchange swap window. This liquidity arrangement is designed to mobilize foreign currency resources and fortify the country's external account buffers. By operating these currency exchanges, the central bank helps stabilize foreign exchange liquidity within domestic banking channels. These operations demonstrate proactive liquidity management by monetary authorities to maintain financial stability amid volatile global cross-border capital flows.",
+   "why": "Central bank forex swaps help regulate foreign exchange liquidity and build reserves, protecting the local financial system from sudden external currency shocks.",
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUVR3VDF0cy1kN0RVYzI5aGs5aWJ3Q2xQc3poRHlaaHJkUDBxTEVhUEFsRTJ0VzRVTnpKdFl1M1lXMnJ3UlkxZDgwQmxkcFpwelhEc0tVa2RpTFhzUm5zaldpdUhsaklEazNLNW8wYlBOZXkxb1E5RDNLTDdqbUQ3dllsQzN5MnhxbTI3ZWlUWEszMWI4U3k1OFhHYUJZYlJvVEMzMk5RaGloWjdpU2hTM0I2ejI2NElmeVdIZEZua0N1ZDhQUWRXQVZvNzVPTkl6dGVkX3dXMNIB3AFBVV95cUxOODkxOG91OVN2RWdKX1MzY3VFb01Dblg1N285RjA1VHlRWF9CRkx0eXg0dk03dkZyanRRNjNaOGdfeHFTdS0zWGFQZDY4cjFmdDRncXhIUS1fU3NaLTFHSTVLaHc1My1NeFBSaHZVZEhoendoaml1MHlEQkYwN0lVY2dNbGQyLWc3ZERUdFF3THotRjduRmpHLU91dFBVaVJxTTJvc1lFNGN2dEpMZmVEMEVRVkY0YTVBX3RUSUIzLUl3aUQzYUhiVWdXdnUzcXRRWjdDRm1aRnBjX1VF?oc=5"
   },
   {
-   "category": "US Markets",
-   "title": "Energy Surge Revives Speculation Over Central Bank Rate Hikes",
-   "summary": "Recent spikes in global energy prices have reignited discussions regarding potential monetary tightening by the Federal Reserve. Analysts are reassessing whether persistent inflation pressures will compel policymakers to adjust interest rates upward early in the coming year. Financial markets remain sensitive to upcoming economic data releases.",
-   "why": "Federal Reserve monetary policy dictates global liquidity conditions, influencing foreign portfolio investments in emerging markets like India.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5"
+   "category": "Economy",
+   "title": "Central Bank Enhances Short-Term Lending Ceilings for State Administrations",
+   "summary": "The Reserve Bank of India increased the Ways and Means Advances limit for regional state governments by 11.2 percent, lifting the total allocation to 67,839 crore rupees. This regulatory facility provides temporary credit to help state administrations bridge temporary mismatches between their fiscal receipts and planned cash expenditures. Expanding these limits gives state authorities enhanced financial flexibility to handle routine governance payments without abrupt fiscal strain. The revision supports smoother public cash flow management across sub-national administrative divisions.",
+   "why": "Ways and Means Advances serve as a crucial temporary liquidity bridge from the central bank, ensuring regional governments can navigate short-term cash flow gaps smoothly.",
+   "source": "https://www.newsage.in/",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xbU1aOGpDNkFLZWxpaHljMldMM3Q3YUpsTERlei16eXltWG5nbFY5a1ItZGpkcXk4ZWo4TFRFU0R6dVY5cTlFYVNzVEdRTkVkTWZQbG9qdzFldUpFdEpQWE9sNlpzd3lLN04tYlVpejRBTU1Eb3FzRg?oc=5"
   }
  ]
 }
