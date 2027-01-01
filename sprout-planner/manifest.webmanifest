@@ -1,7 +1,7 @@
 {
  "name": "My Planner by WealthyTrees",
  "short_name": "My Planner",
- "description": "Your 2027, one day at a time \u2014 daily planner, health, finances, vision, calendar, diary and trip planner. Education only, no tips.",
+ "description": "My Planner by WealthyTrees: daily planner, health, finances, vision, calendar, diary and trip planner. Saved on your device only. Education only, no tips.",
  "id": "./app.html",
  "start_url": "./app.html",
  "scope": "./",
@@ -11,19 +11,25 @@
  "theme_color": "#0F3D2E",
  "icons": [
   {
-   "src": "assets/sprout.png",
-   "sizes": "800x800",
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "assets/sprout.png",
-   "sizes": "800x800",
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
   },
   {
-   "src": "assets/logo.svg",
+   "src": "assets/icon.svg",
    "sizes": "any",
    "type": "image/svg+xml",
    "purpose": "any"

@@ -1,7 +1,7 @@
 // Sprout Planner service worker — simple offline cache for the app shell.
-var CACHE = 'sprout-planner-v41';
+var CACHE = 'sprout-planner-v42';
 var ASSETS = [
-  './app.html', 'app.html', 'manifest.webmanifest', 'assets/logo.svg', 'assets/sprout.png', 'assets/morning.svg', 'assets/evening.svg', 'assets/night.svg'
+  './app.html', 'app.html', 'manifest.webmanifest', 'assets/logo.svg', 'assets/icon-192.png','assets/icon-512.png', 'assets/morning.svg', 'assets/evening.svg', 'assets/night.svg'
 ];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); })
