@@ -1,7 +1,16 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>My Planner 2027</title><meta name="theme-color" content="#0b2e22">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Playfair+Display:wght@700&family=Inter:wght@400;600&family=Caveat&display=swap" rel="stylesheet">
+<style id="wt-numbers">/* one lining number font, same as planner */
+@font-face{font-family:"WTNum";font-style:normal;font-weight:400;font-display:swap;src:url("https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZhzm5CossT4VB-iKbZ4HFIKhh4WQc_bg5g&skey=c491285d6722e4fa&v=v21") format("truetype");unicode-range:U+0030-0039,U+002C,U+002E,U+0025,U+20B9}
+@font-face{font-family:"WTNum";font-style:normal;font-weight:500;font-display:swap;src:url("https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZhzm5CossT4VB-iKbZ4HFIKhh4WQc_bg5g&skey=c491285d6722e4fa&v=v21") format("truetype");unicode-range:U+0030-0039,U+002C,U+002E,U+0025,U+20B9}
+@font-face{font-family:"WTNum";font-style:normal;font-weight:600;font-display:swap;src:url("https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZhzm5CossT4VB-iKbZ4HFIKhh4WQc_bg5g&skey=c491285d6722e4fa&v=v21") format("truetype");unicode-range:U+0030-0039,U+002C,U+002E,U+0025,U+20B9}
+@font-face{font-family:"WTNum";font-style:normal;font-weight:700;font-display:swap;src:url("https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZhzm5CossT4VB-iKbZ4HFIKhh4WQc_bg5g&skey=c491285d6722e4fa&v=v21") format("truetype");unicode-range:U+0030-0039,U+002C,U+002E,U+0025,U+20B9}
+@font-face{font-family:"WTNum";font-style:normal;font-weight:800;font-display:swap;src:url("https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZhzm5CossT4VB-iKbZ4HFIKhh4WQc_bg5g&skey=c491285d6722e4fa&v=v21") format("truetype");unicode-range:U+0030-0039,U+002C,U+002E,U+0025,U+20B9}
+@font-face{font-family:"WTNum";font-style:normal;font-weight:900;font-display:swap;src:url("https://fonts.gstatic.com/l/font?kit=UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZhzm5CossT4VB-iKbZ4HFIKhh4WQc_bg5g&skey=c491285d6722e4fa&v=v21") format("truetype");unicode-range:U+0030-0039,U+002C,U+002E,U+0025,U+20B9}
+*,*::before,*::after{font-variant-numeric:lining-nums tabular-nums!important}
+</style>
 <style>
-*{margin:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#0b2e22;font-family:Fraunces,Georgia,serif;font-variant-numeric:lining-nums}
+*{margin:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#0b2e22;font-family:"WTNum",Fraunces,Georgia,serif;font-variant-numeric:lining-nums}
 canvas,#mt{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none}
 #mt{height:63%;object-fit:cover;display:none;transition:filter 1s}
 #desk{position:fixed;left:0;right:0;bottom:calc(2.5% + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;align-items:flex-end;gap:4vw;--w:min(50vw,29vh)}
@@ -38,14 +47,14 @@ button{font:inherit;cursor:pointer}
 .in{background:radial-gradient(#1d6a4b,#0f3d2e);border:8px solid #0b2e22}
 .shade{position:absolute;inset:0;background:linear-gradient(90deg,#000a,#0000 70%,#fff3);opacity:0;pointer-events:none}
 .band{position:absolute;top:0;bottom:0;right:11%;width:.8em;background:#06170f;box-shadow:0 0 4px #000a}
-h3{font:700 1.5em/1.1 'Playfair Display',Georgia,serif;color:#0F3D2E;text-align:center}.dt{display:flex;justify-content:space-between;font:700 1.15em 'Playfair Display',serif}
+h3{font:700 1.5em/1.1 'WTNum','Playfair Display',Georgia,serif;color:#0F3D2E;text-align:center}.dt{display:flex;justify-content:space-between;font:700 1.15em 'WTNum','Playfair Display',serif}
 .mood{display:flex;justify-content:center;gap:.4em}.mood svg{width:2em;height:2em}
 .bx{flex:1;min-height:0;border:1px solid #C9A227;border-radius:20px;background:#fffdf6cc;padding:0 .6em;overflow:hidden}
 .bx b{display:inline-block;font-size:max(11px,.85em);background:#0F3D2E;color:#fff;text-transform:uppercase;border-radius:20px;padding:0 .7em;margin:.2em 0 0 -.2em;white-space:nowrap}.bx:nth-of-type(even) b{background:#C9A227}
 .bx p{font:400 1.2em/1.15 Caveat,cursive;color:#777;border-bottom:1px solid #0f3d2e18;white-space:nowrap;overflow:hidden}
-.ft{display:flex;align-items:center;justify-content:center;gap:.3em;font:700 max(11px,.9em) 'Playfair Display',serif;color:#0F3D2E}.ft img{width:1.5em;height:1.5em}
+.ft{display:flex;align-items:center;justify-content:center;gap:.3em;font:700 max(11px,.9em) 'WTNum','Playfair Display',serif;color:#0F3D2E}.ft img{width:1.5em;height:1.5em}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);grid-auto-rows:1fr;text-align:center;align-items:center;flex:1;max-height:22em;font-size:max(11px,1em)}.cal i{font-style:normal}.cal .su{color:#c0261c}.cal .td{border:2px solid #C9A227;border-radius:50%;aspect-ratio:1;justify-self:center;display:grid;place-items:center;width:min(100%,2em);font-weight:600}
-q{font:italic 1em/1.35 'Playfair Display',serif;text-align:center;margin:auto 0}
+q{font:italic 1em/1.35 'WTNum','Playfair Display',serif;text-align:center;margin:auto 0}
 #x{position:absolute;top:calc(10px + env(safe-area-inset-top,0px));right:10px;width:44px;height:44px;border-radius:50%;border:1px solid #C9A227;background:#ffffff2e;color:#fff;pointer-events:auto;font:20px Inter,sans-serif;z-index:2}
 @media (prefers-reduced-motion:reduce){#bw:before,.sh:after{animation:none}}
 #bk.short .bx p+p{display:none}#c,#mt,#cup,#gear,#pop{display:none!important}body{background:radial-gradient(circle at 50% 38%,#1c5a42,#0b2e22 60%,#05150f)}#desk{top:0;bottom:0;align-items:center;--w:min(70vw,54vh)}#bk h3{width:100%;font-size:1.35em;white-space:nowrap;padding:.4em .1em;background:#0F3D2E;color:#f7e29a;border:2px solid #C9A227;border-radius:14px}
@@ -188,3 +197,5 @@ addEventListener('keydown',e=>e.key==='Escape'&&hide());
 addEventListener('resize',()=>{if(open&&!busy){const[pw]=layout()}});
 let seen=true;new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(c);const fit=()=>{const[,m,y]=book.querySelectorAll('.g');m.style.fontSize='1.2em';m.style.fontSize=1.2*y.offsetWidth/m.offsetWidth+'em'};document.fonts.ready.then(fit);document.fonts.addEventListener('loadingdone',fit);build();fit();cup();requestAnimationFrame(frame);if(!S.view||!S.drink)ask();
 </script></body></html>
+
+<!-- v47 -->
