@@ -236,7 +236,16 @@ html[data-theme="dark"] .deskcal-quote{color:#3E5A4E!important}
 .jarfill{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,#FFE08A,var(--gold) 55%,#A9861F);transition:height .8s cubic-bezier(.22,1,.36,1)}
 .jarfill:before{content:"₹ ₹ ₹";position:absolute;top:.4rem;left:0;right:0;text-align:center;font-weight:900;color:rgba(11,46,34,.55);letter-spacing:.5rem}
 /* dots */
-.dots{display:grid;grid-template-columns:repeat(auto-fill,minmax(16px,1fr));gap:5px}
+/* year dots + watermark + wallpaper */
+.dotswrap{position:relative;overflow:hidden;border-radius:22px;padding:1rem .6rem}
+.dotswm{position:absolute;left:50%;top:50%;width:min(72%,430px);aspect-ratio:1;transform:translate(-50%,-50%);opacity:.11;pointer-events:none;animation:dotswmIn 1.4s cubic-bezier(.22,1,.36,1) both}
+@keyframes dotswmIn{from{opacity:0;transform:translate(-50%,-50%) scale(.82)}to{opacity:.11;transform:translate(-50%,-50%) scale(1)}}
+.dots{position:relative;z-index:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(16px,1fr));gap:5px}
+.ydot{animation:ydotIn .45s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i,0)*2ms)}
+@keyframes ydotIn{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.wallrow{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1rem}
+.wallrow .btn{width:100%;justify-content:center;text-align:center}
+@media(prefers-reduced-motion:reduce){.dotswm,.ydot{animation:none}}
 .ydot{aspect-ratio:1;border-radius:50%;background:rgba(90,106,99,.22);border:0;padding:0}
 .ydot.past{background:rgba(90,106,99,.45)}
 .ydot.done{background:var(--emerald)}
@@ -1800,10 +1809,55 @@ function renderDots(){
     if(d<new Date(now.getFullYear(),now.getMonth(),now.getDate()))cls+=' past';
     if(ticked){cls+=(state.moodByDay[k]==='rain'||state.moodByDay[k]==='evening'||state.feelByDay[k]==='amazing'||state.feelByDay[k]==='great')?' gold':' done';doneCount++}
     if(k===todayKey())cls+=' today';
-    cells+='<button type="button" class="'+cls+'" data-dot="'+k+'" aria-label="'+label+(ticked?', ticked':'')+'" title="'+label+'"></button>';
+    cells+='<button type="button" style="--i:'+i+'" class="'+cls+'" data-dot="'+k+'" aria-label="'+label+(ticked?', ticked':'')+'" title="'+label+'"></button>';
   }
-  return '<p class="eyebrow">Year in dots</p><h1>2027, one dot at a time.</h1><section class="glass"><div class="big">'+doneCount+' <span style="font-size:1.2rem">days ticked</span></div><p class="muted">A dot turns green when you tick a task or habit, write your diary, or save a box that day. Gold is for rainy and evening days you still showed up.</p><div class="dots">'+cells+'</div><div class="legend"><span><i style="background:var(--emerald)"></i>Ticked</span><span><i style="background:var(--gold)"></i>Rain / evening tick</span><span><i style="background:rgba(90,106,99,.45)"></i>Past</span><span><i style="background:rgba(90,106,99,.22)"></i>Coming</span></div><p class="small muted" id="dotInfo">Tap any dot to see its date.</p></section>';
+  var jan1=new Date(2027,0,1),elapsed=Math.max(0,Math.min(365,Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-jan1)/86400000)+1)),pct=Math.round(elapsed/365*100);
+  return '<p class="eyebrow">Year in dots</p><h1>2027, one dot at a time.</h1><section class="glass"><div class="big">'+doneCount+' <span style="font-size:1.2rem">days ticked</span></div><p class="muted">A dot turns green when you tick a task or habit, write your diary, or save a box that day. Gold is for rainy and evening days you still showed up. <strong>'+elapsed+' of 365 days · '+pct+'% of the year</strong> '+(elapsed>=365?'— 🎉 Happy New Year!':'')+'</p><div class="dotswrap"><img class="dotswm" data-logo alt="" aria-hidden="true"><div class="dots">'+cells+'</div></div><div class="legend"><span><i style="background:var(--emerald)"></i>Ticked</span><span><i style="background:var(--gold)"></i>Rain / evening tick</span><span><i style="background:rgba(90,106,99,.45)"></i>Past</span><span><i style="background:rgba(90,106,99,.22)"></i>Coming</span></div><p class="small muted" id="dotInfo">Tap any dot to see its date.</p><h2 style="margin-top:1.2rem">Year at a glance</h2><p class="muted">Apne phone ya desktop ke liye wallpaper — roz ek dot bharta hai, beech me WealthyTrees ka tree hamesha dikhta hai.</p><div class="wallrow"><button type="button" class="btn btn-gold" data-wallpaper="phone">📱 Phone wallpaper</button><button type="button" class="btn btn-green" data-wallpaper="desktop">🖥️ Desktop wallpaper</button></div><p class="small muted">Wallpaper aaj ke din tak bhara hua download hoga — naya din, naya dot dekhne ke liye kabhi bhi phir download kar lo.</p></section>';
 }
+
+function downloadWallpaper(kind){
+  var phone=kind==='phone',W=phone?1080:1920,H=phone?1920:1080;
+  var now=new Date(),jan1=new Date(2027,0,1);
+  var elapsed=Math.max(0,Math.min(365,Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-jan1)/86400000)+1));
+  var pct=Math.round(elapsed/365*100);
+  var c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');
+  var g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#123F2E');g.addColorStop(.55,'#0B2E22');g.addColorStop(1,'#071F17');
+  x.fillStyle=g;x.fillRect(0,0,W,H);
+  var img=new Image();
+  img.onload=function(){
+    // gold ring + progress arc centre
+    var cx=W/2,cy=phone?H*.52:H*.54,R=phone?430:400;
+    x.beginPath();x.arc(cx,cy,R,0,Math.PI*2);x.strokeStyle='rgba(201,162,39,.35)';x.lineWidth=6;x.stroke();
+    x.beginPath();x.arc(cx,cy,R,-Math.PI/2,-Math.PI/2+Math.PI*2*(elapsed/365));x.strokeStyle='#C9A227';x.lineWidth=10;x.lineCap='round';x.stroke();
+    // tree watermark centre — always visible
+    var ts=phone?760:720;x.globalAlpha=.30;x.drawImage(img,cx-ts/2,cy-ts/2,ts,ts);x.globalAlpha=1;
+    // dots grid
+    var cols=phone?15:25,rows=Math.ceil(365/cols);
+    var gw=phone?820:1180,gh=phone?1060:600,gx=cx-gw/2,gy=cy-gh/2;
+    var stepX=gw/(cols-1),stepY=gh/(rows-1),r=phone?13:12;
+    for(var i=0;i<365;i++){
+      var col=i%cols,row=Math.floor(i/cols);
+      x.beginPath();x.arc(gx+col*stepX,gy+row*stepY,r,0,Math.PI*2);
+      x.fillStyle=i<elapsed?'rgba(62,207,142,.88)':'rgba(251,246,234,.20)';x.fill();
+      if(i===elapsed-1){x.beginPath();x.arc(gx+col*stepX,gy+row*stepY,r+7,0,Math.PI*2);x.strokeStyle='#F3DC96';x.lineWidth=4;x.stroke()}
+    }
+    // text
+    x.textAlign='center';x.fillStyle='#F3DC96';
+    x.font='700 '+(phone?44:40)+'px Georgia,serif';x.fillText('YEAR AT A GLANCE',cx,phone?190:120);
+    x.fillStyle='#FBF6EA';x.font='700 '+(phone?92:84)+'px Georgia,serif';
+    x.fillText(elapsed>=365?'Happy New Year!':'2027 · One dot at a time',cx,phone?300:215);
+    x.font='700 '+(phone?64:56)+'px Georgia,serif';x.fillStyle='#F3DC96';
+    x.fillText(pct+'% of the year · Day '+elapsed+' of 365',cx,phone?H-300:H-170);
+    // brand bottom: tree + site
+    var bs=phone?120:100;x.drawImage(img,cx-bs/2,(phone?H-260:H-145),bs,bs);
+    x.fillStyle='#FBF6EA';x.font='700 '+(phone?46:42)+'px Georgia,serif';
+    x.fillText('wealthytrees.online',cx,phone?H-80:H-55);
+    var a=document.createElement('a');a.download='wealthytrees-year-at-a-glance-'+kind+'-2027.png';a.href=c.toDataURL('image/png');a.click();
+    toast('Wallpaper download ho gaya 🌳');
+  };
+  img.src=window.__WT_LOGO__||'assets/logo.svg';
+}
+window.downloadWallpaper=downloadWallpaper;
 function renderSettings(){
   var theme=document.documentElement.dataset.theme||'paper';
   return '<p class="eyebrow">Settings</p><h1>Make it yours.</h1><div class="grid2"><section class="glass"><h3>You</h3><form data-form="profile"><label>Your name</label><input class="field" name="name" value="'+esc(profile.name||'')+'" placeholder="Your name"><label>Your word for 2027</label><input class="field" name="word" value="'+esc(state.word||'')+'" placeholder="e.g. Steady"><button class="btn btn-gold" type="submit">Save</button></form><h3 style="margin-top:1.4rem">Theme</h3><span class="theme-switch" role="group" aria-label="Theme">'+['light','dark','paper'].map(function(t){return '<button type="button" data-theme-set="'+t+'" aria-pressed="'+(theme===t)+'">'+t[0].toUpperCase()+t.slice(1)+'</button>'}).join('')+'</span><p class="small muted">Mood is automatic — subah, dopahar, shaam, raat, baarish. No preference needed.</p></section>'+
@@ -1964,7 +2018,7 @@ var FAQ={
  calendar:[['What do the gold dots mean?','Khaas days — important dates of 2027 marked for you. Sundays are red.'],['Can I write on a date?','Yes — tap any date and add your note. It stays saved on that date.'],['Why does the month tear off?','When a month ends, the desk calendar tears it away automatically — just like a real desk calendar.']],
  diary:[['How do I write my page?','Type on the page, or tap Ask Sprout and speak. It saves automatically; Save entry locks it in firmly.'],['How do sticky notes work?','Pin a reminder below the diary — it sticks on the right side of that day\u2019s page and stays saved with that day.'],['How do I see old pages?','Use Previous day / Next day to flip, Today\u2019s page to jump back, or open Previous pages below.']],
  trip:[['How does distance come automatically?','Write From and To — distance and the map update on their own. You can type your own distance too.'],['What does Plan my trip make?','A full document: strategy, cost breakdown, stoppages, day-wise schedule, packing and ticket reminders.'],['Are the prices real?','They are clear estimates from your own rates (mileage, hotel, food). Always check the real price while booking.']],
- dots:[['What is Year in dots?','All 365 days of 2027 as dots. A day you tick, write, save or record mood turns green; a Great or Amazing day turns gold.'],['What happens when I tap a dot?','It shows that date, so you can see your year filling up day by day.']],
+ dots:[['What is Year in dots?','All 365 days of 2027 as dots. A day you tick, write, save or record mood turns green; a Great or Amazing day turns gold.'],['What happens when I tap a dot?','It shows that date, so you can see your year filling up day by day.'],['What is Year at a glance wallpaper?','Phone (1080×1920) ya desktop (1920×1080) wallpaper — saal ke dots, beech me WealthyTrees tree watermark, kitna percent saal beet gaya. Download aaj tak bhara hota hai; roz naya dekhna ho to phir download kar lo.']],
  settings:[['How do I install the planner app?','Tap Install planner app here in Settings. On iPhone: Share → Add to Home Screen.'],['How do notifications work?','Allow notifications here, then send yourself a test. Reminders come only for what you set.'],['Where is my data?','Everything stays on this device only. Nothing is sent to any server. Download a backup from Your data any time.']]
 };
 function faqHtml(p){var f=FAQ[p];if(!f)return '';return '<details class="faqbox"><summary>❓ FAQs — how to use this page</summary>'+f.map(function(q){return '<details><summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p></details>'}).join('')+'</details>'}
@@ -2005,7 +2059,7 @@ document.addEventListener('click',function(e){if(e.target.closest('[data-desk-di
 document.addEventListener('click',function(e){if(e.target.closest('[data-drawer-open]'))document.body.classList.add('drawer-open');if(e.target.closest('[data-drawer-close]'))document.body.classList.remove('drawer-open')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.body.classList.remove('drawer-open')});
 document.addEventListener('click',function(e){
-  var el=e.target.closest('[data-goto],[data-feel],[data-dp-tick],[data-dp-del],[data-dp-edit],[data-todo-tick],[data-todo-del],[data-todo-edit],[data-habit-tick],[data-habit-del],[data-habit-edit],[data-goal-plus],[data-goal-minus],[data-goal-edit],[data-goal-del],[data-cal],[data-day],[data-plan-del],[data-diary-save],[data-diary-del],[data-diary-nav],[data-diary-today],[data-diary-open],[data-sticky-del],[data-dot],[data-theme-set],[data-export],[data-reset-app]');
+  var el=e.target.closest('[data-goto],[data-feel],[data-dp-tick],[data-dp-del],[data-dp-edit],[data-todo-tick],[data-todo-del],[data-todo-edit],[data-habit-tick],[data-habit-del],[data-habit-edit],[data-goal-plus],[data-goal-minus],[data-goal-edit],[data-goal-del],[data-cal],[data-day],[data-plan-del],[data-diary-save],[data-diary-del],[data-diary-nav],[data-diary-today],[data-diary-open],[data-sticky-del],[data-dot],[data-wallpaper],[data-theme-set],[data-export],[data-reset-app]');
   if(!el)return;
   var d=el.dataset;
   if(d.goto){goto(d.goto);return}
@@ -2038,6 +2092,7 @@ document.addEventListener('click',function(e){
   if(el.hasAttribute('data-diary-save')){var diary=load(DIARY_KEY,{});var txt=document.getElementById('diaryText').value.trim();if(txt)diary[diaryCursor]=txt;else delete diary[diaryCursor];save(DIARY_KEY,diary);render();toast('📔 Diary entry saved.');return}
   if(d.diaryDel){var diary2=load(DIARY_KEY,{});delete diary2[d.diaryDel];save(DIARY_KEY,diary2);render();return}
   if(d.stickyDel!=null&&el.hasAttribute('data-sticky-del')){var st=load(STICKY_KEY,[]);st.splice(Number(d.stickyDel),1);save(STICKY_KEY,st);render();return}
+  if(d.wallpaper){downloadWallpaper(d.wallpaper);return}
   if(d.dot){var info=document.getElementById('dotInfo');if(info)info.textContent=new Date(d.dot+'T00:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+(state.plans[d.dot]?' — '+state.plans[d.dot]:'');return}
   if(d.themeSet){document.documentElement.dataset.theme=d.themeSet;save(THEME_KEY,d.themeSet);try{localStorage.setItem(THEME_KEY,d.themeSet)}catch(e){}render();return}
   if(el.hasAttribute('data-export')){var blob=new Blob([JSON.stringify({profile:profile,app:state,diary:load(DIARY_KEY,{}),sticky:load(STICKY_KEY,[]),money:moneyState()},null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='sprout-planner-backup.json';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);return}
