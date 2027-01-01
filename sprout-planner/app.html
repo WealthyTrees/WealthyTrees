@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>My Planner by WealthyTrees — your 2027, one day at a time</title>
+<title>My Planner by WealthyTrees</title>
 <meta name="description" content="My Planner by WealthyTrees: today, health, finances, vision, calendar, diary, trip planner and your year in dots. Saved on your device only. Education only, no tips.">
 <meta name="theme-color" content="#0F3D2E">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -929,7 +929,7 @@ html[data-theme="dark"] .yearbadge{color:#0B2E22}
 html[data-theme="dark"] .brandsub{color:#F3DC96}
 .menu{align-items:stretch}
 .menu button{width:100%;justify-content:flex-start}
-.sidefoot{text-align:center}
+.sidefoot{text-align:center;font-size:.68rem;opacity:.75;line-height:1.45}
 /* Vision guide panel */
 .visionguide{margin-top:1rem;border:1.5px solid rgba(201,162,39,.6);border-radius:20px;padding:1rem 1.1rem;background:linear-gradient(160deg,rgba(243,220,150,.22),rgba(62,207,142,.14))}
 .visionguide[hidden]{display:none}
@@ -1076,12 +1076,12 @@ html[data-theme="dark"] .diary-sproutrow .dp-micstatus{color:#D8E8DC}
 @page{size:A4 portrait;margin:8mm}
 @media print{
   html,body{background:#fff!important;margin:0!important;padding:0!important;width:auto!important;height:auto!important;min-height:0!important;overflow:visible!important}
-  body>*:not(#printSheet){display:none!important}
+  body>*:not(#printSheet){display:none!important}dialog,#sproutFab,#sproutPanel,.bottomnav,.pillnav,#toast{display:none!important}
   #printSheet{display:flex!important;flex-direction:column;position:static!important;width:100%!important;height:280mm!important;max-height:280mm!important;margin:0!important;color:#0F3D2E;font-family:Inter,Arial,sans-serif;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;page-break-inside:avoid;break-inside:avoid;page-break-after:avoid}
   #printSheet *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
 }
 #sproutPanel .sp-msgs{min-height:0}
-#printSheet{display:none}
+@media screen{#printSheet{display:none!important}}
 .brandfoot{display:flex;align-items:center;justify-content:center;gap:.5rem;margin:1.6rem auto .4rem;padding-top:.9rem;border-top:1.5px solid rgba(201,162,39,.45);color:#7A6A3A;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .brandfoot img{width:26px;height:26px}
 html[data-theme="dark"] .brandfoot{color:#E8C96A}
@@ -1151,7 +1151,7 @@ html[data-theme="dark"] .trip-subnav button.on{background:linear-gradient(150deg
 .cb-boxes button.done{background:linear-gradient(150deg,#E0B04F,#C9A227);color:#0B2E22;border-color:#E9C767}
 .cb-boxes button.next{outline:2px solid #3ECF8E;outline-offset:1px}
 .installcard .btn,.notifcard .btn{min-height:48px}
-.brandtag{font-size:.78rem;font-weight:700;opacity:.75;margin:.15rem 0 .6rem}
+
 @media(max-width:640px){.trip-subnav{top:.4rem}.challenge-banner{padding:1rem}}
 </style>
 </head>
@@ -1161,9 +1161,9 @@ html[data-theme="dark"] .trip-subnav button.on{background:linear-gradient(150deg
   <div class="scrim" data-drawer-close></div>
   <aside class="side" id="sidePanel" aria-label="Planner menu">
     <button type="button" class="drawerclose" data-drawer-close aria-label="Close menu">✕</button>
-    <div class="brand2027"><img src="assets/logo.svg" alt="WealthyTrees logo"><span class="yearbadge">2027</span></div><div class="brandsub" id="brandName">My Planner</div><p class="brandtag">by WealthyTrees · 2027, one day at a time 🌱</p><button type="button" class="btn btn-gold" data-install-app style="width:100%;margin-bottom:.7rem">📲 Install planner app</button>
+    <div class="brand2027"><img src="assets/logo.svg" alt="WealthyTrees logo"><span class="yearbadge">2027</span></div><div class="brandsub" id="brandName">My Planner</div>
     <nav class="menu" id="sideMenu" aria-label="Planner sections"></nav>
-    <p class="sidefoot">🌱 Saved on this device only.<br>Education only. No tips.<br>Not SEBI-registered.</p>
+    <p class="sidefoot">Data saved on this device only · Education only</p>
   </aside>
   <main id="main"></main>
 </div>
@@ -1579,7 +1579,7 @@ function renderFinances(){
 /* ---- match round: Vision board ---- */
 
 function plannerName(){var n=(profile.name||'').trim();return n?n+"'s Planner":'My Planner'}
-function updateBrand(){var t=plannerName();var a=document.getElementById('brandName');if(a)a.textContent=t;var b=document.getElementById('topBrandName');if(b)b.textContent=t;document.title=t+' — your 2027, one day at a time'}
+function updateBrand(){var t=plannerName();var a=document.getElementById('brandName');if(a)a.textContent=t;var b=document.getElementById('topBrandName');if(b)b.textContent=t;document.title=t}
 var VISION_STEPS=["Apna pasandeeda AI kholo — Gemini, ChatGPT, Claude, ya koi bhi AI jo image bana sakta ho.","Neeche wala poora prompt copy karke paste karo aur bhej do. Kuch aur likhne ki zaroorat nahi.","AI khud tumse sawal puchega — ek-ek karke. Sach-sach, chhote jawab do; Hinglish bhi chalega.","Sawal khatm hote hi AI khud tumhara vision board image bana dega.","Pasand na aaye to bolo: \u201cThoda aur bright karo\u201d ya \u201cMera naam bada likho\u201d — wahi image sudhar jayegi.","Image download karo (image par tap \u2192 download/save).","Yahan wapas aakar Upload vision board dabao aur wahi image chuno. Ho gaya \u2728"];
 var VISION_PROMPT="Tum mere personal vision board designer ho. Mujhe 2027 ke liye ek vision board image banana hai, lekin pehle tum mujhse sawal puchoge — main khud kuch nahi likhunga.\n\nRULES:\n1. Ek baar me sirf EK sawal pucho. Jawab milne ke baad agla sawal.\n2. Kul 8-10 sawal pucho, is order me:\n   - Mera naam aur meri umar / main kya karta hoon (student, job, business)\n   - 2027 me mera sabse bada sapna kya hai\n   - Paisa / career me 2027 ke end tak kahan pahunchna hai (koi number ho to wo bhi)\n   - Health / body ke liye mera goal\n   - Padhai / skill me kya seekhna hai\n   - Family / doston ke liye kya karna hai\n   - Koi jagah jahan ghumne jana hai\n   - Ek aadat jo shuru karni hai aur ek jo chhodni hai\n   - Mera 2027 ka ek shabd (word of the year) — agar na socha ho to mere jawabon se 3 options do, main ek chununga\n   - Board ka style: shaant aur premium, ya rang-biranga aur energetic?\n3. Sawal aasan Hinglish-English mix me pucho, jaise dost baat karta hai. Lambe lecture mat do.\n4. Agar mera jawab chhota ho to ek chhota follow-up puch sakte ho, phir aage badho.\n5. Saare sawal khatm hone par, bina aur kuch puche, KHUD image generation se mera vision board banao. Agar tum image nahi bana sakte, to saaf bolo ki image banane wala AI use karna hoga, aur mere jawabon ka ek chhota summary de do taaki main wahan paste kar sakun.\n\nIMAGE KAISE HO:\n- Ek hi image, portrait (4:5) — phone par dekhne ke liye perfect.\n- Upar bada title: \"MY 2027\" aur uske neeche mera naam + mera word of the year.\n- Mere har sapne ke liye ek saaf photo-style scene / illustration, collage ki tarah sundar grid me — jaise premium magazine ka page.\n- Har scene ke neeche 2-4 shabdon ka chhota caption (mere hi shabdon se).\n- Rang: garam cream background, gehra hara (dark green) aur sona (gold) accents — premium, shaant, saaf. Koi bheed-bhad nahi, har cheez ko saans lene ki jagah do.\n- Neeche ek chhoti line: \"One day at a time.\"\n- Text bilkul saaf aur sahi spelling me ho. Agar koi shabd galat likha jaye to khud theek karke dobara banao.\n- Koi logo, watermark ya brand naam mat lagao. Ye sirf mera personal board hai.\n- Koi paisa kamane ka vaada, stock tip ya guarantee wali baat image me mat likho — ye sirf mere sapne aur goals hain.\n\nImage banane ke baad sirf itna bolo: \"Tumhara vision board taiyaar hai ✨ Download karke apne planner ke Vision board section me Upload kar do.\"\nUske baad agar main kuch badalne ko kahun to wahi image sudhaar kar do.";
 function renderVision(){
@@ -2528,7 +2528,7 @@ document.addEventListener('click',function(e){
 });
 /* ---- Print: full A4 page, same layout as digital, ruled for handwriting ---- */
 function printSheetEl(){var sh=document.getElementById('printSheet');if(!sh){sh=document.createElement('div');sh.id='printSheet';document.body.appendChild(sh)}return sh}
-function printCSS(){return '<style>'+
+function printCSS(){return '<style>@media print{'+
  '#printSheet{width:100%;height:280mm;margin:0;display:flex;flex-direction:column;color:#0F3D2E;background:linear-gradient(180deg,#FFFDF6,#FBF6EA);border:2.5px solid #C9A227;border-radius:18px;padding:7mm 8mm 5mm;box-sizing:border-box}'+
  '#printSheet .ph{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;border-bottom:3px double #C9A227;padding-bottom:9px;margin-bottom:11px}'+
  '#printSheet .ptitle{display:flex;align-items:center;gap:12px}'+
@@ -2549,8 +2549,7 @@ function printCSS(){return '<style>'+
  '#printSheet .pf img{width:30px;height:30px}'+
  '#printSheet .pf .right{margin-left:auto;font-family:"Playfair Display",Georgia,serif;font-style:italic;letter-spacing:0;color:#8A6D14;font-size:14px}'+
  '#printSheet .diarywrite{flex:1;background:repeating-linear-gradient(180deg,transparent 0 33px,rgba(21,155,107,.32) 33px 34px)}'+
- '#printSheet .diarywrite p{font-size:17px;line-height:34px}'+
- '</style>'}
+ '#printSheet .diarywrite p{font-size:17px;line-height:34px}'+'}'+'</style>'}
 function printHead(title,sub,dateLine,small){return '<div class="ph"><div class="ptitle"><img src="assets/logo.svg" alt="WealthyTrees"><h1>'+title+'<small>'+sub+'</small></h1></div><div class="pdate">'+dateLine+(small?'<small>'+small+'</small>':'')+'</div></div>'}
 function printFoot(right){return '<div class="pf"><img src="assets/logo.svg" alt="WealthyTrees"><span>wealthytrees.online</span><span class="right">'+right+'</span></div>'}
 function sproutPrintOpen(inner,title){
@@ -2582,7 +2581,7 @@ function sproutPrintPlanner(){
     '<div class="pbox"><h2>Reminder for the day</h2>'+list(d.reminders)+'</div>'+
     '<div class="pbox"><h2>I\'m grateful for</h2>'+text(d.grateful)+'</div>'+
     '<div class="pbox gold"><h2>Notes</h2>'+text(d.notes)+'</div>'+
-    '</div>'+printFoot('One day at a time 🌱'),'My Daily Planner — WealthyTrees');
+    '</div>'+printFoot('WealthyTrees'),'My Daily Planner — WealthyTrees');
 }
 function sproutPrintDiary(){
   var diary=load(DIARY_KEY,{}),dk=diaryCursor||todayKey(),dt=new Date(dk+'T00:00:00');
