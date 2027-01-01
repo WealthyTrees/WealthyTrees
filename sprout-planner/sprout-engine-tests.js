@@ -52,7 +52,7 @@ const T=[
  ['Thank god for aaj ka din','daily','grateful','Aaj'],
  ['Kal subah gym jana hai','daily','schedule','Kal'],
  ['4 baje meeting hai','daily','schedule','4'],
- ['Mujhe lagta hai aaj mann shaant hai','daily','notes',''],
+ ['Mujhe lagta hai aaj mann shaant hai','emotion','good',''],
  // ambiguous -> clarify, never notes dump
  ['Likh do naya khayal','clarify','which-box',''],
  ['Daal do ye wala','clarify','which-box',''],
@@ -182,14 +182,60 @@ const T=[
  ['Journal mein likh do subah walk ki','diary','','Walk'],
  ['Diary me aaj ki baat likho mehnat rang layegi','diary','','Mehnat'],
  ['Notes mein likh do kal market band hai','daily','notes','Market'],
- ['Reminder of the day mein mummy ko call karna','daily','reminders','Mummy']
+ ['Reminder of the day mein mummy ko call karna','daily','reminders','Mummy'],
+ // multi-item point-wise (real-phone test 1 Jan)
+ ['10:00 baje ek meeting hai phir 4:00 baje meeting hai phir namak bhi dena hai jaakar','multi',3,''],
+ ['Schedule list mein 10 baje meeting, phir 4 baje meeting, phir namak dena hai','multi',3,''],
+ ['Ek meeting 4:00 bhi hai ek meeting do jagah aur hai mobile bhi theek hone dena hai','multi',3,''],
+ ['Schedule mein gym jana hai, bank jana hai, market jana hai','multi',3,''],
+ ['Reminder mein dawai leni hai, phir mummy ko call karna hai','multi',2,''],
+ ['Priority task mein fees bharni hai phir form bharna hai','multi',2,''],
+ ['5 baje chai peeni hai, 6 baje walk jana hai','multi',2,''],
+ ['Kal subah uthna hai phir padhai karni hai uske baad gym jana hai','multi',3,''],
+ // gratitude emotion
+ ['भगवान ke liye मैं bahut शुकृता हूं','daily','grateful','Bhagwan'],
+ ['Bhagwan ka shukriya ada hoon','daily','grateful','Bhagwan'],
+ ['Main bahut shukrata hoon maa ke liye','daily','grateful','Maa'],
+ ['Allah ka shukr hai aaj ka din achha gaya','daily','grateful',''],
+ ['Upar wale ki kripa hai sab theek hai','daily','grateful',''],
+ ['Dil se dhanyavaad dost ki madad ke liye','daily','grateful',''],
+ ['I am so grateful for my family','daily','grateful','Family'],
+ ['Shukriya Sprout','thanks','',''],
+ // emotions / hypothetical
+ ['Aaj bahut khush hoon doston ke saath time bitaya','emotion','great',''],
+ ['Dil khush ho gaya aaj','emotion','great',''],
+ ['Aaj bahut pareshan hoon kaam ka tension hai','emotion','low',''],
+ ['Mann udaas hai aaj kuch achha nahi lag raha','emotion','low',''],
+ ['Bahut thak gaya hoon aaj','emotion','low',''],
+ ['Chinta ho rahi hai kal ke exam ki','emotion','low',''],
+ ['Mann shaant hai aaj sukoon mila','emotion','good',''],
+ ['Mera sapna hai apna chhota sa ghar','visionNote','','Ghar'],
+ ['Kaash main roz subah jaldi uth pau','visionNote','',''],
+ ['Agar kal baarish hui to ghar par padhai karunga','daily','notes',''],
+ ['Maan lo kal chhutti mil gayi to ghumne jayenge','daily','notes',''],
+ ['Mann kar raha hai ek cup chai peene ka','daily','schedule','Chai'],
+ ['रिमाइंड मी ka having ek cup ka chai at 5:00 p.m','daily','reminders','Chai'],
+ ['Is to teach my sister','daily','schedule','Teach'],
+ // focus timer
+ ['5 minute ka timer lagao','timer',5,''],
+ ['Das minute ka focus timer lagao','timer',10,''],
+ ['25 minute focus karo','timer',25,''],
+ ['Timer lagao 15 minute ka','timer',15,''],
+ ['Ek ghante ka focus timer','timer',60,''],
+ ['90 second ka timer lagao','timer',1.5,''],
+ ['Pomodoro timer shuru karo','timer',25,''],
+ ['Focus timer 20 minute fullscreen','timer',20,''],
+ ['Timer band karo','timerCancel','',''],
+ ['Timer pause karo','timerPause','',''],
+ ['Timer resume karo','timerResume','',''],
+ ['Vision board me naya word likho focus','visionNote','word','Focus'],
 ];
 let pass=0,fail=[];
 for(const [phrase,expAction,expField,expText] of T){
   const r=sproutParse(phrase,ctx);
   let ok=r.action===expAction;
   if(ok&&expField!==''&&expField!=null){
-    const vals=[r.target,r.page,r.theme,r.feel,r.type,r.category,r.title,r.reason,r.glasses,r.hours,r.steps,r.goal,r.amount,r.percent,r.offset,r.kind,r.items?r.items.length:null];
+    const vals=[r.target,r.page,r.theme,r.feel,r.type,r.category,r.title,r.reason,r.glasses,r.hours,r.steps,r.goal,r.amount,r.percent,r.offset,r.kind,r.minutes,r.items?r.items.length:null];
     ok=vals.some(v=>String(v)===String(expField));
   }
   if(ok&&expText){ok=String(r.text||r.label||r.category||'').toLowerCase().includes(expText.toLowerCase())}

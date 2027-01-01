@@ -89,3 +89,14 @@ planner never depends on it. Local engine alone must always work.
 mis-hearings, Devanagari, health, money, goals, mood, navigation, delete,
 multi-box, ambiguous→clarify). All must pass before any engine change ships:
 `node sprout-engine-tests.js` (point the require at the extracted engine).
+
+
+## Update — 1 Jan real-phone test training
+- **Multi-item dictation splits point-wise:** "10 baje meeting, phir 4 baje meeting, phir namak dena" becomes three separate Schedule items. Named box applies to all items; each segment keeps its own time. Clause splitting also works without commas when each clause has a time/action ("Ek meeting 4 baje hai ek meeting do jagah hai mobile theek hone dena hai").
+- **Gratitude emotion routes itself:** "Bhagwan ka shukriya ada hoon", "main bahut shukrata hoon maa ke liye", "Allah ka shukr hai" → I'm grateful for. Clarify-tap options remain only when truly ambiguous — never dump into Notes.
+- **Emotions:** khushi → mood great + grateful; udaasi/pareshani/chinta/thakan → mood low + diary journaling (words preserved); shaanti/sukoon → mood good + diary; sapna/kaash → vision board note; agar/maan lo hypothetical → Notes; mann/dil kar raha + action → Schedule.
+- **Focus timer:** any duration ("5 minute ka timer lagao", "das minute focus", "ek ghante ka timer", "90 second timer") starts an animated ring timer inside the Ask Sprout window; Fullscreen covers the whole planner (focus only) with pause/cancel; end chime + vibration + visual flash. "Timer band/pause/resume karo" understood.
+- **Ask Sprout look:** simple gold star + "Ask Sprout" floating pill, bottom side, premium like the main website. No mascot image. Window tall, not wide; phone-safe.
+- **Print your planner:** small button under My Daily Planner prints today's page cleanly (date, branding, all five boxes) for wall/desk.
+
+- **Timer end sounds (fun Indian packs, WebAudio synthesized, no files):** cycle bell ting-ting, car horn po-po, truck horn pooo-pooo, gentle chime, voice reminder (Hindi speech), or rotating surprise (default, cycles each time). Selectable in the timer box, preview on select, remembered.
