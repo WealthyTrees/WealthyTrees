@@ -847,8 +847,10 @@ html[data-theme="dark"] .menu button[aria-current="page"] .mic{background:linear
 /* Side panel: no visible scrollbar, centred nav + brand */
 .side{scrollbar-width:none;-ms-overflow-style:none;scrollbar-gutter:auto;padding-left:1rem;padding-right:1rem}
 .side::-webkit-scrollbar{display:none;width:0;height:0}
-.brand2027{justify-content:center;font-size:1.15rem;letter-spacing:.22em}
-.brand2027 img{width:38px;height:38px}
+.brand2027{justify-content:center}
+.brand2027 img{width:44px;height:44px}
+.yearbadge{display:inline-flex;align-items:center;justify-content:center;font-family:"Playfair Display",Georgia,serif;font-size:2.35rem;font-weight:800;letter-spacing:.05em;line-height:1;color:#8A6D14;background:linear-gradient(155deg,#FFF3CF,#F3DC96 55%,#E8C96A);border:2px solid var(--gold);border-radius:18px;padding:.38rem 1rem .48rem;box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 14px 28px -16px rgba(154,123,20,.75);font-variant-numeric:lining-nums tabular-nums}
+html[data-theme="dark"] .yearbadge{color:#0B2E22}
 .brandsub{text-align:center;letter-spacing:.02em;text-transform:none;font-family:"Playfair Display",Georgia,serif;font-size:1.32rem;font-weight:800;color:var(--green);line-height:1.15;margin:.35rem 0 1.15rem;overflow-wrap:anywhere}
 html[data-theme="dark"] .brandsub{color:#F3DC96}
 .menu{align-items:stretch}
@@ -860,7 +862,22 @@ html[data-theme="dark"] .brandsub{color:#F3DC96}
 .visionguide ol{margin:.4rem 0 1rem;padding-left:1.25rem}
 .visionguide li{margin:.32rem 0}
 .visionprompt{white-space:pre-wrap;overflow-wrap:anywhere;font-family:Inter,system-ui,sans-serif;font-size:.9rem;line-height:1.55;background:rgba(255,252,244,.88);color:#0E1F1A;border:1px solid rgba(201,162,39,.5);border-radius:16px;padding:1rem;max-height:340px;overflow:auto}
-@media(prefers-reduced-motion:reduce){.btn::before,.chip::before,.menu button::before{display:none}.chip:hover{padding-left:.95rem;padding-right:.95rem}}
+/* Vision board: big heading + choice window */
+.vision-eyebrow{font-size:.95rem;letter-spacing:.18em}
+.page>h1.vision-title{font-size:clamp(2.5rem,6vw,3.5rem);line-height:1.08;margin:.35rem 0 1.1rem}
+@media(max-width:919px){.page>h1.vision-title{font-size:2.35rem}.vision-eyebrow{font-size:.85rem}}
+.visionchoice{padding:1.4rem}
+.visionchoice h2{font-size:clamp(1.6rem,4vw,2.2rem);margin:.2rem 0 .5rem}
+.visionopts{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.1rem}
+@media(max-width:719px){.visionopts{grid-template-columns:1fr}}
+.visionopt{display:block;width:100%;text-align:left;cursor:pointer;border-radius:24px;border:2px solid rgba(201,162,39,.65);padding:1.3rem 1.3rem 1.4rem;background:linear-gradient(160deg,rgba(243,220,150,.30),rgba(62,207,142,.16));color:inherit;font:inherit;box-shadow:0 18px 34px -22px rgba(15,61,46,.55);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.visionopt:hover,.visionopt:focus-visible{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 24px 40px -22px rgba(15,61,46,.65);outline:none}
+.visionopt .vo-emoji{display:grid;place-items:center;width:56px;height:56px;border-radius:18px;font-size:1.7rem;background:linear-gradient(155deg,#FFF3CF,#F3DC96);border:1.5px solid rgba(201,162,39,.7);margin-bottom:.8rem}
+.visionopt b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:1.45rem;line-height:1.2;margin-bottom:.45rem}
+.visionopt span{font-size:1rem;line-height:1.55;opacity:.88}
+html[data-theme="dark"] .visionopt{background:linear-gradient(160deg,rgba(243,220,150,.22),rgba(62,207,142,.18));color:#FBF6EA}
+.visionempty{border:2px dashed rgba(201,162,39,.7);border-radius:28px;padding:2.2rem 1.4rem;text-align:center;font-size:1.05rem;margin-bottom:1rem}
+@media(prefers-reduced-motion:reduce){.btn::before,.chip::before,.menu button::before{display:none}.chip:hover{padding-left:.95rem;padding-right:.95rem}.visionopt{transition:none}.visionopt:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -869,7 +886,7 @@ html[data-theme="dark"] .brandsub{color:#F3DC96}
   <div class="scrim" data-drawer-close></div>
   <aside class="side" id="sidePanel" aria-label="Planner menu">
     <button type="button" class="drawerclose" data-drawer-close aria-label="Close menu">✕</button>
-    <div class="brand2027"><img src="assets/logo.svg" alt="WealthyTrees logo"><span>2027</span></div><div class="brandsub" id="brandName">My Planner</div>
+    <div class="brand2027"><img src="assets/logo.svg" alt="WealthyTrees logo"><span class="yearbadge">2027</span></div><div class="brandsub" id="brandName">My Planner</div>
     <nav class="menu" id="sideMenu" aria-label="Planner sections"></nav>
     <p class="sidefoot">🌱 Saved on this device only.<br>Education only. No tips.<br>Not SEBI-registered.</p>
   </aside>
@@ -900,7 +917,7 @@ state.health=state.health||{water:{},sleep:{},sleepGoal:8,steps:{},workouts:[]};
 state.health.water=state.health.water||{};state.health.sleep=state.health.sleep||{};state.health.steps=state.health.steps||{};state.health.workouts=state.health.workouts||[];state.health.sleepGoal=state.health.sleepGoal||8;state.health.stepsGoal=state.health.stepsGoal||10000;
 state.fin=state.fin||{jarGoal:10000,jarSaved:0,income:[],budget:{},nospend:{}};
 state.fin.income=state.fin.income||[];state.fin.budget=state.fin.budget||{};state.fin.nospend=state.fin.nospend||{};
-state.vision=state.vision||[];state.visionBoardImg=state.visionBoardImg||'';state.daily=state.daily||{};state.feelByDay=state.feelByDay||{};
+state.vision=state.vision||[];state.visionBoardImg=state.visionBoardImg||'';state.visionMode=state.visionMode||(state.visionBoardImg?'ai':(state.vision.length?'manual':''));state.daily=state.daily||{};state.feelByDay=state.feelByDay||{};
 var sceneCycle=null,sceneCycleTimer=null,workoutType='Walk',workoutDur=30;
 var page='today',calCursor=new Date(2027,0,1),selectedDay=todayKey(),weather=null;
 if(new Date().getFullYear()===2027)calCursor=new Date(new Date().getFullYear(),new Date().getMonth(),1);
@@ -1154,8 +1171,8 @@ function renderFinances(){
 
 function plannerName(){var n=(profile.name||'').trim();return n?n+"'s Planner":'My Planner'}
 function updateBrand(){var t=plannerName();var a=document.getElementById('brandName');if(a)a.textContent=t;var b=document.getElementById('topBrandName');if(b)b.textContent=t;document.title=t+' — your 2027, one day at a time'}
-var VISION_STEPS=["Gemini kholo — phone par Gemini app, ya browser me gemini.google.com.", "Neeche wala poora prompt copy karke paste karo aur bhej do. Kuch aur likhne ki zaroorat nahi.", "Gemini khud tumse sawal puchega — ek-ek karke. Sach-sach, chhote jawab do; Hinglish bhi chalega.", "Sawal khatm hote hi Gemini khud tumhara vision board image bana dega.", "Pasand na aaye to bolo: “Thoda aur bright karo” ya “Mera naam bada likho” — wahi image sudhar jayegi.", "Image download karo (image par tap → download/save).", "Yahan wapas aakar Upload vision board dabao aur wahi image chuno. Ho gaya ✨"];
-var VISION_PROMPT="Tum mere personal vision board designer ho. Mujhe 2027 ke liye ek vision board image banana hai, lekin pehle tum mujhse sawal puchoge — main khud kuch nahi likhunga.\n\nRULES:\n1. Ek baar me sirf EK sawal pucho. Jawab milne ke baad agla sawal.\n2. Kul 8-10 sawal pucho, is order me:\n   - Mera naam aur meri umar / main kya karta hoon (student, job, business)\n   - 2027 me mera sabse bada sapna kya hai\n   - Paisa / career me 2027 ke end tak kahan pahunchna hai (koi number ho to wo bhi)\n   - Health / body ke liye mera goal\n   - Padhai / skill me kya seekhna hai\n   - Family / doston ke liye kya karna hai\n   - Koi jagah jahan ghumne jana hai\n   - Ek aadat jo shuru karni hai aur ek jo chhodni hai\n   - Mera 2027 ka ek shabd (word of the year) — agar na socha ho to mere jawabon se 3 options do, main ek chununga\n   - Board ka style: shaant aur premium, ya rang-biranga aur energetic?\n3. Sawal aasan Hinglish-English mix me pucho, jaise dost baat karta hai. Lambe lecture mat do.\n4. Agar mera jawab chhota ho to ek chhota follow-up puch sakte ho, phir aage badho.\n5. Saare sawal khatm hone par, bina aur kuch puche, KHUD image generation se mera vision board banao.\n\nIMAGE KAISE HO:\n- Ek hi image, portrait (4:5) — phone par dekhne ke liye perfect.\n- Upar bada title: \"MY 2027\" aur uske neeche mera naam + mera word of the year.\n- Mere har sapne ke liye ek saaf photo-style scene / illustration, collage ki tarah sundar grid me — jaise premium magazine ka page.\n- Har scene ke neeche 2-4 shabdon ka chhota caption (mere hi shabdon se).\n- Rang: garam cream background, gehra hara (dark green) aur sona (gold) accents — premium, shaant, saaf. Koi bheed-bhad nahi, har cheez ko saans lene ki jagah do.\n- Neeche ek chhoti line: \"One day at a time.\"\n- Text bilkul saaf aur sahi spelling me ho. Agar koi shabd galat likha jaye to khud theek karke dobara banao.\n- Koi logo, watermark ya brand naam mat lagao. Ye sirf mera personal board hai.\n- Koi paisa kamane ka vaada, stock tip ya guarantee wali baat image me mat likho — ye sirf mere sapne aur goals hain.\n\nImage banane ke baad sirf itna bolo: \"Tumhara vision board taiyaar hai ✨ Download karke Sprout Planner ke Vision board section me Upload kar do.\"\nUske baad agar main kuch badalne ko kahun to wahi image sudhaar kar do.";
+var VISION_STEPS=["Apna pasandeeda AI kholo — Gemini, ChatGPT, Claude, ya koi bhi AI jo image bana sakta ho.","Neeche wala poora prompt copy karke paste karo aur bhej do. Kuch aur likhne ki zaroorat nahi.","AI khud tumse sawal puchega — ek-ek karke. Sach-sach, chhote jawab do; Hinglish bhi chalega.","Sawal khatm hote hi AI khud tumhara vision board image bana dega.","Pasand na aaye to bolo: \u201cThoda aur bright karo\u201d ya \u201cMera naam bada likho\u201d — wahi image sudhar jayegi.","Image download karo (image par tap \u2192 download/save).","Yahan wapas aakar Upload vision board dabao aur wahi image chuno. Ho gaya \u2728"];
+var VISION_PROMPT="Tum mere personal vision board designer ho. Mujhe 2027 ke liye ek vision board image banana hai, lekin pehle tum mujhse sawal puchoge — main khud kuch nahi likhunga.\n\nRULES:\n1. Ek baar me sirf EK sawal pucho. Jawab milne ke baad agla sawal.\n2. Kul 8-10 sawal pucho, is order me:\n   - Mera naam aur meri umar / main kya karta hoon (student, job, business)\n   - 2027 me mera sabse bada sapna kya hai\n   - Paisa / career me 2027 ke end tak kahan pahunchna hai (koi number ho to wo bhi)\n   - Health / body ke liye mera goal\n   - Padhai / skill me kya seekhna hai\n   - Family / doston ke liye kya karna hai\n   - Koi jagah jahan ghumne jana hai\n   - Ek aadat jo shuru karni hai aur ek jo chhodni hai\n   - Mera 2027 ka ek shabd (word of the year) — agar na socha ho to mere jawabon se 3 options do, main ek chununga\n   - Board ka style: shaant aur premium, ya rang-biranga aur energetic?\n3. Sawal aasan Hinglish-English mix me pucho, jaise dost baat karta hai. Lambe lecture mat do.\n4. Agar mera jawab chhota ho to ek chhota follow-up puch sakte ho, phir aage badho.\n5. Saare sawal khatm hone par, bina aur kuch puche, KHUD image generation se mera vision board banao. Agar tum image nahi bana sakte, to saaf bolo ki image banane wala AI use karna hoga, aur mere jawabon ka ek chhota summary de do taaki main wahan paste kar sakun.\n\nIMAGE KAISE HO:\n- Ek hi image, portrait (4:5) — phone par dekhne ke liye perfect.\n- Upar bada title: \"MY 2027\" aur uske neeche mera naam + mera word of the year.\n- Mere har sapne ke liye ek saaf photo-style scene / illustration, collage ki tarah sundar grid me — jaise premium magazine ka page.\n- Har scene ke neeche 2-4 shabdon ka chhota caption (mere hi shabdon se).\n- Rang: garam cream background, gehra hara (dark green) aur sona (gold) accents — premium, shaant, saaf. Koi bheed-bhad nahi, har cheez ko saans lene ki jagah do.\n- Neeche ek chhoti line: \"One day at a time.\"\n- Text bilkul saaf aur sahi spelling me ho. Agar koi shabd galat likha jaye to khud theek karke dobara banao.\n- Koi logo, watermark ya brand naam mat lagao. Ye sirf mera personal board hai.\n- Koi paisa kamane ka vaada, stock tip ya guarantee wali baat image me mat likho — ye sirf mere sapne aur goals hain.\n\nImage banane ke baad sirf itna bolo: \"Tumhara vision board taiyaar hai ✨ Download karke apne planner ke Vision board section me Upload kar do.\"\nUske baad agar main kuch badalne ko kahun to wahi image sudhaar kar do.";
 function renderVision(){
   var cards=state.vision.map(function(v){
     var inner=v.type==='photo'?'<img src="'+v.img+'" alt=""><div class="vcap">'+esc(v.caption||'')+'</div>'
@@ -1164,9 +1181,22 @@ function renderVision(){
   }).join('');
   var boardImg=state.visionBoardImg?'<figure class="visionfull"><img src="'+state.visionBoardImg+'" alt="Your uploaded vision board"><figcaption><span>✨ Mera vision board</span><button type="button" class="btn btn-sm" data-vision-board-del>Remove board</button></figcaption></figure>':'';
   var guide='<div class="visionguide" id="visionGuide" hidden><h3>Vision board guide</h3><ol>'+VISION_STEPS.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ol><p><b>Copy-paste prompt</b> <span class="muted">(poora block copy karo)</span></p><pre class="visionprompt" id="visionPromptText">'+esc(VISION_PROMPT)+'</pre><button type="button" class="btn btn-green btn-sm" data-copy-prompt>📋 Copy prompt</button></div>';
-  return '<p class="eyebrow">📌 Vision board</p><h1>2027, aankhon ke saamne.</h1>'+
-  '<section class="glass" style="margin-bottom:1rem"><div class="chips"><label class="chip chip-gold" style="display:inline-flex;align-items:center">⬆️ Upload vision board<input type="file" accept="image/*" data-vision-board hidden></label><button type="button" class="chip" data-vision-guide aria-expanded="false" aria-controls="visionGuide">🧭 Vision board guide</button><label class="chip" style="display:inline-flex;align-items:center">📷 Add photo card<input type="file" accept="image/*" data-vision-photo hidden></label><button type="button" class="chip" data-vision-add="note">🗒️ Add note</button><button type="button" class="chip" data-vision-add="word">✨ Add word</button><button type="button" class="chip" data-vision-shuffle>🔀 Shuffle</button></div>'+guide+'</section>'+boardImg+
-  '<div class="visionboard" id="visionBoard">'+(cards||'<p class="muted" style="padding:1.2rem">Cards wala board khaali hai — photo ya note upar se add karo, ya poora vision board upload karo. 📌</p>')+'</div>';
+  var head='<p class="eyebrow vision-eyebrow">📌 Vision board</p><h1 class="vision-title">2027, aankhon ke saamne.</h1>';
+  var changeBtn='<button type="button" class="chip" data-vision-mode-change>🔄 Board ka tareeka badlo</button>';
+  if(!state.visionMode){
+    return head+'<section class="glass visionchoice"><p class="eyebrow">Ek chhota sa sawal</p><h2>Vision board kaise banana hai?</h2><p class="muted" style="font-size:1.02rem">Jo tareeka pasand ho, wahi chuno. Baad me kabhi bhi badal sakte ho — tumhara board aur cards safe rahenge.</p><div class="visionopts">'+
+    '<button type="button" class="visionopt" data-vision-mode="ai"><span class="vo-emoji">🤖</span><b>AI se banwana hai</b><span>Ek ready prompt milega jo Gemini, ChatGPT, Claude — kisi bhi AI me chalega. AI sawal puchega, board banayega, tum yahan upload kar doge.</span></button>'+
+    '<button type="button" class="visionopt" data-vision-mode="manual"><span class="vo-emoji">📌</span><b>Khud manual banana hai</b><span>Apni photo, note aur word cards khud lagao, ghumao, sajao — poora board tumhare haath me.</span></button>'+
+    '</div></section>';
+  }
+  if(state.visionMode==='ai'){
+    return head+
+    '<section class="glass" style="margin-bottom:1rem"><div class="chips"><label class="chip chip-gold" style="display:inline-flex;align-items:center">⬆️ Upload vision board<input type="file" accept="image/*" data-vision-board hidden></label><button type="button" class="chip" data-vision-guide aria-expanded="false" aria-controls="visionGuide">🧭 Vision board guide</button>'+changeBtn+'</div>'+guide+'</section>'+
+    (boardImg||'<div class="visionempty">🤖<br><b>AI wala board yahan aayega.</b><br><span class="muted">Guide kholo, prompt copy karo, kisi bhi AI se board banwao, phir upar se upload kar do.</span></div>');
+  }
+  return head+
+  '<section class="glass" style="margin-bottom:1rem"><div class="chips"><label class="chip" style="display:inline-flex;align-items:center">📷 Add photo card<input type="file" accept="image/*" data-vision-photo hidden></label><button type="button" class="chip" data-vision-add="note">🗒️ Add note</button><button type="button" class="chip" data-vision-add="word">✨ Add word</button><button type="button" class="chip" data-vision-shuffle>🔀 Shuffle</button>'+changeBtn+'</div></section>'+
+  '<div class="visionboard" id="visionBoard">'+(cards||'<p class="muted" style="padding:1.2rem;font-size:1.02rem">Cards wala board khaali hai — photo, note ya word upar se add karo. 📌</p>')+'</div>';
 }
 function visionMaxZ(){return state.vision.reduce(function(s,v){return Math.max(s,v.z||1)},1)}
 function addVisionCard(type,extra){
@@ -1224,7 +1254,7 @@ document.addEventListener('click',function(e){
   if(d.dot){var info=document.getElementById('dotInfo');if(info)info.textContent=new Date(d.dot+'T00:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+(state.plans[d.dot]?' — '+state.plans[d.dot]:'');return}
   if(d.themeSet){document.documentElement.dataset.theme=d.themeSet;save(THEME_KEY,d.themeSet);try{localStorage.setItem(THEME_KEY,d.themeSet)}catch(e){}render();return}
   if(el.hasAttribute('data-export')){var blob=new Blob([JSON.stringify({profile:profile,app:state,diary:load(DIARY_KEY,{}),sticky:load(STICKY_KEY,[]),money:moneyState()},null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='sprout-planner-backup.json';a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);return}
-  if(el.hasAttribute('data-reset-app')){if(confirm('Reset premium app data on this device?')){state={setupDone:false,word:'',goals:[],habits:[],todos:{},plans:{},points:0,moodByDay:{},celebrated:{},health:{water:{},sleep:{},sleepGoal:8,steps:{},stepsGoal:10000,workouts:[]},fin:{jarGoal:10000,jarSaved:0,income:[],budget:{},nospend:{}},vision:[],visionBoardImg:'',daily:{},feelByDay:{}};persist();page='today';render();showSetup()}return}
+  if(el.hasAttribute('data-reset-app')){if(confirm('Reset premium app data on this device?')){state={setupDone:false,word:'',goals:[],habits:[],todos:{},plans:{},points:0,moodByDay:{},celebrated:{},health:{water:{},sleep:{},sleepGoal:8,steps:{},stepsGoal:10000,workouts:[]},fin:{jarGoal:10000,jarSaved:0,income:[],budget:{},nospend:{}},vision:[],visionBoardImg:'',visionMode:'',daily:{},feelByDay:{}};persist();page='today';render();showSetup()}return}
 });
 document.addEventListener('submit',function(e){
   var form=e.target.closest('[data-form]');if(!form)return;e.preventDefault();
@@ -1392,7 +1422,7 @@ document.addEventListener('click',function(e){
     if(t&&!t.done){var r2=td.getBoundingClientRect();setTimeout(function(){popPoints(r2.left+r2.width/2,r2.top,'+10')},60)}}
 },true);
 document.addEventListener('click',function(e){
-  var el=e.target.closest('[data-scene-cycle],[data-water-add],[data-water-undo],[data-sleep-goal],[data-steps],[data-steps-reset],[data-workout-type],[data-workout-dur],[data-workout-log],[data-workout-del],[data-jar-add],[data-jar-out],[data-income-del],[data-budget-spend],[data-budget-del],[data-nospend],[data-vision-board-del],[data-vision-guide],[data-copy-prompt],[data-vision-add],[data-vision-del],[data-vision-front],[data-vision-shuffle]');
+  var el=e.target.closest('[data-scene-cycle],[data-water-add],[data-water-undo],[data-sleep-goal],[data-steps],[data-steps-reset],[data-workout-type],[data-workout-dur],[data-workout-log],[data-workout-del],[data-jar-add],[data-jar-out],[data-income-del],[data-budget-spend],[data-budget-del],[data-nospend],[data-vision-board-del],[data-vision-guide],[data-copy-prompt],[data-vision-mode],[data-vision-mode-change],[data-vision-add],[data-vision-del],[data-vision-front],[data-vision-shuffle]');
   if(!el)return;
   var d=el.dataset,tk=todayKey(),H=state.health,F=state.fin;
   if(el.hasAttribute('data-scene-cycle')){
@@ -1418,8 +1448,10 @@ document.addEventListener('click',function(e){
   if(d.budgetDel){e.stopPropagation();delete F.budget[d.budgetDel];persist();render();return}
   if(d.budgetSpend){var v2=prompt(d.budgetSpend+' mein kitna kharcha? ₹');var n2=Number(v2);if(n2>0){F.budget[d.budgetSpend].spent=(F.budget[d.budgetSpend].spent||0)+n2;persist();render()}return}
   if(d.nospend){if(F.nospend[d.nospend])delete F.nospend[d.nospend];else F.nospend[d.nospend]=true;persist();render();return}
+  if(d.visionMode){state.visionMode=d.visionMode;persist();render();toast(d.visionMode==='ai'?'🤖 AI wala tareeka chuna — guide se shuru karo.':'📌 Manual board — cards lagana shuru karo.');return}
+  if(el.hasAttribute('data-vision-mode-change')){state.visionMode='';persist();render();return}
   if(el.hasAttribute('data-vision-guide')){var gp=document.getElementById('visionGuide');if(gp){gp.hidden=!gp.hidden;el.setAttribute('aria-expanded',String(!gp.hidden))}return}
-  if(el.hasAttribute('data-copy-prompt')){var txt=VISION_PROMPT;var done=function(){toast('📋 Prompt copy ho gaya — Gemini me paste karo.')};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){toast('Copy nahi hua — prompt select karke copy karo.')})}else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){toast('Copy nahi hua — prompt select karke copy karo.')}ta.remove()}return}
+  if(el.hasAttribute('data-copy-prompt')){var txt=VISION_PROMPT;var done=function(){toast('📋 Prompt copy ho gaya — apne AI me paste karo.')};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){toast('Copy nahi hua — prompt select karke copy karo.')})}else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){toast('Copy nahi hua — prompt select karke copy karo.')}ta.remove()}return}
   if(el.hasAttribute('data-vision-board-del')){state.visionBoardImg='';persist();render();toast('Vision board removed.');return}
   if(d.visionAdd){var txt=prompt(d.visionAdd==='word'?'Apna word likho':'Note likho');if(txt&&txt.trim())addVisionCard(d.visionAdd,{text:txt.trim()});return}
   if(d.visionDel){state.vision=state.vision.filter(function(v){return v.id!==d.visionDel});persist();render();return}
