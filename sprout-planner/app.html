@@ -31,7 +31,7 @@ function tripAutoDistance(form){
     if(!cs[0]||!cs[1]){if(note)note.textContent='Distance auto nahi mila — khud likh sakte ho.';return}
     var km=Math.max(1,Math.round(tripHaversine(cs[0],cs[1])*1.28));
     dist.value=km;form.dataset.distanceAuto='1';
-    if(note)note.textContent='✓ Auto distance ≈ '+km+' km one-way (road estimate). Galat lage to badal do.';
+    if(note)note.textContent='✓ Auto distance ≈ '+km+' km one-way hai (road estimate). Galat lage to upar apna number likh do.';
   });
 }
 </script>
@@ -1163,6 +1163,31 @@ html[data-theme="dark"] .trip-fuel-note{background:linear-gradient(150deg,rgba(3
 .trip-rangebar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#159B6B,#C9A227);transition:width .6s ease}
 .trip-fetched{grid-column:1/-1;padding:.85rem 1rem;border-radius:18px;border:1.5px dashed rgba(21,155,107,.7);font-weight:700;line-height:1.6}
 .trip-modefuel{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+/* v51 Trip form redesign — even sizes, no cutting */
+.trip-form-main{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.trip-form-main label{font-weight:800;font-size:.92rem;display:flex;flex-direction:column;gap:.45rem;min-width:0}
+.trip-form-main .field{height:56px;margin:0;padding:0 1rem;font-size:1rem;font-weight:700;min-width:0;width:100%}
+.trip-form-main input[type=number]{-moz-appearance:textfield;appearance:textfield}
+.trip-form-main input[type=number]::-webkit-outer-spin-button,.trip-form-main input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.trip-form-main .tf-wide{grid-column:1/-1}
+.trip-heading{margin:0 0 1.1rem}
+.trip-heading .eyebrow{margin:0 0 .25rem}
+.trip-heading h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.12;margin:0;color:var(--green,#0F3D2E)}
+.trip-heading h2 em{font-style:italic;color:#B98A1E}
+.trip-heading .tf-rule{height:4px;width:92px;border-radius:999px;background:linear-gradient(90deg,#159B6B,#C9A227);margin-top:.55rem}
+html[data-theme="dark"] .trip-heading h2{color:#FBF6EA}
+.trip-note-box{grid-column:1/-1;font-weight:700;font-size:.95rem;line-height:1.55;padding:.9rem 1.05rem;border-radius:18px;border:1.5px solid rgba(201,162,39,.65);background:linear-gradient(150deg,rgba(255,252,244,.95),rgba(183,223,192,.5));color:#0F3D2E;overflow-wrap:break-word}
+html[data-theme="dark"] .trip-note-box{background:linear-gradient(150deg,rgba(31,90,69,.95),rgba(23,69,54,.95));color:#FBF6EA}
+.trip-form-main .trip-stepper{display:grid;grid-template-columns:56px 1fr 56px;gap:.5rem;align-items:stretch}
+.trip-form-main .trip-stepper button{width:56px;height:56px;flex:none;border-radius:16px;font-size:1.45rem}
+.trip-form-main .trip-stepper input{height:56px;text-align:center;font-size:1.35rem;font-weight:900;padding:0}
+.trip-form-main .tf-budget .field{height:64px;font-size:1.3rem;font-weight:900}
+.trip-actions{grid-column:1/-1;display:flex;gap:.7rem}
+.trip-actions .btn{height:64px;min-height:64px;font-size:1.12rem;font-weight:900;border-radius:999px}
+.trip-actions .tf-plan{flex:2 1 0}
+.trip-actions .tf-new{flex:1 1 0}
+@media(max-width:640px){.trip-form-main{grid-template-columns:1fr 1fr;gap:.8rem}.trip-form-main input[type=date]{font-size:.92rem;padding:0 .55rem}.trip-form-main .tf-stack,.trip-form-main .tf-people{grid-column:1/-1}.trip-actions{flex-direction:column}.trip-actions .btn{width:100%}}
+
 @media(prefers-reduced-motion:reduce){.trip-car,.trip-route-art .dash{animation:none}}
 
 .chal-hero{background:linear-gradient(140deg,#0F3D2E,#17604A 60%,#1B7A55);color:#FBF6EA;border-radius:28px;padding:1.4rem;border:1.5px solid rgba(201,162,39,.8);box-shadow:0 30px 60px -30px rgba(15,61,46,.85);animation:chalIn .55s cubic-bezier(.22,1,.36,1)}
@@ -1553,7 +1578,7 @@ function tripSuggestDays(dist,mode){if(!dist)return mode==='flight'?3:4;var perD
 var TRIP_FUEL={ev:{label:'⚡ EV',eff:6,effLabel:'Efficiency (km/kWh)',price:18,priceLabel:'Charging price (₹/kWh)',range:320,costLabel:'Charging (return)',stop:'charging stop',stopQ:'EV charging station',unit:'kWh'},petrol:{label:'⛽ Petrol',eff:15,effLabel:'Mileage (km/l)',price:100,priceLabel:'Petrol price (₹/l)',range:600,costLabel:'Petrol (return)',stop:'petrol stop',stopQ:'petrol pump',unit:'litre'},diesel:{label:'🛢️ Diesel',eff:18,effLabel:'Mileage (km/l)',price:90,priceLabel:'Diesel price (₹/l)',range:720,costLabel:'Diesel (return)',stop:'diesel stop',stopQ:'petrol pump',unit:'litre'},hybrid:{label:'🔋 Hybrid',eff:25,effLabel:'Mileage (km/l)',price:100,priceLabel:'Petrol price (₹/l)',range:800,costLabel:'Hybrid fuel (return)',stop:'fuel stop',stopQ:'petrol pump',unit:'litre'},cng:{label:'🌿 Petrol + CNG',eff:25,effLabel:'Mileage (km/kg)',price:80,priceLabel:'CNG price (₹/kg)',range:300,costLabel:'CNG (return)',stop:'CNG stop',stopQ:'CNG station',unit:'kg'}};
 function tripFuel(t){return TRIP_FUEL[t&&t.fuelType]||TRIP_FUEL.petrol}
 function tripRangeInfo(t){var f=tripFuel(t),dist=Number(t.distance)||0,range=Number(t.rangeKm)||f.range,usable=Math.round(range*.8);var stops=dist&&usable?Math.max(0,Math.ceil(dist/usable)-1):0;return{f:f,dist:dist,range:range,usable:usable,stops:stops,oneGo:!!dist&&dist<=usable}}
-function tripRangeText(t){var r=tripRangeInfo(t);if(!r.dist)return r.f.label+' · full range ≈ '+r.range+' km (safe ≈ '+r.usable+' km). From–To daalte hi bata dunga ek charge/tank me pahunchenge ya nahi.';if(r.oneGo)return '✅ '+r.f.label+' — ek '+(t.fuelType==='ev'?'charge':'tank')+' me pahunch jayenge! '+r.dist+' km < safe range '+r.usable+' km.';return '🛑 '+r.f.label+' — '+r.dist+' km ke liye raaste me '+r.stops+' '+r.f.stop+(r.stops>1?'s':'')+' lagega (safe range ≈ '+r.usable+' km). Har stop chai + '+(t.fuelType==='ev'?'charge':'fuel')+' ek saath plan karo.'}
+function tripRangeText(t){var r=tripRangeInfo(t);if(!r.dist)return r.f.label+' · Full range ≈ '+r.range+' km (safe range ≈ '+r.usable+' km). From aur To likhte hi bata dunga ki ek '+(t.fuelType==='ev'?'charge':'tank')+' mein pahunch jayenge ya nahi.';if(r.oneGo)return '✅ '+r.f.label+' · Ek '+(t.fuelType==='ev'?'charge':'tank')+' mein pahunch jayenge. Distance '+r.dist+' km hai, safe range '+r.usable+' km hai.';return '🛑 '+r.f.label+' · '+r.dist+' km ke liye raaste mein '+r.stops+' '+r.f.stop+(r.stops>1?'s':'')+' lagega (safe range ≈ '+r.usable+' km). Har stop par chai aur '+(t.fuelType==='ev'?'charging':'fuel')+' ek saath plan karo.'}
 function tripCosts(t){
   var dist=Number(t.distance)||0,nights=Math.max(0,(Number(t.days)||1)-1),days=Number(t.days)||1,adults=Math.max(1,Number(t.adults)||Number(t.people)||1),children=Math.max(0,Number(t.children)||0),people=adults+children,foodPeople=adults+children*0.6;
   var fuel=(t.mode==='car'||t.mode==='bike')&&dist&&Number(t.mileage)>0?dist/Number(t.mileage)*(Number(t.fuelPrice)||0)*2:0;
@@ -1565,8 +1590,8 @@ function tripMaps(t,q){return 'https://www.google.com/maps/search/'+encodeURICom
 function renderTrip(){
   var t=tripActive();
   var hero='<p class="eyebrow">Trip Planner</p><h1 style="margin:.15rem 0 .4rem">Trip ek kahani hai.</h1><nav class="trip-subnav" aria-label="Trip Planner sections">'+[['tripMap','🗺️ Map'],['tripDetails','✏️ Details'],['tripDocument','📄 Document'],['tripCost','💰 Cost'],['tripStops','🛑 Stoppages'],['tripSchedule','🗓️ Schedule'],['tripPacking','🎒 Packing'],['tripTicket','🎫 Ticket']].map(function(x){return '<button type="button" data-trip-jump="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</nav>';
-  var mapTop='<section class="glass trip-mapwrap" id="tripMap"><h2 style="margin:.2rem .4rem .6rem">🗺️ Google Map</h2><iframe class="trip-map" data-trip-map title="Google Maps route" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="'+(t&&t.from&&t.to?'https://maps.google.com/maps?saddr='+encodeURIComponent(t.from)+'&daddr='+encodeURIComponent(t.to)+'&output=embed':'https://maps.google.com/maps?q=India&z=5&output=embed')+'"></iframe><p class="small muted" style="margin:.55rem .4rem 0">From–To likhte hi map aur distance dono khud update honge.</p></section>';
-  var form='<section class="glass" id="tripDetails" style="margin-top:1rem"><h2>'+(t?'Trip details':'Apni trip banao')+'</h2><form data-form="trip" class="trip-form">'+
+  var mapTop='<section class="glass trip-mapwrap" id="tripMap"><h2 style="margin:.2rem .4rem .6rem">🗺️ Google Map</h2><iframe class="trip-map" data-trip-map title="Google Maps route" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="'+(t&&t.from&&t.to?'https://maps.google.com/maps?saddr='+encodeURIComponent(t.from)+'&daddr='+encodeURIComponent(t.to)+'&output=embed':'https://maps.google.com/maps?q=India&z=5&output=embed')+'"></iframe><p class="small muted" style="margin:.55rem .4rem 0">From aur To likhte hi map aur distance dono khud update ho jayenge.</p></section>';
+  var form='<section class="glass" id="tripDetails" style="margin-top:1rem"><div class="trip-heading"><p class="eyebrow">✏️ Trip details</p><h2>'+(t?'Apni trip <em>update karo</em>':'Apni trip <em>banao</em>')+'</h2><div class="tf-rule"></div></div><form data-form="trip" class="trip-form trip-form-main">'+
   '<label>From<input class="field" name="from" list="tripCities" required value="'+esc(t?t.from:'')+'" placeholder="Delhi"></label>'+
   '<label>To<input class="field" name="to" list="tripCities" required value="'+esc(t?t.to:'')+'" placeholder="Jaipur"></label>'+
   '<datalist id="tripCities">'+Object.keys(TRIP_CITIES).filter(function(c){return !/\d$/.test(c)}).map(function(c){return '<option value="'+c.replace(/\b\w/g,function(ch){return ch.toUpperCase()})+'">'}).join('')+'</datalist>'+
@@ -1574,12 +1599,13 @@ function renderTrip(){
   '<label>Days<input class="field" type="number" min="1" max="60" name="days" value="'+esc(t?t.days:3)+'"></label>'+
   '<label>Mode<select class="field" name="mode">'+['car','train','bus','flight','bike'].map(function(m){return '<option value="'+m+'"'+(t&&t.mode===m?' selected':'')+'>'+m[0].toUpperCase()+m.slice(1)+'</option>'}).join('')+'</select></label>'+
   '<label data-trip-fuel-wrap style="'+(!t||t.mode==='car'?'':'display:none')+'">Car fuel<select class="field" name="fuelType">'+Object.keys(TRIP_FUEL).map(function(k){return '<option value="'+k+'"'+(((t&&t.fuelType)||'petrol')===k?' selected':'')+'>'+TRIP_FUEL[k].label+'</option>'}).join('')+'</select></label>'+
-  '<div class="trip-fuel-note" data-trip-fuel-note style="'+(!t||t.mode==='car'?'':'display:none')+'">'+esc(tripRangeText(t||{fuelType:'petrol',distance:0}))+'</div>'+
-  '<label>Adults<span class="trip-stepper"><button type="button" data-trip-step="-1" aria-label="One less adult">−</button><input class="field" type="number" min="1" max="50" name="adults" value="'+esc(t?(t.adults||t.people||2):2)+'"><button type="button" data-trip-step="1" aria-label="One more adult">+</button></span></label>'+
-  '<label>Children<span class="trip-stepper"><button type="button" data-trip-step="-1" aria-label="One less child">−</button><input class="field" type="number" min="0" max="50" name="children" value="'+esc(t?(t.children||0):0)+'"><button type="button" data-trip-step="1" aria-label="One more child">+</button></span></label>'+
-  '<label>Distance one-way (km) — auto<input class="field" type="number" min="0" name="distance" value="'+esc(t?t.distance:'')+'" placeholder="From–To likho, auto aayega"><span class="trip-dist-note" data-trip-dist-note>'+(t&&t.distance?'✓ '+(t.distanceAuto?'Auto':'Saved')+' distance ≈ '+esc(t.distance)+' km. Badalna ho to likh do.':'From aur To choose karte hi distance khud calculate hoga.')+'</span></label>'+
-  '<label>Budget (₹)<input class="field" type="number" min="0" name="budget" value="'+esc(t?t.budget:'')+'" placeholder="15000"></label>'+
-  '<div style="display:flex;gap:.6rem;align-items:end;flex-wrap:wrap"><button class="btn btn-gold" type="submit">'+(t?'Update trip':'Plan my trip')+'</button><button class="btn" type="button" data-trip-suggest>Sprout, days suggest karo</button>'+(t?'<button class="btn" type="button" data-trip-new>New trip</button>':'')+'</div></form>'+
+  '<div class="trip-note-box" data-trip-fuel-note style="'+(!t||t.mode==='car'?'':'display:none')+'">'+esc(tripRangeText(t||{fuelType:'petrol',distance:0}))+'</div>'+
+  '<label class="tf-people">Adults<span class="trip-stepper"><button type="button" data-trip-step="-1" aria-label="One less adult">−</button><input class="field" type="number" min="1" max="50" name="adults" value="'+esc(t?(t.adults||t.people||2):2)+'"><button type="button" data-trip-step="1" aria-label="One more adult">+</button></span></label>'+
+  '<label class="tf-people">Children<span class="trip-stepper"><button type="button" data-trip-step="-1" aria-label="One less child">−</button><input class="field" type="number" min="0" max="50" name="children" value="'+esc(t?(t.children||0):0)+'"><button type="button" data-trip-step="1" aria-label="One more child">+</button></span></label>'+
+  '<label class="tf-stack">Distance one-way (km)<input class="field" type="number" min="0" name="distance" value="'+esc(t?t.distance:'')+'" placeholder="Auto calculate hoga"></label>'+
+  '<label class="tf-stack tf-budget">Budget (₹)<input class="field" type="number" min="0" name="budget" value="'+esc(t?t.budget:'')+'" placeholder="15,000"></label>'+
+  '<div class="trip-note-box" data-trip-dist-note>'+(t&&t.distance?'✓ '+(t.distanceAuto?'Auto':'Saved')+' distance ≈ '+esc(t.distance)+' km hai. Badalna ho to upar apna number likh do.':'From aur To choose karte hi distance khud calculate ho jayega.')+'</div>'+
+  '<div class="trip-actions"><button class="btn btn-gold tf-plan" type="submit">'+(t?'Update trip':'🧳 Plan my trip')+'</button>'+(t?'<button class="btn tf-new" type="button" data-trip-new>New trip</button>':'')+'</div></form>'+
   (state.trips.length>1?'<p class="small muted">Saved trips: '+state.trips.map(function(x){return '<button type="button" class="chip" data-trip-open="'+x.id+'">'+esc(x.from)+' → '+esc(x.to)+'</button>'}).join(' ')+'</p>':'')+'</section>';
   if(!t)return hero+mapTop+form;
   var c=tripCosts(t),budget=Number(t.budget)||0;
@@ -1910,8 +1936,7 @@ document.addEventListener('submit',function(e){
 });
 document.addEventListener('click',function(e){
   var st=e.target.closest('[data-trip-step]');if(st){var inp=st.closest('label').querySelector('input');var mn=Number(inp.min)||0,mx=Number(inp.max)||50;inp.value=Math.max(mn,Math.min(mx,(Number(inp.value)||0)+Number(st.dataset.tripStep)));inp.dispatchEvent(new Event('input',{bubbles:true}));return}
-  var el=e.target.closest('[data-trip-suggest],[data-trip-new],[data-trip-open],[data-trip-ticket-del],[data-trip-notify]');if(!el)return;var t=tripActive();
-  if(el.hasAttribute('data-trip-suggest')){var form=el.closest('form');var dist=form?Number(form.querySelector('[name=distance]').value)||0:0;var mode=form?form.querySelector('[name=mode]').value:'car';var d=tripSuggestDays(dist,mode);if(form)form.querySelector('[name=days]').value=d;toast('🌱 Sprout suggestion: '+d+' din — aaram se, bina bhaag-daud.');return}
+  var el=e.target.closest('[data-trip-new],[data-trip-open],[data-trip-ticket-del],[data-trip-notify]');if(!el)return;var t=tripActive();
   if(el.hasAttribute('data-trip-new')){state.tripActive='__new__';state.trips.unshift({id:'__new__',from:'',to:'',days:3,mode:'car',people:2,packing:[]});state.trips=state.trips.filter(function(x){return x.id!=='__new__'});state.tripActive='';state.tripNew=true;persist();render();return}
   if(el.dataset.tripOpen){state.tripNew=false;state.tripActive=el.dataset.tripOpen;persist();render();return}
   if(el.hasAttribute('data-trip-ticket-del')&&t){t.ticket=null;persist();render();return}
@@ -1921,7 +1946,7 @@ document.addEventListener('input',function(e){
   var tf=e.target.closest('[data-trip-field]');if(tf){var tt=tripActive();if(tt){tt[tf.dataset.tripField]=tf.value;persist();}return}
   var ta=e.target.closest('[data-trip-day]');if(ta){var t=tripActive();if(t){t.itinerary=t.itinerary||[];t.itinerary[Number(ta.dataset.tripDay)]=ta.value;persist();}return}
   var f=e.target.closest&&e.target.closest('form[data-form="trip"]');if(!f)return;
-  if(e.target.name==='distance'){f.dataset.distanceAuto='';var n=f.querySelector('[data-trip-dist-note]');if(n)n.textContent='Manual distance — tumhara number chalega.';return}
+  if(e.target.name==='distance'){f.dataset.distanceAuto='';var n=f.querySelector('[data-trip-dist-note]');if(n)n.textContent='Manual distance set hai — tumhara likha number hi chalega.';return}
   if(e.target.name==='from'||e.target.name==='to'){clearTimeout(window.__tripGeoT);window.__tripGeoT=setTimeout(function(){tripAutoDistance(f)},650)}
   if(e.target.name==='mode'||e.target.name==='fuelType'||e.target.name==='distance'){
     var isCar=f.querySelector('[name=mode]').value==='car';
@@ -2218,6 +2243,7 @@ function sproutParse(raw,ctx){
   if(has(/\b(thank you|thanks|shukriya|dhanyavaad)\b/)&&!named&&(has(/\b(sprout|tumhe|tumko|aapko|you)\b/)||text.split(/\s+/).length<=2))return{action:'thanks'};
 
   /* trip planning by voice */
+  if(has(/\b(kitne din|din suggest|days suggest|suggest karo.*din|trip ke liye din)\b/))return{action:'tripDaysSuggest'};
   var tripM=low.match(/\b(?:trip|yatra|ghumne)\b[^.]*?\b([a-z][a-z ]*?)\s+(?:se|from)\s+([a-z][a-z ]*?)(?:\s+(\d+)\s*(?:din|days?))?(?:\s+(car|train|bus|flight|bike)(?:\s+se)?)?\s*(?:trip\s*)?(?:plan|banao|karna|jana)?\b/);
   if(!tripM)tripM=low.match(/\b([a-z][a-z ]*?)\s+se\s+([a-z][a-z ]*?)\s+(\d+)\s*(?:din|days?)(?:\s+(car|train|bus|flight|bike)(?:\s+se)?)?\s*(?:trip|yatra|ghumne|plan)/);
   if(tripM&&/\b(trip|yatra|ghumne)\b/.test(low)){
@@ -2440,6 +2466,7 @@ function sproutExecute(a){
     case 'plan':return{reply:sproutPlan()};
     case 'navigate':goto(a.page);return{reply:'Khul gaya 🌱'};
     case 'trip':{var nt={id:uid(),from:a.from,to:a.to,days:a.days||3,mode:a.mode||'car',adults:2,children:0,people:2,distance:0,budget:0,date:'',mileage:15,fuelPrice:100,toll:0,hotel:2000,food:800,activities:0,ticketCost:0,itinerary:[],packing:tripDefaultPacking(a.mode||'car'),ticket:null};state.trips.unshift(nt);state.tripActive=nt.id;persist();goto('trip');return{reply:'🧳 Trip ban gayi — '+a.from+' → '+a.to+', '+nt.days+' din, '+nt.mode+'. Route, paisa aur packing Trip Planner me taiyaar hai.',undoable:true};}
+    case 'tripDaysSuggest':{var at2=tripActive();var d2=tripSuggestDays(at2?Number(at2.distance)||0:0,at2?at2.mode||'car':'car');return{reply:'🌱 Is trip ke liye '+d2+' din sufficient rahenge — aaram se, bina bhaag-daud. Days wale box mein '+d2+' likh do.'};}
     case 'tripPack':{var at=tripActive();if(!at)return{reply:'Pehle trip banao 🌱 Bolo: "Delhi se Jaipur 3 din car se trip plan karo".'};at.packing=at.packing||[];at.packing.push({text:a.text,done:false});persist();if(page==='trip')render();return{reply:'🎒 Packing me jod diya: '+a.text,undoable:true};}
     case 'theme':document.documentElement.dataset.theme=a.theme;save(THEME_KEY,a.theme);render();return{reply:'Theme '+a.theme+' kar diya 🌱',undoable:true};
     case 'daily':sproutDailyAdd(a.target,a.text);persist();render();
