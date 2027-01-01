@@ -799,15 +799,77 @@ html[data-theme="dark"] .dp .tick[aria-pressed="true"]{background:var(--emerald)
 .scene[data-mood="morning"] .dew,.scene[data-mood="afternoon"] .dew,.scene[data-mood="evening"] .dew,.scene[data-mood="night"] .dew,
 .scene[data-mood="morning"] .fireflies,.scene[data-mood="afternoon"] .fireflies,
 .scene[data-mood="morning"] .skyfade,.scene[data-mood="afternoon"] .skyfade,.scene[data-mood="evening"] .skyfade,.scene[data-mood="night"] .skyfade{display:none}
+
+/* ===== POLISH 1 Jan 12:33: even health, liquid buttons, scenery fit, side, vision guide ===== */
+/* Health: even cards, equal icon badges, bigger headings/rings */
+.widgetgrid{align-items:stretch}
+.health-card{display:flex;flex-direction:column;height:100%}
+.health-card .wtitle{font-size:.86rem;letter-spacing:.18em;align-items:center;min-height:46px;margin:0 0 .35rem}
+.health-card .wtitle .wico{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;font-size:1.6rem;line-height:1;border-radius:15px;background:linear-gradient(150deg,rgba(255,252,244,.9),rgba(243,220,150,.55));border:1px solid rgba(201,162,39,.55);box-shadow:inset 0 1px 0 #fff,0 8px 18px -10px rgba(15,61,46,.5)}
+html[data-theme="dark"] .health-card .wtitle .wico{background:linear-gradient(150deg,rgba(255,248,225,.28),rgba(255,248,225,.10));border-color:rgba(240,214,150,.55)}
+.health-card h2{font-size:2rem;line-height:1.08;margin:0 0 .4rem;min-height:2.2rem}
+.health-ring{flex:1;display:grid;place-items:center;padding:.4rem 0 .8rem}
+.health-card .ring{width:208px;height:208px}
+.health-card .dial{width:208px;height:208px}
+.health-card .ringnum b{font-size:1.85rem!important}
+.health-controls{margin-top:auto}
+@media(max-width:919px){.health-card .ring,.health-card .dial{width:178px;height:178px}.health-card h2{font-size:1.65rem}}
+/* Liquid-glass expanding-pill buttons, app-wide (original adaptation of purchased nav technique) */
+.btn,.chip,.iconbtn,.menu button,.theme-switch button,.pillnav button,.dp-mic,.scenebtn{
+  font-weight:800;letter-spacing:.012em;-webkit-tap-highlight-color:transparent;
+  transition:transform .42s cubic-bezier(.34,1.45,.4,1),box-shadow .32s ease,background .32s ease,color .32s ease,border-color .32s ease,padding .42s cubic-bezier(.34,1.45,.4,1)}
+.btn::before,.chip::before,.menu button::before,.theme-switch button::before,.pillnav button::before{
+  content:"";position:absolute;left:50%;top:50%;width:130%;aspect-ratio:1;border-radius:50%;z-index:-1;pointer-events:none;
+  background:radial-gradient(circle,rgba(62,207,142,.5),rgba(21,155,107,.28) 55%,transparent 72%);
+  transform:translate(-50%,-50%) scale(0);opacity:0;transition:transform .55s cubic-bezier(.22,1,.36,1),opacity .35s ease}
+.btn:hover::before,.chip:hover::before,.menu button:hover::before,.theme-switch button:hover::before,.pillnav button:hover::before{transform:translate(-50%,-50%) scale(1);opacity:1}
+.btn:active::before,.chip:active::before,.menu button:active::before{transform:translate(-50%,-50%) scale(1.15);opacity:1}
+.chip:hover{transform:translateY(-2px) scale(1.05);padding-left:1.2rem;padding-right:1.2rem}
+.btn:hover{transform:translateY(-2px) scale(1.035)}
+.btn:active,.chip:active{transform:scale(.95)}
+/* pressed/selected: emerald liquid, never harsh gold, never black shade */
+.chip[aria-pressed="true"],html[data-theme="dark"] .chip[aria-pressed="true"]{
+  background:linear-gradient(150deg,#2E9B62,#159B6B 52%,#0F6B4A);color:#FFFCF4;border-color:rgba(255,252,244,.55);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 12px 24px -12px rgba(15,107,74,.65)}
+html[data-theme="dark"] .menu button[aria-current="page"],html[data-theme="dark"] .pillnav button[aria-current="page"],
+html[data-theme="dark"] .theme-switch button[aria-pressed="true"],html[data-theme="dark"] .day.selected{
+  background:linear-gradient(150deg,#2E9B62,#159B6B 52%,#0F6B4A);color:#FFFCF4;border-color:rgba(255,252,244,.5);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 12px 26px -14px rgba(15,107,74,.7)}
+html[data-theme="dark"] .menu button[aria-current="page"] .mic{background:linear-gradient(160deg,#FFFCF4,#F3DC96)}
+.menu button[aria-current="page"]::after{background:#F3DC96}
+.btn-gold{background:linear-gradient(155deg,#F0C766,#D9B13B 58%,#C9A227);color:#0B2E22;box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 12px 24px -14px rgba(154,123,20,.65)}
+/* Scenery desktop: whole bottom (chai + book) visible; phone unchanged */
+@media(min-width:920px){
+  .scene{min-height:472px}
+  .scene[data-mood="morning"],.scene[data-mood="afternoon"]{background:linear-gradient(180deg,rgba(251,246,234,.28),rgba(251,246,234,0) 46%),url("assets/morning.svg") center bottom/cover no-repeat,linear-gradient(180deg,#9ED3EE,#FBF6EA)}
+  .scene[data-mood="evening"]{background:linear-gradient(180deg,rgba(61,58,117,.16),rgba(255,179,92,0) 52%),url("assets/evening.svg") center bottom/cover no-repeat,linear-gradient(180deg,#3d3a75,#ffb35c)}
+}
+/* Side panel: no visible scrollbar, centred nav + brand */
+.side{scrollbar-width:none;-ms-overflow-style:none;scrollbar-gutter:auto;padding-left:1rem;padding-right:1rem}
+.side::-webkit-scrollbar{display:none;width:0;height:0}
+.brand2027{justify-content:center;font-size:1.15rem;letter-spacing:.22em}
+.brand2027 img{width:38px;height:38px}
+.brandsub{text-align:center;letter-spacing:.02em;text-transform:none;font-family:"Playfair Display",Georgia,serif;font-size:1.32rem;font-weight:800;color:var(--green);line-height:1.15;margin:.35rem 0 1.15rem;overflow-wrap:anywhere}
+html[data-theme="dark"] .brandsub{color:#F3DC96}
+.menu{align-items:stretch}
+.menu button{width:100%;justify-content:flex-start}
+.sidefoot{text-align:center}
+/* Vision guide panel */
+.visionguide{margin-top:1rem;border:1.5px solid rgba(201,162,39,.6);border-radius:20px;padding:1rem 1.1rem;background:linear-gradient(160deg,rgba(243,220,150,.22),rgba(62,207,142,.14))}
+.visionguide[hidden]{display:none}
+.visionguide ol{margin:.4rem 0 1rem;padding-left:1.25rem}
+.visionguide li{margin:.32rem 0}
+.visionprompt{white-space:pre-wrap;overflow-wrap:anywhere;font-family:Inter,system-ui,sans-serif;font-size:.9rem;line-height:1.55;background:rgba(255,252,244,.88);color:#0E1F1A;border:1px solid rgba(201,162,39,.5);border-radius:16px;padding:1rem;max-height:340px;overflow:auto}
+@media(prefers-reduced-motion:reduce){.btn::before,.chip::before,.menu button::before{display:none}.chip:hover{padding-left:.95rem;padding-right:.95rem}}
 </style>
 </head>
 <body>
 <div class="shell">
-  <div class="topbar"><button type="button" class="burger" data-drawer-open aria-label="Open planner menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h16"/></svg></button><span class="topbrand"><img src="assets/logo.svg" alt="">Sprout Planner</span></div>
+  <div class="topbar"><button type="button" class="burger" data-drawer-open aria-label="Open planner menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h16"/></svg></button><span class="topbrand"><img src="assets/logo.svg" alt=""><span id="topBrandName">My Planner</span></span></div>
   <div class="scrim" data-drawer-close></div>
   <aside class="side" id="sidePanel" aria-label="Planner menu">
     <button type="button" class="drawerclose" data-drawer-close aria-label="Close menu">✕</button>
-    <div class="brand2027"><img src="assets/logo.svg" alt="WealthyTrees logo">2027</div><div class="brandsub">SPROUT PLANNER</div>
+    <div class="brand2027"><img src="assets/logo.svg" alt="WealthyTrees logo"><span>2027</span></div><div class="brandsub" id="brandName">My Planner</div>
     <nav class="menu" id="sideMenu" aria-label="Planner sections"></nav>
     <p class="sidefoot">🌱 Saved on this device only.<br>Education only. No tips.<br>Not SEBI-registered.</p>
   </aside>
@@ -1039,19 +1101,19 @@ function renderHealth(){
   var log=H.workouts.slice().reverse().slice(0,8);
   var sleepPct=H.sleepGoal?sleep/H.sleepGoal:0;
   return '<p class="eyebrow">Health</p><h1>Body bhi, balance bhi.</h1><div class="widgetgrid">'+
-  '<section class="glass"><p class="eyebrow wtitle"><span class="wico">💧</span>Water</p><h2>'+water+' / 8 glasses</h2><div class="glasswrap"><button type="button" class="wglass" data-water-add aria-label="Add a glass of water"><span class="wfill" style="height:'+(water/8*100)+'%"></span></button></div><div class="row" style="justify-content:center"><button class="btn btn-sm" data-water-add>+1 glass</button><button class="btn btn-sm" data-water-undo>Undo</button></div></section>'+
-  '<section class="glass"><p class="eyebrow wtitle"><span class="wico">🌙</span>Sleep</p><h2>Last night</h2><div class="dialwrap"><div class="dial" data-sleep-dial role="slider" aria-label="Sleep hours" aria-valuemin="0" aria-valuemax="12" aria-valuenow="'+sleep+'" tabindex="0">'+ringSVG(sleepPct,'#C9A227')+'<div class="dialnum"><span>'+sleep+'h<br><span class="small muted">goal '+H.sleepGoal+'h</span></span></div></div></div><input class="field" type="range" min="0" max="12" step="0.5" value="'+sleep+'" data-sleep-range aria-label="Sleep hours slider"><div class="row" style="justify-content:center"><button class="btn btn-sm" data-sleep-goal="-1">Goal −</button><button class="btn btn-sm" data-sleep-goal="1">Goal +</button></div></section>'+
+  '<section class="glass health-card"><p class="eyebrow wtitle"><span class="wico">💧</span>Water</p><h2>'+water+' / 8 glasses</h2><div class="glasswrap"><button type="button" class="wglass" data-water-add aria-label="Add a glass of water"><span class="wfill" style="height:'+(water/8*100)+'%"></span></button></div><div class="row" style="justify-content:center"><button class="btn btn-sm" data-water-add>+1 glass</button><button class="btn btn-sm" data-water-undo>Undo</button></div></section>'+
+  '<section class="glass health-card"><p class="eyebrow wtitle"><span class="wico">🌙</span>Sleep</p><h2>Last night</h2><div class="dialwrap"><div class="dial" data-sleep-dial role="slider" aria-label="Sleep hours" aria-valuemin="0" aria-valuemax="12" aria-valuenow="'+sleep+'" tabindex="0">'+ringSVG(sleepPct,'#C9A227')+'<div class="dialnum"><span>'+sleep+'h<br><span class="small muted">goal '+H.sleepGoal+'h</span></span></div></div></div><input class="field" type="range" min="0" max="12" step="0.5" value="'+sleep+'" data-sleep-range aria-label="Sleep hours slider"><div class="row" style="justify-content:center"><button class="btn btn-sm" data-sleep-goal="-1">Goal −</button><button class="btn btn-sm" data-sleep-goal="1">Goal +</button></div></section>'+
   '<section class="glass wide"><details class="expand"><summary>📊 This week · sleep + water</summary><div class="weekchart">'+chart+'</div><p class="small muted"><span style="color:var(--gold)">■</span> Sleep &nbsp;<span style="color:var(--emerald)">■</span> Water</p></details></section>'+
-  '<section class="glass"><p class="eyebrow wtitle"><span class="wico">👟</span>Steps</p><h2>Today</h2><div class="ringwrap"><div class="ring">'+ringSVG(H.stepsGoal?steps/H.stepsGoal:0,'#159B6B')+'<div class="ringnum"><span><b class="numfont" style="font-size:1.5rem">'+steps.toLocaleString('en-IN')+'</b><br><span class="small muted">of '+H.stepsGoal.toLocaleString('en-IN')+'</span></span></div></div></div><div class="row" style="justify-content:center;margin-top:.6rem;flex-wrap:wrap"><button type="button" class="btn btn-sm btn-gold" data-steps="1000">+1,000</button><button type="button" class="btn btn-sm" data-steps="500">+500</button><button type="button" class="btn btn-sm" data-steps="-500">−500</button><button type="button" class="btn btn-sm" data-steps-reset>Reset</button></div>'+
+  '<section class="glass health-card"><p class="eyebrow wtitle"><span class="wico">👟</span>Steps</p><h2>Today</h2><div class="ringwrap health-ring"><div class="ring">'+ringSVG(H.stepsGoal?steps/H.stepsGoal:0,'#159B6B')+'<div class="ringnum"><span><b class="numfont" style="font-size:1.5rem">'+steps.toLocaleString('en-IN')+'</b><br><span class="small muted">of '+H.stepsGoal.toLocaleString('en-IN')+'</span></span></div></div></div><div class="health-controls"><div class="row" style="justify-content:center;flex-wrap:wrap"><button type="button" class="btn btn-sm btn-gold" data-steps="1000">+1,000</button><button type="button" class="btn btn-sm" data-steps="500">+500</button><button type="button" class="btn btn-sm" data-steps-reset>Reset</button></div>'+
   '<form data-form="steps-set" class="row" style="margin-top:.7rem"><input class="field grow" name="amount" type="number" min="0" step="1" inputmode="numeric" placeholder="Aaj ke exact steps — jaise 6432" value="'+(steps||'')+'" aria-label="Exact steps today"><button class="btn btn-green btn-sm" type="submit">Set steps</button></form>'+
   '<form data-form="steps-goal" class="row"><input class="field grow" name="amount" type="number" min="500" step="500" inputmode="numeric" placeholder="Apna daily goal — jaise 6000" value="'+H.stepsGoal+'" aria-label="Daily step goal"><button class="btn btn-sm" type="submit">Set goal</button></form>'+
-  '<p class="small muted" style="margin:0">Goal tumhara, number tumhara — 10,000 zaroori nahi.</p></section>'+
-  '<section class="glass"><p class="eyebrow wtitle"><span class="wico">🏋️</span>Workouts</p><h2>'+weekWorkouts+' / 3 this week</h2><div class="ringwrap"><div class="ring" style="width:110px;height:110px">'+ringSVG(weekWorkouts/3,'#C9A227')+'<div class="ringnum"><b>'+weekWorkouts+'/3</b></div></div></div>'+
-  '<div class="chips" role="group" aria-label="Workout type">'+types.map(function(t){return '<button type="button" class="chip" data-workout-type="'+t+'" aria-pressed="'+(workoutType===t)+'">'+t+'</button>'}).join('')+'</div>'+
+  '<p class="small muted" style="margin:0">Goal tumhara, number tumhara — 10,000 zaroori nahi.</p></div></section>'+
+  '<section class="glass health-card"><p class="eyebrow wtitle"><span class="wico">🏋️</span>Workouts</p><h2>'+weekWorkouts+' / 3 this week</h2><div class="ringwrap health-ring"><div class="ring">'+ringSVG(weekWorkouts/3,'#C9A227')+'<div class="ringnum"><b>'+weekWorkouts+'/3</b></div></div></div>'+
+  '<div class="health-controls"><div class="chips" role="group" aria-label="Workout type">'+types.map(function(t){return '<button type="button" class="chip" data-workout-type="'+t+'" aria-pressed="'+(workoutType===t)+'">'+t+'</button>'}).join('')+'</div>'+
   '<div class="chips" role="group" aria-label="Duration">'+durs.map(function(d){return '<button type="button" class="chip" data-workout-dur="'+d+'" aria-pressed="'+(workoutDur===d)+'">'+d+' min</button>'}).join('')+'</div>'+
   '<button class="btn btn-green" data-workout-log>Log workout</button>'+
   (log.length?log.map(function(w){return '<div class="item"><span class="item-text"><b>'+esc(w.type)+'</b> · '+w.dur+' min<br><span class="small muted">'+esc(w.date)+'</span></span><button class="iconbtn" data-workout-del="'+w.id+'" aria-label="Delete workout">×</button></div>'}).join(''):'<p class="muted" style="margin-top:.8rem">No workouts logged yet — pehla aaj hi sahi. 💪</p>')+
-  '</section></div>';
+  '</div></section></div>';
 }
 /* ---- match round: Finances ---- */
 function finMonth(){var n=new Date();return n.getFullYear()===2027?keyOf(n).slice(0,7):'2027-01'}
@@ -1089,6 +1151,11 @@ function renderFinances(){
   '</div>';
 }
 /* ---- match round: Vision board ---- */
+
+function plannerName(){var n=(profile.name||'').trim();return n?n+"'s Planner":'My Planner'}
+function updateBrand(){var t=plannerName();var a=document.getElementById('brandName');if(a)a.textContent=t;var b=document.getElementById('topBrandName');if(b)b.textContent=t;document.title=t+' — your 2027, one day at a time'}
+var VISION_STEPS=["Gemini kholo — phone par Gemini app, ya browser me gemini.google.com.", "Neeche wala poora prompt copy karke paste karo aur bhej do. Kuch aur likhne ki zaroorat nahi.", "Gemini khud tumse sawal puchega — ek-ek karke. Sach-sach, chhote jawab do; Hinglish bhi chalega.", "Sawal khatm hote hi Gemini khud tumhara vision board image bana dega.", "Pasand na aaye to bolo: “Thoda aur bright karo” ya “Mera naam bada likho” — wahi image sudhar jayegi.", "Image download karo (image par tap → download/save).", "Yahan wapas aakar Upload vision board dabao aur wahi image chuno. Ho gaya ✨"];
+var VISION_PROMPT="Tum mere personal vision board designer ho. Mujhe 2027 ke liye ek vision board image banana hai, lekin pehle tum mujhse sawal puchoge — main khud kuch nahi likhunga.\n\nRULES:\n1. Ek baar me sirf EK sawal pucho. Jawab milne ke baad agla sawal.\n2. Kul 8-10 sawal pucho, is order me:\n   - Mera naam aur meri umar / main kya karta hoon (student, job, business)\n   - 2027 me mera sabse bada sapna kya hai\n   - Paisa / career me 2027 ke end tak kahan pahunchna hai (koi number ho to wo bhi)\n   - Health / body ke liye mera goal\n   - Padhai / skill me kya seekhna hai\n   - Family / doston ke liye kya karna hai\n   - Koi jagah jahan ghumne jana hai\n   - Ek aadat jo shuru karni hai aur ek jo chhodni hai\n   - Mera 2027 ka ek shabd (word of the year) — agar na socha ho to mere jawabon se 3 options do, main ek chununga\n   - Board ka style: shaant aur premium, ya rang-biranga aur energetic?\n3. Sawal aasan Hinglish-English mix me pucho, jaise dost baat karta hai. Lambe lecture mat do.\n4. Agar mera jawab chhota ho to ek chhota follow-up puch sakte ho, phir aage badho.\n5. Saare sawal khatm hone par, bina aur kuch puche, KHUD image generation se mera vision board banao.\n\nIMAGE KAISE HO:\n- Ek hi image, portrait (4:5) — phone par dekhne ke liye perfect.\n- Upar bada title: \"MY 2027\" aur uske neeche mera naam + mera word of the year.\n- Mere har sapne ke liye ek saaf photo-style scene / illustration, collage ki tarah sundar grid me — jaise premium magazine ka page.\n- Har scene ke neeche 2-4 shabdon ka chhota caption (mere hi shabdon se).\n- Rang: garam cream background, gehra hara (dark green) aur sona (gold) accents — premium, shaant, saaf. Koi bheed-bhad nahi, har cheez ko saans lene ki jagah do.\n- Neeche ek chhoti line: \"One day at a time.\"\n- Text bilkul saaf aur sahi spelling me ho. Agar koi shabd galat likha jaye to khud theek karke dobara banao.\n- Koi logo, watermark ya brand naam mat lagao. Ye sirf mera personal board hai.\n- Koi paisa kamane ka vaada, stock tip ya guarantee wali baat image me mat likho — ye sirf mere sapne aur goals hain.\n\nImage banane ke baad sirf itna bolo: \"Tumhara vision board taiyaar hai ✨ Download karke Sprout Planner ke Vision board section me Upload kar do.\"\nUske baad agar main kuch badalne ko kahun to wahi image sudhaar kar do.";
 function renderVision(){
   var cards=state.vision.map(function(v){
     var inner=v.type==='photo'?'<img src="'+v.img+'" alt=""><div class="vcap">'+esc(v.caption||'')+'</div>'
@@ -1096,9 +1163,9 @@ function renderVision(){
     return '<div class="vcard '+v.type+'" data-vcard="'+v.id+'" style="left:'+v.x+'%;top:'+v.y+'px;transform:rotate('+v.rot+'deg);z-index:'+v.z+'"><span class="tape"></span><span class="vtools"><button data-vision-front="'+v.id+'" aria-label="Bring to front">↑</button><button data-vision-del="'+v.id+'" aria-label="Delete card">×</button></span>'+inner+'</div>';
   }).join('');
   var boardImg=state.visionBoardImg?'<figure class="visionfull"><img src="'+state.visionBoardImg+'" alt="Your uploaded vision board"><figcaption><span>✨ Mera vision board</span><button type="button" class="btn btn-sm" data-vision-board-del>Remove board</button></figcaption></figure>':'';
+  var guide='<div class="visionguide" id="visionGuide" hidden><h3>Vision board guide</h3><ol>'+VISION_STEPS.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ol><p><b>Copy-paste prompt</b> <span class="muted">(poora block copy karo)</span></p><pre class="visionprompt" id="visionPromptText">'+esc(VISION_PROMPT)+'</pre><button type="button" class="btn btn-green btn-sm" data-copy-prompt>📋 Copy prompt</button></div>';
   return '<p class="eyebrow">📌 Vision board</p><h1>2027, aankhon ke saamne.</h1>'+
-  '<section class="glass" style="margin-bottom:1rem"><p style="margin:0 0 .6rem"><b>Apna vision board Gemini se banwao, phir yahan upload karo.</b> <span class="muted">Steps + ready prompt alag file me hai — Gemini khud sawal puchega, phir ek image bana ke dega. Wahi image yahan lagao.</span></p><div class="chips"><label class="chip chip-gold" style="display:inline-flex;align-items:center">⬆️ Upload vision board<input type="file" accept="image/*" data-vision-board hidden></label><label class="chip" style="display:inline-flex;align-items:center">📷 Add photo card<input type="file" accept="image/*" data-vision-photo hidden></label><button type="button" class="chip" data-vision-add="note">🗒️ Add note</button><button type="button" class="chip" data-vision-add="word">✨ Add word</button><button type="button" class="chip" data-vision-shuffle>🔀 Shuffle</button></div>'+
-  '</section>'+boardImg+
+  '<section class="glass" style="margin-bottom:1rem"><div class="chips"><label class="chip chip-gold" style="display:inline-flex;align-items:center">⬆️ Upload vision board<input type="file" accept="image/*" data-vision-board hidden></label><button type="button" class="chip" data-vision-guide aria-expanded="false" aria-controls="visionGuide">🧭 Vision board guide</button><label class="chip" style="display:inline-flex;align-items:center">📷 Add photo card<input type="file" accept="image/*" data-vision-photo hidden></label><button type="button" class="chip" data-vision-add="note">🗒️ Add note</button><button type="button" class="chip" data-vision-add="word">✨ Add word</button><button type="button" class="chip" data-vision-shuffle>🔀 Shuffle</button></div>'+guide+'</section>'+boardImg+
   '<div class="visionboard" id="visionBoard">'+(cards||'<p class="muted" style="padding:1.2rem">Cards wala board khaali hai — photo ya note upar se add karo, ya poora vision board upload karo. 📌</p>')+'</div>';
 }
 function visionMaxZ(){return state.vision.reduce(function(s,v){return Math.max(s,v.z||1)},1)}
@@ -1119,7 +1186,7 @@ function renderMenus(){
   }
   document.querySelectorAll('[data-goto]').forEach(function(b){b.setAttribute('aria-current',b.dataset.goto===page?'page':'false')});
 }
-function render(toTop){recordMood();renderMenus();var y=window.scrollY||0;document.getElementById('main').innerHTML='<div class="page active'+(toTop?' page-in':'')+'">'+RENDER[page]()+'</div>';if(toTop)window.scrollTo({top:0});else if(Math.abs((window.scrollY||0)-y)>1)window.scrollTo({top:y})}
+function render(toTop){updateBrand();recordMood();renderMenus();var y=window.scrollY||0;document.getElementById('main').innerHTML='<div class="page active'+(toTop?' page-in':'')+'">'+RENDER[page]()+'</div>';if(toTop)window.scrollTo({top:0});else if(Math.abs((window.scrollY||0)-y)>1)window.scrollTo({top:y})}
 function goto(p){page=p;document.body.classList.remove('drawer-open');render(true)}
 document.addEventListener('click',function(e){if(e.target.closest('[data-drawer-open]'))document.body.classList.add('drawer-open');if(e.target.closest('[data-drawer-close]'))document.body.classList.remove('drawer-open')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.body.classList.remove('drawer-open')});
@@ -1325,7 +1392,7 @@ document.addEventListener('click',function(e){
     if(t&&!t.done){var r2=td.getBoundingClientRect();setTimeout(function(){popPoints(r2.left+r2.width/2,r2.top,'+10')},60)}}
 },true);
 document.addEventListener('click',function(e){
-  var el=e.target.closest('[data-scene-cycle],[data-water-add],[data-water-undo],[data-sleep-goal],[data-steps],[data-steps-reset],[data-workout-type],[data-workout-dur],[data-workout-log],[data-workout-del],[data-jar-add],[data-jar-out],[data-income-del],[data-budget-spend],[data-budget-del],[data-nospend],[data-vision-board-del],[data-vision-add],[data-vision-del],[data-vision-front],[data-vision-shuffle]');
+  var el=e.target.closest('[data-scene-cycle],[data-water-add],[data-water-undo],[data-sleep-goal],[data-steps],[data-steps-reset],[data-workout-type],[data-workout-dur],[data-workout-log],[data-workout-del],[data-jar-add],[data-jar-out],[data-income-del],[data-budget-spend],[data-budget-del],[data-nospend],[data-vision-board-del],[data-vision-guide],[data-copy-prompt],[data-vision-add],[data-vision-del],[data-vision-front],[data-vision-shuffle]');
   if(!el)return;
   var d=el.dataset,tk=todayKey(),H=state.health,F=state.fin;
   if(el.hasAttribute('data-scene-cycle')){
@@ -1351,6 +1418,8 @@ document.addEventListener('click',function(e){
   if(d.budgetDel){e.stopPropagation();delete F.budget[d.budgetDel];persist();render();return}
   if(d.budgetSpend){var v2=prompt(d.budgetSpend+' mein kitna kharcha? ₹');var n2=Number(v2);if(n2>0){F.budget[d.budgetSpend].spent=(F.budget[d.budgetSpend].spent||0)+n2;persist();render()}return}
   if(d.nospend){if(F.nospend[d.nospend])delete F.nospend[d.nospend];else F.nospend[d.nospend]=true;persist();render();return}
+  if(el.hasAttribute('data-vision-guide')){var gp=document.getElementById('visionGuide');if(gp){gp.hidden=!gp.hidden;el.setAttribute('aria-expanded',String(!gp.hidden))}return}
+  if(el.hasAttribute('data-copy-prompt')){var txt=VISION_PROMPT;var done=function(){toast('📋 Prompt copy ho gaya — Gemini me paste karo.')};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){toast('Copy nahi hua — prompt select karke copy karo.')})}else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){toast('Copy nahi hua — prompt select karke copy karo.')}ta.remove()}return}
   if(el.hasAttribute('data-vision-board-del')){state.visionBoardImg='';persist();render();toast('Vision board removed.');return}
   if(d.visionAdd){var txt=prompt(d.visionAdd==='word'?'Apna word likho':'Note likho');if(txt&&txt.trim())addVisionCard(d.visionAdd,{text:txt.trim()});return}
   if(d.visionDel){state.vision=state.vision.filter(function(v){return v.id!==d.visionDel});persist();render();return}
@@ -1490,7 +1559,7 @@ render(true);showSetup();
 (function(){
 // Money hero: 365 total prominent at top of Finances
 var fin=document.querySelector('[data-page="money"],#page-money,#money');
-function moneyHero(){document.querySelectorAll('.page').forEach(function(p){if(/Finances|Paisa/.test(p.textContent)&&!p.querySelector('.qp-moneyhero')){var h=document.createElement('div');h.className='qp-moneyhero';h.innerHTML='<div style="letter-spacing:.14em;font-size:.75rem;color:#E9C767;font-weight:900">REVERSE 365 CHALLENGE</div><div class="big">₹66,795</div><div>Day 1: ₹365 · phir roz ₹1 kam · December sabse halka. Ek box roz, saal bhar ki aadat.</div>';var head=p.querySelector('h1,h2');if(head&&head.nextSibling)p.insertBefore(h,head.nextSibling);else p.insertBefore(h,p.firstChild);}});}moneyHero();new MutationObserver(function(){moneyHero()}).observe(document.body,{childList:true,subtree:true});
+function moneyHero(){document.querySelectorAll('.page').forEach(function(p){if(p.querySelector('.eyebrow')&&/^Finances/.test(p.querySelector('.eyebrow').textContent)&&!p.querySelector('.qp-moneyhero')){var h=document.createElement('div');h.className='qp-moneyhero';h.innerHTML='<div style="letter-spacing:.14em;font-size:.75rem;color:#E9C767;font-weight:900">REVERSE 365 CHALLENGE</div><div class="big">₹66,795</div><div>Day 1: ₹365 · phir roz ₹1 kam · December sabse halka. Ek box roz, saal bhar ki aadat.</div>';var head=p.querySelector('h1,h2');if(head&&head.nextSibling)p.insertBefore(h,head.nextSibling);else p.insertBefore(h,p.firstChild);}});}moneyHero();new MutationObserver(function(){moneyHero()}).observe(document.body,{childList:true,subtree:true});
 })();
 </script></body>
 </html>
