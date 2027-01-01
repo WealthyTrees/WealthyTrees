@@ -1095,10 +1095,11 @@ html[data-theme="dark"] .sp-timer-time{color:#FBF6EA}
 /* Print your planner */
 .dp-printrow{display:flex;justify-content:flex-end;margin-top:.9rem}
 .dp-print{border:1.5px solid rgba(201,162,39,.8);background:linear-gradient(140deg,#FFF8E1,#F3DC96);color:#0F3D2E;font-weight:800;border-radius:999px;padding:.55rem 1.05rem;font-size:.9rem}
+@page{size:A4 portrait;margin:9mm}
 @media print{
   body>*{display:none!important}
-  body{background:#fff!important}
-  #printSheet{display:block!important;position:static!important;color:#0F3D2E;font-family:Inter,Arial,sans-serif;padding:0}
+  html,body{background:#fff!important;margin:0!important;padding:0!important;height:auto!important;min-height:0!important;overflow:hidden!important}
+  #printSheet{display:flex!important;flex-direction:column;position:static!important;color:#0F3D2E;font-family:Inter,Arial,sans-serif;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;page-break-inside:avoid;break-inside:avoid}
 }
 .sp-timer-sound{display:flex;gap:.5rem;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;margin-top:.35rem;color:#0F3D2E}
 .sp-timer-sound select{border:1.5px solid rgba(201,162,39,.85);border-radius:999px;padding:.42rem .7rem;background:#FFFDF6;color:#0F3D2E;font-weight:700;max-width:230px}
@@ -1106,6 +1107,9 @@ html[data-theme="dark"] .sp-timer-time{color:#FBF6EA}
 html[data-theme="dark"] .sp-timer-sound{color:#FBF6EA}
 #sproutPanel .sp-msgs{min-height:0}
 #printSheet{display:none}
+.brandfoot{display:flex;align-items:center;justify-content:center;gap:.5rem;margin:1.6rem auto .4rem;padding-top:.9rem;border-top:1.5px solid rgba(201,162,39,.45);color:#7A6A3A;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.brandfoot img{width:26px;height:26px}
+html[data-theme="dark"] .brandfoot{color:#E8C96A}
 
 /* ===== Focus timer themes + Trip Planner (1 Jan) ===== */
 .sp-timer-ring{width:190px;height:190px}
@@ -1407,7 +1411,7 @@ function renderDiary(){
   '<textarea id="diaryText" data-diary-text placeholder="Write what is in your heart today… freely, without holding back.">'+esc(diary[dk]||'')+'</textarea>'+
   '<div class="diarypage-foot"><span class="pageno">'+(dayNo>0&&dayNo<=365?'Page '+dayNo+' / 365':'')+'</span><span class="small" style="color:#7A6A3A;font-weight:700" data-diary-status>'+(diary[dk]?'Saved on this device ✓':'A blank page — the first line is yours.')+'</span><img src="assets/logo.svg" alt="WealthyTrees"></div>'+
   '</div></div></div></div>'+
-  '<div class="diary-navrow"><button type="button" class="btn" data-diary-nav="-1">‹ Previous day</button><button type="button" class="btn btn-gold" data-diary-today>Today’s page</button><button type="button" class="btn" data-diary-nav="1">Next day ›</button></div>'+
+  '<div class="diary-navrow"><button type="button" class="btn" data-diary-nav="-1">‹ Previous day</button><button type="button" class="btn btn-gold" data-diary-today>Today’s page</button><button type="button" class="btn" data-diary-nav="1">Next day ›</button><button type="button" class="dp-print" data-print-diary>🖨️ Print this page</button></div>'+
   '<div class="diary-sproutrow"><button type="button" class="dp-mic" data-diary-mic aria-label="Ask Sprout — write in your diary"><svg class="sp-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg>Ask Sprout</button><span class="dp-micstatus" data-diary-mic-status>Your daily planner — speak from the heart and Sprout will write it on this page. You can also type; it saves automatically.</span></div>'+
   '<div class="grid2" style="margin-top:1.4rem"><section class="glass"><h3>Save entry</h3><p class="muted">Your page saves automatically as you write. You can also save it firmly from here.</p><button class="btn btn-gold" data-diary-save>Save entry</button><p class="small muted" style="margin-top:.8rem">Stick to your goal till the new financial year and the Founder\'s Diary hard copy can be yours — terms finalised at launch.</p>'+
   (past.length?'<h3 style="margin-top:1.1rem">Previous pages</h3>'+past.map(function(k){return '<div class="item"><button type="button" class="item-text" data-diary-open="'+k+'" style="background:none;border:0;text-align:left;font:inherit;color:inherit;cursor:pointer"><b>'+esc(new Date(k+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'long'}))+'</b><br>'+esc(String(diary[k]).slice(0,110))+'</button><button class="iconbtn" data-diary-del="'+k+'" aria-label="Delete entry">×</button></div>'}).join(''):'<p class="muted">No entries yet — today can be the first page. 🌱</p>')+'</section>'+
@@ -1623,7 +1627,7 @@ function renderMenus(){
   }
   document.querySelectorAll('[data-goto]').forEach(function(b){b.setAttribute('aria-current',b.dataset.goto===page?'page':'false')});
 }
-function render(toTop){updateBrand();recordMood();renderMenus();var y=window.scrollY||0;document.getElementById('main').innerHTML='<div class="page active'+(toTop?' page-in':'')+'">'+RENDER[page]()+'</div>';if(toTop)window.scrollTo({top:0});else if(Math.abs((window.scrollY||0)-y)>1)window.scrollTo({top:y})}
+function render(toTop){updateBrand();recordMood();renderMenus();var y=window.scrollY||0;document.getElementById('main').innerHTML='<div class="page active'+(toTop?' page-in':'')+'">'+RENDER[page]()+'<div class="brandfoot"><img src="assets/logo.svg" alt="WealthyTrees logo"><span>WealthyTrees · wealthytrees.online</span></div></div>';if(toTop)window.scrollTo({top:0});else if(Math.abs((window.scrollY||0)-y)>1)window.scrollTo({top:y})}
 function goto(p){page=p;document.body.classList.remove('drawer-open');render(true);
   if(p==='calendar'){try{var nowC=new Date();if(nowC.getFullYear()===2027){var seen=localStorage.getItem('wt_cal_seen');var curKey=nowC.getFullYear()+'-'+nowC.getMonth();
     if(seen&&seen!==curKey){var sp=seen.split('-');var oldM=new Date(Number(sp[0]),Number(sp[1]),1);
@@ -2613,39 +2617,59 @@ document.addEventListener('click',function(e){
   if(e.target.closest('[data-timer-cancel]')){if(sproutTimerStop())sproutSay('⏳ Timer band kar diya.');return}
   if(e.target.closest('[data-timer-full]')){var full=document.getElementById('spFocusFull');sproutTimerFullscreen(!(full&&full.classList.contains('on')));return}
   if(e.target.closest('[data-print-planner]')){sproutPrintPlanner();return}
+  if(e.target.closest('[data-print-diary]')){sproutPrintDiary();return}
 });
-/* ---- Print your planner: aaj ka Daily Planner, wall/desk ke liye ---- */
+/* ---- Print: full A4 page, same layout as digital, ruled for handwriting ---- */
+function printSheetEl(){var sh=document.getElementById('printSheet');if(!sh){sh=document.createElement('div');sh.id='printSheet';document.body.appendChild(sh)}return sh}
+function printCSS(){return '<style>'+
+ '#printSheet{width:188mm;height:266mm;margin:0 auto;display:flex;flex-direction:column;color:#0F3D2E;background:linear-gradient(180deg,#FFFDF6,#FBF6EA);border:2.5px solid #C9A227;border-radius:18px;padding:7mm 8mm 5mm;box-sizing:border-box}'+
+ '#printSheet .ph{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;border-bottom:3px double #C9A227;padding-bottom:9px;margin-bottom:11px}'+
+ '#printSheet .ptitle{display:flex;align-items:center;gap:12px}'+
+ '#printSheet .ptitle img{width:52px;height:52px}'+
+ '#printSheet h1{font-family:"Playfair Display",Georgia,serif;font-size:36px;line-height:1.05;margin:0;color:#0F3D2E}'+
+ '#printSheet h1 small{display:block;font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:#B08A1E;margin-top:5px}'+
+ '#printSheet .pdate{font-family:"Playfair Display",Georgia,serif;font-size:23px;font-weight:700;text-align:right;line-height:1.25;color:#0F3D2E}'+
+ '#printSheet .pdate small{display:block;font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#8A6D14;margin-top:3px}'+
+ '#printSheet .pgrid{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:11px;min-height:0}'+
+ '#printSheet .pbox{border:2px solid rgba(201,162,39,.85);border-radius:16px;padding:9px 13px 7px;background:#FFFDF8;overflow:hidden;display:flex;flex-direction:column}'+
+ '#printSheet .pbox.sched{grid-row:span 2}'+
+ '#printSheet h2{font-size:12.5px;letter-spacing:.17em;text-transform:uppercase;margin:0 0 5px;padding:6px 10px;border-radius:9px;background:#0F3D2E;color:#FBF6EA;font-family:Inter,Arial,sans-serif}'+
+ '#printSheet .gold h2{background:#C9A227;color:#0F3D2E}'+
+ '#printSheet .ruled{flex:1;background:repeating-linear-gradient(180deg,transparent 0 27px,rgba(21,155,107,.32) 27px 28px)}'+
+ '#printSheet ul{list-style:none;margin:0;padding:0;font-size:15.5px;line-height:28px}'+
+ '#printSheet p{font-size:15.5px;line-height:28px;margin:0;white-space:pre-wrap;font-family:Georgia,serif}'+
+ '#printSheet .pf{display:flex;align-items:center;gap:9px;border-top:2px solid #C9A227;margin-top:11px;padding-top:8px;font-size:12.5px;font-weight:800;letter-spacing:.1em;color:#0F3D2E}'+
+ '#printSheet .pf img{width:30px;height:30px}'+
+ '#printSheet .pf .right{margin-left:auto;font-family:"Playfair Display",Georgia,serif;font-style:italic;letter-spacing:0;color:#8A6D14;font-size:14px}'+
+ '#printSheet .diarywrite{flex:1;background:repeating-linear-gradient(180deg,transparent 0 33px,rgba(21,155,107,.32) 33px 34px)}'+
+ '#printSheet .diarywrite p{font-size:17px;line-height:34px}'+
+ '</style>'}
+function printHead(title,sub,dateLine,small){return '<div class="ph"><div class="ptitle"><img src="assets/logo.svg" alt="WealthyTrees"><h1>'+title+'<small>'+sub+'</small></h1></div><div class="pdate">'+dateLine+(small?'<small>'+small+'</small>':'')+'</div></div>'}
+function printFoot(right){return '<div class="pf"><img src="assets/logo.svg" alt="WealthyTrees"><span>wealthytrees.online</span><span class="right">'+right+'</span></div>'}
 function sproutPrintPlanner(){
   var d=dailyToday(),t=todosToday(),now=new Date();
   var feel=state.feelByDay[todayKey()]||'';
-  var list=function(items){return items.length?'<ul>'+items.map(function(i){return '<li>'+(i.done?'☑ ':'☐ ')+esc(i.text)+'</li>'}).join('')+'</ul>':'<p class="empty">—</p>'};
-  var lines=function(n){var s='';for(var i=0;i<n;i++)s+='<div class="line"></div>';return s};
-  var sheet=document.getElementById('printSheet');
-  if(!sheet){sheet=document.createElement('div');sheet.id='printSheet';document.body.appendChild(sheet)}
-  sheet.innerHTML='<style>'+
-    '#printSheet{color:#0F3D2E}'+
-    '#printSheet .ph{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px double #C9A227;padding-bottom:10px;margin-bottom:14px}'+
-    '#printSheet h1{font-family:"Playfair Display",Georgia,serif;font-size:34px;margin:0}'+
-    '#printSheet .pdate{font-weight:800;text-align:right}'+
-    '#printSheet .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}'+
-    '#printSheet .pbox{border:2px solid #C9A227;border-radius:16px;padding:12px 14px;min-height:150px}'+
-    '#printSheet .pbox.wide{grid-column:1/-1;min-height:110px}'+
-    '#printSheet h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 8px;color:#8A6D14}'+
-    '#printSheet ul{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.9}'+
-    '#printSheet p{font-size:16px;line-height:1.7;margin:0;white-space:pre-wrap}'+
-    '#printSheet .line{border-bottom:1px solid rgba(15,61,46,.3);height:30px}'+
-    '#printSheet .pf{display:flex;justify-content:space-between;margin-top:14px;font-size:12px;font-weight:700;color:#5A6A63}'+
-    '</style>'+
-    '<div class="ph"><div><h1>My Daily Planner</h1><div>'+esc(plannerName())+' · WealthyTrees</div></div>'+
-    '<div class="pdate">'+esc(now.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}))+(feel?'<br>Mood: '+esc(feel):'')+'</div></div>'+
+  var list=function(items){return '<div class="ruled">'+(items.length?'<ul>'+items.map(function(i){return '<li>'+(i.done?'☑':'☐')+' '+esc(i.text)+'</li>'}).join('')+'</ul>':'')+'</div>'};
+  var text=function(x){return '<div class="ruled">'+(x?'<p>'+esc(x)+'</p>':'')+'</div>'};
+  printSheetEl().innerHTML=printCSS()+
+    printHead('My Daily Planner','by WealthyTrees',esc(now.toLocaleDateString('en-IN',{weekday:'long'})),esc(now.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}))+(feel?' · Mood: '+esc(feel):''))+
     '<div class="pgrid">'+
-    '<div class="pbox"><h2>Schedule list</h2>'+list(t)+'</div>'+
-    '<div class="pbox"><h2>Priority task</h2>'+list(d.priority)+'</div>'+
+    '<div class="pbox sched"><h2>Schedule list</h2>'+list(t)+'</div>'+
+    '<div class="pbox gold"><h2>Priority task</h2>'+list(d.priority)+'</div>'+
     '<div class="pbox"><h2>Reminder for the day</h2>'+list(d.reminders)+'</div>'+
-    '<div class="pbox"><h2>I\'m grateful for</h2>'+(d.grateful?'<p>'+esc(d.grateful)+'</p>':lines(4))+'</div>'+
-    '<div class="pbox wide"><h2>Notes</h2>'+(d.notes?'<p>'+esc(d.notes)+'</p>':lines(3))+'</div>'+
-    '</div><div class="pf"><span>wealthytreesplanner.online</span><span>One day at a time 🌱</span></div>';
-  setTimeout(function(){window.print()},60);
+    '<div class="pbox"><h2>I\'m grateful for</h2>'+text(d.grateful)+'</div>'+
+    '<div class="pbox gold"><h2>Notes</h2>'+text(d.notes)+'</div>'+
+    '</div>'+printFoot('One day at a time 🌱');
+  setTimeout(function(){window.print()},80);
+}
+function sproutPrintDiary(){
+  var diary=load(DIARY_KEY,{}),dk=diaryCursor||todayKey(),dt=new Date(dk+'T00:00:00');
+  var dayNo=Math.round((dt-new Date(2027,0,1))/86400000)+1;
+  printSheetEl().innerHTML=printCSS()+
+    printHead('My Diary','by WealthyTrees · '+esc(plannerName()),esc(dt.toLocaleDateString('en-IN',{weekday:'long'})),esc(dt.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})))+
+    '<div class="diarywrite">'+(diary[dk]?'<p>'+esc(diary[dk])+'</p>':'')+'</div>'+
+    printFoot((dayNo>0&&dayNo<=365?'Page '+dayNo+' / 365 · ':'')+'One honest page a day 🌱');
+  setTimeout(function(){window.print()},80);
 }
 function sproutBuildUI(){
   if(document.getElementById('sproutFab'))return;
@@ -2708,7 +2732,7 @@ document.addEventListener('click',function(e){
     function(interim){var s=document.querySelector('[data-dp-mic-status]');if(s)s.textContent='“'+interim+'”'},
     function(err){sproutDictStatus(err)});
 });
-window.sproutParse=sproutParse;window.sproutHandle=sproutHandle;window.sproutTimerSound=sproutTimerSound;window.sproutPrintPlanner=sproutPrintPlanner;window.dpRouteVoice=function(raw,hint){
+window.sproutParse=sproutParse;window.sproutHandle=sproutHandle;window.sproutTimerSound=sproutTimerSound;window.sproutPrintPlanner=sproutPrintPlanner;window.sproutPrintDiary=sproutPrintDiary;window.dpRouteVoice=function(raw,hint){
   var a=sproutParse(raw,sproutCtx());
   if(a.action==='daily')return{target:a.target,text:a.text,named:!!a.named};
   return{target:'notes',text:spClean(raw),named:false};
