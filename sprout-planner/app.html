@@ -1975,7 +1975,7 @@ function renderMenus(){
     var html=MENUS.map(function(m){return '<button type="button" data-goto="'+m[0]+'" aria-current="false"><span class="mic" aria-hidden="true">'+m[1]+'</span>'+m[2]+'</button>'}).join('');
     document.getElementById('sideMenu').innerHTML=html;
     document.getElementById('bottomNav').innerHTML=html;
-    var quick=['today','health','money','vision','calendar'];
+    var quick=['today','health','money','calendar','diary'];
     document.getElementById('pillNav').innerHTML=MENUS.filter(function(m){return quick.indexOf(m[0])>-1}).map(function(m){return '<button type="button" data-goto="'+m[0]+'" aria-label="'+m[2]+'" aria-current="false"><span class="mic" aria-hidden="true">'+m[1]+'</span><span class="plabel">'+m[2]+'</span></button>'}).join('')+'<button type="button" data-drawer-open aria-label="More sections"><span class="mic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#0F3D2E"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2" fill="#C9A227"/><circle cx="19" cy="12" r="2.2"/></svg></span><span class="plabel">More</span></button>';
     renderMenus.built=true;
   }
