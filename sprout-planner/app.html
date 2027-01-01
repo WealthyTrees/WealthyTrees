@@ -1537,7 +1537,47 @@ function calTearTo(nextCursor){
   if(pg&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){pg.classList.add('deskcal-tear-out');setTimeout(apply,400)}
   else apply();
 }
-function moneyState(){var m=load(MONEY_KEY,{mode:'full',ticked:[]});m.ticked=m.ticked||[];return m}
+function moneyState(){var m=load(MONEY_KEY,{mode:'full',ticked:[]});m.ticked=m.ticked||[];chMigrate(m);return m}
+/* Challenge integrity: one tick per calendar day, hash-chained log. Client-only
+   storage can never be made forge-proof (F12 exists); the chain + dated log make
+   tampering detectable in the exported sheet, which reward verification checks. */
+function chHash(str){var h=5381;for(var i=0;i<str.length;i++)h=((h<<5)+h+str.charCodeAt(i))>>>0;return h.toString(36)}
+function chChain(m){var prev='wt365';(m.log||[]).forEach(function(e){e.h=chHash(prev+'|'+e.t+'|'+(e.d||'')+'|'+(e.date||'')+'|'+(e.ts||''));prev=e.h});m.integrity=prev;return prev}
+function chMigrate(m){
+  m.plan=m.plan||(m.mode==='half'?'half':'full');m.mode=m.plan==='half'?'half':'full';
+  if(!m.log){m.log=m.ticked.slice().sort(function(a,b){return a-b}).map(function(d){return{t:'tick',d:d,date:null,ts:null,legacy:true}});chChain(m);save(MONEY_KEY,m)}
+  return m}
+function chValidate(m){
+  var issues=[],seen={},dates={},prev='wt365',resets=0;
+  (m.log||[]).forEach(function(e){
+    var expect=chHash(prev+'|'+e.t+'|'+(e.d||'')+'|'+(e.date||'')+'|'+(e.ts||''));
+    if(e.h!==expect)issues.push('log entry altered');
+    prev=e.h;
+    if(e.t==='tick'){if(seen[e.d])issues.push('duplicate box '+e.d);seen[e.d]=1;
+      if(e.date){if(dates[e.date])issues.push('two ticks on '+e.date);dates[e.date]=1}}
+    if(e.t==='reset')resets++;
+  });
+  if(m.integrity&&m.integrity!==prev)issues.push('integrity code mismatch');
+  var logDays=Object.keys(seen).map(Number).sort(function(a,b){return a-b});
+  var ticked=m.ticked.slice().sort(function(a,b){return a-b});
+  if(JSON.stringify(logDays)!==JSON.stringify(ticked))issues.push('boxes do not match tick log');
+  if(resets>2)issues.push('too many resets');
+  return{ok:!issues.length,issues:issues,resetsUsed:resets}}
+function chSave(m){chChain(m);save(MONEY_KEY,m)}
+function chTick(day){
+  var m=moneyState(),today=todayKey();
+  if(!m.pledged||!m.termsAcceptedAt)return{ok:false,msg:'🔒 Pehle Challenge page par Terms & Conditions accept karo — tabhi challenge shuru hoga.'};
+  var v=chValidate(m);if(!v.ok)return{ok:false,msg:'⚠️ Challenge record me gadbad mili ('+v.issues[0]+'). Boxes locked hain — support ke liye export sheet mail karo.'};
+  if(m.ticked.indexOf(day)>-1)return{ok:false,msg:'Ye box pehle se tick hai.'};
+  var lastEntry=null;(m.log||[]).forEach(function(e){if(e.t==='tick'&&e.date)lastEntry=e});
+  if(lastEntry&&lastEntry.date===today)return{ok:false,msg:'🔒 Ek din, ek box. Aaj ka ho gaya — kal milte hain 🌱'};
+  if(lastEntry&&today<lastEntry.date)return{ok:false,msg:'🔒 Device ki date peeche hai. Sahi date par hi tick hoga.'};
+  if(m.plan!=='flexible'){var next=null;for(var i=1;i<=365;i++)if(m.ticked.indexOf(i)===-1){next=i;break}
+    if(day!==next)return{ok:false,msg:'🔒 Sirf aaj wala box khula hai (Day '+next+'). Baaki locked hain.'}}
+  m.ticked.push(day);m.last=new Date().toDateString();m.lastBox=day;
+  m.log.push({t:'tick',d:day,date:today,ts:Date.now()});
+  chSave(m);addPoints(10);
+  return{ok:true,m:m,msg:'🪙 Day '+day+' tick — paisa apne wallet me daal diya na? '+m.ticked.length+'/365'}}
 function renderMoney(){
   var m=moneyState(),amt=function(d){var f=366-d;return m.mode==='half'?Math.round(f/2):f};
   var total=0;for(var d=1;d<=365;d++)total+=amt(d);
@@ -1720,9 +1760,8 @@ function renderFinances(){
   var total365=0;for(var i=1;i<=365;i++)total365+=amt(i);
   var saved365=m.ticked.reduce(function(s,dd){return s+amt(dd)},0);
   var nextBox=null;for(var nb=1;nb<=365;nb++)if(m.ticked.indexOf(nb)===-1){nextBox=nb;break}
-  var cbBoxes='';for(var bd=1;bd<=365;bd++)cbBoxes+='<button type="button" data-ch-box="'+bd+'" class="'+(m.ticked.indexOf(bd)>-1?'done':'')+(bd===nextBox?' next':'')+'" aria-pressed="'+(m.ticked.indexOf(bd)>-1)+'" aria-label="Day '+bd+' box, '+inr(amt(bd))+'">Day '+bd+'<br>'+inr(amt(bd))+'</button>';
-  var challenge='<section class="challenge-banner" aria-label="Reverse 365 challenge"><div class="cb-eyebrow">REVERSE 365 CHALLENGE · BY WEALTHYTREES</div><div class="cb-big">'+inr(total365)+'</div><p style="margin:.35rem 0 0">Day 1: ₹365 · phir roz ₹1 kam · December sabse halka. Ek box roz, saal bhar ki aadat.</p><div class="cb-bar"><i style="width:'+(total365?Math.round(saved365/total365*100):0)+'%"></i></div><p style="margin:.55rem 0 0;font-weight:800">'+inr(saved365)+' saved · '+m.ticked.length+'/365 boxes'+(nextBox?' · Next: Day '+nextBox+' — '+inr(amt(nextBox)):' · All 365 done 🎉')+'</p><div class="cb-row"><button type="button" class="btn btn-gold" data-goto="challenge">🏆 Challenge kholo</button>'+(nextBox?'<button type="button" class="btn" data-ch-next>✓ Aaj ka box tick karo</button>':'')+'<button type="button" class="btn" data-ch-mode style="color:#FBF6EA;border-color:#E9C767">'+(m.mode==='half'?'Half mode on — Full karo':'Full mode — Half karo')+'</button></div><details><summary>Saare 365 boxes dekho / tick karo</summary><div class="cb-boxes">'+cbBoxes+'</div><p class="small" style="opacity:.85">Box par tap = tick, dobara tap = untick. Education only, no tips — ye bachat ki aadat hai, investment advice nahi.</p></details></section>';
-  return '<p class="eyebrow">Finances · '+esc(moLabel)+'</p><div class="finhead"><span class="moneylogo" aria-hidden="true">₹</span><h1 style="margin:0">Paisa, saaf saaf.</h1></div>'+challenge+
+  var challenge='<section class="challenge-banner" aria-label="Reverse 365 challenge"><div class="cb-eyebrow">REVERSE 365 CHALLENGE · BY WEALTHYTREES</div><div class="cb-big">'+inr(total365)+'</div><p style="margin:.35rem 0 0">Day 1: ₹365, then one rupee less every day. December is the lightest month. One box a day, a habit for the whole year.</p><div class="cb-bar"><i style="width:'+(total365?Math.round(saved365/total365*100):0)+'%"></i></div><p style="margin:.55rem 0 0;font-weight:800">'+inr(saved365)+' saved · '+m.ticked.length+'/365 boxes'+(nextBox?' · Next: Day '+nextBox+' — '+inr(amt(nextBox)):' · All 365 done 🎉')+'</p><div class="cb-row"><button type="button" class="btn btn-gold" data-goto="challenge">🏆 Open challenge</button><span style="font-weight:700;opacity:.92">Challenge yourself — one box a day, every other box stays locked.</span></div></section>';
+  return '<p class="eyebrow">Finances · '+esc(moLabel)+'</p><div class="finhead"><span class="moneylogo" aria-hidden="true">₹</span><h1 style="margin:0">Money saved is money earned.</h1></div>'+challenge+
   '<div class="stat3" style="margin-bottom:1rem"><section class="glass"><p class="eyebrow">In</p><div class="big" style="font-size:1.7rem">'+inr(inTotal)+'</div></section><section class="glass"><p class="eyebrow">Out</p><div class="big" style="font-size:1.7rem">'+inr(outTotal)+'</div></section><section class="glass"><p class="eyebrow">Left</p><div class="big" style="font-size:1.7rem">'+inr(inTotal-outTotal)+'</div></section></div>'+
   '<div class="widgetgrid">'+
   '<section class="glass"><p class="eyebrow wtitle"><span class="moneylogo" style="width:30px;height:30px;font-size:1rem">₹</span>Savings jar</p><h2>'+inr(F.jarSaved)+' <span class="small muted">of '+inr(F.jarGoal)+'</span></h2><div class="jarwrap"><div class="jar jar2" aria-label="Savings jar '+jarPct+' percent full"><div class="jarfill" style="height:'+Math.max(jarPct,3)+'%"></div><div class="coins">'+coins+'</div><span class="jarshine" aria-hidden="true"></span><span class="jarpct numfont">'+jarPct+'%</span></div></div>'+
@@ -1781,20 +1820,20 @@ function renderChallenge(){
  var amt=function(d){var f=366-d;return m.plan==='half'?Math.round(f/2):f};
  var total=0;for(var d=1;d<=365;d++)total+=amt(d);
  var saved=m.ticked.reduce(function(x,d){return x+amt(d)},0);
- var today=new Date().toDateString(),doneToday=m.last===today;
+ var today=new Date().toDateString(),doneToday=(m.log||[]).some(function(e){return e.t==='tick'&&e.date===todayKey()});var chVal=chValidate(m);var termsOk=!!(m.pledged&&m.termsAcceptedAt);
  var next=null;for(var i=1;i<=365;i++)if(m.ticked.indexOf(i)===-1){next=i;break}
- var conds=['Main roz show up karunga/karungi — ₹1 wala din bhi chalega.','Paisa ek alag wallet ya bank account me rahega, roz ke kharche se alag.','Paisa main khud us wallet/account me daalunga/daalungi — ye page sirf record rakhta hai, paisa hum nahi lete.','Apni pace par chalunga/chalungi — box bharne ke liye udhaar kabhi nahi.','Ek din, ek hi box. Baaki saare buttons locked rahenge — yahi challenge hai.'];
+ var conds=['I will show up every day — even on a ₹1 day.','The money stays in a separate wallet or bank account, away from daily spending.','I put the money in that wallet/account myself — this page only keeps the record; WealthyTrees never takes the money.','I will go at my own pace — never borrow money just to tick a box.','One day, one box. Every other button stays locked — that is the challenge. Back-dated or bulk ticks are not valid for rewards.'];
  var monthRows='';(function(){var names=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],days=[31,28,31,30,31,30,31,31,30,31,30,31],d0=1;for(var mi=0;mi<12;mi++){var f=0,h=0;for(var k=0;k<days[mi];k++){var a=366-(d0+k);f+=a;h+=Math.round(a/2)}monthRows+='<tr><td>'+names[mi]+'</td><td>'+inr(f)+'</td><td>'+inr(h)+'</td><td>Tumhari marzi</td></tr>';d0+=days[mi]}})();
  var plans=[['flexible','🌿 Flexible','Apni marzi ka amount, roz ek box. Total ₹66,795.'],['half','🌱 Half','Reverse plan aadha — Day 1 ₹183 se shuru. Total ~₹33,398.'],['full','🌳 Full','Reverse plan poora — Day 1 ₹365, December sabse halka. Total ₹66,795.']];
  var grid='';
  for(var d2=1;d2<=365;d2++){var done=m.ticked.indexOf(d2)>-1;
-  var open=!done&&!doneToday&&m.pledged&&(m.plan==='flexible'||d2===next);
+  var open=!done&&!doneToday&&termsOk&&chVal.ok&&(m.plan==='flexible'||d2===next);
   grid+='<button type="button" class="'+(done?'done':open?'open':'locked')+'" '+(open?'data-ch-day="'+d2+'"':'disabled aria-disabled="true"')+' title="Day '+d2+'">Day '+d2+'<br>'+(done?'✓ ':open?'':'🔒 ')+inr(amt(d2))+'</button>';}
- return '<p class="eyebrow">Finances · Challenge</p><section class="chal-hero"><div class="cb-eyebrow">REVERSE 365 CHALLENGE · BY WEALTHYTREES</div><div class="cb-big">'+inr(total)+'</div><p style="font-weight:700">Ek din, ek box. Baaki sab locked 🔒 — '+(doneToday?'aaj ka box ho gaya, kal milte hain 🌱':m.plan==='flexible'?'aaj saare amount khule hain, ek chuno':next?'aaj Day '+next+' khula hai: '+inr(amt(next)):'saare 365 ho gaye 🎉')+'</p><div class="cb-bar"><i style="width:'+Math.round(saved/total*100)+'%"></i></div><p style="font-weight:900">'+inr(saved)+' saved · '+m.ticked.length+'/365 boxes</p><button type="button" class="btn" data-goto="money" style="color:#FBF6EA;border-color:#E9C767">← Finances</button></section>'
- +'<section class="glass" style="margin-top:1rem"><h2>Apna plan chuno</h2><div class="chal-plans">'+plans.map(function(pl){return '<button type="button" class="chal-plan" data-ch-plan="'+pl[0]+'" aria-pressed="'+(m.plan===pl[0])+'"><b style="font-size:1.15rem">'+pl[1]+'</b><p class="small muted">'+pl[2]+'</p></button>'}).join('')+'</div>'
+ return '<p class="eyebrow">Finances · Challenge</p><section class="chal-hero"><div class="cb-eyebrow">REVERSE 365 CHALLENGE · BY WEALTHYTREES</div><div class="cb-big">'+inr(total)+'</div><p style="font-weight:700">Ek din, ek box. Baaki sab locked 🔒 — '+(!chVal.ok?'record me gadbad mili hai, boxes locked hain ⚠️':!termsOk?'Terms & Conditions accept karte hi challenge shuru hoga':doneToday?'aaj ka box ho gaya, kal milte hain 🌱':m.plan==='flexible'?'aaj saare amount khule hain, ek chuno':next?'aaj Day '+next+' khula hai: '+inr(amt(next)):'saare 365 ho gaye 🎉')+'</p><div class="cb-bar"><i style="width:'+Math.round(saved/total*100)+'%"></i></div><p style="font-weight:900">'+inr(saved)+' saved · '+m.ticked.length+'/365 boxes</p><button type="button" class="btn" data-goto="money" style="color:#FBF6EA;border-color:#E9C767">← Finances</button></section>'
+ +'<section class="glass" style="margin-top:1rem"><h2>Choose your plan</h2>'+(m.pledged?'<p class="small muted">🔒 Plan locked hai — challenge shuru hone ke baad plan nahi badalta.</p>':'')+'<div class="chal-plans">'+plans.map(function(pl){return '<button type="button" class="chal-plan" data-ch-plan="'+pl[0]+'" aria-pressed="'+(m.plan===pl[0])+'"'+(m.pledged?' disabled aria-disabled="true" title="Plan challenge shuru hone ke baad locked hai"':'')+'><b style="font-size:1.15rem">'+pl[1]+'</b><p class="small muted">'+pl[2]+'</p></button>'}).join('')+'</div>'
  +'<label style="font-weight:800">Mera alag wallet / bank account (sirf naam, number kabhi nahi)<input class="field" id="chalWallet" placeholder="e.g. Ghar wala gullak, SBI savings" value="'+esc(m.wallet)+'"></label> <button type="button" class="btn btn-gold" data-ch-wallet>Save karo</button></section>'
- +'<section class="glass" style="margin-top:1rem"><h2>5 conditions — mera promise</h2><div class="chal-cond">'+conds.map(function(c,i){return '<label><input type="checkbox" data-ch-cond '+(m.pledged?'checked disabled':'')+'> <span>'+(i+1)+'. '+c+'</span></label>'}).join('')+'</div>'+(m.pledged?'<p style="font-weight:900">✅ Promise done — challenge chal raha hai.</p>':'<button type="button" class="btn btn-gold" data-ch-start disabled style="margin-top:.8rem">I am in 🌱</button>')+'</section>'
- +'<section class="glass" style="margin-top:1rem"><h2>365 boxes</h2><p class="muted">'+(m.plan==='flexible'?'Flexible: aaj saare boxes khule hain — ₹1, ₹2, ₹5, jo amount aaj suit kare wahi tick karo. Ek tick hote hi baaki sab aaj ke liye lock.':'Sirf aaj wala khula hai. Past ✓ locked, future 🔒 locked.')+'</p>'+(doneToday&&m.lastBox?'<p><button type="button" class="btn" data-ch-reset '+( (m.resetsLeft===undefined?2:m.resetsLeft)>0?'':'disabled')+'>↩️ Galat tick reset karo ('+(m.resetsLeft===undefined?2:m.resetsLeft)+' chances bache)</button></p>':'<p class="small muted">Galat tick ho jaye to poore challenge me 2 reset chances milenge.</p>')+'<div class="chal-grid">'+grid+'</div></section>'
+ +'<section class="glass" style="margin-top:1rem"><h2>Terms &amp; Conditions — read and accept to begin</h2><p class="muted">The challenge starts only after you accept all five conditions below. One box per calendar day; every other box stays locked. Ticks are recorded with their date in a tamper-evident log, and the exported sheet is checked before any reward is given.</p>'+'<div class="chal-cond">'+conds.map(function(c,i){return '<label><input type="checkbox" data-ch-cond '+(termsOk?'checked disabled':'')+'> <span>'+(i+1)+'. '+c+'</span></label>'}).join('')+'</div>'+(termsOk?'<p style="font-weight:900">✅ Terms accepted — challenge chal raha hai.</p>':'<button type="button" class="btn btn-gold" data-ch-start disabled style="margin-top:.8rem">I accept — start the challenge 🌱</button>')+'</section>'
+ +'<section class="glass" style="margin-top:1rem"><h2>365 boxes</h2><p class="muted">'+(m.plan==='flexible'?'Flexible: aaj saare boxes khule hain — ₹1, ₹2, ₹5, jo amount aaj suit kare wahi tick karo. Ek tick hote hi baaki sab aaj ke liye lock.':'Sirf aaj wala khula hai. Past ✓ locked, future 🔒 locked.')+'</p>'+(doneToday&&m.lastBox&&chVal.ok?'<p><button type="button" class="btn" data-ch-reset '+( (m.resetsLeft===undefined?2:m.resetsLeft)>0?'':'disabled')+'>↩️ Galat tick reset karo ('+(m.resetsLeft===undefined?2:m.resetsLeft)+' chances bache)</button></p>':'<p class="small muted">Galat tick ho jaye to poore challenge me 2 reset chances milenge.</p>')+'<div class="chal-grid">'+grid+'</div></section>'
  +'<section class="glass" style="margin-top:1rem"><h2>❓ FAQs — sab kuch saaf saaf</h2>'
  +'<details open><summary><b>Ye challenge hai kya?</b></summary><p>Reverse 365: Day 1 par ₹365, phir roz ₹1 kam — Day 365 par sirf ₹1. Mushkil hissa pehle, December sabse halka. Roz ek box tick, paisa apne alag wallet/bank account me khud daalo.</p></details>'
  +'<details><summary><b>Total kitna ikattha hoga?</b></summary><p>Full plan: <b>₹66,795</b>. Half plan: <b>~₹33,398</b>. Flexible: saare 365 boxes tick karo to wahi <b>₹66,795</b> — farak sirf itna hai ki kis din kitna amount tick karna hai, ye tum chunte ho.</p></details>'
@@ -2491,8 +2530,8 @@ function sproutExecute(a){
     case 'jar':F.jarSaved+=a.amount;persist();render();return{reply:'🪙 Jar me '+inr(a.amount)+' aur — ab '+inr(F.jarSaved)+' ho gaya.',undoable:true};
     case 'savingsBox':var m=moneyState(),next=null;for(var i=1;i<=365;i++)if(m.ticked.indexOf(i)===-1){next=i;break}
       if(!next)return{reply:'🎉 Saare 365 box ho chuke hain!'};
-      m.ticked.push(next);save(MONEY_KEY,m);addPoints(10);render();
-      return{reply:'🪙 Day '+next+' ka box tick — '+inr(m.mode==='half'?Math.round((366-next)/2):366-next)+' bacha liya. '+m.ticked.length+'/365 ho gaye!',undoable:true};
+      var cr=chTick(next);if(cr.ok)render();
+      return{reply:cr.msg};
     case 'nospend':F.nospend[tk]=true;persist();render();return{reply:'🚫 Aaj no-spend day mark kar diya. Shabash!',undoable:true};
     case 'goalAdd':state.goals.push({id:uid(),title:a.text,progress:0});persist();render();
       return{reply:'🎯 Naya goal jod diya: '+a.text,undoable:true};
@@ -3112,21 +3151,13 @@ document.addEventListener('click',function(e){
   if(jump){var el=document.getElementById(jump.dataset.tripJump);
     document.querySelectorAll('.trip-subnav button').forEach(function(b){b.classList.toggle('on',b===jump)});
     if(el)el.scrollIntoView({behavior:'smooth',block:'start'});else toast('Pehle trip banao — document phir aayega 🧳');return;}
-  var box=e.target.closest('[data-ch-box]');
-  if(box){var m=moneyState(),d=Number(box.dataset.chBox),i=m.ticked.indexOf(d);
-    if(i>-1)m.ticked.splice(i,1);else{m.ticked.push(d);addPoints(10);}
-    save(MONEY_KEY,m);render();toast(i>-1?'Box untick ho gaya':'🪙 Day '+d+' box tick — '+inr(m.mode==='half'?Math.round((366-d)/2):366-d)+' bacha liya!');return;}
-  if(e.target.closest('[data-ch-next]')){var m2=moneyState(),nx=null;for(var i2=1;i2<=365;i2++)if(m2.ticked.indexOf(i2)===-1){nx=i2;break}
-    if(nx){m2.ticked.push(nx);save(MONEY_KEY,m2);addPoints(10);render();toast('🪙 Day '+nx+' ka box tick — '+inr(m2.mode==='half'?Math.round((366-nx)/2):366-nx)+' bacha liya. '+m2.ticked.length+'/365!');}return;}
-  
-  var chPlan=e.target.closest('[data-ch-plan]');if(chPlan){var mm=moneyState();mm.plan=chPlan.dataset.chPlan;mm.mode=mm.plan==='half'?'half':'full';save(MONEY_KEY,mm);render();return;}
-  if(e.target.closest('[data-ch-wallet]')){var mw=moneyState();mw.wallet=(document.getElementById('chalWallet')||{}).value||'';save(MONEY_KEY,mw);toast('👛 Wallet save ho gaya.');return;}
+  var chPlan=e.target.closest('[data-ch-plan]');if(chPlan){var mm=moneyState();if(mm.pledged){toast('🔒 Plan locked hai — challenge shuru hone ke baad plan nahi badalta.');return;}mm.plan=chPlan.dataset.chPlan;mm.mode=mm.plan==='half'?'half':'full';chSave(mm);render();return;}
+  if(e.target.closest('[data-ch-wallet]')){var mw=moneyState();mw.wallet=(document.getElementById('chalWallet')||{}).value||'';chSave(mw);toast('👛 Wallet save ho gaya.');return;}
   if(e.target.closest('[data-ch-cond]')){var all=[].every.call(document.querySelectorAll('[data-ch-cond]'),function(x){return x.checked});var st=document.querySelector('[data-ch-start]');if(st)st.disabled=!all;return;}
-  if(e.target.closest('[data-ch-start]')){var ms=moneyState();ms.pledged=true;save(MONEY_KEY,ms);render();toast('🌱 Challenge shuru! Aaj ka box khula hai.');return;}
-  var chDay=e.target.closest('[data-ch-day]');if(chDay){var md=moneyState(),dd=Number(chDay.dataset.chDay);if(md.last===new Date().toDateString()){toast('🔒 Ek din, ek box. Kal milte hain.');return;}md.ticked.push(dd);md.last=new Date().toDateString();md.lastBox=dd;save(MONEY_KEY,md);addPoints(10);render();toast('🪙 Day '+dd+' tick — paisa wallet me daal diya na? '+md.ticked.length+'/365');return;}
-  if(e.target.closest('[data-ch-reset]')){var mr=moneyState();if(mr.resetsLeft===undefined)mr.resetsLeft=2;if(mr.resetsLeft<=0){toast('Reset chances khatm ho gaye hain.');return;}if(mr.lastBox){var ix=mr.ticked.indexOf(mr.lastBox);if(ix>-1)mr.ticked.splice(ix,1);}mr.last='';mr.lastBox=null;mr.resetsLeft--;save(MONEY_KEY,mr);render();toast('↩️ Tick reset ho gaya. '+mr.resetsLeft+' reset chance bacha. Aaj sahi box tick karo.');return;}
-  var chExp=e.target.closest('[data-ch-export]');if(chExp){var me=moneyState();me.plan=me.plan||'full';var amtE=function(d){var f=366-d;return me.plan==='half'?Math.round(f/2):f};var rows=me.ticked.slice().sort(function(a,b){return a-b}).map(function(d){return{day:d,amount:amtE(d)}});var totE=rows.reduce(function(x,r){return x+r.amount},0);var blob,fn;if(chExp.dataset.chExport==='csv'){var csv='WealthyTrees Reverse 365 Challenge\nPlan,'+me.plan+'\nWallet,'+(me.wallet||'')+'\nBoxes ticked,'+rows.length+'/365\nTotal saved,'+totE+'\nExported,'+new Date().toISOString()+'\n\nDay,Amount (INR)\n'+rows.map(function(r){return r.day+','+r.amount}).join('\n');blob=new Blob([csv],{type:'text/csv'});fn='wealthytrees-365-challenge.csv';}else{blob=new Blob([JSON.stringify({challenge:'Reverse 365',plan:me.plan,wallet:me.wallet||'',pledged:!!me.pledged,boxesTicked:rows.length,totalSaved:totE,exportedAt:new Date().toISOString(),ticks:rows},null,2)],{type:'application/json'});fn='wealthytrees-365-challenge.json';}var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fn;a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);toast('⬇️ Sheet download ho gayi — mail me attach kar do.');return;}
-  if(e.target.closest('[data-ch-mode]')){var m3=moneyState();m3.mode=m3.mode==='half'?'full':'half';save(MONEY_KEY,m3);render();toast(m3.mode==='half'?'Half mode: roz aadha amount, total ₹33,398 ke aas-paas.':'Full mode: total ₹66,795.');return;}
+  if(e.target.closest('[data-ch-start]')){var allC=[].every.call(document.querySelectorAll('[data-ch-cond]'),function(x){return x.checked});if(!allC){toast('Pehle saari Terms & Conditions accept karo.');return;}var ms=moneyState();ms.pledged=true;ms.termsAcceptedAt=ms.termsAcceptedAt||new Date().toISOString();ms.startedAt=ms.startedAt||todayKey();chSave(ms);render();toast('🌱 Challenge shuru! Aaj ka box khula hai.');return;}
+  var chDay=e.target.closest('[data-ch-day]');if(chDay){var r=chTick(Number(chDay.dataset.chDay));if(r.ok)render();toast(r.msg);return;}
+  if(e.target.closest('[data-ch-reset]')){var mr=moneyState();var used=chValidate(mr).resetsUsed;if(used>=2){toast('Reset chances khatm ho gaye hain.');return;}var todayE=null;(mr.log||[]).forEach(function(e){if(e.t==='tick'&&e.date===todayKey())todayE=e});if(!todayE){toast('Aaj ka koi tick nahi hai reset karne ko.');return;}mr.log=mr.log.filter(function(e){return e!==todayE});var ix=mr.ticked.indexOf(todayE.d);if(ix>-1)mr.ticked.splice(ix,1);mr.log.push({t:'reset',d:todayE.d,date:todayKey(),ts:Date.now()});mr.last='';mr.lastBox=null;mr.resetsLeft=2-(used+1);chSave(mr);render();toast('↩️ Tick reset ho gaya. '+(2-(used+1))+' reset chance bacha. Aaj sahi box tick karo.');return;}
+  var chExp=e.target.closest('[data-ch-export]');if(chExp){var me=moneyState();me.plan=me.plan||'full';var amtE=function(d){var f=366-d;return me.plan==='half'?Math.round(f/2):f};var valE=chValidate(me);var logByDay={};(me.log||[]).forEach(function(e){if(e.t==='tick')logByDay[e.d]=e});var rows=me.ticked.slice().sort(function(a,b){return a-b}).map(function(d){var e=logByDay[d]||{};return{day:d,amount:amtE(d),date:e.date||'legacy',ts:e.ts||null}});var totE=rows.reduce(function(x,r){return x+r.amount},0);var blob,fn;if(chExp.dataset.chExport==='csv'){var csv='WealthyTrees Reverse 365 Challenge\nPlan,'+me.plan+'\nWallet,'+(me.wallet||'')+'\nBoxes ticked,'+rows.length+'/365\nTotal saved,'+totE+'\nTerms accepted,'+(me.termsAcceptedAt||'')+'\nResets used,'+valE.resetsUsed+'\nRecord valid,'+(valE.ok?'YES':'NO - '+valE.issues.join('; '))+'\nIntegrity code,'+(me.integrity||'')+'\nExported,'+new Date().toISOString()+'\n\nDay,Amount (INR),Tick date\n'+rows.map(function(r){return r.day+','+r.amount+','+r.date}).join('\n');blob=new Blob([csv],{type:'text/csv'});fn='wealthytrees-365-challenge.csv';}else{blob=new Blob([JSON.stringify({challenge:'Reverse 365',plan:me.plan,wallet:me.wallet||'',pledged:!!me.pledged,termsAcceptedAt:me.termsAcceptedAt||null,boxesTicked:rows.length,totalSaved:totE,resetsUsed:valE.resetsUsed,recordValid:valE.ok,recordIssues:valE.issues,integrityCode:me.integrity||'',tickLog:me.log||[],exportedAt:new Date().toISOString(),ticks:rows},null,2)],{type:'application/json'});fn='wealthytrees-365-challenge.json';}var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fn;a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);toast('⬇️ Sheet download ho gayi — mail me attach kar do.');return;}
   if(e.target.closest('[data-install-app]')){
     if(isStandalone()){toast('✅ Planner pehle se installed hai — home screen se kholo.');return;}
     if(deferredInstall){deferredInstall.prompt();deferredInstall.userChoice.then(function(c){if(c.outcome==='accepted')toast('🎉 Install ho raha hai!');deferredInstall=null;});return;}
