@@ -18,7 +18,7 @@ document.addEventListener('submit',function(e){
   if(['trip','trip-cost','trip-pack','trip-ticket'].indexOf(kind)===-1)return;
   e.preventDefault();var fd=new FormData(form),t=tripActive();
   if(kind==='trip'){
-    var data={from:String(fd.get('from')||'').trim(),to:String(fd.get('to')||'').trim(),date:String(fd.get('date')||''),days:Math.max(1,Number(fd.get('days'))||3),mode:String(fd.get('mode')||'car'),people:Math.max(1,Number(fd.get('people'))||1),distance:Number(fd.get('distance'))||0,budget:Number(fd.get('budget'))||0};
+    var data={from:String(fd.get('from')||'').trim(),to:String(fd.get('to')||'').trim(),date:String(fd.get('date')||''),days:Math.max(1,Number(fd.get('days'))||3),mode:String(fd.get('mode')||'car'),adults:Math.max(1,Number(fd.get('adults'))||1),children:Math.max(0,Number(fd.get('children'))||0),people:Math.max(1,(Number(fd.get('adults'))||1)+(Number(fd.get('children'))||0)),distance:Number(fd.get('distance'))||0,distanceAuto:form.dataset.distanceAuto==='1',budget:Number(fd.get('budget'))||0};
     if(!data.from||!data.to)return;
     if(t&&!form.dataset.fresh){Object.assign(t,data);if(!t.packing||!t.packing.length)t.packing=tripDefaultPacking(t.mode);}
     else{t=Object.assign({id:uid(),mileage:15,fuelPrice:100,toll:0,hotel:2000,food:800,activities:0,ticketCost:0,itinerary:[],packing:tripDefaultPacking(data.mode),ticket:null},data);state.trips.unshift(t);state.tripActive=t.id;}
@@ -43,6 +43,7 @@ document.addEventListener('submit',function(e){
   }
 });
 document.addEventListener('click',function(e){
+  var st=e.target.closest('[data-trip-step]');if(st){var inp=st.closest('label').querySelector('input');var mn=Number(inp.min)||0,mx=Number(inp.max)||50;inp.value=Math.max(mn,Math.min(mx,(Number(inp.value)||0)+Number(st.dataset.tripStep)));inp.dispatchEvent(new Event('input',{bubbles:true}));return}
   var el=e.target.closest('[data-trip-suggest],[data-trip-new],[data-trip-open],[data-trip-ticket-del]');if(!el)return;var t=tripActive();
   if(el.hasAttribute('data-trip-suggest')){var form=el.closest('form');var dist=form?Number(form.querySelector('[name=distance]').value)||0:0;var mode=form?form.querySelector('[name=mode]').value:'car';var d=tripSuggestDays(dist,mode);if(form)form.querySelector('[name=days]').value=d;toast('🌱 Sprout suggestion: '+d+' din — aaram se, bina bhaag-daud.');return}
   if(el.hasAttribute('data-trip-new')){state.tripActive='__new__';state.trips.unshift({id:'__new__',from:'',to:'',days:3,mode:'car',people:2,packing:[]});state.trips=state.trips.filter(function(x){return x.id!=='__new__'});state.tripActive='';persist();render();return}
@@ -51,7 +52,29 @@ document.addEventListener('click',function(e){
 });
 document.addEventListener('input',function(e){
   var ta=e.target.closest('[data-trip-day]');if(ta){var t=tripActive();if(t){t.itinerary=t.itinerary||[];t.itinerary[Number(ta.dataset.tripDay)]=ta.value;persist();}return}
+  var f=e.target.closest&&e.target.closest('form[data-form="trip"]');if(!f)return;
+  if(e.target.name==='distance'){f.dataset.distanceAuto='';var n=f.querySelector('[data-trip-dist-note]');if(n)n.textContent='Manual distance — tumhara number chalega.';return}
+  if(e.target.name==='from'||e.target.name==='to'){clearTimeout(window.__tripGeoT);window.__tripGeoT=setTimeout(function(){tripAutoDistance(f)},650)}
 });
+var TRIP_CITIES={delhi:[28.61,77.21],'new delhi':[28.61,77.21],mumbai:[19.08,72.88],jaipur:[26.91,75.79],agra:[27.18,78.01],lucknow:[26.85,80.95],kanpur:[26.45,80.33],varanasi:[25.32,82.99],patna:[25.59,85.14],kolkata:[22.57,88.36],chennai:[13.08,80.27],bengaluru:[12.97,77.59],bangalore:[12.97,77.59],hyderabad:[17.39,78.49],pune:[18.52,73.86],ahmedabad:[23.03,72.59],surat:[21.17,72.83],indore:[22.72,75.86],bhopal:[23.26,77.41],nagpur:[21.15,79.09],goa:[15.30,74.12],panaji:[15.49,73.83],udaipur:[24.59,73.71],jodhpur:[26.24,73.02],amritsar:[31.63,74.87],chandigarh:[30.73,76.78],shimla:[31.10,77.17],manali:[32.24,77.19],dehradun:[30.32,78.03],rishikesh:[30.09,78.27],haridwar:[29.95,78.16],nainital:[29.39,79.45],mussoorie:[30.46,78.07],jammu:[34.08,74.80],srinagar:[34.08,74.80],guwahati:[26.14,91.74],bhubaneswar:[20.30,85.82],puri:[19.81,85.83],kochi:[9.93,76.27],thiruvananthapuram:[8.52,76.94],coimbatore:[11.02,76.96],madurai:[9.93,78.12],mysuru:[12.30,76.64],mysore:[12.30,76.64],ooty:[11.41,76.70],pondicherry:[11.94,79.81],puducherry:[11.94,79.81],varanasi2:[25.32,82.99],allahabad:[25.44,81.85],prayagraj:[25.44,81.85],raipur:[21.25,81.63],ranchi:[23.34,85.31],jabalpur:[23.18,79.99],gwalior:[26.22,78.18],ajmer:[26.45,74.64],pushkar:[26.49,74.55],'mount abu':[24.59,72.71],vadodara:[22.31,73.18],rajkot:[22.30,70.80],nashik:[20.00,73.79],aurangabad:[19.88,75.34],lonavala:[18.75,73.41],mahabaleshwar:[17.92,73.66],hampi:[15.34,76.46],pondicherry2:[11.94,79.81],darjeeling:[27.04,88.26],gangtok:[27.33,88.61],shillong:[25.58,91.89]};
+function tripNormCity(x){return String(x||'').trim().toLowerCase().replace(/,.*$/,'').replace(/\s+/g,' ')}
+function tripHaversine(a,b){var R=6371,dLa=(b[0]-a[0])*Math.PI/180,dLo=(b[1]-a[1])*Math.PI/180,la1=a[0]*Math.PI/180,la2=b[0]*Math.PI/180;var h=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(la1)*Math.cos(la2)*Math.sin(dLo/2)*Math.sin(dLo/2);return 2*R*Math.asin(Math.sqrt(h))}
+function tripGeocode(name){var k=tripNormCity(name);if(TRIP_CITIES[k])return Promise.resolve(TRIP_CITIES[k]);
+  return fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=in&q='+encodeURIComponent(name)).then(function(r){return r.json()}).then(function(j){return j&&j[0]?[Number(j[0].lat),Number(j[0].lon)]:null}).catch(function(){return null})}
+function tripAutoDistance(form){
+  var from=form.querySelector('[name=from]').value.trim(),to=form.querySelector('[name=to]').value.trim();
+  var note=form.querySelector('[data-trip-dist-note]'),dist=form.querySelector('[name=distance]');
+  var map=document.querySelector('[data-trip-map]');
+  if(map&&from&&to)map.src='https://maps.google.com/maps?saddr='+encodeURIComponent(from)+'&daddr='+encodeURIComponent(to)+'&output=embed';
+  if(!from||!to)return;
+  if(note)note.textContent='Distance calculate ho raha hai…';
+  Promise.all([tripGeocode(from),tripGeocode(to)]).then(function(cs){
+    if(!cs[0]||!cs[1]){if(note)note.textContent='Distance auto nahi mila — khud likh sakte ho.';return}
+    var km=Math.max(1,Math.round(tripHaversine(cs[0],cs[1])*1.28));
+    dist.value=km;form.dataset.distanceAuto='1';
+    if(note)note.textContent='✓ Auto distance ≈ '+km+' km one-way (road estimate). Galat lage to badal do.';
+  });
+}
 document.addEventListener('change',function(e){
   var cb=e.target.closest('[data-trip-pack]');if(cb){var t=tripActive();if(t&&t.packing[Number(cb.dataset.tripPack)]){t.packing[Number(cb.dataset.tripPack)].done=cb.checked;persist();render();}}
 });
@@ -1154,7 +1177,14 @@ html[data-theme="dark"] .sp-timer-sound{color:#FBF6EA}
 .trip-form label{font-weight:800;font-size:.85rem;display:flex;flex-direction:column;gap:.3rem}
 .trip-links{display:flex;flex-wrap:wrap;gap:.55rem}
 .trip-links a{text-decoration:none}
-.trip-map{width:100%;height:340px;border:0;border-radius:20px}
+.trip-map{width:100%;height:440px;border:0;border-radius:22px;display:block}
+@media(max-width:640px){.trip-map{height:340px}}
+.trip-mapwrap{margin-top:1rem;padding:.7rem}
+.trip-stepper{display:flex;align-items:center;gap:.45rem}
+.trip-stepper input{text-align:center;font-weight:800}
+.trip-stepper button{width:42px;height:42px;flex:0 0 42px;border-radius:14px;border:1.5px solid rgba(201,162,39,.65);background:linear-gradient(160deg,rgba(255,252,244,.95),rgba(243,220,150,.55));color:#0F3D2E;font-size:1.25rem;font-weight:900;line-height:1}
+html[data-theme="dark"] .trip-stepper button{background:linear-gradient(160deg,rgba(31,90,69,.95),rgba(23,69,54,.95));color:#FBF6EA}
+.trip-dist-note{font-size:.82rem;font-weight:700;color:var(--emerald);min-height:1.2em}
 .trip-bar{height:12px;border-radius:999px;background:rgba(15,61,46,.14);overflow:hidden}
 .trip-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#159B6B,#C9A227);transition:width .6s ease}
 .trip-day{border:1.5px solid rgba(201,162,39,.55);border-radius:20px;padding:1rem;background:linear-gradient(160deg,rgba(255,253,246,.92),rgba(251,246,234,.85))}
@@ -1428,9 +1458,9 @@ function renderDiary(){
 function tripActive(){return state.trips.find(function(t){return t.id===state.tripActive})||state.trips[0]||null}
 function tripSuggestDays(dist,mode){if(!dist)return mode==='flight'?3:4;var perDay=mode==='car'?420:mode==='bike'?300:mode==='train'?700:mode==='bus'?500:900;return Math.max(2,Math.min(21,Math.ceil(dist/perDay)+2))}
 function tripCosts(t){
-  var dist=Number(t.distance)||0,nights=Math.max(0,(Number(t.days)||1)-1),days=Number(t.days)||1,people=Math.max(1,Number(t.people)||1);
+  var dist=Number(t.distance)||0,nights=Math.max(0,(Number(t.days)||1)-1),days=Number(t.days)||1,adults=Math.max(1,Number(t.adults)||Number(t.people)||1),children=Math.max(0,Number(t.children)||0),people=adults+children,foodPeople=adults+children*0.6;
   var fuel=(t.mode==='car'||t.mode==='bike')&&dist&&Number(t.mileage)>0?dist/Number(t.mileage)*(Number(t.fuelPrice)||0)*2:0;
-  var rows=[['Fuel (return)',fuel],['Toll / parking',Number(t.toll)||0],['Stay ('+nights+' nights)',nights*(Number(t.hotel)||0)],['Food ('+days+' days)',days*(Number(t.food)||0)*people],['Activities',Number(t.activities)||0],['Tickets',Number(t.ticketCost)||0]];
+  var rows=[['Fuel (return)',fuel],['Toll / parking',Number(t.toll)||0],['Stay ('+nights+' nights)',nights*(Number(t.hotel)||0)],['Food ('+days+' days)',days*(Number(t.food)||0)*foodPeople],['Activities',Number(t.activities)||0],['Tickets',Number(t.ticketCost)||0]];
   var sub=rows.reduce(function(a,r){return a+r[1]},0);rows.push(['Buffer 10%',sub*.1]);
   var total=sub*1.1;return{rows:rows,total:total,perPerson:total/people};
 }
@@ -1439,19 +1469,22 @@ function renderTrip(){
   var t=tripActive();
   var hero='<section class="trip-hero"><p class="eyebrow" style="color:#F3DC96">Trip Planner</p><h1>'+(t?esc(t.from)+' → '+esc(t.to):'Kahan chalein?')+'</h1>'+
   '<svg class="trip-route-art" viewBox="0 0 640 110" aria-hidden="true"><path class="dash" d="M30 84 C180 20 330 96 470 44 L600 30" fill="none" stroke="#F3DC96" stroke-width="4" stroke-linecap="round"/><circle cx="30" cy="84" r="10" fill="#C9A227"/><path d="M600 8c-13 0-22 9-22 21 0 16 22 37 22 37s22-21 22-37c0-12-9-21-22-21Z" fill="#C9A227"/><circle cx="600" cy="29" r="8" fill="#0F3D2E"/><g class="trip-car"><rect x="52" y="52" width="58" height="20" rx="9" fill="#F3DC96"/><path d="M64 53 Q74 38 90 38 L100 38 Q110 40 112 53Z" fill="#159B6B"/><circle cx="68" cy="74" r="8" fill="#0B2E22"/><circle cx="98" cy="74" r="8" fill="#0B2E22"/></g></svg>'+
-  '<p style="margin:0;font-weight:700">'+(t?esc(t.days)+' days · '+esc(t.mode)+' · '+esc(t.people)+' traveller(s)'+(t.date?' · '+esc(t.date):''):'From, to aur din batao — route, paisa, itinerary, packing, sab Sprout sambhalega.')+'</p></section>';
+  '<p style="margin:0;font-weight:700">'+(t?esc(t.days)+' days · '+esc(t.mode)+' · '+(Number(t.adults)||Number(t.people)||1)+' adult(s)'+((Number(t.children)||0)?' + '+t.children+' child(ren)':'')+(t.distance?' · ≈'+esc(t.distance)+' km':'')+(t.date?' · '+esc(t.date):''):'From, to aur din batao — route, paisa, itinerary, packing, sab Sprout sambhalega.')+'</p></section>';
+  var mapTop='<section class="glass trip-mapwrap"><h2 style="margin:.2rem .4rem .6rem">🗺️ Google Map — '+(t?esc(t.from)+' → '+esc(t.to):'route yahin khulega')+'</h2><iframe class="trip-map" data-trip-map title="Google Maps route" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="'+(t&&t.from&&t.to?'https://maps.google.com/maps?saddr='+encodeURIComponent(t.from)+'&daddr='+encodeURIComponent(t.to)+'&output=embed':'https://maps.google.com/maps?q=India&z=5&output=embed')+'"></iframe><p class="small muted" style="margin:.55rem .4rem 0">From–To likhte hi map aur distance dono khud update honge.</p></section>';
   var form='<section class="glass" style="margin-top:1rem"><h2>'+(t?'Trip details':'Apni trip banao')+'</h2><form data-form="trip" class="trip-form">'+
-  '<label>From<input class="field" name="from" required value="'+esc(t?t.from:'')+'" placeholder="Delhi"></label>'+
-  '<label>To<input class="field" name="to" required value="'+esc(t?t.to:'')+'" placeholder="Jaipur"></label>'+
+  '<label>From<input class="field" name="from" list="tripCities" required value="'+esc(t?t.from:'')+'" placeholder="Delhi"></label>'+
+  '<label>To<input class="field" name="to" list="tripCities" required value="'+esc(t?t.to:'')+'" placeholder="Jaipur"></label>'+
+  '<datalist id="tripCities">'+Object.keys(TRIP_CITIES).filter(function(c){return !/\d$/.test(c)}).map(function(c){return '<option value="'+c.replace(/\b\w/g,function(ch){return ch.toUpperCase()})+'">'}).join('')+'</datalist>'+
   '<label>Start date<input class="field" type="date" name="date" value="'+esc(t?t.date:'')+'"></label>'+
   '<label>Days<input class="field" type="number" min="1" max="60" name="days" value="'+esc(t?t.days:3)+'"></label>'+
   '<label>Mode<select class="field" name="mode">'+['car','train','bus','flight','bike'].map(function(m){return '<option value="'+m+'"'+(t&&t.mode===m?' selected':'')+'>'+m[0].toUpperCase()+m.slice(1)+'</option>'}).join('')+'</select></label>'+
-  '<label>Travellers<input class="field" type="number" min="1" max="50" name="people" value="'+esc(t?t.people:2)+'"></label>'+
-  '<label>Distance one-way (km)<input class="field" type="number" min="0" name="distance" value="'+esc(t?t.distance:'')+'" placeholder="280"></label>'+
+  '<label>Adults<span class="trip-stepper"><button type="button" data-trip-step="-1" aria-label="One less adult">−</button><input class="field" type="number" min="1" max="50" name="adults" value="'+esc(t?(t.adults||t.people||2):2)+'"><button type="button" data-trip-step="1" aria-label="One more adult">+</button></span></label>'+
+  '<label>Children<span class="trip-stepper"><button type="button" data-trip-step="-1" aria-label="One less child">−</button><input class="field" type="number" min="0" max="50" name="children" value="'+esc(t?(t.children||0):0)+'"><button type="button" data-trip-step="1" aria-label="One more child">+</button></span></label>'+
+  '<label>Distance one-way (km) — auto<input class="field" type="number" min="0" name="distance" value="'+esc(t?t.distance:'')+'" placeholder="From–To likho, auto aayega"><span class="trip-dist-note" data-trip-dist-note>'+(t&&t.distance?'✓ '+(t.distanceAuto?'Auto':'Saved')+' distance ≈ '+esc(t.distance)+' km. Badalna ho to likh do.':'From aur To choose karte hi distance khud calculate hoga.')+'</span></label>'+
   '<label>Budget (₹)<input class="field" type="number" min="0" name="budget" value="'+esc(t?t.budget:'')+'" placeholder="15000"></label>'+
   '<div style="display:flex;gap:.6rem;align-items:end;flex-wrap:wrap"><button class="btn btn-gold" type="submit">'+(t?'Update trip':'Plan my trip')+'</button><button class="btn" type="button" data-trip-suggest>Sprout, days suggest karo</button>'+(t?'<button class="btn" type="button" data-trip-new>New trip</button>':'')+'</div></form>'+
   (state.trips.length>1?'<p class="small muted">Saved trips: '+state.trips.map(function(x){return '<button type="button" class="chip" data-trip-open="'+x.id+'">'+esc(x.from)+' → '+esc(x.to)+'</button>'}).join(' ')+'</p>':'')+'</section>';
-  if(!t)return hero+form+'<section class="glass" style="margin-top:1rem"><h2>Bol ke bhi plan hoga</h2><p class="muted">Ask Sprout se bolo: “Delhi se Jaipur 3 din car se trip plan karo” — trip yahin ban jayegi.</p></section>';
+  if(!t)return hero+mapTop+form+'<section class="glass" style="margin-top:1rem"><h2>Bol ke bhi plan hoga</h2><p class="muted">Ask Sprout se bolo: “Delhi se Jaipur 3 din car se trip plan karo” — trip yahin ban jayegi.</p></section>';
   var c=tripCosts(t),budget=Number(t.budget)||0;
   var cost='<section class="glass"><h2>Paisa — saaf hisaab</h2><p class="big">'+inr(c.total)+' <span style="font-size:1.05rem">estimate · '+inr(c.perPerson)+' per person</span></p>'+
   (budget?'<p class="muted">'+(c.total<=budget?'✅ Budget ke andar hai — '+inr(budget-c.total)+' bachega.':'⚠️ Budget se '+inr(c.total-budget)+' zyada hai. Hotel ya din ghata kar dekho.')+'</p>':'')+
@@ -1466,7 +1499,7 @@ function renderTrip(){
   '<label>Tickets (₹)<input class="field" type="number" min="0" name="ticketCost" value="'+esc(t.ticketCost||0)+'"></label>'+
   '<div style="display:flex;align-items:end"><button class="btn btn-gold" type="submit">Recalculate</button></div></form><p class="small muted">Estimate hai — fuel price tumhara, hotel/activity tumhare. Asli price booking par check karo.</p></section>';
   var dir='https://www.google.com/maps/dir/'+encodeURIComponent(t.from)+'/'+encodeURIComponent(t.to);
-  var route='<section class="glass"><h2>Route & stoppages</h2><iframe class="trip-map" title="Route map" loading="lazy" src="https://maps.google.com/maps?saddr='+encodeURIComponent(t.from)+'&daddr='+encodeURIComponent(t.to)+'&output=embed"></iframe>'+
+  var route='<section class="glass"><h2>Route & stoppages</h2><p class="muted">Upar wala Google Map poora route dikhata hai. Neeche raaste ki kaam ki jagahen:</p>'+
   '<div class="trip-links" style="margin-top:.8rem"><a class="btn btn-gold" target="_blank" rel="noopener" href="'+dir+'">🧭 Directions</a>'+
   '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'dhaba cafe')+'">☕ Chai / dhaba stops</a>'+
   '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'EV charging station')+'">🔌 EV chargers</a>'+
@@ -1483,7 +1516,7 @@ function renderTrip(){
   '<form data-form="trip-pack" class="row" style="margin-top:.8rem"><input class="field grow" name="text" placeholder="Packing me jodo…"><button class="btn btn-gold" type="submit">Add</button></form></section>';
   var ticket='<section class="glass trip-ticket"><h2>Ticket = reminder</h2>'+(t.ticket?'<p><strong>'+esc(t.ticket.name)+'</strong>'+(t.ticket.when?' · '+esc(t.ticket.when):'')+(t.ticket.pnr?' · PNR '+esc(t.ticket.pnr):'')+'</p>'+(t.ticket.img?'<img src="'+t.ticket.img+'" alt="Uploaded ticket">':'')+'<p><button type="button" class="btn" data-trip-ticket-del>Remove ticket</button></p>':'<p class="muted">Train/flight ticket ki photo lagao — Calendar + Reminder me khud entry ban jayegi.</p>')+
   '<form data-form="trip-ticket" class="trip-form"><label>Ticket photo<input class="field" type="file" accept="image/*,.pdf" data-trip-ticket-file></label><label>Date & time<input class="field" type="datetime-local" name="when"></label><label>PNR / booking id<input class="field" name="pnr" placeholder="Optional"></label><div style="display:flex;align-items:end"><button class="btn btn-gold" type="submit">Save ticket reminder</button></div></form></section>';
-  return hero+form+'<div class="trip-grid">'+cost+route+'</div>'+itin+'<div class="trip-grid">'+packing+ticket+'</div>';
+  return hero+mapTop+form+'<div class="trip-grid">'+cost+route+'</div>'+itin+'<div class="trip-grid">'+packing+ticket+'</div>';
 }
 function tripDefaultPacking(mode){var base=['Charger + power bank','Paani ki bottle','Dawai / first aid','ID proof','Cash + card','Comfortable shoes','Toiletries','Ek extra kapde set'];if(mode==='car'||mode==='bike')base.push('Gaadi ke papers','Tyre pressure check','Snacks raaste ke liye');if(mode==='train')base.push('Ticket / PNR screenshot','Chadar / jacket','Khana-paani');if(mode==='flight')base.push('Boarding pass','Liquids 100ml se kam','Baggage weight check');return base.map(function(x){return{text:x,done:false}})}
 function renderDots(){
@@ -2127,7 +2160,7 @@ function sproutExecute(a){
     case 'summary':return{reply:sproutSummary()};
     case 'plan':return{reply:sproutPlan()};
     case 'navigate':goto(a.page);return{reply:'Khul gaya 🌱'};
-    case 'trip':{var nt={id:uid(),from:a.from,to:a.to,days:a.days||3,mode:a.mode||'car',people:2,distance:0,budget:0,date:'',mileage:15,fuelPrice:100,toll:0,hotel:2000,food:800,activities:0,ticketCost:0,itinerary:[],packing:tripDefaultPacking(a.mode||'car'),ticket:null};state.trips.unshift(nt);state.tripActive=nt.id;persist();goto('trip');return{reply:'🧳 Trip ban gayi — '+a.from+' → '+a.to+', '+nt.days+' din, '+nt.mode+'. Route, paisa aur packing Trip Planner me taiyaar hai.',undoable:true};}
+    case 'trip':{var nt={id:uid(),from:a.from,to:a.to,days:a.days||3,mode:a.mode||'car',adults:2,children:0,people:2,distance:0,budget:0,date:'',mileage:15,fuelPrice:100,toll:0,hotel:2000,food:800,activities:0,ticketCost:0,itinerary:[],packing:tripDefaultPacking(a.mode||'car'),ticket:null};state.trips.unshift(nt);state.tripActive=nt.id;persist();goto('trip');return{reply:'🧳 Trip ban gayi — '+a.from+' → '+a.to+', '+nt.days+' din, '+nt.mode+'. Route, paisa aur packing Trip Planner me taiyaar hai.',undoable:true};}
     case 'tripPack':{var at=tripActive();if(!at)return{reply:'Pehle trip banao 🌱 Bolo: "Delhi se Jaipur 3 din car se trip plan karo".'};at.packing=at.packing||[];at.packing.push({text:a.text,done:false});persist();if(page==='trip')render();return{reply:'🎒 Packing me jod diya: '+a.text,undoable:true};}
     case 'theme':document.documentElement.dataset.theme=a.theme;save(THEME_KEY,a.theme);render();return{reply:'Theme '+a.theme+' kar diya 🌱',undoable:true};
     case 'daily':sproutDailyAdd(a.target,a.text);persist();render();
