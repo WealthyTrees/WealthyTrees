@@ -2,16 +2,6 @@
  "date": "Friday, 01 January 2027",
  "ticker": [
   {
-   "name": "NIFTY 50",
-   "value": "25,310",
-   "change": 0.92
-  },
-  {
-   "name": "SENSEX",
-   "value": "82,249",
-   "change": 0.86
-  },
-  {
    "name": "GOLD $/oz",
    "value": "3,597",
    "change": 1.79
@@ -44,68 +34,68 @@
  ],
  "items": [
   {
+   "category": "Equity",
+   "title": "Domestic Indices Open Year Lower Amid Energy Concerns",
+   "summary": "Indian benchmark indices began the first trading session of the year in negative territory following global cues. Rising crude oil prices driven by geopolitical tensions in West Asia weighed heavily on market sentiment. Despite some recovery led by auto stocks during the day, indices closed lower.",
+   "why": "Equity markets are sensitive to crude oil costs because high energy prices impact corporate profit margins and drive up domestic inflation.",
+   "source": "Telegraph India",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlc4eVl6My1saWIwWUtEN2JvS1dsWmZhcXlJUmFZRVN2TVJmWmVwNlZMZzVLdlU3aHNMTUh1YV8zOEV4NnhxRkNDVk5CaWs5OHNpQzA3ODhpRmp2b3NRbWZpdEY4VnVkc05VeDhPT3lsdUlTVTF2eGdRM0FGRG5KQ3NsbE5XdWNBWGJXVmE0WUxvNUY4ZVBtQ0t0OEl2T0lGT1dkUGZDajg2MGdXQTBKUnNxY3ZMN3d4ZGdrR3ZlV1ZxUdIBxwFBVV95cUxPSE1vWmNTczNlc2ZKNi16aFdFbzgtaW5nYWxxTUs1N2FteVJZM2llUm5EVnJRbjRyMWF1UkU2Q0FHcmpETXdHdDRPNmhFVFB1Zks2NU1ld2t3MklEaklPQ3pWcDBUdFUtdlI0Qnl0Y1NlZEhrTnFMQ1BGUmhNYzBwYWpvbkNIYmRDZG9GWDh0Q1EzTHNHWUFiVGJUUDkxWUZQRGxWNGVQY0Q1ZzU2aTRlTGt0Yk81eEhVOUJ0QzdBNndZS1Vvb0tF?oc=5"
+  },
+  {
    "category": "Economy",
-   "title": "Rupee Slips Against Dollar on Oil Surge",
-   "summary": "The Indian rupee weakened 44 paise to 93.90 against the US dollar as Brent crude prices climbed. Reports of potential strikes on Iran fueled worries regarding safe oil shipments through the Strait of Hormuz. This geopolitical tension put immediate downward pressure on the domestic currency at the start of the year.",
-   "why": "Higher crude oil prices increase import bills for India, widening the current account deficit and weakening the local currency.",
+   "title": "Domestic Currency Begins New Year Softly on Dollar Strength",
+   "summary": "The local currency started the year on a defensive note, slipping against the US dollar. Thinned trading volume accompanied concerns regarding surging global petroleum prices and broader dollar strength driven by external factors. Currency traders are closely monitoring central bank support levels.",
+   "why": "A weaker currency makes essential imports like crude oil more expensive, which can widen the trade deficit and pressure macroeconomic stability.",
    "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms"
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms"
   },
   {
    "category": "Equity",
-   "title": "NSE Market Cap Rises Despite Nifty Drop",
-   "summary": "The total market capitalization of the National Stock Exchange increased by 5.9% to reach ₹501 lakh crore over the course of 2026. This growth occurred even though the benchmark Nifty 50 index declined by 3.1% during the same period. In the previous year, the total NSE market capitalization stood at ₹474 lakh crore.",
-   "why": "Market capitalization can rise despite a flat or falling index because of new listings, secondary share issuances, and broad-based gains in mid and small-cap stocks.",
-   "source": "Mint",
-   "url": "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html"
+   "title": "Government Bond Yields Touch Multi-Week Highs",
+   "summary": "Domestic debt instruments opened the year under considerable selling pressure due to external headwinds. Rising sovereign debt yields in the United States and climbing energy costs pushed benchmark yields higher. The key long-term bond yield reached a multi-week peak during the session.",
+   "why": "Bond yields move inversely to prices, and rising yields reflect higher borrowing costs for the government and broader economy.",
+   "source": "Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
   },
   {
    "category": "Commodity",
-   "title": "Precious Metals Cross Major Thresholds",
-   "summary": "Gold prices in domestic retail markets topped ₹1.24 lakh per 10 grams, while silver surged to touch ₹1.5 lakh. Both yellow and white metals recorded sharp gains despite earlier pressures from a strong US dollar. This upward momentum reflects strong retail buying interest and safe-haven demand heading into the new year.",
-   "why": "Precious metals are tracked by investors as traditional inflation hedges and safe-haven assets during periods of currency volatility.",
-   "source": "Business Today",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxObUk3cVlMVHZxcXVPN3VvZ2Jza0xRMi1JRVhGLVUtcS1PZDBBUFBQb3h1TG9BWlAyVk55VER5SUMxRUY3d01vZjQ5YVQ3QXY2YmJpdlRCMkg0SmNjYXBCTm13QWpxcnByS1JIUmlWa3BmQ2hsaEJzUlFaUnQ0UXppWWZ1Rm1GYUFqdklGMEZDWTl0TkFVbEVEWG9nUkVxRWFUcmpvbVR6VnRhRmpfTC1VSk1DcGVYdUhaWUROblpwNDFGRUl3clRWWWh1d2RCZ2dLb3BkS1BrOERSUC1VdUtIeXhrZWgwaFZvdUNIWktxREQ5YVdiYzFGWmRoanpPRlA1UGt6c2tjMk4xZkRlQlpBQXQ4Z3NkN05yMmVfNUFsYVDSAaYCQVVfeXFMUENnTTFjVWdFU3QtSEdlQXNRMkJqTGtCbHpTT2RuVFcxdWhUTE4zOWM0VjRPaExiNmRtZ0V3OWctbElRamozNHMtUEUzaUpJYnowdGdmXzJWYmZvZ1RqTlU3Z1d6TDBTV1dsRS1QMGRDejlla0dlaDY4TElHSWE5UG9IZWhVeEoyR09uT29VVnZFZWI0bHhzcnAzWXViQ2RhNFZ2eXJDYjdiZDhtaDdveHlPMFVhNlp5U1kwLVNMMWN6UktTYlhfRFRNWlBHNVE4TktrbzZqWUhIYllDb0toMmg5d0pLNXRvM0NIZXVvaHpCbkdqR29kRnl0SjQ0b1htQnhYajhhOVdvZTdKTHA3XzNPY2VGVG9sS3dFOHJ0QjR0bTFWbWR3?oc=5"
+   "title": "Petroleum Prices Cross Key Threshold on Regional Tensions",
+   "summary": "Crude oil benchmarks breached significant price ceilings as escalating conflicts in West Asia created supply concerns. The rally in energy markets offset positive inflows from foreign institutional investors into local equities. Disruptions to vital maritime shipping routes continue to trouble energy importers.",
+   "why": "Crude oil is a primary input cost for manufacturing and transportation, making its price movements crucial for overall economic health.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html"
   },
   {
-   "category": "Equity",
-   "title": "Indian Government Bonds Extend Losses",
-   "summary": "Indian government securities continued their downward trend, tracking rising US Treasury yields and elevated domestic oil prices. The yield on the 2036 maturity bond reached 7.3376% amid negative market sentiment. Meanwhile, New Delhi scheduled a fresh debt auction worth 360 billion rupees.",
-   "why": "Bond yields move inversely to bond prices; when yields rise, existing fixed-income holdings lose market value.",
-   "source": "Economic Times",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms"
-  },
-  {
-   "category": "Economy",
-   "title": "Bank Deposit Rates Outpace Loan Rate Hikes",
-   "summary": "Data released by the Reserve Bank of India showed that bank deposit rates increased by 35 basis points during November. In contrast, interest rates on fresh loans rose by a modest 6 basis points over the same period. This trend indicates shifting borrowing and lending costs across the banking sector as liquidity adjusts.",
-   "why": "Tracking deposit and lending rates helps investors understand bank net interest margins and credit growth dynamics.",
-   "source": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSHg2a1pjeUFSMmt5TnkzLVY3d2tpQWh0U0pkbTFzYzNvbDdMa1FkWXY0SDFYSDRPNF9oMFMxNWZsdFl4YVhQSlNsZDd0RHpBR2FNbmlSZVNHVmQ1Y253Smk4RFJNa0lQQWd3S01QdmNZVk1haFoxTHNCU2g4T0JadlFiblV3NmVESE1sY0YxaUprR3ZDWDJQa1F0QlV0TDdXQnFPcGN5cGVpWndYQUhTTko2cmJtalhkVVFlZzc3WkZ6TloxdU8wTUlJdDJhRnJxSEI3T2l4SjVHeUVlREZFSW56dF9QcENpWERpOHJFNE9lekczVUVVWFhmUl9xa2ZOcDRZcTd4NkdqbUpqQU9VLUI3YU9Yd9IBmwJBVV95cUxOMkhmc2NKZS1vWmpUR085R3BwemZuYzdQQkFJV1pyWmZqNHdrTF9vWURVMlZkZFNTZEJ4Z2VHZG5pUnF2ZzNtdjV0UkszRHBYRWcxNWNBaHg1TTlUYV9Xa1RINFI2encxR0pPRU1TQnBkcFQ2OVFyR1JoZnhBUkQzRmNoaHU1V3EzNEViS3pCUFZDX3ZjQ3Jid2ROSXlOckE1eHZjVjhlX1ZqaXFFR1JzNG00UVM4ZFROQXFMZWRXdWQ5UXl4Ulc2cmN0cmtOMzhMbjNucWVrNnAzZ05mTUJfV2dnR2RwSWMzU29wZGNjWlFGSHZ3S0FzcHhFNFB2eTkzekxmQkxnR0xiYk8zQ3pQdDh3eEFoNE93SDlB?oc=5"
+   "category": "Commodity",
+   "title": "Gas Supply Disruptions Raise Import Concerns",
+   "summary": "A major domestic energy importer invoked force majeure clauses following disruptions in overseas gas shipping corridors. Damage to critical regional production infrastructure and blocked maritime channels have cast uncertainty over natural gas imports. This situation poses challenges for domestic industries reliant on clean fuel.",
+   "why": "Force majeure is a legal clause allowing parties to miss contractual obligations due to unforeseen events, highlighting severe supply chain stress.",
+   "source": "Mint",
+   "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html"
   },
   {
    "category": "Economy",
-   "title": "RBI Increases State Borrowing Limits",
-   "summary": "The central bank raised the Ways and Means Advances limit for states and union territories by 11.2% to ₹67,839 crore starting January 1, 2027. This temporary funding facility was increased from the previous limit of ₹61,008 crore. The measure provides states with better cash flow management tools for their fiscal operations.",
-   "why": "Ways and Means Advances are temporary liquidity mechanisms provided by the RBI to help governments manage temporary mismatches in cash receipts and payments.",
-   "source": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb2h5eEVFVEtpNlJaQzV1cUNYaDhwLVRoaFNOUkZxZS00dFdWSWRmQWhlUjFkMDF4Szc4eG54Z19TRHpTUlhRV3hjU1Nha0M2YVFCdkotTS15OFVZd2dzdHZKd1pXa3JwNkY5LW9ZTFI3a1E0TFc4ZVhtbTlIeVpCSHEwNjZ2Q3RPV1UyTk1xYlFpeWo3NGcxcGJZd1habWUxc1dnOHdNSUxOLXhESGpxWlhwSHBCdXlGdEN2QlVjTDByVTZXbmhTYUFjT3I4dWRvb0dtYdIB2gFBVV95cUxOYzM1eC1ncEtMcjNvTHdyQWt2Rjh5eXFBZ0ZwRzduRTlmSmJPUzFKQ2NoN2RURVZwbEtYeVlsZ2ttdC02V2ZvaWxfcG9sYkRhazZNWFg2T2w4UGdzRVpySUVfMXkwR1BIdXh2ZnQtcnVKZmh2dEhzaEpTYmphbi1vZ2xKV1NPcEpVLU1ydkdhak1lMDU3bGdEbjFDUEl3V2dSaEd1d2YwR2w4U3I5X0gwbURtZVhXYmdodXEtZ0VkOXNHZnZ6MkxXcjlNUUozckpSNHBrd2FuRl9LZw?oc=5"
+   "title": "Financial Institutions Forecast Moderate Growth and Cooling Inflation",
+   "summary": "Industry analysts project that the nation's economic growth will moderate to a steady pace over the coming months. Meanwhile, price pressures are expected to ease gradually toward the middle of the central bank's target range by year-end. These macroeconomic projections help investors gauge future monetary policy directions.",
+   "why": "Gross domestic product growth rates and consumer price inflation metrics serve as foundational guides for institutional investment allocation.",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTUJtNHZxU2FoYkNYU25hVjg4NUpwUG9LX3lWb0FNbFZGdDdiVDN0ZkItOGdhVnVnaEoyVHpSQWY3SUdlTXlyZS1YR1JLVlpDZktFdmlpNUx6U0l6d3RHV1ZtMUppLUtMREVLWHZyQ3kyQXhoOXJyRDVqTVI5c01mem1DWWpETHkzcU5oT1lUSDItZ3BiMmRHSWZMUXEzNml1bkNBYjlEZ3Y1QUtRd0dNWUpJc2U4VWJXaGp4QVluSy14Y0ZoRWNRaEZJblBPRnY3LWY0UTZZRElxeG8wOHc1ZThDVjcyQdIB6wFBVV95cUxPbk9uSmp4ZTdtblA4bEZCbEhaYWcxeEJwQTF1a2hHbGNwRE9JNkpmU1p0YTVTa01SR1NBRmRCSkpZaldMZXdFMElnNlp6SGJmSTZSU2NJYjlVWXhhTVIwZUg1UnVlOXFtdGpJX2w0ZWxTZndtZVpQeW5QTk1ad25aejF3TXVzZExDc1FLaExGQXdkaFJpREY5MDZVVDBiT2s2Y05JbGRBRktPSk5ZRGI0QjJmWmdpRUh6Vml0RndVTVJBY3htMWJCb1dJSnNtMWhVQWZxNk5zaXVNcDdSV2t3OW9hcFpQMGh0Q0tj?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "Wall Street Concludes Weak Year with Losses",
-   "summary": "Major US indices including the Nasdaq, Dow Jones, and S&P 500 declined for the fourth consecutive session as Wall Street wrapped up 2026 trading. The late-year sell-off was driven by surging crude oil prices, rising Treasury yields, and looming copper tariff announcements. Despite the year-end weakness, analysts continue to evaluate overall corporate earnings performance.",
-   "why": "US market movements significantly influence global investor sentiment and cross-border capital flows into emerging markets like India.",
+   "title": "Wall Street Concludes Year with Fourth Consecutive Annual Gain",
+   "summary": "Major United States stock indices finished the final session of the year lower, capping a volatile fourth quarter. Despite the weak finish, major benchmarks registered positive gains for the fourth straight year. External regulatory shifts, energy volatility, and monetary policy outlooks contributed to the year-end pullback.",
+   "why": "Performance trends in major international markets frequently influence sentiment and institutional capital flows across global exchanges.",
    "source": "Kotak Neo",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMFlGTjdjV0t2TDFQc3hfc3J3Z1pZbHV5NFhaWXo0eEVQb1dKYWk0eWMzTl8yNE5acjVfX0R4d213aHNaQ29TNXNTbDJwaGVmNU5OMTZrMGNvNlJZZVd3SDdqYlZheUpLRFpwTWNGS1h2d1kyVFItcDRPd19XbUx4ZVVuaFRad0RpZmg3MTA2MDUwTE1lYWJtTzFacS1lcFRGNGx6SzFBcFByZFBGN1JRYU9kemVUTDVEdldHMkRoNFRJcjRTeVY0aEFUMDIwZVUyYTlSdWJSNVIxd0d0VlhoQ1Yybmh1ZHZwSHc?oc=5"
   },
   {
    "category": "US Markets",
-   "title": "US Equities Post Weakest Performance Since 2022",
-   "summary": "United States stock markets finished their weakest annual performance since 2022 amid mixed sectoral results. Prominent technology stocks like Nvidia experienced a 28% decline over the year, while Apple managed a 24% gain. Investors spent the period reassessing artificial intelligence investment returns and macroeconomic risks.",
-   "why": "Technology sector valuations and US monetary policy expectations remain major drivers of global equity market trends.",
-   "source": "CEO Magazyn",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xMFhzWlBuWXgyZnN3M3RPQUVGM3lXT3F0aTh5WURiU0lpZ2FObjY2b1ZWUEhnVjRFd1RiYURCSDlIZi1maFZsV3FzU2VNRmZIdWNfSnlWM1haV3ZUVGFHOW9rNlVNWTU5blEzVGFHeXdlRy0yLThaSEhVbw?oc=5"
+   "title": "Energy Surge Revives Speculation Over Central Bank Rate Hikes",
+   "summary": "Recent spikes in global energy prices have reignited discussions regarding potential monetary tightening by the Federal Reserve. Analysts are reassessing whether persistent inflation pressures will compel policymakers to adjust interest rates upward early in the coming year. Financial markets remain sensitive to upcoming economic data releases.",
+   "why": "Federal Reserve monetary policy dictates global liquidity conditions, influencing foreign portfolio investments in emerging markets like India.",
+   "source": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5"
   }
  ]
 }
