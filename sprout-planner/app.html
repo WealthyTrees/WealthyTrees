@@ -1915,7 +1915,7 @@ function spTimerParse(low,text){
     }
   }
   if(mins==null&&/\b(timer|pomodoro|focus timer)\b/.test(low))mins=25;
-  if(mins!=null&&mins>0)return{action:'timer',minutes:Math.min(600,Math.round(mins*100)/100),fullscreen:/\b(full ?screen|poori screen|puri screen)\b/.test(low),theme:/\b(cycle|saikil)\b/.test(low)?'cycle':/\b(tyre|tire|wheel|pahiya)\b/.test(low)?'tyre':/\b(clock|ghadi)\b/.test(low)?'clock':''};
+  if(mins!=null&&mins>0)return{action:'timer',minutes:Math.min(600,Math.round(mins*100)/100),fullscreen:/\b(full ?screen|poori screen|puri screen)\b/.test(low),sheet:/\b(half ?screen|aadhi screen|adhi screen|bottom sheet)\b/.test(low),theme:/\b(breathe|breathing|saans|sans)\b/.test(low)?'breathe':/\b(sunrise|suraj|subah wala)\b/.test(low)?'sunrise':/\b(leaf|patta|ped|sprout wala)\b/.test(low)?'leaf':/\b(clock|ghadi)\b/.test(low)?'clock':''};
   return null;
 }
 /* Pure parser: returns an action object. No DOM, no state mutation. */
@@ -2264,7 +2264,7 @@ function sproutExecute(a){
         return{reply:'🌈 Khushi baantne se badhti hai — mood "great" laga diya aur "I\'m grateful for" me likh diya: '+a.text,undoable:true}}
       var dj=load(DIARY_KEY,{});dj[tk]=(dj[tk]?dj[tk]+' ':'')+a.text;save(DIARY_KEY,dj);persist();render();
       return{reply:(a.feel==='low'?'🤍 Sun liya. Mood meter me "low" laga diya aur ye baat diary me sambhal ke likh di. Ek gehri saans lo — main yahin hoon.':'🌿 Mood "good" laga diya aur diary me likh diya: '+a.text),undoable:true};
-    case 'timer':sproutStartTimer(a.minutes,a.fullscreen,a.theme);
+    case 'timer':sproutStartTimer(a.minutes,a.fullscreen,a.theme,a.sheet);
       return{reply:'⏳ Focus timer lag gaya — '+sproutTimerLabel(a.minutes)+'. Bas isi par dhyaan do, main samay sambhalta hoon.'};
     case 'timerCancel':if(sproutTimerStop())return{reply:'⏳ Timer band kar diya.'};return{reply:'Koi timer chal nahi raha 🌱 Bolo: "5 minute ka timer lagao".'};
     case 'timerPause':if(sproutTimerPause())return{reply:'⏸️ Timer rok diya. "Resume karo" bolne par phir chalega.'};return{reply:'Koi timer chal nahi raha 🌱'};
@@ -2410,7 +2410,7 @@ function sproutTimerLabel(mins){
 }
 function spFmtTime(sec){sec=Math.max(0,Math.ceil(sec));var m=Math.floor(sec/60),s=sec%60;return (m<10?'0':'')+m+':'+(s<10?'0':'')+s}
 
-function sproutTimerThemePref(){try{return localStorage.getItem('sproutPlanner.timerTheme')||'auto'}catch(e){return 'auto'}}
+function sproutTimerThemePref(){try{var t=localStorage.getItem('sproutPlanner.timerTheme')||'auto';return ['auto','clock','breathe','sunrise','leaf'].indexOf(t)>=0?t:'auto'}catch(e){return 'auto'}}
 function sproutTimerSoundPref(){try{return localStorage.getItem('sproutPlanner.timerSound')||'rotate'}catch(e){return 'rotate'}}
 function sproutPlayTone(ctx,freq,start,dur,type,vol,slideTo){
   var o=ctx.createOscillator(),g=ctx.createGain(),fl=ctx.createBiquadFilter();
@@ -2473,13 +2473,13 @@ function sproutTimerChime(){
       o.start(ctx.currentTime+i*.28);o.stop(ctx.currentTime+i*.28+.6)});}catch(e){}
   try{if(navigator.vibrate)navigator.vibrate([180,90,180])}catch(e){}
 }
-function sproutStartTimer(minutes,fullscreen,theme){
+function sproutStartTimer(minutes,fullscreen,theme,sheet){
   if(theme){try{localStorage.setItem('sproutPlanner.timerTheme',theme)}catch(e){}}
   sproutBuildUI();
   var panel=document.getElementById('sproutPanel');if(panel)panel.hidden=true;
   if(window.FocusTimer){
     window.FocusTimer.onFinish=function(){toast('⏳ Focus timer complete — well done!');sproutSay('⏳ Focus complete! Samay ho gaya. Ek gehri saans lo, paani piyo — phir bolo, aage kya likhu?');var fab=document.getElementById('sproutFab');if(fab){var lab=fab.querySelector('span');if(lab)lab.textContent='Ask Sprout'}};
-    window.FocusTimer.open(minutes,theme||sproutTimerThemePref(),{autostart:true,sheet:!fullscreen});
+    window.FocusTimer.open(minutes,theme||sproutTimerThemePref(),{autostart:true,sheet:!!sheet});
   }
 }
 function sproutTimerStop(){if(window.FocusTimer&&window.FocusTimer.isRunning()){window.FocusTimer.cancel();window.FocusTimer.close();return true}return false}
@@ -2837,52 +2837,88 @@ function moneyHero(){document.querySelectorAll('.page').forEach(function(p){if(p
 @media(min-width:681px){.ft-sheet .ft-wrap{display:grid;grid-template-columns:1fr 1fr;align-content:center}#ftPanel .ft-sheet .ft-bar,#ftPanel .ft-sheet .ft-foot{grid-column:span 2}#ftPanel .ft-sheet .ft-instrument{grid-column:1;grid-row:2/5}#ftPanel .ft-sheet .ft-settings{grid-template-columns:1fr;gap:10px}#ftPanel .ft-sheet .ft-face{width:min(100%,23vh)}}
 @media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;scroll-behavior:auto!important}}
 
+
+/* v37 focus fixes: bold, lighter gradient, liquid glass, no capsule footer */
+#ftPanel{font-weight:700;background:linear-gradient(165deg,#FFFDF6,#FBF6EA 45%,#EEF3E2)}
+html[data-theme="dark"] #ftPanel{background:linear-gradient(165deg,#2A6B52,#1C5040 55%,#174536);color:#FFF8E8;--ft-ink:#FFF8E8;--ft-muted:#DCE9DC;--ft-line:rgba(240,214,150,.42)}
+#ftPanel h2{font-weight:800}
+#ftPanel .ft-heading h2{font-size:clamp(52px,6vw,72px);font-weight:800;letter-spacing:-.02em;line-height:1.02}
+#ftPanel .ft-heading p{font-size:16px;font-weight:700;color:var(--ft-muted)}
+#ftPanel .ft-label,#ftPanel label{font-size:12px;font-weight:800}
+#ftPanel .ft-instrument{color:#0F3D2E;background:radial-gradient(ellipse at 50% 38%,#FFF8E1,#F6EBCB 42%,#DCEBCB 78%,#BFD9B8);border:1px solid rgba(201,162,39,.55);box-shadow:inset 0 1px 0 #fff,0 24px 48px -24px rgba(15,61,46,.45)}
+html[data-theme="dark"] #ftPanel .ft-instrument{color:#FFF8E8;background:radial-gradient(ellipse at 50% 38%,#4E9473,#2E6B52 48%,#1E5340 82%,#174536);border-color:rgba(240,214,150,.5)}
+#ftPanel .ft-instrument:before{opacity:.14}
+#ftPanel .ft-meta{color:#476354;font-size:12px;font-weight:800}
+html[data-theme="dark"] #ftPanel .ft-meta{color:#EAF3D9}
+#ftPanel .ft-state{border-radius:14px;border:1px solid rgba(15,61,46,.28);background:rgba(255,252,244,.55);font-size:11px;font-weight:800;padding:7px 12px}
+html[data-theme="dark"] #ftPanel .ft-state{background:rgba(255,248,225,.16);border-color:rgba(240,214,150,.5)}
+#ftPanel .ft-readout:before{background:radial-gradient(ellipse,rgba(255,252,244,.72) 42%,transparent 72%)}
+html[data-theme="dark"] #ftPanel .ft-readout:before{background:radial-gradient(ellipse,rgba(23,69,54,.72) 42%,transparent 72%)}
+#ftPanel .ft-time{font-weight:800;font-size:clamp(54px,9vh,88px)}
+#ftPanel .ft-cap{font-size:11px;font-weight:800;color:#8A6D14}
+html[data-theme="dark"] #ftPanel .ft-cap{color:#F3DC96}
+/* liquid glass like planner buttons */
+#ftPanel .ft-glass,#ftPanel .ft-preset,#ftPanel .ft-custom,#ftPanel select{position:relative;overflow:hidden;border-radius:18px;border:1px solid rgba(255,255,255,.75);background:linear-gradient(150deg,rgba(255,252,244,.92),rgba(243,220,150,.5) 55%,rgba(190,222,190,.55));box-shadow:inset 0 1px 0 #fff,inset 0 -8px 16px rgba(201,162,39,.14),0 12px 24px -14px rgba(15,61,46,.55);backdrop-filter:blur(14px) saturate(1.35);-webkit-backdrop-filter:blur(14px) saturate(1.35);font-weight:800;transition:transform .42s cubic-bezier(.34,1.45,.4,1),box-shadow .32s ease,background .32s ease}
+html[data-theme="dark"] #ftPanel .ft-glass,html[data-theme="dark"] #ftPanel .ft-preset,html[data-theme="dark"] #ftPanel .ft-custom,html[data-theme="dark"] #ftPanel select{background:linear-gradient(150deg,rgba(255,248,225,.30),rgba(62,207,142,.22) 55%,rgba(21,155,107,.30));border-color:rgba(240,214,150,.55);color:#FFF8E8}
+#ftPanel .ft-glass:hover,#ftPanel .ft-preset:hover{transform:translateY(-2px) scale(1.035)}
+#ftPanel .ft-glass:active,#ftPanel .ft-preset:active{transform:scale(.95)}
+#ftPanel .ft-preset,#ftPanel .ft-custom,#ftPanel select{height:48px;font-size:15px}
+#ftPanel .ft-preset[aria-pressed=true]{background:linear-gradient(150deg,#2E9B62,#159B6B 52%,#0F6B4A);color:#FFFCF4;border-color:rgba(255,252,244,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 12px 24px -12px rgba(15,107,74,.65)}
+#ftPanel .ft-primary:not(:disabled){background:linear-gradient(155deg,#F0C766,#D9B13B 58%,#C9A227);color:#0B2E22;border-color:rgba(255,255,255,.7);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),0 12px 24px -14px rgba(154,123,20,.65)}
+#ftPanel .ft-controls button{height:56px;font-size:15px;font-weight:800;border-radius:18px}
+#ftPanel .ft-mode button{width:46px;height:46px;border-radius:16px}
+#ftPanel .ft-foot{border-top:1px solid var(--ft-line);border-radius:0;background:none;box-shadow:none;padding:14px 2px 2px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:none;color:var(--ft-muted)}
+#ftPanel .ft-brand img{width:38px;height:38px}
+#ftPanel .ft-face{width:min(100%,clamp(220px,34vh,360px))}
+@media(max-width:680px){#ftPanel .ft-heading h2{font-size:56px}#ftPanel .ft-controls button{font-size:13px;height:54px}#ftPanel .ft-face{width:min(100%,34vh,320px)}#ftPanel .ft-foot{font-size:11px}}
+
 #ftPanel .ft-brand{display:flex;align-items:center;gap:8px}
 #ftPanel .ft-brand img{width:30px;height:30px}
-#ftPanel .ft-foot{color:#F3DC96}
 #ftPanel .ft-foot img{width:22px;height:22px;vertical-align:middle;margin-right:6px}
 </style>
 <dialog id="ftPanel" aria-labelledby="ftTitle">
 <div class="ft-wrap">
-<header class="ft-bar"><span class="ft-brand"><img src="assets/logo.svg" alt="WealthyTrees"><span class="ft-label"><i class="ft-dot"></i>Focus studio</span></span><div class="ft-mode">
+<header class="ft-bar"><span class="ft-brand"><img src="assets/logo.svg" alt="WealthyTrees"><span class="ft-label"><i class="ft-dot"></i>Focus</span></span><div class="ft-mode">
 <button class="ft-glass" id="ftLayout" aria-label="Toggle bottom sheet" aria-pressed="false" title="Toggle bottom sheet"><svg viewBox="0 0 24 20"><rect x="2" y="2" width="20" height="16" rx="3"/><path d="M3 11h18"/></svg></button>
 <button class="ft-glass" id="ftExit" aria-label="Close timer" title="Close timer"><svg viewBox="0 0 24 20"><path d="m6 4 12 12M18 4 6 16"/></svg></button>
 </div></header>
-<div class="ft-heading"><div><h2 id="ftTitle">Focus timer</h2><p>A little time, entirely yours.</p></div><span class="ft-index" aria-hidden="true">№ 01</span></div>
+<div class="ft-heading"><div><h2 id="ftTitle">Focus timer</h2><p>A little time, entirely yours.</p></div></div>
 <section class="ft-instrument" id="ftStage" aria-label="Timer display">
-<div class="ft-meta"><span id="ftDialName">01 / CLOCK</span><span class="ft-state" role="status"><i class="ft-dot"></i><span id="ftStatus">READY</span></span></div>
+<div class="ft-meta"><span id="ftDialName">CLOCK</span><span class="ft-state" role="status"><i class="ft-dot"></i><span id="ftStatus">READY</span></span></div>
 <div class="ft-face"><svg viewBox="0 0 320 320" aria-hidden="true">
-<circle cx="160" cy="160" r="152" fill="none" stroke="#cad6ad38"/>
-<circle cx="160" cy="160" r="145" fill="none" stroke="#eff1c71c" stroke-width="5"/>
+<circle cx="160" cy="160" r="152" fill="none" stroke="rgba(15,61,46,.18)"/>
+<circle cx="160" cy="160" r="145" fill="none" stroke="rgba(15,61,46,.14)" stroke-width="6"/>
 <circle id="ftProgress" cx="160" cy="160" r="145" pathLength="1" fill="none" stroke="#d7b653" stroke-width="5" stroke-linecap="round" stroke-dasharray="1" transform="rotate(-90 160 160)"/>
 <g id="ftTicks"></g><g id="ftRotor"></g>
-<g id="ftHands" stroke-linecap="round"><path id="ftHour" d="M160 163V94" stroke="#a19d69" stroke-width="4"/><path id="ftMinute" d="M160 167V63" stroke="#c3b481" stroke-width="2"/><path id="ftSecond" d="M160 175V39" stroke="#cfac4c" stroke-width="1.5"/></g>
+<g id="ftHands" stroke-linecap="round"><path id="ftHour" d="M160 163V94" stroke="#0F6B4A" stroke-width="4"/><path id="ftMinute" d="M160 167V63" stroke="#159B6B" stroke-width="2"/><path id="ftSecond" d="M160 175V39" stroke="#C9A227" stroke-width="1.5"/></g>
 </svg><div class="ft-readout"><span class="ft-time" role="timer" id="ftTime">25:00</span><span class="ft-cap">Time remaining</span></div></div>
 <div class="ft-meta"><span>SESSION</span><span id="ftLength">25 MIN</span></div>
 </section>
 <div class="ft-settings"><section><div class="ft-settingsHead"><label for="ftCustom">Duration</label><span class="ft-cap" style="color:var(--muted)">Minutes</span></div>
 <div class="ft-presets" id="ftPresets"><input class="ft-custom" id="ftCustom" type="number" min="1" max="999" step="1" inputmode="numeric" placeholder="Custom" aria-label="Custom duration in minutes"></div></section>
-<section><div class="ft-settingsHead"><label for="ftTheme">Dial theme</label></div><select id="ftTheme"><option value="auto">Auto · curated rotation</option><option value="clock">Clock · classic dial</option><option value="tyre">Tyre · road tread</option><option value="cycle">Cycle · spoke wheel</option></select></section></div>
+<section><div class="ft-settingsHead"><label for="ftTheme">Dial theme</label></div><select id="ftTheme"><option value="auto">Auto · shaant rotation</option><option value="clock">Clock · classic ghadi</option><option value="breathe">Breathe · saans ring</option><option value="sunrise">Sunrise · suraj arc</option><option value="leaf">Leaf · patta growth</option></select></section></div>
 <div class="ft-controls"><button class="ft-glass ft-primary" id="ftStart">Start</button><button class="ft-glass" id="ftPause">Pause</button><button class="ft-glass ft-primary" id="ftResume">Resume</button><button class="ft-glass" id="ftCancel">Cancel</button><button class="ft-glass" id="ftAdd">+1 min</button></div>
 <footer class="ft-foot"><span><img src="assets/logo.svg" alt="">WealthyTrees · wealthytrees.online</span><span>One thing at a time</span></footer>
 </div></dialog>
 <script>
 (()=>{
 'use strict';
-const $=id=>document.getElementById(id),panel=$('ftPanel'),names=['clock','tyre','cycle'],reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const $=id=>document.getElementById(id),panel=$('ftPanel'),names=['clock','breathe','sunrise','leaf'],reduce=matchMedia('(prefers-reduced-motion: reduce)');
 let base=25,total=1500000,left=total,end=0,state='ready',dial='clock',session=0,soundIndex=0,frame=0,ctx,last='',spin=0,oldOverflow='';
 const presets=[5,10,15,25,45,60].map(n=>{
  const b=document.createElement('button');b.className='ft-preset';b.textContent=n;b.onclick=()=>setBase(n);$('ftPresets').insertBefore(b,$('ftCustom'));return b;
 });
 function radial(n,draw){return Array.from({length:n},(_,i)=>`<g transform="rotate(${360*i/n} 160 160)">${draw(i)}</g>`).join('')}
-$('ftTicks').innerHTML=radial(60,i=>`<path d="M160 24v${i%5?4:9}" stroke="${i%5?'#bdbda177':'#dcc992'}" stroke-width="${i%5?1:2}"/>`);
+$('ftTicks').innerHTML=radial(60,i=>`<path d="M160 24v${i%5?4:9}" stroke="${i%5?'rgba(15,61,46,.35)':'#C9A227'}" stroke-width="${i%5?1:2}"/>`);
 function theme(){
- dial=$('ftTheme').value==='auto'?names[session%3]:$('ftTheme').value;
- $('ftDialName').textContent=`0${names.indexOf(dial)+1} / ${dial.toUpperCase()}`;
+ dial=$('ftTheme').value==='auto'?names[session%names.length]:$('ftTheme').value;
+ $('ftDialName').textContent=dial.toUpperCase();
  $('ftHands').style.display=dial==='clock'?'':'none';
- $('ftRotor').innerHTML=dial==='clock'?'':dial==='tyre'?
- '<circle cx="160" cy="160" r="110" fill="none" stroke="#091f18" stroke-width="30"/>'+radial(52,()=>'<path d="m155 39 5 7 -5 7m9-14 5 7 -5 7" fill="none" stroke="#75816b" stroke-width="2"/>'):
- '<circle cx="160" cy="160" r="117" fill="none" stroke="#c6c6a4" stroke-width="3"/>'+radial(28,i=>`<path d="M160 44  ${i%2?175:145} 160" stroke="#c6c6a480" stroke-width="1.4"/>`);
+ $('ftRotor').innerHTML=dial==='clock'?'':dial==='breathe'?
+ '<circle id="ftBreath" cx="160" cy="160" r="104" fill="rgba(62,207,142,.14)" stroke="#159B6B" stroke-width="3"/><circle id="ftBreath2" cx="160" cy="160" r="122" fill="none" stroke="rgba(201,162,39,.55)" stroke-width="2" stroke-dasharray="3 9"/>':
+ dial==='sunrise'?
+ '<path d="M38 228 A122 122 0 0 1 282 228" fill="none" stroke="rgba(201,162,39,.5)" stroke-width="3" stroke-dasharray="4 8"/><line x1="30" y1="228" x2="290" y2="228" stroke="#159B6B" stroke-width="4" stroke-linecap="round"/><g id="ftSun"><circle cx="160" cy="228" r="26" fill="#F0C766" stroke="#C9A227" stroke-width="3"/></g>':
+ '<path d="M160 268 C160 210 160 160 160 108" fill="none" stroke="#0F6B4A" stroke-width="6" stroke-linecap="round"/><g id="ftLeaves"><path d="M160 190 C118 190 96 164 92 128 C130 130 154 152 160 190Z" fill="#2E9B62"/><path d="M160 150 C202 150 224 124 228 88 C190 90 166 112 160 150Z" fill="#3ECF8E"/><path d="M160 112 C138 88 140 62 160 40 C180 62 182 88 160 112Z" fill="#159B6B"/></g>';
  paint();
 }
 function sync(){
@@ -2897,7 +2933,9 @@ function paint(){
  if(txt!==last){$('ftTime').textContent=last=txt}
  $('ftProgress').style.strokeDashoffset=1-left/total;
  const elapsed=(total-left)/1000;
- if(dial!=='clock')$('ftRotor').style.transform=`rotate(${reduce.matches?0:elapsed*(dial==='cycle'?13:9)}deg)`;
+ if(dial==='breathe'){const b=$('ftBreath'),b2=$('ftBreath2');const ph=reduce.matches?0:(Math.sin(elapsed*Math.PI/2)+1)/2;if(b){b.setAttribute('r',92+ph*26);b.setAttribute('fill-opacity',.10+ph*.16)}if(b2)b2.setAttribute('r',116+ph*14)}
+ else if(dial==='sunrise'){const sun=$('ftSun');const f=total?Math.min(1,Math.max(0,1-left/total)):0;const ang=Math.PI*(1-f);if(sun)sun.setAttribute('transform',`translate(${Math.cos(ang)*122} ${-Math.sin(ang)*122})`)}
+ else if(dial==='leaf'){const lv=$('ftLeaves');const f=total?Math.min(1,Math.max(0,1-left/total)):0;const sc=reduce.matches?1:.55+f*.45;if(lv)lv.setAttribute('transform',`translate(160 268) scale(${sc}) translate(-160 -268)`)}
  else{
  const d=new Date(),sec=d.getSeconds()+(reduce.matches?0:d.getMilliseconds()/1000),m=d.getMinutes()+sec/60;
  for(const [id,a] of [['ftHour',(d.getHours()+m/60)*30],['ftMinute',m*6],['ftSecond',sec*6]])$(id).setAttribute('transform',`rotate(${a} 160 160)`);
@@ -2909,7 +2947,7 @@ function tick(){
  left=Math.max(0,end-Date.now());
  if(!left){finish();return}
  }
- paint();if(state==='running'||(dial==='clock'&&!reduce.matches))frame=requestAnimationFrame(tick);
+ paint();if(state==='running'||((dial==='clock'||dial==='breathe')&&!reduce.matches))frame=requestAnimationFrame(tick);
 }
 function loop(){cancelAnimationFrame(frame);tick()}
 function setBase(n){
@@ -2927,8 +2965,8 @@ function signal(){
  g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.014);g.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+len+.02);o.onended=()=>{o.disconnect();g.disconnect()}
  }
  function bell(){for(const t of [0,.24]){tone(1720,t,.48,.09);tone(2790,t,.26,.033)}}
- if(n===0||dial==='cycle')bell();
- const t=dial==='cycle'?.62:0;
+ if(n===0)bell();
+ const t=0;
  if(n===1||n===2){for(const d of [0,.22])for(const f of n===1?[410,516]:[147,196])tone(f,t+d,d?.5:.2,.046,'sawtooth',.98)}
  if(n===3){tone(740,t,.85,.1);tone(1110,t+.09,.95,.055)}
 }

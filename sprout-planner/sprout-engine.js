@@ -123,7 +123,7 @@ function spTimerParse(low,text){
     }
   }
   if(mins==null&&/\b(timer|pomodoro|focus timer)\b/.test(low))mins=25;
-  if(mins!=null&&mins>0)return{action:'timer',minutes:Math.min(600,Math.round(mins*100)/100),fullscreen:/\b(full ?screen|poori screen|puri screen)\b/.test(low),theme:/\b(cycle|saikil)\b/.test(low)?'cycle':/\b(tyre|tire|wheel|pahiya)\b/.test(low)?'tyre':/\b(clock|ghadi)\b/.test(low)?'clock':''};
+  if(mins!=null&&mins>0)return{action:'timer',minutes:Math.min(600,Math.round(mins*100)/100),fullscreen:/\b(full ?screen|poori screen|puri screen)\b/.test(low),sheet:/\b(half ?screen|aadhi screen|adhi screen|bottom sheet)\b/.test(low),theme:/\b(breathe|breathing|saans|sans)\b/.test(low)?'breathe':/\b(sunrise|suraj|subah wala)\b/.test(low)?'sunrise':/\b(leaf|patta|ped|sprout wala)\b/.test(low)?'leaf':/\b(clock|ghadi)\b/.test(low)?'clock':''};
   return null;
 }
 /* Pure parser: returns an action object. No DOM, no state mutation. */

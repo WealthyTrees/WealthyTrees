@@ -233,8 +233,10 @@ const T=[
  ['Trip plan karo Mumbai se Goa 5 din train se','trip','train',''],
  ['Packing me charger jodo','tripPack','','Charger'],
  ['Trip planner kholo','navigate','trip',''],
- ['5 minute ka cycle timer lagao','timer','cycle',''],
- ['20 minute ka tyre timer lagao','timer','tyre',''],
+ ['5 minute ka breathe timer lagao','timer','breathe',''],
+ ['5 minute ka sunrise timer lagao','timer','sunrise',''],
+ ['5 minute ka leaf timer lagao','timer','leaf',''],
+ ['20 minute ka clock timer lagao','timer','clock',''],
  ['15 minute ka clock timer lagao','timer','clock',''],
 ];
 let pass=0,fail=[];
