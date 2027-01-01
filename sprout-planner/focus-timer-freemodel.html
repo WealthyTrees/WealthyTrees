@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FBF6EA">
+<title>Focus Timer</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
+:root{--paper:#FBF6EA;--ink:#0F3D2E;--gold:#C9A227;--line:#173e2d29;--muted:#58695c;color:var(--ink);font:500 15px Inter,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper)}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #aa8217;outline-offset:3px}
+main{min-height:100vh;padding:8vw;background:repeating-linear-gradient(transparent 0 47px,var(--line) 48px)}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;letter-spacing:-.05em;margin:0}
+main h1{font-size:clamp(48px,8vw,120px);margin:24px 0}
+dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;color:var(--ink);background:var(--paper);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#102e24a8;backdrop-filter:blur(5px)}
+dialog.sheet{top:auto;height:54vh;height:54dvh;border-radius:26px 26px 0 0;box-shadow:0 -8px 60px #082c252c}
+.wrap{width:min(100%,1080px);min-height:100%;padding:clamp(14px,3vh,36px) clamp(18px,4vw,48px);margin:auto;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,2.4vh,26px)}
+.bar,.foot,.meta,.heading,.settingsHead,.mode{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.bar{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.label,.foot,.cap,label{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.dot{display:inline-block;width:7px;height:7px;background:var(--gold);border-radius:50%;margin-right:8px}
+.glass,.preset,.custom,select{border:1px solid var(--line);border-radius:11px;background:linear-gradient(145deg,#ffffffa6,#f3ecdb99);box-shadow:inset 0 1px 0 #fff9,0 2px 6px #19322508;backdrop-filter:blur(10px)}
+.glass,.preset{padding:10px 14px}
+button:not(:disabled):hover{filter:brightness(.96)}
+button:disabled{opacity:.42;cursor:default}
+.mode button{width:37px;height:34px;padding:7px}
+svg{display:block}
+.mode svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6}
+.heading{align-items:flex-end}
+.heading h2{font-size:clamp(38px,5vw,68px);line-height:1.1}
+.heading p{margin:7px 0 0;color:var(--muted);font-size:13px}
+.index{font:italic 24px Georgia,serif;color:#917523}
+.instrument{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;padding:17px 22px;color:var(--paper);background:radial-gradient(ellipse at 50% 50%,#245340,#103a2d 66%,#0a2e24);box-shadow:inset 0 0 0 1px #fff2,0 8px 20px #173a2910}
+.instrument:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.24;background-image:linear-gradient(#c8d6ac28 1px,transparent 1px),linear-gradient(90deg,#c8d6ac28 1px,transparent 1px);background-size:28px 28px}
+.meta,.cap{font:600 10px Inter,sans-serif;letter-spacing:.16em;color:#d4d7b8}
+.state{border:1px solid #dbdbaf55;border-radius:20px;padding:5px 10px;font-size:9px}
+.state .dot{width:5px;height:5px}
+.face{position:relative;width:min(100%,clamp(210px,36vh,380px));aspect-ratio:1;margin:0 auto}
+.face>svg{width:100%;height:100%}
+.readout{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;pointer-events:none}
+.readout:before{content:"";position:absolute;inset:31% 12%;background:radial-gradient(ellipse,#163f31 45%,transparent 73%);z-index:0}
+.readout>*{position:relative}
+.time{font:500 clamp(43px,8vh,78px)/1.15 "Playfair Display",Georgia,serif;letter-spacing:-.055em;font-variant-numeric:lining-nums tabular-nums}
+.cap{font-size:8px;letter-spacing:.24em;color:#e3c777}
+.metal{stroke:#d9bd68}
+#rotor{transform-origin:160px 160px}
+.settings{display:grid;grid-template-columns:1.65fr 1fr;gap:28px}
+.settingsHead{margin-bottom:9px}
+.presets,.themes,.controls{display:grid;gap:6px}
+.presets{grid-template-columns:repeat(6,1fr) 1.65fr}
+.preset,.custom,select{height:39px;min-width:0;font-size:13px}
+.preset{padding:0}
+.preset[aria-pressed=true],.primary:not(:disabled){background:var(--ink);color:var(--paper)}
+.custom{width:100%;text-align:center;padding:0 3px}
+select{width:100%;padding:0 12px}
+.controls{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.controls button{height:48px;padding:0 2px;font-size:13px;font-weight:600}
+.foot{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:8px}
+.flash{animation:glow 1.6s ease-out}
+@keyframes glow{0%,100%{box-shadow:inset 0 0 0 transparent}35%{box-shadow:inset 0 0 90px #e6ce834d}}
+@media(max-width:680px){
+.wrap{gap:15px}.settings{grid-template-columns:1fr;gap:12px}
+.instrument{padding:13px}.face{width:min(100%,31vh,290px)}
+.controls{gap:4px}.controls button{font-size:11px}
+.settingsHead{margin-bottom:6px}.foot{padding-top:9px}
+}
+@media(min-width:681px){.sheet .wrap{display:grid;grid-template-columns:1fr 1fr;align-content:center}.sheet .bar,.sheet .foot{grid-column:span 2}.sheet .instrument{grid-column:1;grid-row:2/5}.sheet .settings{grid-template-columns:1fr;gap:10px}.sheet .face{width:min(100%,23vh)}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main><span class="label">Personal workspace</span><h1>Daily planner</h1><button class="glass" id="launch">Open focus timer</button></main>
+<dialog id="panel" aria-labelledby="title">
+<div class="wrap">
+<header class="bar"><span class="label"><i class="dot"></i>Focus studio</span><div class="mode">
+<button class="glass" id="layout" aria-label="Toggle bottom sheet" aria-pressed="false" title="Toggle bottom sheet"><svg viewBox="0 0 24 20"><rect x="2" y="2" width="20" height="16" rx="3"/><path d="M3 11h18"/></svg></button>
+<button class="glass" id="exit" aria-label="Close timer" title="Close timer"><svg viewBox="0 0 24 20"><path d="m6 4 12 12M18 4 6 16"/></svg></button>
+</div></header>
+<div class="heading"><div><h2 id="title">Focus timer</h2><p>A little time, entirely yours.</p></div><span class="index" aria-hidden="true">№ 01</span></div>
+<section class="instrument" id="stage" aria-label="Timer display">
+<div class="meta"><span id="dialName">01 / CLOCK</span><span class="state" role="status"><i class="dot"></i><span id="status">READY</span></span></div>
+<div class="face"><svg viewBox="0 0 320 320" aria-hidden="true">
+<circle cx="160" cy="160" r="152" fill="none" stroke="#cad6ad38"/>
+<circle cx="160" cy="160" r="145" fill="none" stroke="#eff1c71c" stroke-width="5"/>
+<circle id="progress" cx="160" cy="160" r="145" pathLength="1" fill="none" stroke="#d7b653" stroke-width="5" stroke-linecap="round" stroke-dasharray="1" transform="rotate(-90 160 160)"/>
+<g id="ticks"></g><g id="rotor"></g>
+<g id="hands" stroke-linecap="round"><path id="hour" d="M160 163V94" stroke="#a19d69" stroke-width="4"/><path id="minute" d="M160 167V63" stroke="#c3b481" stroke-width="2"/><path id="second" d="M160 175V39" stroke="#cfac4c" stroke-width="1.5"/></g>
+</svg><div class="readout"><span class="time" role="timer" id="time">25:00</span><span class="cap">Time remaining</span></div></div>
+<div class="meta"><span>SESSION</span><span id="length">25 MIN</span></div>
+</section>
+<div class="settings"><section><div class="settingsHead"><label for="custom">Duration</label><span class="cap" style="color:var(--muted)">Minutes</span></div>
+<div class="presets" id="presets"><input class="custom" id="custom" type="number" min="1" max="999" step="1" inputmode="numeric" placeholder="Custom" aria-label="Custom duration in minutes"></div></section>
+<section><div class="settingsHead"><label for="theme">Dial theme</label></div><select id="theme"><option value="auto">Auto · curated rotation</option><option value="clock">Clock · classic dial</option><option value="tyre">Tyre · road tread</option><option value="cycle">Cycle · spoke wheel</option></select></section></div>
+<div class="controls"><button class="glass primary" id="start">Start</button><button class="glass" id="pause">Pause</button><button class="glass primary" id="resume">Resume</button><button class="glass" id="cancel">Cancel</button><button class="glass" id="add">+1 min</button></div>
+<footer class="foot"><span>Focus instruments</span><span>Series 01 &nbsp; / &nbsp; Personal edition</span></footer>
+</div></dialog>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id),panel=$('panel'),names=['clock','tyre','cycle'],reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let base=25,total=1500000,left=total,end=0,state='ready',dial='clock',session=0,soundIndex=0,frame=0,ctx,last='',spin=0,oldOverflow='';
+const presets=[5,10,15,25,45,60].map(n=>{
+ const b=document.createElement('button');b.className='preset';b.textContent=n;b.onclick=()=>setBase(n);$('presets').insertBefore(b,$('custom'));return b;
+});
+function radial(n,draw){return Array.from({length:n},(_,i)=>`<g transform="rotate(${360*i/n} 160 160)">${draw(i)}</g>`).join('')}
+$('ticks').innerHTML=radial(60,i=>`<path d="M160 24v${i%5?4:9}" stroke="${i%5?'#bdbda177':'#dcc992'}" stroke-width="${i%5?1:2}"/>`);
+function theme(){
+ dial=$('theme').value==='auto'?names[session%3]:$('theme').value;
+ $('dialName').textContent=`0${names.indexOf(dial)+1} / ${dial.toUpperCase()}`;
+ $('hands').style.display=dial==='clock'?'':'none';
+ $('rotor').innerHTML=dial==='clock'?'':dial==='tyre'?
+ '<circle cx="160" cy="160" r="110" fill="none" stroke="#091f18" stroke-width="30"/>'+radial(52,()=>'<path d="m155 39 5 7 -5 7m9-14 5 7 -5 7" fill="none" stroke="#75816b" stroke-width="2"/>'):
+ '<circle cx="160" cy="160" r="117" fill="none" stroke="#c6c6a4" stroke-width="3"/>'+radial(28,i=>`<path d="M160 44  ${i%2?175:145} 160" stroke="#c6c6a480" stroke-width="1.4"/>`);
+ paint();
+}
+function sync(){
+ const idle=state==='ready'||state==='finished';
+ $('start').disabled=!idle;$('pause').disabled=state!=='running';$('resume').disabled=state!=='paused';$('cancel').disabled=state==='ready';$('add').disabled=state==='finished'||total>=999*60000;
+ $('custom').disabled=!idle;presets.forEach(b=>{b.disabled=!idle;b.setAttribute('aria-pressed',String(+b.textContent===base))});
+ $('status').textContent=({ready:'READY',running:'IN FOCUS',paused:'PAUSED',finished:'COMPLETE'})[state];
+ $('length').textContent=`${total/60000} MIN`;paint();
+}
+function paint(){
+ const s=Math.ceil(left/1000),txt=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+ if(txt!==last){$('time').textContent=last=txt}
+ $('progress').style.strokeDashoffset=1-left/total;
+ const elapsed=(total-left)/1000;
+ if(dial!=='clock')$('rotor').style.transform=`rotate(${reduce.matches?0:elapsed*(dial==='cycle'?13:9)}deg)`;
+ else{
+ const d=new Date(),sec=d.getSeconds()+(reduce.matches?0:d.getMilliseconds()/1000),m=d.getMinutes()+sec/60;
+ for(const [id,a] of [['hour',(d.getHours()+m/60)*30],['minute',m*6],['second',sec*6]])$(id).setAttribute('transform',`rotate(${a} 160 160)`);
+ }
+}
+function tick(){
+ if(!panel.open)return;
+ if(state==='running'){
+ left=Math.max(0,end-Date.now());
+ if(!left){finish();return}
+ }
+ paint();if(state==='running'||(dial==='clock'&&!reduce.matches))frame=requestAnimationFrame(tick);
+}
+function loop(){cancelAnimationFrame(frame);tick()}
+function setBase(n){
+ if(!Number.isInteger(n)||n<1||n>999)return;
+ base=n;total=left=n*60000;state='ready';$('custom').value=presets.some(b=>+b.textContent===n)?'':n;sync();loop()
+}
+function audio(){
+ try{ctx??=new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume().catch(()=>{})}catch{}
+}
+function signal(){
+ const n=soundIndex++%4;
+ function tone(f,delay,len,vol,type='sine',bend=1){
+ if(!ctx||ctx.state!=='running')return;
+ const t=ctx.currentTime+delay,o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*bend,t+len);
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.014);g.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+len+.02);o.onended=()=>{o.disconnect();g.disconnect()}
+ }
+ function bell(){for(const t of [0,.24]){tone(1720,t,.48,.09);tone(2790,t,.26,.033)}}
+ if(n===0||dial==='cycle')bell();
+ const t=dial==='cycle'?.62:0;
+ if(n===1||n===2){for(const d of [0,.22])for(const f of n===1?[410,516]:[147,196])tone(f,t+d,d?.5:.2,.046,'sawtooth',.98)}
+ if(n===3){tone(740,t,.85,.1);tone(1110,t+.09,.95,.055)}
+}
+let voiceDelay;
+function finish(){
+ state='finished';sync();session++;
+ $('stage').classList.remove('flash');requestAnimationFrame(()=>$('stage').classList.add('flash'));
+ try{navigator.vibrate?.([90,70,90]);signal()}catch{}
+ voiceDelay=setTimeout(()=>{if(window.speechSynthesis&&window.SpeechSynthesisUtterance){const u=new SpeechSynthesisUtterance('समय पूरा हुआ। थोड़ा आराम करें।');u.lang='hi-IN';speechSynthesis.speak(u)}},1450);
+ if(typeof api.onFinish==='function')api.onFinish({minutes:total/60000,theme:dial});
+}
+function run(){audio();state='running';end=Date.now()+left;sync();loop()}
+$('start').onclick=()=>{if(!$('custom').reportValidity())return;if(state==='finished'){left=total;theme()}run()};
+$('pause').onclick=()=>{left=Math.max(0,end-Date.now());if(!left){finish();return}state='paused';sync();loop()};
+$('resume').onclick=run;$('cancel').onclick=()=>setBase(base);
+$('add').onclick=()=>{if(state==='running'&&Date.now()>=end){left=0;finish();return}total+=60000;left+=60000;if(state==='running')end+=60000;sync()};
+$('custom').onchange=e=>{if(e.target.value&&e.target.reportValidity())setBase(e.target.valueAsNumber)};
+$('theme').onchange=()=>{theme();loop()};
+$('layout').onclick=()=>{$('layout').setAttribute('aria-pressed',panel.classList.toggle('sheet'));panel.scrollTop=0};
+const api=window.FocusTimer={
+ onFinish:null,
+ open(minutes=25,selected='auto'){
+ if(!panel.open){oldOverflow=document.documentElement.style.overflow;document.documentElement.style.overflow='hidden';panel.showModal()}
+ panel.classList.remove('sheet');$('layout').setAttribute('aria-pressed','false');
+ $('theme').value=names.includes(selected)?selected:'auto';theme();setBase(Math.min(999,Math.max(1,Math.round(Number(minutes))||25)));panel.scrollTop=0
+ },
+ close(){if(!panel.open)return;state='ready';cancelAnimationFrame(frame);clearTimeout(voiceDelay);panel.close();document.documentElement.style.overflow=oldOverflow}
+};
+panel.addEventListener('cancel',e=>{e.preventDefault();api.close()});
+$('launch').onclick=()=>api.open();$('exit').onclick=()=>api.close();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&panel.open)loop()});
+reduce.addEventListener('change',loop);api.open();
+})();
+</script>
+</body>
+</html>

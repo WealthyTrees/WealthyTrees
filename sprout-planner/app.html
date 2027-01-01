@@ -1069,29 +1069,7 @@ html[data-theme="dark"] .diary-sproutrow .dp-micstatus{color:#D8E8DC}
 #sproutPanel{right:.6rem;bottom:calc(6.2rem + env(safe-area-inset-bottom));width:min(380px,calc(100vw - 1.2rem));height:min(72dvh,780px);max-height:calc(100dvh - 7.8rem)}
 @media(min-width:720px){#sproutPanel{width:400px;height:min(84dvh,840px);bottom:1.4rem;right:1.4rem}}
 @media(min-width:1101px){#sproutPanel{width:400px;height:min(86dvh,860px)}}
-.sp-timer{display:none;padding:.9rem;border-top:1.5px solid rgba(201,162,39,.45);background:linear-gradient(160deg,rgba(255,243,207,.9),rgba(220,242,230,.9));text-align:center}
-.sp-timer.on{display:block}
-.sp-timer-ring{position:relative;width:148px;height:148px;margin:0 auto .4rem}
-.sp-timer-ring svg{transform:rotate(-90deg)}
-.sp-timer-ring .track{fill:none;stroke:rgba(15,61,46,.14);stroke-width:10}
-.sp-timer-ring .prog{fill:none;stroke:url(#spTimerGrad);stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset .5s linear}
-.sp-timer-time{position:absolute;inset:0;display:grid;place-items:center;font-family:"Playfair Display",Georgia,serif;font-size:2rem;font-weight:800;color:#0F3D2E;font-variant-numeric:tabular-nums}
-.sp-timer-label{font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;color:#8A6D14}
-.sp-timer-btns{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin-top:.55rem}
-.sp-timer-btns button{border:1.5px solid rgba(201,162,39,.85);background:#FFFDF6;color:#0F3D2E;font-weight:800;border-radius:999px;padding:.5rem 1rem}
-.sp-timer-btns button.primary{background:linear-gradient(140deg,#17604A,#0F3D2E);color:#FBF6EA}
-#spFocusFull{position:fixed;inset:0;z-index:200;display:none;place-items:center;background:radial-gradient(900px 600px at 50% 30%,#22604A,#0F3D2E 62%,#0B2E22);color:#FBF6EA;text-align:center;padding:1.2rem}
-#spFocusFull.on{display:grid}
-#spFocusFull .sp-timer-ring{width:min(72vw,340px);height:min(72vw,340px)}
-#spFocusFull .sp-timer-time{font-size:clamp(3rem,12vw,5.2rem);color:#FBF6EA}
-#spFocusFull .sp-timer-label{color:#F3DC96;font-size:.85rem}
-#spFocusFull h2{color:#FBF6EA;font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.8rem,6vw,2.8rem);margin:.2rem 0 .8rem}
-#spFocusFull .sp-timer-btns button{background:rgba(255,253,246,.12);color:#FBF6EA;border-color:rgba(243,220,150,.8)}
-#spFocusFull.done{animation:spDoneFlash 1s ease 3}
 @keyframes spDoneFlash{50%{background:radial-gradient(900px 600px at 50% 30%,#C9A227,#17604A 65%,#0F3D2E)}}
-@media(prefers-reduced-motion:reduce){#spFocusFull.done{animation:none}.sp-timer-ring .prog{transition:none}}
-html[data-theme="dark"] .sp-timer{background:linear-gradient(160deg,rgba(23,84,66,.95),rgba(15,61,46,.95))}
-html[data-theme="dark"] .sp-timer-time{color:#FBF6EA}
 /* Print your planner */
 .dp-printrow{display:flex;justify-content:flex-end;margin-top:.9rem}
 .dp-print{border:1.5px solid rgba(201,162,39,.8);background:linear-gradient(140deg,#FFF8E1,#F3DC96);color:#0F3D2E;font-weight:800;border-radius:999px;padding:.55rem 1.05rem;font-size:.9rem}
@@ -1102,10 +1080,6 @@ html[data-theme="dark"] .sp-timer-time{color:#FBF6EA}
   #printSheet{display:flex!important;flex-direction:column;position:static!important;width:100%!important;height:280mm!important;max-height:280mm!important;margin:0!important;color:#0F3D2E;font-family:Inter,Arial,sans-serif;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;page-break-inside:avoid;break-inside:avoid;page-break-after:avoid}
   #printSheet *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
 }
-.sp-timer-sound{display:flex;gap:.5rem;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;margin-top:.35rem;color:#0F3D2E}
-.sp-timer-sound select{border:1.5px solid rgba(201,162,39,.85);border-radius:999px;padding:.42rem .7rem;background:#FFFDF6;color:#0F3D2E;font-weight:700;max-width:230px}
-#spFocusFull .sp-timer-sound{color:#FBF6EA}
-html[data-theme="dark"] .sp-timer-sound{color:#FBF6EA}
 #sproutPanel .sp-msgs{min-height:0}
 #printSheet{display:none}
 .brandfoot{display:flex;align-items:center;justify-content:center;gap:.5rem;margin:1.6rem auto .4rem;padding-top:.9rem;border-top:1.5px solid rgba(201,162,39,.45);color:#7A6A3A;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
@@ -1113,17 +1087,6 @@ html[data-theme="dark"] .sp-timer-sound{color:#FBF6EA}
 html[data-theme="dark"] .brandfoot{color:#E8C96A}
 
 /* ===== Focus timer themes + Trip Planner (1 Jan) ===== */
-.sp-timer-ring{width:190px;height:190px}
-.sp-timer-theme-art{position:absolute;inset:16%;display:grid;place-items:center;pointer-events:none}
-.sp-timer-theme-art svg{width:100%;height:100%;overflow:visible}
-.sp-timer-time{z-index:2;text-shadow:0 1px 0 rgba(251,246,234,.8)}
-.sp-theme-spin{transform-origin:50% 50%;transition:transform .5s linear}
-.sp-timer-controls{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;max-width:420px;margin:.55rem auto 0}
-.sp-timer-controls label{display:flex;flex-direction:column;gap:.25rem;font-weight:800;font-size:.8rem;text-align:left}
-.sp-timer-controls select{width:100%;max-width:none}
-#spFocusFull .sp-timer-ring{width:min(84vw,460px);height:min(84vw,460px)}
-#spFocusFull .sp-timer-controls{width:min(92vw,520px)}
-#spFocusFull .sp-timer-controls label{color:#F3DC96}
 .trip-hero{position:relative;overflow:hidden;border-radius:28px;padding:1.4rem;background:linear-gradient(150deg,rgba(23,96,74,.92),rgba(15,61,46,.96));color:#FBF6EA;border:1.5px solid rgba(201,162,39,.7);box-shadow:0 30px 60px -30px rgba(15,61,46,.7)}
 .trip-hero h1{color:#FBF6EA;margin:.2rem 0}
 .trip-route-art{width:100%;height:110px;display:block}
@@ -2448,39 +2411,6 @@ function sproutTimerLabel(mins){
 function spFmtTime(sec){sec=Math.max(0,Math.ceil(sec));var m=Math.floor(sec/60),s=sec%60;return (m<10?'0':'')+m+':'+(s<10?'0':'')+s}
 
 function sproutTimerThemePref(){try{return localStorage.getItem('sproutPlanner.timerTheme')||'auto'}catch(e){return 'auto'}}
-function sproutTimerThemeResolved(mins){var p=sproutTimerThemePref();if(p!=='auto')return p;return mins<=10?'cycle':mins<=30?'clock':'tyre'}
-function sproutTimerArt(theme){
-  if(theme==='cycle')return '<svg viewBox="0 0 100 100" aria-hidden="true"><g class="sp-theme-spin" data-theme-spin><circle cx="30" cy="68" r="17" fill="none" stroke="#0F3D2E" stroke-width="4"/><circle cx="72" cy="68" r="17" fill="none" stroke="#0F3D2E" stroke-width="4"/><path d="M30 68 47 42h18l7 26M47 42l8 26M65 42l-4-9h8" fill="none" stroke="#159B6B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 36h13" stroke="#C9A227" stroke-width="5" stroke-linecap="round"/></g></svg>';
-  if(theme==='tyre')return '<svg viewBox="0 0 100 100" aria-hidden="true"><g class="sp-theme-spin" data-theme-spin><circle cx="50" cy="50" r="42" fill="#10231C"/><circle cx="50" cy="50" r="27" fill="none" stroke="#C9A227" stroke-width="5"/><circle cx="50" cy="50" r="9" fill="#F3DC96"/>'+[0,60,120,180,240,300].map(function(a){return '<path d="M50 50 L'+(50+24*Math.cos(a*Math.PI/180))+' '+(50+24*Math.sin(a*Math.PI/180))+'" stroke="#FBF6EA" stroke-width="5" stroke-linecap="round"/>'}).join('')+'</g></svg>';
-  return '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="52" r="40" fill="rgba(251,246,234,.75)" stroke="#0F3D2E" stroke-width="4"/><path d="M38 8h24M50 8v8" stroke="#C9A227" stroke-width="6" stroke-linecap="round"/>'+[0,30,60,90,120,150,180,210,240,270,300,330].map(function(a){var r1=32,r2=37;return '<path d="M'+(50+r1*Math.sin(a*Math.PI/180))+' '+(52-r1*Math.cos(a*Math.PI/180))+' L'+(50+r2*Math.sin(a*Math.PI/180))+' '+(52-r2*Math.cos(a*Math.PI/180))+'" stroke="#0F3D2E" stroke-width="3" stroke-linecap="round"/>'}).join('')+'<g class="sp-theme-spin" data-theme-spin style="transform-origin:50px 52px"><path d="M50 52 L50 24" stroke="#159B6B" stroke-width="5" stroke-linecap="round"/><path d="M50 52 L68 62" stroke="#C9A227" stroke-width="4" stroke-linecap="round"/></g><circle cx="50" cy="52" r="5" fill="#0F3D2E"/></svg>';
-}
-function sproutTimerHTML(id){
-  return '<div class="sp-timer-label">Focus timer</div>'+
-  '<div class="sp-timer-ring"><svg width="100%" height="100%" viewBox="0 0 160 160"><defs><linearGradient id="spTimerGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#159B6B"/><stop offset="1" stop-color="#C9A227"/></linearGradient></defs>'+
-  '<circle class="track" cx="80" cy="80" r="70"/><circle class="prog" data-timer-prog cx="80" cy="80" r="70" stroke-dasharray="439.8" stroke-dashoffset="0"/></svg>'+
-   '<div class="sp-timer-theme-art" data-timer-art></div><div class="sp-timer-time" data-timer-time>00:00</div></div>'+
-  '<div class="sp-timer-controls"><label>Timer theme <select data-timer-theme aria-label="Timer theme"><option value="auto">✨ Auto (Sprout chooses)</option><option value="clock">🕰️ Clock</option><option value="tyre">🛞 Tyre / wheel</option><option value="cycle">🚲 Cycle</option></select></label>'+
-  '<label>End sound <select data-timer-sound aria-label="Timer end sound">'+
-  '<option value="rotate">🔀 Rotating surprise</option><option value="bell">🚲 Cycle bell ting-ting</option>'+
-  '<option value="car">🚗 Car horn</option><option value="truck">🚚 Truck horn</option>'+
-  '<option value="chime">🔔 Gentle chime</option><option value="voice">🗣️ Voice reminder</option></select></label></div>'+
-  '<div class="sp-timer-btns"><button type="button" class="primary" data-timer-pause>Pause</button>'+
-  '<button type="button" data-timer-full>Fullscreen</button>'+
-  '<button type="button" data-timer-cancel>Cancel</button></div>';
-}
-function sproutTimerDraw(){
-  if(!sproutTimer)return;
-  var left=Math.max(0,(sproutTimer.endsAt-Date.now())/1000);
-  if(sproutTimer.paused)left=sproutTimer.left;
-  var frac=sproutTimer.total?left/sproutTimer.total:0;
-  document.querySelectorAll('[data-timer-time]').forEach(function(el){el.textContent=spFmtTime(left)});
-  document.querySelectorAll('[data-timer-prog]').forEach(function(el){el.style.strokeDashoffset=String(439.8*(1-frac))});
-  document.querySelectorAll('[data-theme-spin]').forEach(function(el){el.style.transform='rotate('+Math.round((1-frac)*360)+'deg)'});
-  document.querySelectorAll('[data-timer-pause]').forEach(function(b){b.textContent=sproutTimer.paused?'Resume':'Pause'});
-  var fab=document.getElementById('sproutFab');
-  if(fab){var lab=fab.querySelector('span');if(lab)lab.textContent='Ask Sprout · '+spFmtTime(left)}
-}
-
 function sproutTimerSoundPref(){try{return localStorage.getItem('sproutPlanner.timerSound')||'rotate'}catch(e){return 'rotate'}}
 function sproutPlayTone(ctx,freq,start,dur,type,vol,slideTo){
   var o=ctx.createOscillator(),g=ctx.createGain(),fl=ctx.createBiquadFilter();
@@ -2543,80 +2473,21 @@ function sproutTimerChime(){
       o.start(ctx.currentTime+i*.28);o.stop(ctx.currentTime+i*.28+.6)});}catch(e){}
   try{if(navigator.vibrate)navigator.vibrate([180,90,180])}catch(e){}
 }
-function sproutTimerDone(){
-  var full=document.getElementById('spFocusFull');
-  sproutTimerEndSound();
-  if(full&&full.classList.contains('on')){
-    full.classList.add('done');
-    var h=full.querySelector('h2');if(h)h.textContent='Focus complete. Well done.';
-    setTimeout(function(){full.classList.remove('on');full.classList.remove('done')},3200);
-  }
-  sproutTimer=null;
-  var box=document.getElementById('spTimerBox');if(box)box.classList.remove('on');
-  var fab=document.getElementById('sproutFab');if(fab){var lab=fab.querySelector('span');if(lab)lab.textContent='Ask Sprout'}
-  toast('⏳ Focus timer complete — well done!');
-  sproutSay('⏳ Focus complete! Samay ho gaya. Ek gehri saans lo, paani piyo — phir bolo, aage kya likhu?');
-}
 function sproutStartTimer(minutes,fullscreen,theme){
   if(theme){try{localStorage.setItem('sproutPlanner.timerTheme',theme)}catch(e){}}
-  var resolvedTheme=sproutTimerThemeResolved(minutes);
   sproutBuildUI();
-  var panel=document.getElementById('sproutPanel');if(panel)panel.hidden=false;
-  var box=document.getElementById('spTimerBox');if(box)box.classList.add('on');
-  if(sproutTimer&&sproutTimer.iv)clearInterval(sproutTimer.iv);
-  sproutTimer={total:minutes*60,endsAt:Date.now()+minutes*60*1000,left:minutes*60,paused:false,iv:null,theme:resolvedTheme};
-  document.querySelectorAll('[data-timer-art]').forEach(function(el){el.innerHTML=sproutTimerArt(resolvedTheme)});
-  document.querySelectorAll('[data-timer-theme]').forEach(function(sel){sel.value=sproutTimerThemePref()});
-  document.querySelectorAll('[data-timer-sound]').forEach(function(sel){sel.value=sproutTimerSoundPref()});
-  sproutTimer.iv=setInterval(function(){
-    if(!sproutTimer||sproutTimer.paused)return;
-    sproutTimerDraw();
-    if(Date.now()>=sproutTimer.endsAt){clearInterval(sproutTimer.iv);sproutTimerDone()}
-  },250);
-  sproutTimerDraw();
-  if(fullscreen)sproutTimerFullscreen(true);
+  var panel=document.getElementById('sproutPanel');if(panel)panel.hidden=true;
+  if(window.FocusTimer){
+    window.FocusTimer.onFinish=function(){toast('⏳ Focus timer complete — well done!');sproutSay('⏳ Focus complete! Samay ho gaya. Ek gehri saans lo, paani piyo — phir bolo, aage kya likhu?');var fab=document.getElementById('sproutFab');if(fab){var lab=fab.querySelector('span');if(lab)lab.textContent='Ask Sprout'}};
+    window.FocusTimer.open(minutes,theme||sproutTimerThemePref(),{autostart:true,sheet:!fullscreen});
+  }
 }
-function sproutTimerStop(){
-  if(!sproutTimer)return false;
-  clearInterval(sproutTimer.iv);sproutTimer=null;
-  var box=document.getElementById('spTimerBox');if(box)box.classList.remove('on');
-  var full=document.getElementById('spFocusFull');if(full)full.classList.remove('on');
-  var fab=document.getElementById('sproutFab');if(fab){var lab=fab.querySelector('span');if(lab)lab.textContent='Ask Sprout'}
-  return true;
-}
-function sproutTimerPause(){
-  if(!sproutTimer||sproutTimer.paused)return false;
-  sproutTimer.left=Math.max(0,(sproutTimer.endsAt-Date.now())/1000);sproutTimer.paused=true;sproutTimerDraw();return true;
-}
-function sproutTimerResume(){
-  if(!sproutTimer||!sproutTimer.paused)return false;
-  sproutTimer.endsAt=Date.now()+sproutTimer.left*1000;sproutTimer.paused=false;sproutTimerDraw();return true;
-}
-function sproutTimerFullscreen(on){
-  var full=document.getElementById('spFocusFull');if(!full)return;
-  full.classList.toggle('on',!!on);
-  var h=full.querySelector('h2');if(h&&on)h.textContent='Focus. One thing at a time.';
-  var fb=full.querySelector('[data-timer-full]');if(fb)fb.textContent=on?'Exit fullscreen':'Fullscreen';
-  sproutTimerDraw();
-}
-document.addEventListener('change',function(e){
-  var th=e.target.closest&&e.target.closest('[data-timer-theme]');
-  if(th){try{localStorage.setItem('sproutPlanner.timerTheme',th.value)}catch(err){}
-    document.querySelectorAll('[data-timer-theme]').forEach(function(x){x.value=th.value});
-    if(sproutTimer){sproutTimer.theme=sproutTimerThemeResolved(sproutTimer.total/60);
-      document.querySelectorAll('[data-timer-art]').forEach(function(el){el.innerHTML=sproutTimerArt(sproutTimer.theme)});sproutTimerDraw();}
-    toast('🎨 Timer theme: '+th.options[th.selectedIndex].textContent);return}
-  var sel=e.target.closest&&e.target.closest('[data-timer-sound]');if(!sel)return;
-  try{localStorage.setItem('sproutPlanner.timerSound',sel.value)}catch(err){}
-  document.querySelectorAll('[data-timer-sound]').forEach(function(s){s.value=sel.value});
-  if(sel.value!=='rotate')sproutTimerSound(sel.value);
-  toast('🔊 Timer end sound: '+sel.options[sel.selectedIndex].textContent);
-});
+function sproutTimerStop(){if(window.FocusTimer&&window.FocusTimer.isRunning()){window.FocusTimer.cancel();window.FocusTimer.close();return true}return false}
+function sproutTimerPause(){return !!(window.FocusTimer&&window.FocusTimer.pause())}
+function sproutTimerResume(){return !!(window.FocusTimer&&window.FocusTimer.resume())}
+function sproutTimerFullscreen(on){if(window.FocusTimer)window.FocusTimer.open(25,sproutTimerThemePref(),{sheet:!on})}
 document.addEventListener('click',function(e){
   if(!e.target.closest)return;
-  if(e.target.closest('[data-timer-pause]')){if(sproutTimer&&sproutTimer.paused)sproutTimerResume();else sproutTimerPause();return}
-  if(e.target.closest('[data-timer-cancel]')){if(sproutTimerStop())sproutSay('⏳ Timer band kar diya.');return}
-  if(e.target.closest('[data-timer-full]')){var full=document.getElementById('spFocusFull');sproutTimerFullscreen(!(full&&full.classList.contains('on')));return}
   if(e.target.closest('[data-print-planner]')){sproutPrintPlanner();return}
   if(e.target.closest('[data-print-diary]')){sproutPrintDiary();return}
 });
@@ -2694,7 +2565,6 @@ function sproutBuildUI(){
     '<button type="button" class="sp-lang" id="sproutLang" aria-label="Voice language"></button>'+
     '<button type="button" class="sp-close" id="sproutClose" aria-label="Close">✕</button></header>'+
     '<div class="sp-msgs" id="sproutMsgs"></div>'+
-    '<div class="sp-timer" id="spTimerBox"></div>'+
     '<div class="sp-chips">'+
       ['Show my day','Plan my day','Focus timer 25 minute','Add gym to my schedule list','Help'].map(function(c){return '<button type="button" class="sp-chip">'+c+'</button>'}).join('')+
     '</div>'+
@@ -2702,13 +2572,6 @@ function sproutBuildUI(){
     '<input class="sp-input" id="sproutInput" placeholder="Ask Sprout, or type here…" autocomplete="off">'+
     '<button type="submit" class="sp-send" aria-label="Send">➤</button></form></section>');
   document.body.appendChild(fab);document.body.appendChild(panel);
-  var tbox=panel.querySelector('#spTimerBox');if(tbox)tbox.innerHTML=sproutTimerHTML();
-  document.querySelectorAll('[data-timer-sound]').forEach(function(s){s.value=sproutTimerSoundPref()});
-  if(!document.getElementById('spFocusFull')){
-    var full=sproutEl('<div id="spFocusFull" role="dialog" aria-label="Focus timer fullscreen"><div><h2>Focus. One thing at a time.</h2><div data-full-timer></div></div></div>');
-    full.querySelector('[data-full-timer]').innerHTML=sproutTimerHTML();
-    document.body.appendChild(full);
-  }
   var langBtn=panel.querySelector('#sproutLang');
   function langLabel(){var l=sproutLang();langBtn.textContent=l==='en'?'EN':l==='hi'?'हिं':'Auto'}
   langLabel();
@@ -2962,5 +2825,149 @@ render(true);showSetup();checkBookingReminders();setInterval(checkBookingReminde
 var fin=document.querySelector('[data-page="money"],#page-money,#money');
 function moneyHero(){document.querySelectorAll('.page').forEach(function(p){if(p.querySelector('.eyebrow')&&/^Finances/.test(p.querySelector('.eyebrow').textContent)&&!p.querySelector('.qp-moneyhero')){var h=document.createElement('div');h.className='qp-moneyhero';h.innerHTML='<div style="letter-spacing:.14em;font-size:.75rem;color:#E9C767;font-weight:900">REVERSE 365 CHALLENGE</div><div class="big">₹66,795</div><div>Day 1: ₹365 · phir roz ₹1 kam · December sabse halka. Ek box roz, saal bhar ki aadat.</div>';var head=p.querySelector('h1,h2');if(head&&head.nextSibling)p.insertBefore(h,head.nextSibling);else p.insertBefore(h,p.firstChild);}});}moneyHero();new MutationObserver(function(){moneyHero()}).observe(document.body,{childList:true,subtree:true});
 })();
-</script></body>
+</script>
+<!-- Focus Timer (freemodel) integrated -->
+<style>#ftPanel{--ft-paper:#FBF6EA;--ft-ink:#0F3D2E;--ft-gold:#C9A227;--ft-line:#173e2d29;--ft-muted:#58695c;color:var(--ft-ink);font:500 15px Inter,system-ui,sans-serif;z-index:400}
+#ftPanel *{box-sizing:border-box}
+#ftPanel button,#ftPanel input,#ftPanel select{font:inherit;color:inherit}#ftPanel button,#ftPanel select{cursor:pointer}#ftPanel button:focus-visible,#ftPanel select:focus-visible,#ftPanel input:focus-visible{outline:3px solid #aa8217;outline-offset:3px}#ftPanel h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;letter-spacing:-.05em;margin:0}#ftPanel{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;color:var(--ft-ink);background:var(--ft-paper);overflow:auto;overscroll-behavior:contain}#ftPanel::backdrop{background:#102e24a8;backdrop-filter:blur(5px)}#ftPanel.ft-sheet{top:auto;height:54vh;height:54dvh;border-radius:26px 26px 0 0;box-shadow:0 -8px 60px #082c252c}#ftPanel .ft-wrap{width:min(100%,1080px);min-height:100%;padding:clamp(14px,3vh,36px) clamp(18px,4vw,48px);margin:auto;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,2.4vh,26px)}#ftPanel .ft-bar,#ftPanel .ft-foot,#ftPanel .ft-meta,#ftPanel .ft-heading,#ftPanel .ft-settingsHead,#ftPanel .ft-mode{display:flex;align-items:center;justify-content:space-between;gap:10px}#ftPanel .ft-bar{padding-bottom:12px;border-bottom:1px solid var(--ft-line)}#ftPanel .ft-label,#ftPanel .ft-foot,#ftPanel .ft-cap,#ftPanel label{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}#ftPanel .ft-dot{display:inline-block;width:7px;height:7px;background:var(--ft-gold);border-radius:50%;margin-right:8px}#ftPanel .ft-glass,#ftPanel .ft-preset,#ftPanel .ft-custom,#ftPanel select{border:1px solid var(--ft-line);border-radius:11px;background:linear-gradient(145deg,#ffffffa6,#f3ecdb99);box-shadow:inset 0 1px 0 #fff9,0 2px 6px #19322508;backdrop-filter:blur(10px)}#ftPanel .ft-glass,#ftPanel .ft-preset{padding:10px 14px}#ftPanel button:not(:disabled):hover{filter:brightness(.96)}#ftPanel button:disabled{opacity:.42;cursor:default}#ftPanel .ft-mode button{width:37px;height:34px;padding:7px}#ftPanel svg{display:block}#ftPanel .ft-mode svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6}#ftPanel .ft-heading{align-items:flex-end}#ftPanel .ft-heading h2{font-size:clamp(38px,5vw,68px);line-height:1.1}#ftPanel .ft-heading p{margin:7px 0 0;color:var(--ft-muted);font-size:13px}#ftPanel .ft-index{font:italic 24px Georgia,serif;color:#917523}#ftPanel .ft-instrument{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;padding:17px 22px;color:var(--ft-paper);background:radial-gradient(ellipse at 50% 50%,#245340,#103a2d 66%,#0a2e24);box-shadow:inset 0 0 0 1px #fff2,0 8px 20px #173a2910}#ftPanel .ft-instrument:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.24;background-image:linear-gradient(#c8d6ac28 1px,transparent 1px),linear-gradient(90deg,#c8d6ac28 1px,transparent 1px);background-size:28px 28px}#ftPanel .ft-meta,#ftPanel .ft-cap{font:600 10px Inter,sans-serif;letter-spacing:.16em;color:#d4d7b8}#ftPanel .ft-state{border:1px solid #dbdbaf55;border-radius:20px;padding:5px 10px;font-size:9px}#ftPanel .ft-state .ft-dot{width:5px;height:5px}#ftPanel .ft-face{position:relative;width:min(100%,clamp(210px,36vh,380px));aspect-ratio:1;margin:0 auto}#ftPanel .ft-face>svg{width:100%;height:100%}#ftPanel .ft-readout{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;pointer-events:none}#ftPanel .ft-readout:before{content:"";position:absolute;inset:31% 12%;background:radial-gradient(ellipse,#163f31 45%,transparent 73%);z-index:0}#ftPanel .ft-readout>*{position:relative}#ftPanel .ft-time{font:500 clamp(43px,8vh,78px)/1.15 "Playfair Display",Georgia,serif;letter-spacing:-.055em;font-variant-numeric:lining-nums tabular-nums}#ftPanel .ft-cap{font-size:8px;letter-spacing:.24em;color:#e3c777}#ftPanel .ft-metal{stroke:#d9bd68}#ftPanel #ftRotor{transform-origin:160px 160px}#ftPanel .ft-settings{display:grid;grid-template-columns:1.65fr 1fr;gap:28px}#ftPanel .ft-settingsHead{margin-bottom:9px}#ftPanel .ft-presets,#ftPanel .ft-themes,#ftPanel .ft-controls{display:grid;gap:6px}#ftPanel .ft-presets{grid-template-columns:repeat(6,1fr) 1.65fr}#ftPanel .ft-preset,#ftPanel .ft-custom,#ftPanel select{height:39px;min-width:0;font-size:13px}#ftPanel .ft-preset{padding:0}#ftPanel .ft-preset[aria-pressed=true],#ftPanel .ft-primary:not(:disabled){background:var(--ft-ink);color:var(--ft-paper)}#ftPanel .ft-custom{width:100%;text-align:center;padding:0 3px}#ftPanel select{width:100%;padding:0 12px}#ftPanel .ft-controls{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}#ftPanel .ft-controls button{height:48px;padding:0 2px;font-size:13px;font-weight:600}#ftPanel .ft-foot{border-top:1px solid var(--ft-line);padding-top:12px;color:var(--ft-muted);font-size:8px}#ftPanel .ft-flash{animation:ftGlow 1.6s ease-out}
+@keyframes ftGlow{0%,100%{box-shadow:inset 0 0 0 transparent}#ftPanel 35%{box-shadow:inset 0 0 90px #e6ce834d}}
+@media(max-width:680px){
+.ft-wrap{gap:15px}#ftPanel .ft-settings{grid-template-columns:1fr;gap:12px}#ftPanel .ft-instrument{padding:13px}#ftPanel .ft-face{width:min(100%,31vh,290px)}#ftPanel .ft-controls{gap:4px}#ftPanel .ft-controls button{font-size:11px}#ftPanel .ft-settingsHead{margin-bottom:6px}#ftPanel .ft-foot{padding-top:9px}
+}
+@media(min-width:681px){.ft-sheet .ft-wrap{display:grid;grid-template-columns:1fr 1fr;align-content:center}#ftPanel .ft-sheet .ft-bar,#ftPanel .ft-sheet .ft-foot{grid-column:span 2}#ftPanel .ft-sheet .ft-instrument{grid-column:1;grid-row:2/5}#ftPanel .ft-sheet .ft-settings{grid-template-columns:1fr;gap:10px}#ftPanel .ft-sheet .ft-face{width:min(100%,23vh)}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;scroll-behavior:auto!important}}
+
+#ftPanel .ft-brand{display:flex;align-items:center;gap:8px}
+#ftPanel .ft-brand img{width:30px;height:30px}
+#ftPanel .ft-foot{color:#F3DC96}
+#ftPanel .ft-foot img{width:22px;height:22px;vertical-align:middle;margin-right:6px}
+</style>
+<dialog id="ftPanel" aria-labelledby="ftTitle">
+<div class="ft-wrap">
+<header class="ft-bar"><span class="ft-brand"><img src="assets/logo.svg" alt="WealthyTrees"><span class="ft-label"><i class="ft-dot"></i>Focus studio</span></span><div class="ft-mode">
+<button class="ft-glass" id="ftLayout" aria-label="Toggle bottom sheet" aria-pressed="false" title="Toggle bottom sheet"><svg viewBox="0 0 24 20"><rect x="2" y="2" width="20" height="16" rx="3"/><path d="M3 11h18"/></svg></button>
+<button class="ft-glass" id="ftExit" aria-label="Close timer" title="Close timer"><svg viewBox="0 0 24 20"><path d="m6 4 12 12M18 4 6 16"/></svg></button>
+</div></header>
+<div class="ft-heading"><div><h2 id="ftTitle">Focus timer</h2><p>A little time, entirely yours.</p></div><span class="ft-index" aria-hidden="true">№ 01</span></div>
+<section class="ft-instrument" id="ftStage" aria-label="Timer display">
+<div class="ft-meta"><span id="ftDialName">01 / CLOCK</span><span class="ft-state" role="status"><i class="ft-dot"></i><span id="ftStatus">READY</span></span></div>
+<div class="ft-face"><svg viewBox="0 0 320 320" aria-hidden="true">
+<circle cx="160" cy="160" r="152" fill="none" stroke="#cad6ad38"/>
+<circle cx="160" cy="160" r="145" fill="none" stroke="#eff1c71c" stroke-width="5"/>
+<circle id="ftProgress" cx="160" cy="160" r="145" pathLength="1" fill="none" stroke="#d7b653" stroke-width="5" stroke-linecap="round" stroke-dasharray="1" transform="rotate(-90 160 160)"/>
+<g id="ftTicks"></g><g id="ftRotor"></g>
+<g id="ftHands" stroke-linecap="round"><path id="ftHour" d="M160 163V94" stroke="#a19d69" stroke-width="4"/><path id="ftMinute" d="M160 167V63" stroke="#c3b481" stroke-width="2"/><path id="ftSecond" d="M160 175V39" stroke="#cfac4c" stroke-width="1.5"/></g>
+</svg><div class="ft-readout"><span class="ft-time" role="timer" id="ftTime">25:00</span><span class="ft-cap">Time remaining</span></div></div>
+<div class="ft-meta"><span>SESSION</span><span id="ftLength">25 MIN</span></div>
+</section>
+<div class="ft-settings"><section><div class="ft-settingsHead"><label for="ftCustom">Duration</label><span class="ft-cap" style="color:var(--muted)">Minutes</span></div>
+<div class="ft-presets" id="ftPresets"><input class="ft-custom" id="ftCustom" type="number" min="1" max="999" step="1" inputmode="numeric" placeholder="Custom" aria-label="Custom duration in minutes"></div></section>
+<section><div class="ft-settingsHead"><label for="ftTheme">Dial theme</label></div><select id="ftTheme"><option value="auto">Auto · curated rotation</option><option value="clock">Clock · classic dial</option><option value="tyre">Tyre · road tread</option><option value="cycle">Cycle · spoke wheel</option></select></section></div>
+<div class="ft-controls"><button class="ft-glass ft-primary" id="ftStart">Start</button><button class="ft-glass" id="ftPause">Pause</button><button class="ft-glass ft-primary" id="ftResume">Resume</button><button class="ft-glass" id="ftCancel">Cancel</button><button class="ft-glass" id="ftAdd">+1 min</button></div>
+<footer class="ft-foot"><span><img src="assets/logo.svg" alt="">WealthyTrees · wealthytrees.online</span><span>One thing at a time</span></footer>
+</div></dialog>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id),panel=$('ftPanel'),names=['clock','tyre','cycle'],reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let base=25,total=1500000,left=total,end=0,state='ready',dial='clock',session=0,soundIndex=0,frame=0,ctx,last='',spin=0,oldOverflow='';
+const presets=[5,10,15,25,45,60].map(n=>{
+ const b=document.createElement('button');b.className='ft-preset';b.textContent=n;b.onclick=()=>setBase(n);$('ftPresets').insertBefore(b,$('ftCustom'));return b;
+});
+function radial(n,draw){return Array.from({length:n},(_,i)=>`<g transform="rotate(${360*i/n} 160 160)">${draw(i)}</g>`).join('')}
+$('ftTicks').innerHTML=radial(60,i=>`<path d="M160 24v${i%5?4:9}" stroke="${i%5?'#bdbda177':'#dcc992'}" stroke-width="${i%5?1:2}"/>`);
+function theme(){
+ dial=$('ftTheme').value==='auto'?names[session%3]:$('ftTheme').value;
+ $('ftDialName').textContent=`0${names.indexOf(dial)+1} / ${dial.toUpperCase()}`;
+ $('ftHands').style.display=dial==='clock'?'':'none';
+ $('ftRotor').innerHTML=dial==='clock'?'':dial==='tyre'?
+ '<circle cx="160" cy="160" r="110" fill="none" stroke="#091f18" stroke-width="30"/>'+radial(52,()=>'<path d="m155 39 5 7 -5 7m9-14 5 7 -5 7" fill="none" stroke="#75816b" stroke-width="2"/>'):
+ '<circle cx="160" cy="160" r="117" fill="none" stroke="#c6c6a4" stroke-width="3"/>'+radial(28,i=>`<path d="M160 44  ${i%2?175:145} 160" stroke="#c6c6a480" stroke-width="1.4"/>`);
+ paint();
+}
+function sync(){
+ const idle=state==='ready'||state==='finished';
+ $('ftStart').disabled=!idle;$('ftPause').disabled=state!=='running';$('ftResume').disabled=state!=='paused';$('ftCancel').disabled=state==='ready';$('ftAdd').disabled=state==='finished'||total>=999*60000;
+ $('ftCustom').disabled=!idle;presets.forEach(b=>{b.disabled=!idle;b.setAttribute('aria-pressed',String(+b.textContent===base))});
+ $('ftStatus').textContent=({ready:'READY',running:'IN FOCUS',paused:'PAUSED',finished:'COMPLETE'})[state];
+ $('ftLength').textContent=`${Math.round(total/6000)/10} MIN`;paint();
+}
+function paint(){
+ const s=Math.ceil(left/1000),txt=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+ if(txt!==last){$('ftTime').textContent=last=txt}
+ $('ftProgress').style.strokeDashoffset=1-left/total;
+ const elapsed=(total-left)/1000;
+ if(dial!=='clock')$('ftRotor').style.transform=`rotate(${reduce.matches?0:elapsed*(dial==='cycle'?13:9)}deg)`;
+ else{
+ const d=new Date(),sec=d.getSeconds()+(reduce.matches?0:d.getMilliseconds()/1000),m=d.getMinutes()+sec/60;
+ for(const [id,a] of [['ftHour',(d.getHours()+m/60)*30],['ftMinute',m*6],['ftSecond',sec*6]])$(id).setAttribute('transform',`rotate(${a} 160 160)`);
+ }
+}
+function tick(){
+ if(!panel.open)return;
+ if(state==='running'){
+ left=Math.max(0,end-Date.now());
+ if(!left){finish();return}
+ }
+ paint();if(state==='running'||(dial==='clock'&&!reduce.matches))frame=requestAnimationFrame(tick);
+}
+function loop(){cancelAnimationFrame(frame);tick()}
+function setBase(n){
+ if(!(n>0)||n>999)return;
+ base=n;total=left=n*60000;state='ready';$('ftCustom').value=presets.some(b=>+b.textContent===n)?'':n;sync();loop()
+}
+function audio(){
+ try{ctx??=new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume().catch(()=>{})}catch{}
+}
+function signal(){
+ const n=soundIndex++%4;
+ function tone(f,delay,len,vol,type='sine',bend=1){
+ if(!ctx||ctx.state!=='running')return;
+ const t=ctx.currentTime+delay,o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*bend,t+len);
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.014);g.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+len+.02);o.onended=()=>{o.disconnect();g.disconnect()}
+ }
+ function bell(){for(const t of [0,.24]){tone(1720,t,.48,.09);tone(2790,t,.26,.033)}}
+ if(n===0||dial==='cycle')bell();
+ const t=dial==='cycle'?.62:0;
+ if(n===1||n===2){for(const d of [0,.22])for(const f of n===1?[410,516]:[147,196])tone(f,t+d,d?.5:.2,.046,'sawtooth',.98)}
+ if(n===3){tone(740,t,.85,.1);tone(1110,t+.09,.95,.055)}
+}
+let voiceDelay;
+function finish(){
+ state='finished';sync();session++;
+ $('ftStage').classList.remove('ft-flash');requestAnimationFrame(()=>$('ftStage').classList.add('ft-flash'));
+ try{navigator.vibrate?.([90,70,90]);signal()}catch{}
+ voiceDelay=setTimeout(()=>{if(window.speechSynthesis&&window.SpeechSynthesisUtterance){const u=new SpeechSynthesisUtterance('समय पूरा हुआ। थोड़ा आराम करें।');u.lang='hi-IN';speechSynthesis.speak(u)}},1450);
+ if(typeof api.onFinish==='function')api.onFinish({minutes:total/60000,theme:dial});
+}
+function run(){audio();state='running';end=Date.now()+left;sync();loop()}
+$('ftStart').onclick=()=>{if(!$('ftCustom').reportValidity())return;if(state==='finished'){left=total;theme()}run()};
+$('ftPause').onclick=()=>{left=Math.max(0,end-Date.now());if(!left){finish();return}state='paused';sync();loop()};
+$('ftResume').onclick=run;$('ftCancel').onclick=()=>setBase(base);
+$('ftAdd').onclick=()=>{if(state==='running'&&Date.now()>=end){left=0;finish();return}total+=60000;left+=60000;if(state==='running')end+=60000;sync()};
+$('ftCustom').onchange=e=>{if(e.target.value&&e.target.reportValidity())setBase(e.target.valueAsNumber)};
+$('ftTheme').onchange=()=>{try{localStorage.setItem('sproutPlanner.timerTheme',$('ftTheme').value)}catch(e){}theme();loop()};
+$('ftLayout').onclick=()=>{$('ftLayout').setAttribute('aria-pressed',panel.classList.toggle('ft-sheet'));panel.scrollTop=0};
+const api=window.FocusTimer={
+ onFinish:null,
+ open(minutes=25,selected='auto',opts){
+ opts=opts||{};
+ if(!panel.open){oldOverflow=document.documentElement.style.overflow;document.documentElement.style.overflow='hidden';panel.showModal()}
+ panel.classList.toggle('ft-sheet',!!opts.sheet);$('ftLayout').setAttribute('aria-pressed',String(!!opts.sheet));
+ $('ftTheme').value=names.includes(selected)?selected:'auto';theme();setBase(Math.min(999,Math.max(0.05,Number(minutes)||25)));panel.scrollTop=0;
+ if(opts.autostart)run();
+ },
+ pause(){if(state!=='running')return false;$('ftPause').click();return true},
+ resume(){if(state!=='paused')return false;run();return true},
+ cancel(){if(state==='ready')return false;setBase(base);return true},
+ isRunning(){return state==='running'||state==='paused'},
+ close(){if(!panel.open)return;state='ready';cancelAnimationFrame(frame);clearTimeout(voiceDelay);panel.close();document.documentElement.style.overflow=oldOverflow}
+};
+panel.addEventListener('cancel',e=>{e.preventDefault();api.close()});
+$('ftExit').onclick=()=>api.close();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&panel.open)loop()});
+reduce.addEventListener('change',loop);
+})();
+</script>
+</body>
 </html>
