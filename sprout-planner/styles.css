@@ -1,0 +1,650 @@
+/* Sprout Planner — WealthyTrees DNA. Original code, 31 Dec 2026 prototype. */
+:root{
+  --paper:#FBF6EA; --green:#0F3D2E; --deep:#0B2E22; --emerald:#159B6B; --mint:#3ECF8E;
+  --gold:#C9A227; --gold-l:#E0B04F; --cream:#FFFCF4; --ink:#0E1F1A; --muted:#5A6A63;
+  --card:#FFFDF6; --line:#E7DCC0; --radius:20px;
+  --shadow:0 2px 6px rgba(15,61,46,.06),0 18px 40px -22px rgba(15,61,46,.35);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif;color:var(--green);line-height:1.15;margin:0 0 .4em}
+h1{font-size:clamp(2.1rem,8vw,3.6rem)} h2{font-size:clamp(1.6rem,5.5vw,2.4rem)} h3{font-size:1.15rem}
+p{margin:0 0 1em} a{color:var(--emerald)} img{max-width:100%}
+.wrap{width:min(1080px,92vw);margin:0 auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:700;color:var(--gold)}
+.gold-rule{width:64px;height:3px;background:var(--gold);border-radius:2px;margin:.7rem 0 1.1rem}
+section{padding:3.2rem 0}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:var(--green);color:var(--cream);
+  box-shadow:0 4px 18px rgba(11,46,34,.25)}
+.header-in{display:flex;align-items:center;gap:.7rem;padding:.55rem 0}
+.header-in img.logo{width:42px;height:42px}
+.brand{font-family:"Playfair Display",Georgia,serif;font-size:1.25rem;color:var(--cream);line-height:1.05}
+.brand small{display:block;font-family:Inter,sans-serif;font-size:.68rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--gold-l)}
+nav{margin-left:auto;display:flex;gap:1rem;align-items:center}
+nav a{color:var(--cream);text-decoration:none;font-size:.92rem;font-weight:600}
+nav a:hover{color:var(--gold-l)}
+@media(max-width:640px){nav a.hide-m{display:none}}
+
+/* Buttons — one size everywhere */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;height:48px;
+  padding:0 1.4rem;border-radius:999px;border:2px solid var(--green);font-weight:700;
+  font-size:1rem;text-decoration:none;cursor:pointer;font-family:inherit;
+  transition:transform .18s cubic-bezier(.34,1.56,.64,1),box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px -12px rgba(15,61,46,.55)}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.btn-green{background:var(--green);color:var(--cream)}
+.btn-ghost{background:transparent;color:var(--green)}
+.btn-ghost-cream{background:transparent;border-color:var(--cream);color:var(--cream)}
+
+/* Hero */
+.hero{position:relative;padding:3rem 0 3.6rem;overflow:hidden;
+  background:radial-gradient(720px 420px at 85% -10%,rgba(62,207,142,.28),transparent 60%),
+             radial-gradient(560px 380px at -10% 30%,rgba(224,176,79,.30),transparent 60%),var(--paper)}
+.hero-grid{display:grid;gap:2rem;align-items:center}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr}}
+.hero .promise{font-size:1.12rem;color:var(--muted);max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1rem}
+.hero-note{font-size:.9rem;color:var(--muted)}
+.birthday{display:inline-flex;gap:.5rem;align-items:center;background:var(--cream);
+  border:1.5px solid var(--gold);border-radius:999px;padding:.35rem .9rem;font-weight:700;
+  font-size:.88rem;color:var(--green);margin-bottom:1rem;box-shadow:var(--shadow)}
+
+/* Growing sapling scene (original scene art, not the logo) */
+.scene{position:relative;background:linear-gradient(180deg,#FFFDF6,#F3EAD2);
+  border:1.5px solid var(--line);border-radius:28px;box-shadow:var(--shadow);
+  padding:1.2rem;min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;overflow:hidden}
+.scene .sun{position:absolute;top:26px;right:34px;width:56px;height:56px;border-radius:50%;
+  background:radial-gradient(circle,#FFE08A,#E0B04F);animation:sunPulse 4s ease-in-out infinite}
+@keyframes sunPulse{50%{transform:scale(1.08)}}
+.sapling{width:min(240px,70vw)}
+.sapling .stem{stroke-dasharray:200;stroke-dashoffset:200;animation:grow 2.2s .3s ease-out forwards}
+.sapling .leaf{transform:scale(0);transform-origin:center;transform-box:fill-box;
+  animation:pop .7s cubic-bezier(.34,1.56,.64,1) forwards}
+.sapling .leaf.l1{animation-delay:1.2s}.sapling .leaf.l2{animation-delay:1.55s}
+.sapling .leaf.l3{animation-delay:1.9s}.sapling .leaf.l4{animation-delay:2.2s}
+@keyframes grow{to{stroke-dashoffset:0}}
+@keyframes pop{to{transform:scale(1)}}
+.scene .ground{width:82%;height:14px;border-radius:50%;background:#D9C89A;margin-top:-6px}
+.scene figcaption{margin-top:1rem;text-align:center;font-weight:600;color:var(--green)}
+.coin{position:absolute;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 30%,#FFE08A,var(--gold));color:var(--deep);
+  font-weight:800;border:2px solid #A9861F;animation:floaty 5s ease-in-out infinite}
+.coin.c1{left:12%;top:16%}.coin.c2{left:22%;top:44%;animation-delay:-1.6s;width:26px;height:26px;font-size:.8rem}
+.coin.c3{right:14%;top:52%;animation-delay:-3s}
+.leaf-fall{position:absolute;width:16px;height:16px;background:var(--mint);
+  border-radius:0 70% 0 70%;opacity:.85;animation:drift 9s linear infinite}
+.leaf-fall.f1{left:6%;top:-20px}.leaf-fall.f2{left:48%;top:-20px;animation-delay:-3.5s;background:var(--emerald)}
+.leaf-fall.f3{left:84%;top:-20px;animation-delay:-6s}
+@keyframes floaty{50%{transform:translateY(-14px) rotate(6deg)}}
+@keyframes drift{to{transform:translate(-40px,420px) rotate(300deg)}}
+
+/* Sprout bubble */
+.sprout-bubble{position:fixed;right:14px;bottom:14px;z-index:60;width:74px;height:74px;
+  border-radius:50%;border:3px solid var(--cream);box-shadow:0 10px 26px -10px rgba(11,46,34,.6);
+  overflow:hidden;animation:bob 3.2s ease-in-out infinite;background:var(--cream)}
+.sprout-bubble img{width:100%;height:100%;object-fit:cover}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
+
+/* Cards / features */
+.grid{display:grid;gap:1.1rem}
+@media(min-width:760px){.grid.cols3{grid-template-columns:repeat(3,1fr)}
+  .grid.cols2{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card .icon{font-size:1.7rem;display:block;margin-bottom:.5rem}
+.card p{color:var(--muted);margin:0}
+.band{background:var(--green);color:var(--cream)}
+.band h2,.band h3{color:var(--cream)} .band p{color:#DCE9DF}
+.band .card{background:rgba(255,252,244,.07);border-color:rgba(224,176,79,.45)}
+.band .card p{color:#DCE9DF}
+
+/* Sample preview */
+.sample{display:grid;gap:1.4rem;align-items:center}
+@media(min-width:860px){.sample{grid-template-columns:1fr 1fr}}
+.phone{background:var(--deep);border-radius:36px;padding:12px;box-shadow:var(--shadow);
+  max-width:340px;margin:0 auto;width:100%}
+.phone-screen{background:var(--paper);border-radius:26px;padding:1.1rem;min-height:420px}
+.mini-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:.8rem 0}
+.mini-grid span{aspect-ratio:1;border-radius:7px;background:#EFE6CC;display:grid;place-items:center;
+  font-size:.6rem;font-weight:700;color:var(--muted)}
+.mini-grid span.done{background:var(--emerald);color:#fff}
+.mini-grid span.next{outline:2.5px solid var(--gold);color:var(--green)}
+.progress{height:14px;background:#EFE6CC;border-radius:99px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;border-radius:99px;
+  background:linear-gradient(90deg,var(--emerald),var(--mint));transition:width .6s ease}
+
+/* Pricing */
+.price{font-family:"Playfair Display",Georgia,serif;font-size:2.4rem;color:var(--green)}
+.price small{font-size:.95rem;font-family:Inter,sans-serif;color:var(--muted)}
+.card.featured{border:2.5px solid var(--gold);position:relative}
+.tag{position:absolute;top:-14px;left:1.2rem;background:var(--gold);color:var(--deep);
+  font-weight:800;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;
+  padding:.25rem .8rem;border-radius:99px}
+ul.tick{list-style:none;padding:0;margin:1rem 0 1.4rem}
+ul.tick li{padding:.32rem 0 .32rem 1.7rem;position:relative;color:var(--ink)}
+ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--emerald);font-weight:800}
+
+/* FAQ */
+details{background:var(--card);border:1.5px solid var(--line);border-radius:16px;
+  padding:1rem 1.2rem;margin-bottom:.8rem}
+summary{font-weight:700;color:var(--green);cursor:pointer}
+details p{color:var(--muted);margin:.7rem 0 0}
+
+/* Footer */
+footer{background:var(--deep);color:#C9D8CE;padding:2.6rem 0 2rem;font-size:.94rem}
+footer .brand{margin-bottom:.4rem}
+footer a{color:var(--gold-l)}
+.foot-grid{display:grid;gap:1.6rem}
+@media(min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.legal{border-top:1px solid rgba(255,252,244,.18);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.85rem;color:#9FB4A6}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---- Planner app ---- */
+.planner-hero{padding:2.2rem 0 1rem}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.2rem 0}
+.stat{background:var(--card);border:1.5px solid var(--line);border-radius:16px;
+  padding:.9rem .6rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.15rem,5vw,1.6rem);color:var(--green)}
+.stat span{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.mode-row{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.mode-btn{height:48px;padding:0 1.15rem;border-radius:999px;border:2px solid var(--green);
+  background:transparent;color:var(--green);font-weight:700;font-family:inherit;cursor:pointer;
+  transition:transform .15s,background .15s,color .15s}
+.mode-btn:hover{transform:translateY(-2px)}
+.mode-btn[aria-pressed="true"]{background:var(--green);color:var(--cream)}
+.boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:7px;margin:1.1rem 0}
+.box{aspect-ratio:1;border-radius:12px;border:1.5px solid var(--line);background:var(--card);
+  font-family:inherit;font-weight:700;font-size:.82rem;color:var(--green);cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  transition:transform .15s,background .15s,color .15s;padding:2px}
+.box small{font-size:.58rem;font-weight:600;color:var(--muted)}
+.box:hover{transform:translateY(-2px) scale(1.04);border-color:var(--gold)}
+.box.done{background:var(--emerald);border-color:var(--emerald);color:#fff}
+.box.done small{color:#D9F5E7}
+.box.next{outline:3px solid var(--gold);outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:1rem;font-size:.88rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden;
+  box-shadow:var(--shadow);border:1.5px solid var(--line)}
+th,td{padding:.65rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--green);color:var(--cream);font-size:.85rem;letter-spacing:.05em}
+tr:last-child td{border-bottom:none}
+.dates{list-style:none;padding:0;margin:0}
+.dates li{display:flex;gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--line);align-items:baseline}
+.dates li:last-child{border-bottom:none}
+.dates .when{flex:0 0 104px;font-weight:800;color:var(--green)}
+.dates .what{color:var(--ink)} .dates .what small{display:block;color:var(--muted)}
+.verify{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#8A6D10;background:#FBF0CD;border-radius:99px;padding:.12rem .55rem;white-space:nowrap}
+label.field{display:block;font-weight:700;color:var(--green);margin-bottom:.4rem}
+input[type="text"],textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;
+  background:#fff;padding:.8rem 1rem;font:inherit;color:var(--ink)}
+input[type="text"]:focus,textarea:focus{outline:3px solid rgba(62,207,142,.45);border-color:var(--emerald)}
+.saved-note{font-size:.85rem;color:var(--muted);min-height:1.2em}
+.lesson{display:flex;gap:1rem;align-items:flex-start}
+.lesson img{width:64px;height:64px;border-radius:50%;border:3px solid var(--cream);
+  box-shadow:var(--shadow);animation:bob 3.2s ease-in-out infinite;flex:0 0 auto}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);z-index:70;
+  background:var(--green);color:var(--cream);font-weight:700;padding:.8rem 1.4rem;
+  border-radius:999px;box-shadow:0 16px 34px -14px rgba(11,46,34,.7);
+  transition:transform .35s cubic-bezier(.34,1.56,.64,1);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;
+    transition-duration:.001s !important;scroll-behavior:auto !important}
+  .reveal{opacity:1;transform:none}
+  .sapling .stem{stroke-dashoffset:0}.sapling .leaf{transform:scale(1)}
+  .leaf-fall{display:none}
+}
+
+/* ===== Showroom + scroll-driven motion (Priyansh, 31 Dec) =====
+   Ambient animation runs ONLY while scrolling (html.is-scrolling, set by JS
+   with a short idle timeout) or the tab is visible+active. Idle = paused,
+   for smooth performance. Scroll position also drives --grow / --page-p. */
+:root{--grow:.2;--page-p:0}
+.coin,.leaf-fall,.sprout-bubble,.scene .sun,.lesson img{animation-play-state:paused}
+html.is-scrolling .coin,html.is-scrolling .leaf-fall,html.is-scrolling .sprout-bubble,
+html.is-scrolling .scene .sun,html.is-scrolling .lesson img{animation-play-state:running}
+html.tab-hidden *,html.tab-hidden *::before,html.tab-hidden *::after{animation-play-state:paused !important}
+
+/* Sapling growth is scroll-linked, not time-linked */
+.sapling .stem{animation:none;stroke-dashoffset:calc(200 - 200 * var(--grow))}
+.sapling .leaf{animation:none}
+.sapling .leaf.l1{transform:scale(clamp(0,calc((var(--grow) - .30) * 3),1))}
+.sapling .leaf.l2{transform:scale(clamp(0,calc((var(--grow) - .48) * 3),1))}
+.sapling .leaf.l3{transform:scale(clamp(0,calc((var(--grow) - .66) * 3),1))}
+.sapling .leaf.l4{transform:scale(clamp(0,calc((var(--grow) - .82) * 3),1))}
+.scene{transform:translateY(calc(var(--page-p) * -18px))}
+/* Coins parallax with scroll (translate is separate from float animation) */
+.coin.c1{translate:0 calc(var(--page-p) * -90px)}
+.coin.c2{translate:0 calc(var(--page-p) * -150px)}
+.coin.c3{translate:0 calc(var(--page-p) * -60px)}
+/* Sprout travels/tilts as you walk through the showroom */
+.sprout-bubble{rotate:calc(-4deg + var(--page-p) * 8deg)}
+.sprout-speech{position:fixed;right:98px;bottom:26px;z-index:60;max-width:min(240px,58vw);
+  background:var(--cream);border:1.5px solid var(--gold);border-radius:16px 16px 4px 16px;
+  padding:.55rem .85rem;font-size:.86rem;font-weight:600;color:var(--green);
+  box-shadow:var(--shadow);transition:opacity .3s}
+@media(max-width:520px){.sprout-speech{right:92px;font-size:.8rem;max-width:52vw}}
+/* Growing vine down the side = your walk through the showroom */
+.vine{position:fixed;left:8px;top:0;width:4px;z-index:40;border-radius:4px;
+  height:calc(var(--page-p) * 100vh);
+  background:linear-gradient(180deg,var(--mint),var(--emerald),var(--gold))}
+.vine::after{content:"🌱";position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);font-size:15px}
+
+/* Showroom zones + dressed-up display */
+.zone{display:inline-flex;align-items:center;gap:.5rem;background:var(--green);color:var(--cream);
+  font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  padding:.34rem .9rem;border-radius:999px;margin-bottom:.9rem}
+.zone::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold-l)}
+.band .zone{background:var(--gold);color:var(--deep)}
+.band .zone::before{background:var(--green)}
+.hero{border-bottom:6px solid var(--gold)}
+section{position:relative}
+.pedestal{position:relative;padding:3rem 0 0}
+.pedestal::before{content:"";position:absolute;inset:0 8% auto;height:78%;
+  background:radial-gradient(closest-side,rgba(255,224,138,.55),transparent);
+  pointer-events:none;z-index:0}
+.pedestal .shelf{height:16px;margin:14px auto 0;width:min(400px,92%);border-radius:6px;
+  background:linear-gradient(180deg,#8A6A3B,#5E4525);box-shadow:0 14px 24px -12px rgba(0,0,0,.55)}
+.pedestal .shelf-leg{width:min(300px,70%);height:34px;margin:0 auto;
+  background:linear-gradient(180deg,#4A3820,#33260F);border-radius:0 0 10px 10px}
+.price-tag{position:absolute;top:10px;right:2%;z-index:2;transform:rotate(6deg);
+  background:var(--gold);color:var(--deep);font-weight:800;font-size:.8rem;
+  padding:.45rem .9rem;border-radius:10px;box-shadow:var(--shadow)}
+.price-tag::before{content:"";position:absolute;left:10px;top:50%;width:8px;height:8px;
+  margin-top:-4px;border-radius:50%;background:var(--paper)}
+.card{border-top:4px solid var(--gold)}
+details{border-left:5px solid var(--gold)}
+.scroll-hint{display:inline-flex;gap:.45rem;align-items:center;font-weight:700;color:var(--green);
+  font-size:.9rem;margin-top:.4rem}
+.scroll-hint .arrow{display:inline-block;animation-play-state:paused}
+html.is-scrolling .scroll-hint .arrow{animation:hintBounce .7s ease-in-out infinite}
+@keyframes hintBounce{50%{transform:translateY(5px)}}
+@media (prefers-reduced-motion: reduce){
+  .vine{display:none}
+  .sapling .stem{stroke-dashoffset:0}.sapling .leaf{transform:scale(1)}
+  .scene,.coin,.sprout-bubble{translate:none;rotate:none;transform:none}
+}
+.pedestal .phone,.pedestal .shelf,.pedestal .shelf-leg{position:relative;z-index:1}
+.phone-screen h3{color:var(--green)}
+
+/* ===== Personal touch + living mood + mascot swap (31 Dec evening) =====
+   MASCOT SWAP POINT: Priyansh will choose a better mascot himself.
+   Until then the guide is the simple sapling (official logo). To swap,
+   change --mascot below to the new asset path — one place, whole site. */
+:root{--mascot:url("assets/logo.svg")}
+.mascot-img{background-image:var(--mascot);background-size:contain;
+  background-position:center;background-repeat:no-repeat}
+.sprout-bubble{background:var(--cream);overflow:visible}
+.sprout-bubble .mascot-img{border-radius:50%}
+.sprout-bubble .mascot-img{width:100%;height:100%}
+.lesson .mascot-img{width:64px;height:64px;flex:0 0 auto;animation:bob 3.2s ease-in-out infinite;
+  animation-play-state:paused}
+html.is-scrolling .lesson .mascot-img{animation-play-state:running}
+
+/* Greeting + mood bar */
+.greeting-line{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.3rem,5vw,1.8rem);
+  color:var(--green);margin:.2rem 0 .3rem}
+.age-line{color:var(--muted);font-size:.95rem;margin:0 0 .6rem}
+.mood-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.8rem 0 0}
+.mood-label{font-weight:700;color:var(--green);font-size:.92rem}
+.edit-profile{background:none;border:none;color:var(--emerald);font-weight:700;
+  font-family:inherit;font-size:.9rem;cursor:pointer;text-decoration:underline;padding:0}
+
+/* Profile popup */
+.profile-overlay{position:fixed;inset:0;z-index:90;background:rgba(11,46,34,.55);
+  display:flex;align-items:center;justify-content:center;padding:1rem}
+.profile-card{background:var(--paper);border:2px solid var(--gold);border-radius:26px;
+  box-shadow:var(--shadow);max-width:400px;width:100%;padding:1.6rem;text-align:left;
+  animation:pop .45s cubic-bezier(.34,1.56,.64,1)}
+.profile-card h2{font-size:1.55rem}
+.profile-card p{color:var(--muted)}
+.profile-mascot{width:84px;height:84px;margin:0 auto .6rem}
+.privacy-note{font-size:.86rem;background:#F5EDD8;border-radius:12px;padding:.6rem .8rem;margin-top:1rem}
+.profile-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.profile-card input[type="number"]{width:100%;border:1.5px solid var(--line);border-radius:14px;
+  background:#fff;padding:.8rem 1rem;font:inherit;color:var(--ink)}
+.profile-card input[type="number"]:focus{outline:3px solid rgba(62,207,142,.45);border-color:var(--emerald)}
+
+/* Living mood scenes — sky in hero scene + planner sky strip.
+   Ambient motion still runs only while scrolling (is-scrolling rule). */
+.sky{position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:inherit}
+.sky .cloud{position:absolute;width:110px;height:34px;background:#fff;border-radius:99px;opacity:0;
+  transition:opacity .8s}
+.sky .cloud::before,.sky .cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
+.sky .cloud::before{width:48px;height:48px;top:-24px;left:16px}
+.sky .cloud::after{width:36px;height:36px;top:-16px;right:14px}
+.sky .cloud.cl1{top:34px;left:8%}.sky .cloud.cl2{top:74px;right:10%;transform:scale(.75)}
+.sky .moon{position:absolute;top:24px;right:34px;width:44px;height:44px;border-radius:50%;
+  background:radial-gradient(circle at 38% 35%,#FFF6D8,#E8D9A0);opacity:0;transition:opacity .8s;
+  box-shadow:0 0 34px 8px rgba(255,240,190,.55)}
+.sky .star{position:absolute;width:4px;height:4px;border-radius:50%;background:#FFE9A8;opacity:0}
+.sky .rain-layer{position:absolute;inset:0;opacity:0;transition:opacity .8s;
+  background-image:repeating-linear-gradient(105deg,transparent 0 14px,rgba(90,140,190,.45) 14px 16px,transparent 16px 30px);
+  background-size:120px 220px;animation:rainFall .55s linear infinite;animation-play-state:paused}
+@keyframes rainFall{to{background-position:-38px 220px}}
+html.is-scrolling .sky .rain-layer{animation-play-state:running}
+.umbrella{position:absolute;font-size:2.4rem;opacity:0;transition:opacity .6s;pointer-events:none}
+.scene .umbrella{left:50%;bottom:118px;transform:translateX(-88%) rotate(-8deg);z-index:3}
+.sprout-bubble .umbrella{font-size:1.5rem;left:-16px;top:-20px;transform:rotate(-12deg);z-index:2}
+html[data-mood="cloudy"] .sky .cloud,html[data-mood="rain"] .sky .cloud{opacity:.95}
+html[data-mood="cloudy"] .scene .sun,html[data-mood="rain"] .scene .sun,
+html[data-mood="night"] .scene .sun{opacity:.12}
+html[data-mood="rain"] .sky .rain-layer{opacity:1}
+html[data-mood="rain"] .umbrella{opacity:1}
+html[data-mood="night"] .sky .moon{opacity:1}
+html[data-mood="night"] .sky .star{opacity:.9}
+html[data-mood="night"] .scene{background:linear-gradient(180deg,#123528,#0B2E22)}
+html[data-mood="night"] .scene figcaption{color:var(--cream)}
+html[data-mood="cloudy"] .scene{background:linear-gradient(180deg,#EDF0E9,#E4E2D2)}
+html[data-mood="rain"] .scene{background:linear-gradient(180deg,#DCE8EC,#CBDCD8)}
+.scene .sun{transition:opacity .8s}
+.planner-sky{position:relative;border:1.5px solid var(--line);border-radius:24px;
+  min-height:150px;margin-top:1.2rem;overflow:hidden;background:linear-gradient(180deg,#FFFDF6,#F3EAD2);
+  display:flex;align-items:flex-end;justify-content:center;padding:.8rem}
+.planner-sky .mascot-img{width:96px;height:96px;position:relative;z-index:2}
+.planner-sky .umbrella{left:50%;bottom:64px;transform:translateX(-95%) rotate(-8deg);z-index:3}
+html[data-mood="night"] .planner-sky{background:linear-gradient(180deg,#123528,#0B2E22)}
+html[data-mood="cloudy"] .planner-sky{background:linear-gradient(180deg,#EDF0E9,#E4E2D2)}
+html[data-mood="rain"] .planner-sky{background:linear-gradient(180deg,#DCE8EC,#CBDCD8)}
+@media (prefers-reduced-motion: reduce){.sky .rain-layer{animation:none}}
+
+/* ===== 31 Dec 19:01 feedback: automatic mood, Light/Dark/Paper,
+   fewer + bigger motions, framed photo slots ===== */
+/* Theme variables — Paper is the DNA default */
+:root{--band-soft:#F5EDD8;--input:#FFFFFF;--chip:#EFE6CC;--heading:#0F3D2E}
+html[data-theme="light"]{--paper:#FFFFFF;--card:#FFFFFF;--cream:#FFFFFF;--ink:#10231C;
+  --muted:#4E6057;--line:#DCE5DD;--band-soft:#EFF5EF;--input:#FFFFFF;--chip:#EAF2EA;--heading:#0F3D2E}
+html[data-theme="paper"]{--paper:#FBF6EA;--card:#FFFDF6;--cream:#FFFCF4;--ink:#0E1F1A;
+  --muted:#5A6A63;--line:#E7DCC0;--band-soft:#F5EDD8;--input:#FFFFFF;--chip:#EFE6CC;--heading:#0F3D2E}
+html[data-theme="dark"]{--paper:#0B2E22;--card:#123528;--cream:#FFFCF4;--ink:#F2EEDF;
+  --muted:#B9CFC2;--line:rgba(224,176,79,.35);--band-soft:#0E3527;--input:#0E3527;
+  --chip:#17452F;--heading:#F5E7BC}
+body{background:var(--paper);color:var(--ink);transition:background .45s ease,color .45s ease}
+h1,h2,h3,.serif,.greeting-line,.mood-label,.stat b,.dates .when,label.field,summary,.price{color:var(--heading)}
+.soft-band{background:var(--band-soft)}
+input[type="text"],textarea,.profile-card input[type="number"]{background:var(--input);color:var(--ink)}
+.mini-grid span{background:var(--chip)} .progress{background:var(--chip)}
+.box{background:var(--card);color:var(--heading)}
+html[data-theme="dark"] .hero{background:radial-gradient(760px 460px at 85% -10%,rgba(62,207,142,.22),transparent 60%),
+  radial-gradient(600px 420px at -10% 30%,rgba(224,176,79,.20),transparent 60%),var(--paper)}
+html[data-theme="dark"] .birthday{background:var(--card);color:var(--heading)}
+html[data-theme="dark"] .btn-ghost{color:var(--cream);border-color:var(--cream)}
+html[data-theme="dark"] .mode-btn{color:var(--cream);border-color:var(--cream)}
+html[data-theme="dark"] .mode-btn[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+html[data-theme="dark"] .phone-screen{background:#0E3527}
+html[data-theme="dark"] .privacy-note{background:#17452F}
+html[data-theme="dark"] .verify{background:#3A2F10;color:#F0D488}
+/* Theme switch — equal-size buttons, the only preference */
+.theme-switch{display:inline-flex;gap:2px;background:rgba(255,252,244,.14);
+  border:1.5px solid rgba(224,176,79,.55);border-radius:999px;padding:3px}
+.theme-switch button{height:34px;min-width:56px;padding:0 .7rem;border:none;border-radius:999px;
+  background:transparent;color:var(--cream);font:700 .82rem Inter,sans-serif;cursor:pointer}
+.theme-switch button[aria-pressed="true"]{background:var(--gold);color:var(--deep)}
+@media(max-width:640px){.brand{font-size:1.02rem}.theme-switch button{min-width:48px;padding:0 .45rem;font-size:.76rem}}
+
+/* Bigger, fewer, realistic motions — restraint over confetti */
+.hero{padding:3.6rem 0 4.2rem}
+.scene{min-height:min(560px,128vw);border-radius:34px;padding:1.6rem;
+  transform:translateY(calc(var(--page-p) * -34px))}
+.sapling{width:min(380px,88vw)}
+.scene .sun{width:92px;height:92px;top:34px;right:40px}
+.sky .moon{width:64px;height:64px}
+.coin{width:52px;height:52px;font-size:1.25rem;animation-duration:7s}
+.coin.c2{width:40px;height:40px;font-size:1rem}
+.coin.c1{translate:0 calc(var(--page-p) * -170px)}
+.coin.c2{translate:0 calc(var(--page-p) * -260px)}
+.coin.c3{translate:0 calc(var(--page-p) * -110px)}
+.scene figcaption{font-size:1.12rem}
+.reveal{transform:translateY(44px) scale(.985);
+  transition:opacity .95s ease,transform .95s cubic-bezier(.22,1,.36,1)}
+.planner-sky{min-height:230px}
+.planner-sky .mascot-img{width:150px;height:150px}
+.sprout-bubble{width:88px;height:88px}
+/* Mood scenes for the new automatic dayparts */
+html[data-mood="morning"] .scene{background:linear-gradient(180deg,#FFF3D6,#F7E7C3)}
+html[data-mood="afternoon"] .scene{background:linear-gradient(180deg,#FFFDF6,#F3EAD2)}
+html[data-mood="evening"] .scene{background:linear-gradient(180deg,#F9DFC0,#EFC9A8)}
+html[data-mood="evening"] .scene .sun{opacity:.85;background:radial-gradient(circle,#FFC98A,#E08A3C)}
+html[data-mood="morning"] .planner-sky{background:linear-gradient(180deg,#FFF3D6,#F7E7C3)}
+html[data-mood="evening"] .planner-sky{background:linear-gradient(180deg,#F9DFC0,#EFC9A8)}
+/* Framed photo slots — drop assets/photo-*.jpg in and it fills the frame.
+   Gradient scene is the fallback; slow scroll parallax, nothing else moves. */
+.photo-frame{position:relative;margin:0;border-radius:26px;overflow:hidden;aspect-ratio:4/3;
+  border:6px solid var(--gold);outline:2px solid rgba(15,61,46,.35);outline-offset:-14px;
+  box-shadow:var(--shadow);
+  background:
+    radial-gradient(340px 200px at 78% 12%,rgba(255,224,138,.95),transparent 62%),
+    radial-gradient(520px 300px at 12% 108%,rgba(21,155,107,.85),transparent 65%),
+    linear-gradient(180deg,#BFE6D2 0%,#7FCB9E 46%,#0F3D2E 100%)}
+.photo-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transform:scale(1.12) translateY(calc(var(--page-p) * -26px))}
+.photo-frame figcaption{position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;
+  background:linear-gradient(180deg,transparent,rgba(11,46,34,.82));color:var(--cream);
+  font-weight:700;font-size:.95rem}
+.frame-tag{background:var(--gold);color:var(--deep);border-radius:99px;
+  padding:.14rem .6rem;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;margin-right:.4rem}
+@media(min-width:860px){.sample .pedestal{grid-column:1/-1}}
+@media(max-width:640px){
+  .header-in{flex-wrap:wrap;row-gap:.45rem}
+  nav{width:100%;justify-content:space-between;margin-left:0}
+  nav a{white-space:nowrap}
+}
+@media(max-width:640px){nav{flex:1 0 100%}}
+.scroll-hint{color:var(--heading)}
+
+
+/* ===== 31 Dec 19:39 feedback: visible mood, clock/weather, footer,
+   New Year, diary + sticky notes ===== */
+/* Big obvious sky per automatic mood */
+.scene .sky,.planner-sky .sky{transition:background 1s ease}
+html[data-mood="morning"] .sky{background:linear-gradient(180deg,#8EC9E8 0%,#FBD9A0 55%,#FFF0D0 100%)}
+html[data-mood="afternoon"] .sky{background:linear-gradient(180deg,#6FB7E8 0%,#BFE6F7 55%,#FFF6DC 100%)}
+html[data-mood="evening"] .sky{background:linear-gradient(180deg,#5B4A8A 0%,#E87A4A 52%,#FFC98A 100%)}
+html[data-mood="night"] .sky{background:linear-gradient(180deg,#07182E 0%,#0E2E44 60%,#123528 100%)}
+html[data-mood="cloudy"] .sky{background:linear-gradient(180deg,#8FA5B5 0%,#C3CFD2 60%,#E8E6D8 100%)}
+html[data-mood="rain"] .sky{background:linear-gradient(180deg,#4E6B7E 0%,#7E9AA8 55%,#B9CFC8 100%)}
+html[data-mood="evening"] .scene .sun{top:auto;bottom:34%;right:12%;width:110px;height:110px;
+  background:radial-gradient(circle,#FFE3A8,#F08A3C 70%);box-shadow:0 0 60px 22px rgba(240,138,60,.55);opacity:1}
+html[data-mood="morning"] .scene .sun{top:44px;right:40px;box-shadow:0 0 54px 18px rgba(255,214,120,.6)}
+html[data-mood="afternoon"] .scene .sun{top:26px;right:34px;box-shadow:0 0 60px 20px rgba(255,224,138,.65)}
+html[data-mood="night"] .scene .sun,html[data-mood="cloudy"] .scene .sun,html[data-mood="rain"] .scene .sun{opacity:0}
+html[data-mood="evening"] .scene figcaption{color:var(--cream);text-shadow:0 1px 8px rgba(0,0,0,.35)}
+html[data-mood="evening"] .sky .cloud{opacity:.55;background:#F7C9A8}
+html[data-mood="evening"] .sky .cloud::before,html[data-mood="evening"] .sky .cloud::after{background:#F7C9A8}
+html[data-mood="morning"] .sky .cloud,html[data-mood="afternoon"] .sky .cloud{opacity:.9}
+.sky .star{width:5px;height:5px;box-shadow:0 0 8px 2px rgba(255,233,168,.8)}
+/* Real falling rain — runs in rain mood even when idle (Priyansh asked to SEE it) */
+.sky .rain-layer{background-image:
+  repeating-linear-gradient(102deg,transparent 0 10px,rgba(210,235,255,.75) 10px 12px,transparent 12px 24px),
+  repeating-linear-gradient(102deg,transparent 0 18px,rgba(160,205,240,.5) 18px 19px,transparent 19px 38px);
+  background-size:90px 180px,130px 240px;animation:rainFall .45s linear infinite}
+html[data-mood="rain"] .sky .rain-layer{opacity:1;animation-play-state:running}
+.rain-frame .rain-overlay{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .8s;
+  background-image:repeating-linear-gradient(102deg,transparent 0 10px,rgba(215,238,255,.65) 10px 12px,transparent 12px 24px);
+  background-size:90px 180px;animation:rainFall .45s linear infinite;animation-play-state:paused}
+html[data-mood="rain"] .rain-frame .rain-overlay{opacity:1;animation-play-state:running}
+@media (prefers-reduced-motion: reduce){.sky .rain-layer,.rain-frame .rain-overlay{animation:none}}
+/* Clock + weather line */
+.clock-line{font-weight:800;color:var(--heading);background:var(--chip);border:1.5px solid var(--gold);
+  border-radius:999px;padding:.32rem .9rem;font-size:.92rem;font-variant-numeric:tabular-nums}
+.weather-line{font-weight:700;color:var(--muted);font-size:.92rem}
+.weather-line:empty{display:none}
+/* Footer like wealthytrees.online: deep green, logo, plain links, legal line */
+footer{background:var(--deep);color:#B8C8BF;margin-top:0;padding:2.2rem 0 1.8rem;font-size:.92rem}
+.foot-brand{display:flex;align-items:center;gap:.8rem}
+.foot-brand img{width:54px;height:54px}
+.foot-tag{margin:.7rem 0 1rem;color:#DCE9DF}
+.foot-links{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin-bottom:1.1rem}
+.foot-links a{color:#4FD1A0;text-decoration:none;font-weight:600}
+.foot-links a:hover{color:var(--gold-l);text-decoration:underline}
+footer .legal{border-top:1px solid rgba(255,252,244,.16);margin-top:1rem;padding-top:.9rem;color:#9FB4A6}
+footer .legal a{color:#4FD1A0}
+/* Diary + sticky notes */
+#diaryList{margin-top:1rem;display:grid;gap:.7rem}
+.diary-entry{background:var(--band-soft);border-left:5px solid var(--gold);border-radius:12px;padding:.75rem 1rem}
+.diary-entry b{color:var(--heading);display:block;font-size:.85rem;margin-bottom:.25rem}
+.diary-entry p{margin:0;color:var(--ink);white-space:pre-wrap}
+.sticky-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.9rem;margin-top:1.1rem}
+.sticky{background:#FFF3B0;color:#3A2F10;border-radius:4px 4px 18px 4px;padding:1rem .9rem 2rem;position:relative;
+  box-shadow:0 10px 20px -12px rgba(58,47,16,.55);transform:rotate(-1.2deg);font-weight:600;word-break:break-word}
+.sticky:nth-child(even){background:#DFF5D2;transform:rotate(1.1deg)}
+.sticky:nth-child(3n){background:#FFE0EC;transform:rotate(-.6deg)}
+.sticky button{position:absolute;right:.45rem;bottom:.4rem;border:none;background:rgba(0,0,0,.08);
+  border-radius:999px;width:28px;height:28px;cursor:pointer;font-weight:800;color:#3A2F10}
+/* Happy New Year — midnight 1 Jan (or ?newyear=1 preview) */
+.newyear{position:fixed;inset:0;z-index:120;overflow:hidden;pointer-events:none;
+  background:radial-gradient(700px 420px at 50% -10%,rgba(224,176,79,.35),transparent 65%)}
+.newyear .ny-banner{position:absolute;top:16%;left:50%;transform:translateX(-50%);text-align:center;
+  pointer-events:auto;background:rgba(11,46,34,.88);border:2px solid var(--gold);border-radius:26px;
+  padding:1.3rem 1.8rem;box-shadow:var(--shadow);width:min(92vw,460px)}
+.newyear .ny-banner h2{color:#FFE9A8;font-size:clamp(1.9rem,8vw,2.8rem);margin:0 0 .3rem}
+.newyear .ny-banner p{color:#F2EEDF;margin:0 0 .9rem}
+.newyear .ny-close{height:44px;padding:0 1.3rem;border-radius:999px;border:2px solid var(--gold);
+  background:var(--gold);color:var(--deep);font:700 1rem Inter,sans-serif;cursor:pointer}
+.newyear .confetti{position:absolute;top:-4vh;border-radius:3px;opacity:.95;
+  animation:nyFall linear forwards}
+.newyear .resolution{position:absolute;top:-8vh;background:var(--cream);color:var(--green);
+  border:1.5px solid var(--gold);border-radius:12px;padding:.45rem .8rem;font-weight:700;font-size:.85rem;
+  box-shadow:var(--shadow);animation:nyFall linear forwards;white-space:nowrap}
+@keyframes nyFall{to{transform:translateY(118vh) rotate(560deg)}}
+@media (prefers-reduced-motion: reduce){.newyear .confetti,.newyear .resolution{display:none}}
+
+/* Hero itself carries the mood — visible without scrolling */
+html[data-mood="morning"] .hero{background:linear-gradient(180deg,#BFE0F2 0%,#FDEBC4 55%,var(--paper) 100%)}
+html[data-mood="afternoon"] .hero{background:linear-gradient(180deg,#A8D8F5 0%,#E3F4FD 55%,var(--paper) 100%)}
+html[data-mood="evening"] .hero{background:linear-gradient(180deg,#7A5FA8 0%,#F09A5E 52%,#FFD9A8 82%,var(--paper) 100%)}
+html[data-mood="night"] .hero{background:linear-gradient(180deg,#0A2038 0%,#123528 70%,var(--paper) 100%)}
+html[data-mood="cloudy"] .hero{background:linear-gradient(180deg,#A9BCC7 0%,#DDE3DC 60%,var(--paper) 100%)}
+html[data-mood="rain"] .hero{background:linear-gradient(180deg,#6E8FA3 0%,#A9C4C6 60%,var(--paper) 100%)}
+html[data-mood="night"] .hero h1,html[data-mood="night"] .hero .greeting-line,
+html[data-mood="evening"] .hero h1,html[data-mood="evening"] .hero .greeting-line{color:#FFF6DC}
+html[data-mood="night"] .hero .promise,html[data-mood="night"] .hero .age-line,
+html[data-mood="evening"] .hero .promise,html[data-mood="evening"] .hero .age-line{color:#F2E3C8}
+html[data-mood="night"] .hero .mood-label,html[data-mood="evening"] .hero .mood-label{color:#FFE9A8}
+html[data-mood="night"] .hero .scroll-hint,html[data-mood="evening"] .hero .scroll-hint{color:#FFE9A8}
+.hero .mood-bar{margin:.2rem 0 1rem}
+
+/* QUALITY PASS 31 Dec — fluid, declutter, sharp */
+html{scroll-behavior:smooth}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+section,.zone,.card{content-visibility:auto;contain-intrinsic-size:auto 600px}
+.photo-frame img{width:100%;height:100%;object-fit:cover;image-rendering:auto}
+header .logo{width:38px;height:38px}
+@media(max-width:640px){header{padding:.55rem .9rem}header .brand{font-size:1.05rem}.theme-switch button{padding:.35rem .6rem;font-size:.85rem}}
+.floating-sprout,.sprout-bubble{max-width:220px}
+@media(max-width:640px){.floating-sprout{transform:scale(.82);transform-origin:bottom right}}
+footer img[width="96"],footer img[width="84"]{width:54px;height:54px}
+
+@media(max-width:640px){.sprout-bubble-text,.floating-sprout .bubble{display:none!important}.floating-sprout{width:64px;height:64px}}
+
+@media(max-width:640px){.sprout-speech{display:none!important}}
+
+/* ===== Glass-fluid buttons (Priyansh, 31 Dec 22:50) =====
+   Liquid-glass on every button/clickable: light blur + shine sweep +
+   fluid hover/press. Blur ONLY on small button surfaces — large cards,
+   sections and nav backgrounds stay solid so scroll remains 60fps.
+   The 365 challenge boxes get the glass look from gradients alone
+   (365 backdrop-blurs would kill scroll). Sizes unchanged. */
+.btn,.mode-btn,.theme-switch button,.edit-profile,.sticky button,
+.newyear .ny-close,.profile-actions .btn{
+  position:relative;overflow:hidden;isolation:isolate;
+  -webkit-backdrop-filter:blur(10px) saturate(1.6);
+  backdrop-filter:blur(10px) saturate(1.6);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -1px 0 rgba(15,61,46,.12),
+    0 8px 20px -12px rgba(15,61,46,.45);
+  transition:transform .28s cubic-bezier(.34,1.56,.64,1),box-shadow .28s ease,
+    background .28s ease,color .28s ease,border-color .28s ease}
+.btn::after,.mode-btn::after,.theme-switch button::after,.edit-profile::after,
+.newyear .ny-close::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 48%,transparent 62%);
+  transform:translateX(-160%);transition:transform .65s cubic-bezier(.22,1,.36,1)}
+.btn:hover,.mode-btn:hover,.theme-switch button:hover,.edit-profile:hover,
+.newyear .ny-close:hover{transform:translateY(-2px) scale(1.02);will-change:transform;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -1px 0 rgba(15,61,46,.10),
+    0 14px 28px -14px rgba(15,61,46,.55)}
+.btn:hover::after,.mode-btn:hover::after,.theme-switch button:hover::after,
+.edit-profile:hover::after,.newyear .ny-close:hover::after{transform:translateX(160%)}
+.btn:active,.mode-btn:active,.theme-switch button:active,.edit-profile:active,
+.newyear .ny-close:active{transform:translateY(0) scale(.96)}
+.btn:focus-visible,.mode-btn:focus-visible,.theme-switch button:focus-visible,
+.box:focus-visible,nav a:focus-visible,.foot-links a:focus-visible,summary:focus-visible{
+  outline:3px solid rgba(62,207,142,.75);outline-offset:2px}
+.btn.reveal{transition:opacity .95s ease,transform .95s cubic-bezier(.22,1,.36,1),box-shadow .28s ease}
+/* Tinted glass fills (translucent so the blur reads) */
+.btn-gold{background:linear-gradient(160deg,rgba(240,199,102,.88),rgba(201,162,39,.72));
+  border-color:rgba(255,255,255,.55)}
+.btn-green{background:linear-gradient(160deg,rgba(31,110,79,.88),rgba(15,61,46,.78));
+  border-color:rgba(255,255,255,.35)}
+.btn-ghost{background:linear-gradient(160deg,rgba(255,252,244,.55),rgba(255,252,244,.22));
+  border-color:rgba(15,61,46,.55)}
+.btn-ghost-cream{background:linear-gradient(160deg,rgba(255,252,244,.28),rgba(255,252,244,.10));
+  border-color:rgba(255,252,244,.75)}
+html[data-theme="dark"] .btn-ghost{background:linear-gradient(160deg,rgba(255,252,244,.20),rgba(255,252,244,.07))}
+.mode-btn{background:linear-gradient(160deg,rgba(255,252,244,.55),rgba(255,252,244,.20));
+  border-color:rgba(15,61,46,.55)}
+.mode-btn[aria-pressed="true"]{background:linear-gradient(160deg,rgba(31,110,79,.90),rgba(15,61,46,.80));
+  border-color:rgba(255,255,255,.35)}
+html[data-theme="dark"] .mode-btn{background:linear-gradient(160deg,rgba(255,252,244,.18),rgba(255,252,244,.06))}
+html[data-theme="dark"] .mode-btn[aria-pressed="true"]{
+  background:linear-gradient(160deg,rgba(240,199,102,.90),rgba(201,162,39,.75))}
+/* Header + footer links: small glass pills */
+nav a{padding:.42rem .8rem;border-radius:999px;border:1px solid transparent;
+  transition:transform .28s cubic-bezier(.34,1.56,.64,1),background .28s ease,border-color .28s ease}
+nav a:hover{background:rgba(255,252,244,.16);border-color:rgba(224,176,79,.55);
+  -webkit-backdrop-filter:blur(8px) saturate(1.5);backdrop-filter:blur(8px) saturate(1.5);
+  transform:translateY(-1px) scale(1.03);color:var(--gold-l)}
+nav a:active{transform:scale(.96)}
+.theme-switch{background:rgba(255,252,244,.14);
+  -webkit-backdrop-filter:blur(8px) saturate(1.5);backdrop-filter:blur(8px) saturate(1.5)}
+.theme-switch button[aria-pressed="true"]{
+  background:linear-gradient(160deg,rgba(240,199,102,.92),rgba(201,162,39,.78))}
+.foot-links a{padding:.34rem .75rem;border-radius:999px;border:1px solid rgba(79,209,160,.35);
+  background:rgba(255,252,244,.06);
+  transition:transform .28s cubic-bezier(.34,1.56,.64,1),background .28s ease}
+.foot-links a:hover{background:rgba(255,252,244,.16);text-decoration:none;
+  transform:translateY(-1px) scale(1.03)}
+.foot-links a:active{transform:scale(.96)}
+.edit-profile{padding:.42rem .9rem;border-radius:999px;text-decoration:none;
+  border:1.5px solid rgba(21,155,107,.55);
+  background:linear-gradient(160deg,rgba(255,252,244,.55),rgba(255,252,244,.22))}
+/* Pills that sit over scenes: glass so mood shows through */
+.clock-line,.birthday,.zone{
+  -webkit-backdrop-filter:blur(8px) saturate(1.5);backdrop-filter:blur(8px) saturate(1.5)}
+.clock-line{background:rgba(239,230,204,.55)}
+html[data-theme="dark"] .clock-line{background:rgba(23,69,47,.55)}
+/* 365 boxes + sticky delete: glass look, gradient only (no blur, scroll-safe) */
+.box{background:linear-gradient(160deg,rgba(255,255,255,.85),rgba(255,253,246,.45));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 4px 10px -8px rgba(15,61,46,.4);
+  transition:transform .22s cubic-bezier(.34,1.56,.64,1),background .22s ease,border-color .22s ease}
+html[data-theme="dark"] .box{background:linear-gradient(160deg,rgba(255,252,244,.16),rgba(255,252,244,.05))}
+.box:hover{transform:translateY(-2px) scale(1.06)}
+.box:active{transform:scale(.94)}
+.box.done{background:linear-gradient(160deg,rgba(62,207,142,.92),rgba(21,155,107,.85))}
+.sticky button{background:rgba(255,255,255,.45);
+  transition:transform .22s cubic-bezier(.34,1.56,.64,1),background .22s ease}
+.sticky button:hover{transform:scale(1.15);background:rgba(255,255,255,.75)}
+.sticky button:active{transform:scale(.92)}
+summary{transition:color .22s ease}
+summary:hover{color:var(--emerald)}
+@media (prefers-reduced-motion: reduce){
+  .btn::after,.mode-btn::after,.theme-switch button::after,.edit-profile::after,
+  .newyear .ny-close::after{display:none}
+  .btn:hover,.mode-btn:hover,nav a:hover,.foot-links a:hover,.box:hover{transform:none}
+}
+/* Glass pass layout guard: pill links must never push header off-screen */
+@media(max-width:640px){nav{flex-wrap:wrap;gap:.45rem;justify-content:flex-start}}
+table{max-width:100%}

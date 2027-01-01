@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprout Planner — your 2027 money &amp; study planner</title>
+<meta name="description" content="Tick one box a day: the reverse 365-day savings challenge, 2027 key dates, goals and Sprout lessons. Education only, no tips.">
+<meta name="theme-color" content="#0F3D2E">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://wealthytreesplanner.online/planner.html">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("sproutPlanner.theme.v1")||"paper"}catch(e){document.documentElement.dataset.theme="paper"}</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <img class="logo" src="assets/logo.svg" alt="WealthyTrees logo">
+    <div class="brand">Sprout Planner<small>by WealthyTrees</small></div>
+    <nav>
+      <a class="hide-m" href="#challenge">Challenge</a>
+      <a class="hide-m" href="#dates">2027 dates</a>
+      <a class="hide-m" href="#goals">Goals</a>
+      <a href="app.html">Premium app</a>
+      <a href="index.html">Home</a>
+    <span class="theme-switch" role="group" aria-label="Theme">
+        <button type="button" data-theme-btn="light" aria-pressed="false">Light</button>
+        <button type="button" data-theme-btn="dark" aria-pressed="false">Dark</button>
+        <button type="button" data-theme-btn="paper" aria-pressed="true">Paper</button>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap planner-hero">
+    <p class="eyebrow">2027 · Money + study planner</p>
+    <h1 id="greeting" data-greeting>Namaste, planner 🌱</h1>
+    <p class="age-line" data-age-line style="display:none"></p>
+    <button class="edit-profile" type="button" data-edit-profile>Add your name</button>
+    <p style="color:var(--muted);max-width:36rem">One box a day, one goal at a time.
+      Everything you tick or type is saved on this device only.</p>
+    <div class="mood-bar">
+          <span class="mood-label" data-mood-label>☀️ Sunny mood</span>
+          <span class="clock-line" data-clock aria-label="Current time"></span>
+          <span class="weather-line" data-weather></span>
+        </div>
+    <div class="planner-sky" aria-hidden="true"><div class="sky" aria-hidden="true"><span class="cloud cl1"></span><span class="cloud cl2"></span><span class="moon"></span><span class="star" style="top:30px;left:18%"></span><span class="star" style="top:64px;left:38%"></span><span class="star" style="top:22px;left:58%"></span><span class="star" style="top:88px;left:74%"></span><span class="rain-layer"></span></div><span class="umbrella" aria-hidden="true">☂️</span><div class="mascot-img"></div></div>
+  </div>
+
+  <!-- SPROUT LESSON -->
+  <section style="padding-top:.6rem">
+    <div class="wrap">
+      <figure class="photo-frame rain-frame" style="margin-bottom:1rem"><span class="rain-overlay" aria-hidden="true"></span>
+        <img src="assets/photo-sprout-rain.webp" srcset="assets/photo-sprout-rain-800.webp 800w" sizes="(max-width:600px) 92vw, 640px" decoding="async" alt="Sprout the sapling with an umbrella in soft rain">
+        <figcaption>Sprout, ready for every season</figcaption>
+      </figure>
+      <article class="card lesson">
+        <div class="mascot-img" role="img" aria-label="Sprout, the WealthyTrees sapling"></div>
+        <div>
+          <p class="eyebrow" id="lessonMonth">Sprout's lesson</p>
+          <h3 id="lessonTitle"></h3>
+          <p id="lessonBody" style="color:var(--muted);margin:0"></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CHALLENGE -->
+  <section id="challenge" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Reverse 365-day savings challenge</p>
+      <h2>₹365 today, ₹1 on the last day</h2>
+      <div class="gold-rule"></div>
+      <p style="color:var(--muted);max-width:38rem">The classic ₹1-a-day challenge, turned
+        around — so December is light. Tap a box when you've saved that amount. Tap again
+        to undo.</p>
+
+      <div class="mode-row" role="group" aria-label="Choose your plan">
+        <button class="mode-btn" data-mode="full" aria-pressed="true">Full plan · ₹66,795</button>
+        <button class="mode-btn" data-mode="half" aria-pressed="false">Half plan · ~₹33,400</button>
+        <button class="mode-btn" data-mode="pick" aria-pressed="false">Pick any box</button>
+      </div>
+      <p class="saved-note" id="modeNote"></p>
+
+      <div class="stat-row">
+        <div class="stat"><b id="statSaved">₹0</b><span>Saved so far</span></div>
+        <div class="stat"><b id="statDays">0 / 365</b><span>Boxes ticked</span></div>
+        <div class="stat"><b id="statPct">0%</b><span>Of the year</span></div>
+      </div>
+      <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+      <div class="boxes" id="boxes"></div>
+
+      <div class="legend">
+        <span>🟢 Ticked</span><span>🟡 Your next box</span>
+        <span>Numbers are rupees to save that day.</span>
+      </div>
+      <p style="margin-top:1.2rem">
+        <button class="btn btn-ghost" id="resetBtn" type="button">Reset challenge</button>
+      </p>
+
+      <h3 style="margin-top:2.4rem">What each month asks (full plan, Day 1 = 1 January)</h3>
+      <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>Month</th><th>Save</th><th>Month</th><th>Save</th></tr></thead>
+        <tbody>
+          <tr><td>January</td><td>₹10,850</td><td>July</td><td>₹5,239</td></tr>
+          <tr><td>February</td><td>₹8,974</td><td>August</td><td>₹4,278</td></tr>
+          <tr><td>March</td><td>₹9,021</td><td>September</td><td>₹3,225</td></tr>
+          <tr><td>April</td><td>₹7,815</td><td>October</td><td>₹2,387</td></tr>
+          <tr><td>May</td><td>₹7,130</td><td>November</td><td>₹1,395</td></tr>
+          <tr><td>June</td><td>₹5,985</td><td>December</td><td>₹496</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY DATES -->
+  <section id="dates" class="soft-band">
+    <div class="wrap">
+      <p class="eyebrow">2027 key dates</p>
+      <h2>Know what's coming</h2>
+      <div class="gold-rule"></div>
+      <p style="color:var(--muted);max-width:38rem">A starter list. Dates marked
+        <span class="verify">verify</span> must be checked against the official NSE/BSE and
+        government calendars before launch — we never print a date we haven't confirmed.</p>
+      <article class="card" style="margin-top:1.2rem">
+        <ul class="dates">
+          <li><span class="when">Fri 1 Jan</span><span class="what">New Year's Day — Indian
+            markets are <strong>open</strong> (a normal trading day in India).
+            <small>US markets are shut. A good Day 1 for your first box.</small></span></li>
+          <li><span class="when">Tue 26 Jan</span><span class="what">Republic Day — first
+            market holiday of 2027.
+            <small>Markets closed. A reading day: finish one Learn module.</small></span></li>
+          <li><span class="when">Every month</span><span class="what">Your SIP / savings date.
+            <small>Pick one fixed date and treat it like rent — pay your future self first.</small></span></li>
+          <li><span class="when">31 Mar</span><span class="what">Financial year 2026–27 ends.
+            <span class="verify">verify</span>
+            <small>Last day for many tax-saving actions for the year — check current rules.</small></span></li>
+          <li><span class="when">1 Apr</span><span class="what">New financial year 2027–28 begins.
+            <span class="verify">verify</span>
+            <small>Review your yearly goal and reset monthly targets.</small></span></li>
+          <li><span class="when">Jul</span><span class="what">Income-tax return filing season.
+            <span class="verify">verify</span>
+            <small>The exact deadline is announced each year — confirm on the official portal.</small></span></li>
+          <li><span class="when">All year</span><span class="what">Remaining 2027 market holidays
+            <span class="verify">verify</span>
+            <small>Only 10 weekday holidays in 2027 per the NSE/BSE list — the full checked
+            list goes here before launch.</small></span></li>
+          <li><span class="when">31 Dec</span><span class="what">Day 365 — save your final ₹1.
+            <small>Then look at the tree you grew. 🌱</small></span></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- GOALS -->
+  <section id="goals">
+    <div class="wrap">
+      <p class="eyebrow">Your goals</p>
+      <h2>Small, honest, visible</h2>
+      <div class="gold-rule"></div>
+      <div class="grid cols3">
+        <article class="card">
+          <label class="field" for="goalYear">🎯 Yearly goal</label>
+          <input type="text" id="goalYear" placeholder="e.g. Finish the savings challenge">
+          <p class="saved-note">One goal for 2027. Keep it kind.</p>
+        </article>
+        <article class="card">
+          <label class="field" for="goalMonth">🗓️ Monthly target</label>
+          <input type="text" id="goalMonth" placeholder="e.g. Tick every January box">
+          <p class="saved-note">What this month asks of you.</p>
+        </article>
+        <article class="card">
+          <label class="field" for="goalWeek">✅ Weekly check-in</label>
+          <textarea id="goalWeek" rows="3" placeholder="How did this week go? One honest line."></textarea>
+          <p class="saved-note">No judgement. Just noticing.</p>
+        </article>
+      </div>
+      <p class="saved-note" id="goalSaved" role="status"></p>
+    </div>
+  </section>
+
+  <!-- DIARY + STICKY NOTES -->
+  <section id="diary">
+    <div class="wrap">
+      <p class="eyebrow">Founder's Diary</p>
+      <h2>Your digital diary 📔</h2>
+      <div class="gold-rule"></div>
+      <p style="color:var(--muted);max-width:38rem">One honest entry a day. Stick with your
+        savings goal through to the new financial year and the hard-copy Founder's Diary is
+        yours, free — terms finalised at launch. Entries stay on this device only.</p>
+      <article class="card">
+        <label class="field" for="diaryText">Today's entry · <span id="diaryDate"></span></label>
+        <textarea id="diaryText" rows="4" placeholder="Dear diary, today I saved…"></textarea>
+        <p style="margin-top:.9rem"><button class="btn btn-gold" id="diarySave" type="button">Save entry</button></p>
+        <p class="saved-note" id="diarySaved" role="status"></p>
+        <div id="diaryList"></div>
+      </article>
+
+      <h3 style="margin-top:2.2rem">Sticky notes 📌</h3>
+      <article class="card">
+        <label class="field" for="stickyText">New sticky note</label>
+        <input type="text" id="stickyText" maxlength="140" placeholder="e.g. SIP date is the 5th">
+        <p style="margin-top:.9rem"><button class="btn btn-green" id="stickyAdd" type="button">Pin it</button></p>
+        <div class="sticky-grid" id="stickyGrid"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- INSTALL -->
+  <section class="band" style="text-align:center">
+    <div class="wrap">
+      <img src="assets/logo.svg" alt="WealthyTrees logo" width="84" height="84">
+      <h2>Keep Sprout on your home screen</h2>
+      <p style="max-width:32rem;margin:0 auto 1.3rem">In your phone browser, tap the menu
+        and choose "Add to Home Screen". The planner then opens like an app — and your
+        ticks stay saved on your phone.</p>
+      <a class="btn btn-gold" href="https://wealthytrees.online/pages/the-915.html">Read THE 9:15</a>
+      <a class="btn btn-ghost-cream" href="https://whatsapp.com/channel/0029VbESBbl9MF8sTPAF8P11">WhatsApp channel</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">
+      <img src="assets/logo.svg" alt="WealthyTrees logo" width="54" height="54">
+      <div class="brand">Sprout Planner<small>by WealthyTrees</small></div>
+    </div>
+    <p class="foot-tag">No noise. No tips. Sirf samajh. 🌱</p>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="https://wealthytrees.online">WealthyTrees home</a> ·
+      <a href="https://wealthytrees.online/pages/the-915.html">THE 9:15</a> ·
+      <a href="https://wealthytrees.online/learn/">Learn</a> ·
+      <a href="https://wealthytrees.online/pages/tools.html">Tools</a> ·
+      <a href="https://whatsapp.com/channel/0029VbESBbl9MF8sTPAF8P11">WhatsApp channel</a> ·
+      <a href="https://wealthytrees.online/pages/contact.html">Contact</a>
+    </nav>
+    <p class="legal">For education only. Not investment advice. We are not SEBI-registered
+      advisors. Nothing on this site is a buy/sell recommendation or a promise of returns;
+      savings figures are arithmetic examples of the challenge itself. Your planner, diary
+      and notes are stored only in this browser on this device.<br>
+      <a href="https://wealthytrees.online/pages/disclaimer.html">Disclaimer</a> ·
+      <a href="https://wealthytrees.online/pages/privacy.html">Privacy</a> ·
+      <a href="https://wealthytrees.online/pages/terms.html">Terms</a></p>
+    <p class="legal">© 2026–2027 WealthyTrees · Sprout Planner</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="planner.js"></script>
+<script src="personal.js"></script>
+</body>
+</html>
