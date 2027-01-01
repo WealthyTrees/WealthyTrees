@@ -1148,6 +1148,12 @@ html[data-theme="dark"] .trip-day{background:linear-gradient(160deg,rgba(31,90,6
 .trip-pack label{display:flex;gap:.6rem;align-items:center;font-weight:700;cursor:pointer}
 .trip-pack input{width:20px;height:20px;accent-color:#159B6B}
 .trip-ticket img{max-width:100%;border-radius:16px;border:2px solid rgba(201,162,39,.7)}
+.trip-fuel-note{grid-column:1/-1;font-weight:800;padding:.85rem 1rem;border-radius:18px;border:1.5px solid rgba(201,162,39,.65);background:linear-gradient(150deg,rgba(255,252,244,.94),rgba(183,223,192,.5));color:#0F3D2E;line-height:1.55}
+html[data-theme="dark"] .trip-fuel-note{background:linear-gradient(150deg,rgba(31,90,69,.95),rgba(23,69,54,.95));color:#FBF6EA}
+.trip-rangebar{height:14px;border-radius:999px;background:rgba(15,61,46,.16);overflow:hidden;margin:.5rem 0}
+.trip-rangebar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#159B6B,#C9A227);transition:width .6s ease}
+.trip-fetched{grid-column:1/-1;padding:.85rem 1rem;border-radius:18px;border:1.5px dashed rgba(21,155,107,.7);font-weight:700;line-height:1.6}
+.trip-modefuel{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
 @media(prefers-reduced-motion:reduce){.trip-car,.trip-route-art .dash{animation:none}}
 </style>
 </head>
@@ -1411,10 +1417,14 @@ function renderDiary(){
 
 function tripActive(){if(state.tripNew)return null;return state.trips.find(function(t){return t.id===state.tripActive})||state.trips[0]||null}
 function tripSuggestDays(dist,mode){if(!dist)return mode==='flight'?3:4;var perDay=mode==='car'?420:mode==='bike'?300:mode==='train'?700:mode==='bus'?500:900;return Math.max(2,Math.min(21,Math.ceil(dist/perDay)+2))}
+var TRIP_FUEL={ev:{label:'⚡ EV',eff:6,effLabel:'Efficiency (km/kWh)',price:18,priceLabel:'Charging price (₹/kWh)',range:320,costLabel:'Charging (return)',stop:'charging stop',stopQ:'EV charging station',unit:'kWh'},petrol:{label:'⛽ Petrol',eff:15,effLabel:'Mileage (km/l)',price:100,priceLabel:'Petrol price (₹/l)',range:600,costLabel:'Petrol (return)',stop:'petrol stop',stopQ:'petrol pump',unit:'litre'},diesel:{label:'🛢️ Diesel',eff:18,effLabel:'Mileage (km/l)',price:90,priceLabel:'Diesel price (₹/l)',range:720,costLabel:'Diesel (return)',stop:'diesel stop',stopQ:'petrol pump',unit:'litre'},hybrid:{label:'🔋 Hybrid',eff:25,effLabel:'Mileage (km/l)',price:100,priceLabel:'Petrol price (₹/l)',range:800,costLabel:'Hybrid fuel (return)',stop:'fuel stop',stopQ:'petrol pump',unit:'litre'},cng:{label:'🌿 Petrol + CNG',eff:25,effLabel:'Mileage (km/kg)',price:80,priceLabel:'CNG price (₹/kg)',range:300,costLabel:'CNG (return)',stop:'CNG stop',stopQ:'CNG station',unit:'kg'}};
+function tripFuel(t){return TRIP_FUEL[t&&t.fuelType]||TRIP_FUEL.petrol}
+function tripRangeInfo(t){var f=tripFuel(t),dist=Number(t.distance)||0,range=Number(t.rangeKm)||f.range,usable=Math.round(range*.8);var stops=dist&&usable?Math.max(0,Math.ceil(dist/usable)-1):0;return{f:f,dist:dist,range:range,usable:usable,stops:stops,oneGo:!!dist&&dist<=usable}}
+function tripRangeText(t){var r=tripRangeInfo(t);if(!r.dist)return r.f.label+' · full range ≈ '+r.range+' km (safe ≈ '+r.usable+' km). From–To daalte hi bata dunga ek charge/tank me pahunchenge ya nahi.';if(r.oneGo)return '✅ '+r.f.label+' — ek '+(t.fuelType==='ev'?'charge':'tank')+' me pahunch jayenge! '+r.dist+' km < safe range '+r.usable+' km.';return '🛑 '+r.f.label+' — '+r.dist+' km ke liye raaste me '+r.stops+' '+r.f.stop+(r.stops>1?'s':'')+' lagega (safe range ≈ '+r.usable+' km). Har stop chai + '+(t.fuelType==='ev'?'charge':'fuel')+' ek saath plan karo.'}
 function tripCosts(t){
   var dist=Number(t.distance)||0,nights=Math.max(0,(Number(t.days)||1)-1),days=Number(t.days)||1,adults=Math.max(1,Number(t.adults)||Number(t.people)||1),children=Math.max(0,Number(t.children)||0),people=adults+children,foodPeople=adults+children*0.6;
   var fuel=(t.mode==='car'||t.mode==='bike')&&dist&&Number(t.mileage)>0?dist/Number(t.mileage)*(Number(t.fuelPrice)||0)*2:0;
-  var rows=[['Fuel (return)',fuel],['Toll / parking',Number(t.toll)||0],['Stay ('+nights+' nights)',nights*(Number(t.hotel)||0)],['Food ('+days+' days)',days*(Number(t.food)||0)*foodPeople],['Activities',Number(t.activities)||0],['Tickets',Number(t.ticketCost)||0]];
+  var rows=[[t.mode==='car'?tripFuel(t).costLabel:'Fuel (return)',fuel],['Toll / parking',Number(t.toll)||0],['Stay ('+nights+' nights)',nights*(Number(t.hotel)||0)],['Food ('+days+' days)',days*(Number(t.food)||0)*foodPeople],['Activities',Number(t.activities)||0],['Tickets',Number(t.ticketCost)||0]];
   var sub=rows.reduce(function(a,r){return a+r[1]},0);rows.push(['Buffer 10%',sub*.1]);
   var total=sub*1.1;return{rows:rows,total:total,perPerson:total/people};
 }
@@ -1430,6 +1440,8 @@ function renderTrip(){
   '<label>Start date<input class="field" type="date" name="date" value="'+esc(t?t.date:'')+'"></label>'+
   '<label>Days<input class="field" type="number" min="1" max="60" name="days" value="'+esc(t?t.days:3)+'"></label>'+
   '<label>Mode<select class="field" name="mode">'+['car','train','bus','flight','bike'].map(function(m){return '<option value="'+m+'"'+(t&&t.mode===m?' selected':'')+'>'+m[0].toUpperCase()+m.slice(1)+'</option>'}).join('')+'</select></label>'+
+  '<label data-trip-fuel-wrap style="'+(!t||t.mode==='car'?'':'display:none')+'">Car fuel<select class="field" name="fuelType">'+Object.keys(TRIP_FUEL).map(function(k){return '<option value="'+k+'"'+(((t&&t.fuelType)||'petrol')===k?' selected':'')+'>'+TRIP_FUEL[k].label+'</option>'}).join('')+'</select></label>'+
+  '<div class="trip-fuel-note" data-trip-fuel-note style="'+(!t||t.mode==='car'?'':'display:none')+'">'+esc(tripRangeText(t||{fuelType:'petrol',distance:0}))+'</div>'+
   '<label>Adults<span class="trip-stepper"><button type="button" data-trip-step="-1" aria-label="One less adult">−</button><input class="field" type="number" min="1" max="50" name="adults" value="'+esc(t?(t.adults||t.people||2):2)+'"><button type="button" data-trip-step="1" aria-label="One more adult">+</button></span></label>'+
   '<label>Children<span class="trip-stepper"><button type="button" data-trip-step="-1" aria-label="One less child">−</button><input class="field" type="number" min="0" max="50" name="children" value="'+esc(t?(t.children||0):0)+'"><button type="button" data-trip-step="1" aria-label="One more child">+</button></span></label>'+
   '<label>Distance one-way (km) — auto<input class="field" type="number" min="0" name="distance" value="'+esc(t?t.distance:'')+'" placeholder="From–To likho, auto aayega"><span class="trip-dist-note" data-trip-dist-note>'+(t&&t.distance?'✓ '+(t.distanceAuto?'Auto':'Saved')+' distance ≈ '+esc(t.distance)+' km. Badalna ho to likh do.':'From aur To choose karte hi distance khud calculate hoga.')+'</span></label>'+
@@ -1442,8 +1454,9 @@ function renderTrip(){
   (budget?'<p class="muted">'+(c.total<=budget?'✅ Budget ke andar hai — '+inr(budget-c.total)+' bachega.':'⚠️ Budget se '+inr(c.total-budget)+' zyada hai. Hotel ya din ghata kar dekho.')+'</p>':'')+
   c.rows.map(function(r){var pct=c.total?Math.round(r[1]/c.total*100):0;return '<p style="margin:.55rem 0 .25rem;font-weight:800">'+esc(r[0])+' · '+inr(r[1])+' <span class="muted">('+pct+'%)</span></p><div class="trip-bar"><i style="width:'+pct+'%"></i></div>'}).join('')+
   '<form data-form="trip-cost" class="trip-form" style="margin-top:1rem">'+
-  '<label>Mileage (km/l)<input class="field" type="number" step="0.1" min="0" name="mileage" value="'+esc(t.mileage||15)+'"></label>'+
-  '<label>Fuel price (₹/l)<input class="field" type="number" step="0.1" min="0" name="fuelPrice" value="'+esc(t.fuelPrice||100)+'"></label>'+
+  '<label>'+esc(tripFuel(t).effLabel)+'<input class="field" type="number" step="0.1" min="0" name="mileage" value="'+esc(t.mileage||tripFuel(t).eff)+'"></label>'+
+  '<label>'+esc(tripFuel(t).priceLabel)+'<input class="field" type="number" step="0.1" min="0" name="fuelPrice" value="'+esc(t.fuelPrice||tripFuel(t).price)+'"></label>'+
+  (t.mode==='car'?'<label>Full range (km)<input class="field" type="number" min="0" name="rangeKm" value="'+esc(t.rangeKm||tripFuel(t).range)+'"></label>':'')+
   '<label>Toll/parking (₹)<input class="field" type="number" min="0" name="toll" value="'+esc(t.toll||0)+'"></label>'+
   '<label>Hotel/night (₹)<input class="field" type="number" min="0" name="hotel" value="'+esc(t.hotel||2000)+'"></label>'+
   '<label>Food/day/person (₹)<input class="field" type="number" min="0" name="food" value="'+esc(t.food||800)+'"></label>'+
@@ -1451,10 +1464,12 @@ function renderTrip(){
   '<label>Tickets (₹)<input class="field" type="number" min="0" name="ticketCost" value="'+esc(t.ticketCost||0)+'"></label>'+
   '<div style="display:flex;align-items:end"><button class="btn btn-gold" type="submit">Recalculate</button></div></form><p class="small muted">Estimate hai — fuel price tumhara, hotel/activity tumhare. Asli price booking par check karo.</p></section>';
   var dir='https://www.google.com/maps/dir/'+encodeURIComponent(t.from)+'/'+encodeURIComponent(t.to);
-  var route='<section class="glass"><h2>🛑 Stoppages</h2><p class="muted">Raaste me rukne ki kaam ki jagahen — chai, charge, fuel, hospital:</p>'+
+  var ri=tripRangeInfo(t);
+  var route='<section class="glass"><h2>🛑 Stoppages</h2>'+(t.mode==='car'?'<div class="trip-fuel-note">'+esc(tripRangeText(t))+'<div class="trip-rangebar"><i style="width:'+(ri.dist?Math.min(100,Math.round(ri.dist/Math.max(ri.usable,1)*100)):0)+'%"></i></div><span class="small">Safe range ≈ '+ri.usable+' km · Full range ≈ '+ri.range+' km · One-way ≈ '+ri.dist+' km</span></div>':'')+'<p class="muted">Raaste me rukne ki kaam ki jagahen — chai, charge, fuel, hospital:</p>'+
   '<div class="trip-links" style="margin-top:.8rem"><a class="btn btn-gold" target="_blank" rel="noopener" href="'+dir+'">🧭 Directions</a>'+
   '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'dhaba cafe')+'">☕ Chai / dhaba stops</a>'+
   '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'EV charging station')+'">🔌 EV chargers</a>'+
+  '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'CNG station')+'">🌿 CNG stations</a>'+
   '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'petrol pump')+'">⛽ Petrol pumps</a>'+
   '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'hotels')+'">🏨 Hotels & reviews</a>'+
   '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'hospital')+'">🏥 Hospitals</a>'+
@@ -1466,13 +1481,16 @@ function renderTrip(){
   var pack=t.packing||[];
   var packing='<section class="glass"><h2>🎒 Preparation — packing list</h2><div class="trip-pack">'+pack.map(function(x,i){return '<label><input type="checkbox" data-trip-pack="'+i+'"'+(x.done?' checked':'')+'><span style="'+(x.done?'text-decoration:line-through;opacity:.6':'')+'">'+esc(x.text)+'</span></label>'}).join('')+'</div>'+
   '<form data-form="trip-pack" class="row" style="margin-top:.8rem"><input class="field grow" name="text" placeholder="Packing me jodo…"><button class="btn btn-gold" type="submit">Add</button></form></section>';
-  var ticket='<section class="glass trip-ticket"><h2>🎫 Ticket reminder</h2>'+(t.ticket?'<p><strong>'+esc(t.ticket.name)+'</strong>'+(t.ticket.when?' · '+esc(t.ticket.when):'')+(t.ticket.pnr?' · PNR '+esc(t.ticket.pnr):'')+'</p>'+(t.ticket.img?'<img src="'+t.ticket.img+'" alt="Uploaded ticket">':'')+'<p><button type="button" class="btn" data-trip-ticket-del>Remove ticket</button></p>':'<p class="muted">Train/flight ticket ki photo lagao — Calendar + Reminder me khud entry ban jayegi.</p>')+
-  '<form data-form="trip-ticket" class="trip-form"><label>Ticket photo<input class="field" type="file" accept="image/*,.pdf" data-trip-ticket-file></label><label>Date & time<input class="field" type="datetime-local" name="when"></label><label>PNR / booking id<input class="field" name="pnr" placeholder="Optional"></label><div style="display:flex;align-items:end"><button class="btn btn-gold" type="submit">Save ticket reminder</button></div></form></section>';
+  var ticket='<section class="glass trip-ticket"><h2>🎫 Ticket reminder</h2>'+(t.ticket?'<p><strong>'+esc(t.ticket.name)+'</strong>'+(t.ticket.when?' · '+esc(t.ticket.when):'')+(t.ticket.train?' · '+esc(t.ticket.train):'')+(t.ticket.pnr?' · PNR '+esc(t.ticket.pnr):'')+'</p>'+(t.ticket.img?'<img src="'+t.ticket.img+'" alt="Uploaded ticket">':'')+'<p><button type="button" class="btn" data-trip-ticket-del>Remove ticket</button></p>':'<p class="muted">Train/flight ticket ki photo lagao — Calendar + Reminder me khud entry ban jayegi.</p>')+
+  '<form data-form="trip-ticket" class="trip-form"><label>Ticket photo / PDF<input class="field" type="file" accept="image/*,.pdf" data-trip-ticket-file></label><div class="trip-fetched" data-trip-fetched>Ticket lagate hi PNR, train/flight aur date khud fetch karke yahan dikha dunga — galat ho to neeche theek karke confirm kar dena.</div><label>Fetched PNR<input class="field" name="pnr" placeholder="Ticket se khud aayega"></label><label>Fetched train / flight<input class="field" name="train" placeholder="Ticket se khud aayega"></label><label>Date & time<input class="field" type="datetime-local" name="when"></label><div style="display:flex;align-items:end"><button class="btn btn-gold" type="submit">Confirm & save reminder</button></div></form></section>';
   var modeName={car:'Car',train:'Train',bus:'Bus',flight:'Flight',bike:'Bike'}[t.mode]||t.mode;
   var strategy='<section class="glass"><h2>🧭 Strategy</h2><textarea class="field" rows="5" data-trip-field="strategy" aria-label="Trip strategy">'+esc(t.strategy||(t.from+' se '+t.to+', '+t.days+' din, '+modeName+' se. Pehle din pahunchna aur settle hona, beech ke din ghumna, aakhri din aaram se wapsi. Budget '+(t.budget?inr(t.budget):'estimate ke hisaab se')+', '+(Number(t.adults)||1)+' adult'+((Number(t.children)||0)?' + '+t.children+' children':'')+'.'))+'</textarea><p class="small muted">Apni strategy likho — auto-save ho jayegi.</p></section>';
-  var how='<section class="glass"><h2>🚗 How to go</h2><p><strong>'+esc(t.from)+' → '+esc(t.to)+'</strong> · '+esc(modeName)+(t.distance?' · ≈'+esc(t.distance)+' km one-way':'')+(t.date?' · Start '+esc(t.date):'')+' · '+esc(t.days)+' days</p><p class="muted">'+(t.mode==='car'||t.mode==='bike'?'Subah jaldi niklo, har 2–3 ghante me chai break, raat ko drive avoid karo. Fuel + toll estimate Cost breakdown me hai.':t.mode==='train'?'Ticket/PNR neeche Ticket reminder me lagao, station 45 minute pehle pahuncho.':t.mode==='flight'?'Airport 2 ghante pehle, web check-in ek din pehle, baggage weight check karo.':'Bus stand 30 minute pehle pahuncho, ticket screenshot offline rakho.')+'</p><div class="trip-links"><a class="btn btn-gold" target="_blank" rel="noopener" href="'+dir+'">🧭 Open route in Google Maps</a></div></section>';
+  var how='<section class="glass"><h2>🚗 How to go</h2><p><strong>'+esc(t.from)+' → '+esc(t.to)+'</strong> · '+esc(modeName)+(t.mode==='car'?' · '+esc(tripFuel(t).label):'')+(t.distance?' · ≈'+esc(t.distance)+' km one-way':'')+(t.date?' · Start '+esc(t.date):'')+' · '+esc(t.days)+' days</p><p class="muted">'+(t.mode==='car'||t.mode==='bike'?'Subah jaldi niklo, har 2–3 ghante me chai break, raat ko drive avoid karo. Fuel + toll estimate Cost breakdown me hai.':t.mode==='train'?'Ticket/PNR neeche Ticket reminder me lagao, station 45 minute pehle pahuncho.':t.mode==='flight'?'Airport 2 ghante pehle, web check-in ek din pehle, baggage weight check karo.':'Bus stand 30 minute pehle pahuncho, ticket screenshot offline rakho.')+'</p><div class="trip-links"><a class="btn btn-gold" target="_blank" rel="noopener" href="'+dir+'">🧭 Open route in Google Maps</a></div></section>';
   var reviews='<section class="glass"><h2>⭐ Reviews — hotels & places</h2><p class="muted">Asli reviews Google Maps par — hum fake rating nahi dikhate.</p><div class="trip-links"><a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'hotels')+'">🏨 Hotels & reviews</a><a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'best places to visit')+'">📍 Places to visit</a><a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'best restaurants')+'">🍽️ Food & restaurants</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?q='+encodeURIComponent(t.to+' weather')+'">🌦️ Weather</a></div><textarea class="field" rows="3" style="margin-top:.8rem" data-trip-field="reviewNotes" placeholder="Hotel/place notes — jo pasand aaye yahan likho…" aria-label="Review notes">'+esc(t.reviewNotes||'')+'</textarea></section>';
-  return hero+mapTop+form+'<section id="tripDocument" style="margin-top:1.4rem"><h2 style="font-size:2rem">📄 Your trip document — '+esc(t.from)+' → '+esc(t.to)+'</h2><div class="trip-grid">'+strategy+how+'</div><div class="trip-grid">'+cost+route+'</div>'+itin+'<div class="trip-grid">'+reviews+packing+'</div><div class="trip-grid">'+ticket+'</div></section>';
+  var bw=t.bookingWindow||{},bwHtml='';
+  if((t.mode==='train'||t.mode==='flight')&&t.date){var winDays=t.mode==='train'?60:330,openD=new Date(t.date+'T00:00:00');openD.setDate(openD.getDate()-winDays);var remindD=new Date(openD);remindD.setDate(remindD.getDate()-(Number(bw.before)||2));var fmt=function(d){return d.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})};
+    bwHtml='<section class="glass"><h2>⏰ Booking window reminder</h2><p>'+(t.mode==='train'?'IRCTC booking window yatra se lagbhag <strong>60 din pehle</strong> khulti hai (pehle 120 din thi — isliye window ke aas-paas nazar rakho).':'Flight booking lagbhag <strong>11 mahine pehle</strong> khul jati hai; achhi price aksar 45–60 din pehle milti hai.')+'</p><p>Window khulne ki andaaz date: <strong>'+fmt(openD)+'</strong> · Reminder: <strong>'+fmt(remindD)+'</strong> subah 8 baje.</p>'+(bw.set?'<p>✅ Reminder laga hai — Calendar + us din ke Reminder box me entry hai, aur planner khula ho to notification bhi aayega.</p>':'')+'<form data-form="trip-booking" class="trip-form"><label>Kitne din pehle yaad dilau?<select class="field" name="before">'+[1,2,3,7].map(function(n){return '<option value="'+n+'"'+((Number(bw.before)||2)===n?' selected':'')+'>'+n+' din pehle</option>'}).join('')+'</select></label><div style="display:flex;align-items:end;gap:.6rem;flex-wrap:wrap"><button class="btn btn-gold" type="submit">'+(bw.set?'Update reminder':'Booking reminder lagao')+'</button><button class="btn" type="button" data-trip-notify>🔔 Notification allow karo</button></div></form><p class="small muted">Notification tabhi aayega jab browser permission de aur planner kabhi khula ho — Calendar entry hamesha rahegi.</p></section>';}
+  return hero+mapTop+form+'<section id="tripDocument" style="margin-top:1.4rem"><h2 style="font-size:2rem">📄 Your trip document — '+esc(t.from)+' → '+esc(t.to)+'</h2><div class="trip-grid">'+strategy+how+'</div><div class="trip-grid">'+cost+route+'</div>'+itin+'<div class="trip-grid">'+reviews+packing+'</div><div class="trip-grid">'+ticket+bwHtml+'</div></section>';
 }
 function tripDefaultPacking(mode){var base=['Charger + power bank','Paani ki bottle','Dawai / first aid','ID proof','Cash + card','Comfortable shoes','Toiletries','Ek extra kapde set'];if(mode==='car'||mode==='bike')base.push('Gaadi ke papers','Tyre pressure check','Snacks raaste ke liye');if(mode==='train')base.push('Ticket / PNR screenshot','Chadar / jacket','Khana-paani');if(mode==='flight')base.push('Boarding pass','Liquids 100ml se kam','Baggage weight check');return base.map(function(x){return{text:x,done:false}})}
 function renderDots(){
@@ -1592,6 +1610,7 @@ function addVisionCard(type,extra){
   Object.assign(v,extra||{});state.vision.push(v);persist();render();
 }
 
+function checkBookingReminders(){try{var today=todayKey();(state.trips||[]).forEach(function(t){var bw=t.bookingWindow;if(bw&&bw.set&&bw.remind&&bw.remind<=today&&!bw.notified){bw.notified=true;var msg='⏰ Booking window khulne wala hai: '+t.from+' → '+t.to+' ('+t.date+'). Aaj hi book kar lo!';if(window.Notification&&Notification.permission==='granted')new Notification('Sprout Planner',{body:msg});toast(msg);}});persist();}catch(err){}}
 var RENDER={today:renderToday,health:renderHealth,calendar:renderCalendar,goals:renderGoals,money:renderFinances,vision:renderVision,diary:renderDiary,trip:renderTrip,dots:renderDots,settings:renderSettings};
 function renderMenus(){
   if(!renderMenus.built){
@@ -1666,22 +1685,22 @@ document.addEventListener('submit',function(e){
 });
 document.addEventListener('submit',function(e){
   var form=e.target.closest('[data-form]');if(!form)return;var kind=form.dataset.form;
-  if(['trip','trip-cost','trip-pack','trip-ticket'].indexOf(kind)===-1)return;
+  if(['trip','trip-cost','trip-pack','trip-ticket','trip-booking'].indexOf(kind)===-1)return;
   e.preventDefault();var fd=new FormData(form),t=tripActive();
   if(kind==='trip'){
-    var data={from:String(fd.get('from')||'').trim(),to:String(fd.get('to')||'').trim(),date:String(fd.get('date')||''),days:Math.max(1,Number(fd.get('days'))||3),mode:String(fd.get('mode')||'car'),adults:Math.max(1,Number(fd.get('adults'))||1),children:Math.max(0,Number(fd.get('children'))||0),people:Math.max(1,(Number(fd.get('adults'))||1)+(Number(fd.get('children'))||0)),distance:Number(fd.get('distance'))||0,distanceAuto:form.dataset.distanceAuto==='1',budget:Number(fd.get('budget'))||0};
+    var data={from:String(fd.get('from')||'').trim(),to:String(fd.get('to')||'').trim(),date:String(fd.get('date')||''),days:Math.max(1,Number(fd.get('days'))||3),mode:String(fd.get('mode')||'car'),adults:Math.max(1,Number(fd.get('adults'))||1),children:Math.max(0,Number(fd.get('children'))||0),people:Math.max(1,(Number(fd.get('adults'))||1)+(Number(fd.get('children'))||0)),distance:Number(fd.get('distance'))||0,distanceAuto:form.dataset.distanceAuto==='1',budget:Number(fd.get('budget'))||0,fuelType:String(fd.get('fuelType')||'petrol')};
     if(!data.from||!data.to){toast('From aur To dono likho — phir Plan my trip dabao.');return;}
-    if(t&&!form.dataset.fresh){Object.assign(t,data);if(!t.packing||!t.packing.length)t.packing=tripDefaultPacking(t.mode);}
-    else{t=Object.assign({id:uid(),mileage:15,fuelPrice:100,toll:0,hotel:2000,food:800,activities:0,ticketCost:0,itinerary:[],packing:tripDefaultPacking(data.mode),ticket:null},data);state.trips.unshift(t);state.tripActive=t.id;}
+    if(t&&!form.dataset.fresh){var fuelChanged=t.fuelType!==data.fuelType;Object.assign(t,data);if(fuelChanged&&t.mode==='car'){var nf=tripFuel(t);t.mileage=nf.eff;t.fuelPrice=nf.price;t.rangeKm=nf.range;}if(!t.packing||!t.packing.length)t.packing=tripDefaultPacking(t.mode);}
+    else{var ff=TRIP_FUEL[data.fuelType]||TRIP_FUEL.petrol;t=Object.assign({id:uid(),mileage:ff.eff,fuelPrice:ff.price,rangeKm:ff.range,toll:0,hotel:2000,food:800,activities:0,ticketCost:0,itinerary:[],packing:tripDefaultPacking(data.mode),ticket:null},data);state.trips.unshift(t);state.tripActive=t.id;}
     if(t.date)state.plans[t.date]='🧳 Trip: '+t.from+' → '+t.to+' ('+t.days+' days)';
     state.tripNew=false;state.tripActive=t.id;persist();render();toast('🧳 Trip plan taiyaar — '+t.from+' → '+t.to);setTimeout(function(){var d=document.getElementById('tripDocument');if(d&&d.scrollIntoView)d.scrollIntoView({behavior:'smooth',block:'start'})},80);return;
   }
   if(!t)return;
-  if(kind==='trip-cost'){['mileage','fuelPrice','toll','hotel','food','activities','ticketCost'].forEach(function(k){t[k]=Number(fd.get(k))||0});persist();render();toast('💰 Hisaab update ho gaya.');}
+  if(kind==='trip-cost'){['mileage','fuelPrice','rangeKm','toll','hotel','food','activities','ticketCost'].forEach(function(k){t[k]=Number(fd.get(k))||0});persist();render();toast('💰 Hisaab update ho gaya.');}
   if(kind==='trip-pack'){var txt=String(fd.get('text')||'').trim();if(txt){t.packing=t.packing||[];t.packing.push({text:txt,done:false});persist();render();}}
   if(kind==='trip-ticket'){
-    var when=String(fd.get('when')||''),pnr=String(fd.get('pnr')||'').trim();
-    var finish=function(name,img){t.ticket={name:name||'Ticket',when:when,pnr:pnr,img:img||''};
+    var when=String(fd.get('when')||''),pnr=String(fd.get('pnr')||'').trim(),train=String(fd.get('train')||'').trim();
+    var finish=function(name,img){t.ticket={name:name||'Ticket',when:when,pnr:pnr,train:train,img:img||''};
       if(when){var dk=when.slice(0,10);state.plans[dk]='🎫 '+(name||'Trip ticket')+' — '+t.from+' → '+t.to;
         state.daily[dk]=state.daily[dk]||{priority:[],reminders:[],grateful:'',notes:''};
         state.daily[dk].reminders.push({id:uid(),text:'🎫 Ticket: '+t.from+' → '+t.to+' '+when.slice(11),done:false});}
@@ -1692,14 +1711,27 @@ document.addEventListener('submit',function(e){
       else finish(file.name,'');
     }else finish('Ticket','');
   }
+  if(kind==='trip-booking'){
+    var before=Math.max(1,Number(fd.get('before'))||2),winDays=t.mode==='train'?60:330;
+    var openD=new Date(t.date+'T00:00:00');openD.setDate(openD.getDate()-winDays);
+    var remindD=new Date(openD);remindD.setDate(remindD.getDate()-before);
+    var rk=keyOf(remindD),label='⏰ Booking window: '+(t.mode==='train'?'IRCTC':'Flight')+' '+t.from+' → '+t.to+' ('+t.date+')';
+    t.bookingWindow={set:true,before:before,open:keyOf(openD),remind:rk};
+    state.plans[rk]=label;
+    state.daily[rk]=state.daily[rk]||{priority:[],reminders:[],grateful:'',notes:''};
+    if(!state.daily[rk].reminders.some(function(r){return r.text===label}))state.daily[rk].reminders.push({id:uid(),text:label,done:false});
+    if(window.Notification&&Notification.permission==='default')Notification.requestPermission();
+    persist();render();toast('⏰ Booking window reminder lag gaya — '+rk+' ko yaad dila dunga.');
+  }
 });
 document.addEventListener('click',function(e){
   var st=e.target.closest('[data-trip-step]');if(st){var inp=st.closest('label').querySelector('input');var mn=Number(inp.min)||0,mx=Number(inp.max)||50;inp.value=Math.max(mn,Math.min(mx,(Number(inp.value)||0)+Number(st.dataset.tripStep)));inp.dispatchEvent(new Event('input',{bubbles:true}));return}
-  var el=e.target.closest('[data-trip-suggest],[data-trip-new],[data-trip-open],[data-trip-ticket-del]');if(!el)return;var t=tripActive();
+  var el=e.target.closest('[data-trip-suggest],[data-trip-new],[data-trip-open],[data-trip-ticket-del],[data-trip-notify]');if(!el)return;var t=tripActive();
   if(el.hasAttribute('data-trip-suggest')){var form=el.closest('form');var dist=form?Number(form.querySelector('[name=distance]').value)||0:0;var mode=form?form.querySelector('[name=mode]').value:'car';var d=tripSuggestDays(dist,mode);if(form)form.querySelector('[name=days]').value=d;toast('🌱 Sprout suggestion: '+d+' din — aaram se, bina bhaag-daud.');return}
   if(el.hasAttribute('data-trip-new')){state.tripActive='__new__';state.trips.unshift({id:'__new__',from:'',to:'',days:3,mode:'car',people:2,packing:[]});state.trips=state.trips.filter(function(x){return x.id!=='__new__'});state.tripActive='';state.tripNew=true;persist();render();return}
   if(el.dataset.tripOpen){state.tripNew=false;state.tripActive=el.dataset.tripOpen;persist();render();return}
   if(el.hasAttribute('data-trip-ticket-del')&&t){t.ticket=null;persist();render();return}
+  if(el.hasAttribute('data-trip-notify')){if(!window.Notification){toast('Is browser me notification nahi hai — Calendar reminder phir bhi lagega.');return}Notification.requestPermission().then(function(p){toast(p==='granted'?'🔔 Notification on — booking window par yaad dila dunga.':'Notification allow nahi hua — Calendar reminder phir bhi lagega.');});return}
 });
 document.addEventListener('input',function(e){
   var tf=e.target.closest('[data-trip-field]');if(tf){var tt=tripActive();if(tt){tt[tf.dataset.tripField]=tf.value;persist();}return}
@@ -1707,6 +1739,43 @@ document.addEventListener('input',function(e){
   var f=e.target.closest&&e.target.closest('form[data-form="trip"]');if(!f)return;
   if(e.target.name==='distance'){f.dataset.distanceAuto='';var n=f.querySelector('[data-trip-dist-note]');if(n)n.textContent='Manual distance — tumhara number chalega.';return}
   if(e.target.name==='from'||e.target.name==='to'){clearTimeout(window.__tripGeoT);window.__tripGeoT=setTimeout(function(){tripAutoDistance(f)},650)}
+  if(e.target.name==='mode'||e.target.name==='fuelType'||e.target.name==='distance'){
+    var isCar=f.querySelector('[name=mode]').value==='car';
+    var wrap=f.querySelector('[data-trip-fuel-wrap]'),note=f.querySelector('[data-trip-fuel-note]');
+    if(wrap)wrap.style.display=isCar?'':'none';if(note){note.style.display=isCar?'':'none';note.textContent=tripRangeText({fuelType:f.querySelector('[name=fuelType]').value,distance:Number(f.querySelector('[name=distance]').value)||0,rangeKm:(TRIP_FUEL[f.querySelector('[name=fuelType]').value]||{}).range});}
+  }
+});
+function tripParseTicketText(text){
+  var out={},m;
+  m=text.match(/\bPNR\D{0,12}(\d[\d\s-]{8,}\d)/i)||text.match(/\b(\d{10})\b/);if(m)out.pnr=m[1].replace(/[\s-]/g,'');
+  m=text.match(/\b(?:train\s*(?:no\.?|number)?\s*[:#-]?\s*)(\d{5})\b/i)||text.match(/\b(\d{5})\s*[-–]\s*[A-Z][A-Za-z ]{3,30}(?:Exp|Express|SF|Mail|Rajdhani|Shatabdi|Vande)/i);if(m)out.train='Train '+m[1];
+  if(!out.train){m=text.match(/\b(?:flight\s*(?:no\.?)?\s*[:#-]?\s*)?((?:AI|6E|SG|UK|QP|IX)\s?-?\s?\d{3,4})\b/i);if(m)out.train='Flight '+m[1].replace(/\s+/g,'').toUpperCase();}
+  var months={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+  m=text.match(/\b(\d{1,2})[-\/ ](\d{1,2})[-\/ ](20\d{2})\b/);
+  if(m)out.date=m[3]+'-'+String(m[2]).padStart(2,'0')+'-'+String(m[1]).padStart(2,'0');
+  if(!out.date){m=text.match(/\b(\d{1,2})\s*[- ]?(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s*[-, ]?\s*(20\d{2})\b/i);if(m)out.date=m[3]+'-'+String(months[m[2].slice(0,3).toLowerCase()]+1).padStart(2,'0')+'-'+String(m[1]).padStart(2,'0');}
+  m=text.match(/\b([01]?\d|2[0-3])[:.]([0-5]\d)\s*(am|pm)?\b/i);
+  if(m){var hh=Number(m[1]);if(m[3]&&/pm/i.test(m[3])&&hh<12)hh+=12;if(m[3]&&/am/i.test(m[3])&&hh===12)hh=0;out.time=String(hh).padStart(2,'0')+':'+m[2];}
+  return out;
+}
+function tripFetchTicket(file,form){
+  var box=form.querySelector('[data-trip-fetched]');if(box)box.textContent='🔍 Ticket padh raha hoon… PNR, train/flight aur date fetch kar raha hoon.';
+  var done=function(text){var got=tripParseTicketText(text||'');var parts=[];
+    if(got.pnr){form.querySelector('[name=pnr]').value=got.pnr;parts.push('PNR '+got.pnr);}
+    if(got.train){form.querySelector('[name=train]').value=got.train;parts.push(got.train);}
+    if(got.date){form.querySelector('[name=when]').value=got.date+'T'+(got.time||'09:00');parts.push('Date '+got.date+(got.time?' '+got.time:''));}
+    if(box)box.textContent=parts.length?'✅ Ticket se fetch ho gaya: '+parts.join(' · ')+'. Sahi hai to Confirm dabao, galat ho to theek kar do.':'Ticket se kuch pakka nahi mila — photo saaf ho to dobara try karo, ya neeche haath se likh do. Reminder phir bhi lagega.';
+  };
+  if(/pdf/i.test(file.type)||/\.pdf$/i.test(file.name)){
+    file.arrayBuffer().then(function(buf){var raw=new TextDecoder('latin1').decode(buf);var txt='';var re=/\((?:\\.|[^\\()])*\)\s*Tj/g,mm;while((mm=re.exec(raw))!==null)txt+=mm[0].slice(1,mm[0].lastIndexOf(')'))+' ';done(txt+' '+raw.replace(/[^\x20-\x7E]/g,' '));}).catch(function(){done('')});
+  }else if(window.TextDetector){
+    createImageBitmap(file).then(function(bmp){return new TextDetector().detect(bmp)}).then(function(res){done(res.map(function(r){return r.rawValue}).join(' '))}).catch(function(){done(file.name)});
+  }else done(file.name);
+}
+document.addEventListener('change',function(e){
+  var tf=e.target.closest&&e.target.closest('[data-trip-ticket-file]');
+  if(tf&&tf.files&&tf.files[0])tripFetchTicket(tf.files[0],tf.closest('form'));
+  var nb=e.target.closest&&e.target.closest('[data-trip-notify]');
 });
 document.addEventListener('change',function(e){
   var cb=e.target.closest('[data-trip-pack]');if(cb){var t=tripActive();if(t&&t.packing[Number(cb.dataset.tripPack)]){t.packing[Number(cb.dataset.tripPack)].done=cb.checked;persist();render();}}
@@ -2845,7 +2914,7 @@ document.addEventListener('pointerdown',function(e){
   },{passive:true});
 })();
 
-render(true);showSetup();
+render(true);showSetup();checkBookingReminders();setInterval(checkBookingReminders,3600000);
 })();
 </script>
 <script>
