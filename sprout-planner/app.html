@@ -12,7 +12,50 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem("sproutPlanner.theme.v1")||"paper"}catch(e){document.documentElement.dataset.theme="paper"}</script>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("sproutPlanner.theme.v1")||"paper"}catch(e){document.documentElement.dataset.theme="paper"}
+document.addEventListener('submit',function(e){
+  var form=e.target.closest('[data-form]');if(!form)return;var kind=form.dataset.form;
+  if(['trip','trip-cost','trip-pack','trip-ticket'].indexOf(kind)===-1)return;
+  e.preventDefault();var fd=new FormData(form),t=tripActive();
+  if(kind==='trip'){
+    var data={from:String(fd.get('from')||'').trim(),to:String(fd.get('to')||'').trim(),date:String(fd.get('date')||''),days:Math.max(1,Number(fd.get('days'))||3),mode:String(fd.get('mode')||'car'),people:Math.max(1,Number(fd.get('people'))||1),distance:Number(fd.get('distance'))||0,budget:Number(fd.get('budget'))||0};
+    if(!data.from||!data.to)return;
+    if(t&&!form.dataset.fresh){Object.assign(t,data);if(!t.packing||!t.packing.length)t.packing=tripDefaultPacking(t.mode);}
+    else{t=Object.assign({id:uid(),mileage:15,fuelPrice:100,toll:0,hotel:2000,food:800,activities:0,ticketCost:0,itinerary:[],packing:tripDefaultPacking(data.mode),ticket:null},data);state.trips.unshift(t);state.tripActive=t.id;}
+    if(t.date)state.plans[t.date]='🧳 Trip: '+t.from+' → '+t.to+' ('+t.days+' days)';
+    persist();render();toast('🧳 Trip plan taiyaar — '+t.from+' → '+t.to);return;
+  }
+  if(!t)return;
+  if(kind==='trip-cost'){['mileage','fuelPrice','toll','hotel','food','activities','ticketCost'].forEach(function(k){t[k]=Number(fd.get(k))||0});persist();render();toast('💰 Hisaab update ho gaya.');}
+  if(kind==='trip-pack'){var txt=String(fd.get('text')||'').trim();if(txt){t.packing=t.packing||[];t.packing.push({text:txt,done:false});persist();render();}}
+  if(kind==='trip-ticket'){
+    var when=String(fd.get('when')||''),pnr=String(fd.get('pnr')||'').trim();
+    var finish=function(name,img){t.ticket={name:name||'Ticket',when:when,pnr:pnr,img:img||''};
+      if(when){var dk=when.slice(0,10);state.plans[dk]='🎫 '+(name||'Trip ticket')+' — '+t.from+' → '+t.to;
+        state.daily[dk]=state.daily[dk]||{priority:[],reminders:[],grateful:'',notes:''};
+        state.daily[dk].reminders.push({id:uid(),text:'🎫 Ticket: '+t.from+' → '+t.to+' '+when.slice(11),done:false});}
+      persist();render();toast('🎫 Ticket reminder lag gaya — Calendar me bhi dikhega.');};
+    var f=form.querySelector('[data-trip-ticket-file]');
+    if(f&&f.files&&f.files[0]){var file=f.files[0];
+      if(/^image\//.test(file.type)){var rd=new FileReader();rd.onload=function(){var im=new Image();im.onload=function(){var cv=document.createElement('canvas'),sc=Math.min(1,1200/im.width);cv.width=Math.round(im.width*sc);cv.height=Math.round(im.height*sc);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);try{finish(file.name,cv.toDataURL('image/jpeg',.82))}catch(err){finish(file.name,'')}};im.src=rd.result};rd.readAsDataURL(file);}
+      else finish(file.name,'');
+    }else finish('Ticket','');
+  }
+});
+document.addEventListener('click',function(e){
+  var el=e.target.closest('[data-trip-suggest],[data-trip-new],[data-trip-open],[data-trip-ticket-del]');if(!el)return;var t=tripActive();
+  if(el.hasAttribute('data-trip-suggest')){var form=el.closest('form');var dist=form?Number(form.querySelector('[name=distance]').value)||0:0;var mode=form?form.querySelector('[name=mode]').value:'car';var d=tripSuggestDays(dist,mode);if(form)form.querySelector('[name=days]').value=d;toast('🌱 Sprout suggestion: '+d+' din — aaram se, bina bhaag-daud.');return}
+  if(el.hasAttribute('data-trip-new')){state.tripActive='__new__';state.trips.unshift({id:'__new__',from:'',to:'',days:3,mode:'car',people:2,packing:[]});state.trips=state.trips.filter(function(x){return x.id!=='__new__'});state.tripActive='';persist();render();return}
+  if(el.dataset.tripOpen){state.tripActive=el.dataset.tripOpen;persist();render();return}
+  if(el.hasAttribute('data-trip-ticket-del')&&t){t.ticket=null;persist();render();return}
+});
+document.addEventListener('input',function(e){
+  var ta=e.target.closest('[data-trip-day]');if(ta){var t=tripActive();if(t){t.itinerary=t.itinerary||[];t.itinerary[Number(ta.dataset.tripDay)]=ta.value;persist();}return}
+});
+document.addEventListener('change',function(e){
+  var cb=e.target.closest('[data-trip-pack]');if(cb){var t=tripActive();if(t&&t.packing[Number(cb.dataset.tripPack)]){t.packing[Number(cb.dataset.tripPack)].done=cb.checked;persist();render();}}
+});
+</script>
 <style>
 :root{--paper:#FBF6EA;--green:#0F3D2E;--deep:#0B2E22;--emerald:#159B6B;--mint:#3ECF8E;--gold:#C9A227;--gold-l:#E0B04F;--cream:#FFFCF4;--ink:#0E1F1A;--muted:#5A6A63;--line:rgba(201,162,39,.35);--glass:rgba(255,252,244,.72);--glass-line:rgba(255,255,255,.65);--shadow:0 2px 6px rgba(15,61,46,.06),0 22px 44px -22px rgba(15,61,46,.38);--bg:var(--paper);--card:#FFFDF6}
 html[data-theme="light"]{--bg:#F4F8F4;--paper:#FFFFFF;--card:#FFFFFF;--glass:rgba(255,255,255,.78);--ink:#10231C;--muted:#5C6E66}
@@ -1086,6 +1129,42 @@ html[data-theme="dark"] .sp-timer-time{color:#FBF6EA}
 html[data-theme="dark"] .sp-timer-sound{color:#FBF6EA}
 #sproutPanel .sp-msgs{min-height:0}
 #printSheet{display:none}
+
+/* ===== Focus timer themes + Trip Planner (1 Jan) ===== */
+.sp-timer-ring{width:190px;height:190px}
+.sp-timer-theme-art{position:absolute;inset:16%;display:grid;place-items:center;pointer-events:none}
+.sp-timer-theme-art svg{width:100%;height:100%;overflow:visible}
+.sp-timer-time{z-index:2;text-shadow:0 1px 0 rgba(251,246,234,.8)}
+.sp-theme-spin{transform-origin:50% 50%;transition:transform .5s linear}
+.sp-timer-controls{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;max-width:420px;margin:.55rem auto 0}
+.sp-timer-controls label{display:flex;flex-direction:column;gap:.25rem;font-weight:800;font-size:.8rem;text-align:left}
+.sp-timer-controls select{width:100%;max-width:none}
+#spFocusFull .sp-timer-ring{width:min(84vw,460px);height:min(84vw,460px)}
+#spFocusFull .sp-timer-controls{width:min(92vw,520px)}
+#spFocusFull .sp-timer-controls label{color:#F3DC96}
+.trip-hero{position:relative;overflow:hidden;border-radius:28px;padding:1.4rem;background:linear-gradient(150deg,rgba(23,96,74,.92),rgba(15,61,46,.96));color:#FBF6EA;border:1.5px solid rgba(201,162,39,.7);box-shadow:0 30px 60px -30px rgba(15,61,46,.7)}
+.trip-hero h1{color:#FBF6EA;margin:.2rem 0}
+.trip-route-art{width:100%;height:110px;display:block}
+.trip-route-art .dash{stroke-dasharray:7 9;animation:tripDash 2.4s linear infinite}
+@keyframes tripDash{to{stroke-dashoffset:-64}}
+.trip-car{animation:tripCar 7s ease-in-out infinite alternate}
+@keyframes tripCar{from{transform:translateX(0)}to{transform:translateX(430px)}}
+.trip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1rem}
+.trip-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}
+.trip-form label{font-weight:800;font-size:.85rem;display:flex;flex-direction:column;gap:.3rem}
+.trip-links{display:flex;flex-wrap:wrap;gap:.55rem}
+.trip-links a{text-decoration:none}
+.trip-map{width:100%;height:340px;border:0;border-radius:20px}
+.trip-bar{height:12px;border-radius:999px;background:rgba(15,61,46,.14);overflow:hidden}
+.trip-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#159B6B,#C9A227);transition:width .6s ease}
+.trip-day{border:1.5px solid rgba(201,162,39,.55);border-radius:20px;padding:1rem;background:linear-gradient(160deg,rgba(255,253,246,.92),rgba(251,246,234,.85))}
+html[data-theme="dark"] .trip-day{background:linear-gradient(160deg,rgba(31,90,69,.95),rgba(23,69,54,.95));color:#FBF6EA}
+.trip-day textarea{width:100%;min-height:92px;border:0;background:transparent;color:inherit;font:inherit;resize:vertical;line-height:1.55}
+.trip-pack{display:flex;flex-direction:column;gap:.45rem}
+.trip-pack label{display:flex;gap:.6rem;align-items:center;font-weight:700;cursor:pointer}
+.trip-pack input{width:20px;height:20px;accent-color:#159B6B}
+.trip-ticket img{max-width:100%;border-radius:16px;border:2px solid rgba(201,162,39,.7)}
+@media(prefers-reduced-motion:reduce){.trip-car,.trip-route-art .dash{animation:none}}
 </style>
 </head>
 <body>
@@ -1125,7 +1204,7 @@ state.health=state.health||{water:{},sleep:{},sleepGoal:8,steps:{},workouts:[]};
 state.health.water=state.health.water||{};state.health.sleep=state.health.sleep||{};state.health.steps=state.health.steps||{};state.health.workouts=state.health.workouts||[];state.health.sleepGoal=state.health.sleepGoal||8;state.health.stepsGoal=state.health.stepsGoal||10000;
 state.fin=state.fin||{jarGoal:10000,jarSaved:0,income:[],budget:{},nospend:{}};
 state.fin.income=state.fin.income||[];state.fin.budget=state.fin.budget||{};state.fin.nospend=state.fin.nospend||{};
-state.vision=state.vision||[];state.visionBoardImg=state.visionBoardImg||'';state.visionMode=state.visionMode||(state.visionBoardImg?'ai':(state.vision.length?'manual':''));state.daily=state.daily||{};state.feelByDay=state.feelByDay||{};
+state.vision=state.vision||[];state.visionBoardImg=state.visionBoardImg||'';state.visionMode=state.visionMode||(state.visionBoardImg?'ai':(state.vision.length?'manual':''));state.daily=state.daily||{};state.feelByDay=state.feelByDay||{};state.trips=state.trips||[];state.tripActive=state.tripActive||'';
 var sceneCycle=null,sceneCycleTimer=null,workoutType='Walk',workoutDur=30;
 var diaryCursor=todayKey(),diaryFlip='';
 var page='today',calCursor=new Date(2027,0,1),selectedDay=todayKey(),weather=null;
@@ -1134,7 +1213,7 @@ function persist(){save(APP_KEY,state)}
 function daypart(h){return h<5?'night':h<12?'morning':h<17?'afternoon':h<20?'evening':'night'}
 function mood(){if(weather&&weather.kind==='rain')return'rain';if(weather&&weather.kind==='cloudy')return'cloudy';return daypart(new Date().getHours())}
 function greet(){var d=daypart(new Date().getHours());return d==='night'?'Good evening':'Good '+d}
-var MENUS=[['today','<svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="#F3DC96"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19"/></svg>','Today'],['health','<svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.4 3.5 9.6C3.5 6.4 5.9 4 8.8 4c1.4 0 2.6.7 3.2 1.7C12.6 4.7 13.8 4 15.2 4c2.9 0 5.3 2.4 5.3 5.6 0 5.8-8.5 10.9-8.5 10.9Z" fill="#159B6B"/><path d="M5.5 12h4l1.6-3 2.4 5 1.6-2h3.4" fill="none" stroke="#FBF6EA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>','Health'],['money','<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#C9A227"/><circle cx="12" cy="12" r="9" fill="none" stroke="#E8C96A" stroke-width="1.6"/><text x="12" y="16.6" text-anchor="middle" font-size="12" font-weight="800" fill="#FFF8E1" font-family="Georgia,serif">₹</text></svg>','Finances'],['vision','<svg viewBox="0 0 24 24"><path d="M14.5 3.5 20.5 9.5l-2.2.7-3.4 3.4.8 4.6-2.3 2.3-1.9-5.6-5.6-1.9 2.3-2.3 4.6.8 3.4-3.4.7-2.2Z" fill="#C9A227"/><path d="M5.5 18.5 3 21" stroke="#0F3D2E" stroke-width="2.2" stroke-linecap="round"/></svg>','Vision board'],['goals','<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" fill="#FBE3D3"/><circle cx="12" cy="12" r="6" fill="#FBF6EA"/><circle cx="12" cy="12" r="3" fill="#159B6B"/><path d="M12 12 19 5" stroke="#0F3D2E" stroke-width="2" stroke-linecap="round"/><path d="M15.5 5H19v3.5" stroke="#C9A227" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>','Goals'],['calendar','<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="3.5" fill="#DCEBE4"/><path d="M3.5 10h17" stroke="#159B6B" stroke-width="2.4"/><path d="M8 3v4M16 3v4" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round"/><circle cx="8.2" cy="14" r="1.4" fill="#C9A227"/><circle cx="12" cy="14" r="1.4" fill="#159B6B"/><circle cx="15.8" cy="17.4" r="1.4" fill="#C9A227"/></svg>','Calendar'],['diary','<svg viewBox="0 0 24 24"><path d="M6 3.5h12.5A1.5 1.5 0 0 1 20 5v14a1.5 1.5 0 0 1-1.5 1.5H6Z" fill="#F3DC96"/><path d="M6 3.5v17" stroke="#C9A227" stroke-width="2.6"/><path d="M9.5 8.5h6M9.5 12h6M9.5 15.5h4" stroke="#0F3D2E" stroke-width="1.8" stroke-linecap="round"/></svg>','Diary'],['dots','<svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6" fill="#159B6B"/><circle cx="12" cy="6" r="2.6" fill="#C9A227"/><circle cx="18" cy="6" r="2.6" fill="#B7DFC0"/><circle cx="6" cy="12" r="2.6" fill="#F3DC96"/><circle cx="12" cy="12" r="2.6" fill="#159B6B"/><circle cx="18" cy="12" r="2.6" fill="#E8C96A"/><circle cx="6" cy="18" r="2.6" fill="#B9D8CE"/><circle cx="12" cy="18" r="2.6" fill="#F6CDB4"/><circle cx="18" cy="18" r="2.6" fill="#0F3D2E"/></svg>','Year in dots'],['settings','<svg viewBox="0 0 24 24" fill="none" stroke="#0F3D2E" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="3.4" fill="#F3DC96"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>','Settings']];
+var MENUS=[['today','<svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="#F3DC96"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19"/></svg>','Today'],['health','<svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.4 3.5 9.6C3.5 6.4 5.9 4 8.8 4c1.4 0 2.6.7 3.2 1.7C12.6 4.7 13.8 4 15.2 4c2.9 0 5.3 2.4 5.3 5.6 0 5.8-8.5 10.9-8.5 10.9Z" fill="#159B6B"/><path d="M5.5 12h4l1.6-3 2.4 5 1.6-2h3.4" fill="none" stroke="#FBF6EA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>','Health'],['money','<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#C9A227"/><circle cx="12" cy="12" r="9" fill="none" stroke="#E8C96A" stroke-width="1.6"/><text x="12" y="16.6" text-anchor="middle" font-size="12" font-weight="800" fill="#FFF8E1" font-family="Georgia,serif">₹</text></svg>','Finances'],['vision','<svg viewBox="0 0 24 24"><path d="M14.5 3.5 20.5 9.5l-2.2.7-3.4 3.4.8 4.6-2.3 2.3-1.9-5.6-5.6-1.9 2.3-2.3 4.6.8 3.4-3.4.7-2.2Z" fill="#C9A227"/><path d="M5.5 18.5 3 21" stroke="#0F3D2E" stroke-width="2.2" stroke-linecap="round"/></svg>','Vision board'],['goals','<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" fill="#FBE3D3"/><circle cx="12" cy="12" r="6" fill="#FBF6EA"/><circle cx="12" cy="12" r="3" fill="#159B6B"/><path d="M12 12 19 5" stroke="#0F3D2E" stroke-width="2" stroke-linecap="round"/><path d="M15.5 5H19v3.5" stroke="#C9A227" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>','Goals'],['calendar','<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="3.5" fill="#DCEBE4"/><path d="M3.5 10h17" stroke="#159B6B" stroke-width="2.4"/><path d="M8 3v4M16 3v4" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round"/><circle cx="8.2" cy="14" r="1.4" fill="#C9A227"/><circle cx="12" cy="14" r="1.4" fill="#159B6B"/><circle cx="15.8" cy="17.4" r="1.4" fill="#C9A227"/></svg>','Calendar'],['diary','<svg viewBox="0 0 24 24"><path d="M6 3.5h12.5A1.5 1.5 0 0 1 20 5v14a1.5 1.5 0 0 1-1.5 1.5H6Z" fill="#F3DC96"/><path d="M6 3.5v17" stroke="#C9A227" stroke-width="2.6"/><path d="M9.5 8.5h6M9.5 12h6M9.5 15.5h4" stroke="#0F3D2E" stroke-width="1.8" stroke-linecap="round"/></svg>','Diary'],['trip','<svg viewBox="0 0 24 24" fill="none" stroke="#0F3D2E" stroke-width="2.1" stroke-linecap="round"><path d="M4 19c5-1 3-6 8-7s3-5 8-6" stroke="#159B6B" stroke-dasharray="3.5 3"/><circle cx="4" cy="19" r="2.4" fill="#C9A227" stroke="none"/><path d="M20 3.5c-2.2 0-3.8 1.6-3.8 3.6 0 2.7 3.8 6.4 3.8 6.4s3.8-3.7 3.8-6.4c0-2-1.6-3.6-3.8-3.6Z" fill="#C9A227" stroke="none"/><circle cx="20" cy="7" r="1.5" fill="#FBF6EA" stroke="none"/></svg>','Trip Planner'],['dots','<svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6" fill="#159B6B"/><circle cx="12" cy="6" r="2.6" fill="#C9A227"/><circle cx="18" cy="6" r="2.6" fill="#B7DFC0"/><circle cx="6" cy="12" r="2.6" fill="#F3DC96"/><circle cx="12" cy="12" r="2.6" fill="#159B6B"/><circle cx="18" cy="12" r="2.6" fill="#E8C96A"/><circle cx="6" cy="18" r="2.6" fill="#B9D8CE"/><circle cx="12" cy="18" r="2.6" fill="#F6CDB4"/><circle cx="18" cy="18" r="2.6" fill="#0F3D2E"/></svg>','Year in dots'],['settings','<svg viewBox="0 0 24 24" fill="none" stroke="#0F3D2E" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="3.4" fill="#F3DC96"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>','Settings']];
 var toastTimer=null;
 function toast(msg){var t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove('show')},2600)}
 function addPoints(n){state.points=Math.max(0,state.points+n);persist()}
@@ -1345,6 +1424,68 @@ function renderDiary(){
   '<section class="card"><h3>Sticky notes</h3><form data-form="sticky" class="row"><input class="field grow" name="text" placeholder="Pin a reminder…" required><button class="btn btn-green" type="submit">Pin</button></form><div class="stickies" style="margin-top:1rem">'+
   (stickies.length?stickies.map(function(n,i){return '<div class="sticky"><button data-sticky-del="'+i+'" aria-label="Delete note">×</button>'+esc(n.text)+'</div>'}).join(''):'<p class="muted">No sticky notes yet.</p>')+'</div></section></div>';
 }
+
+function tripActive(){return state.trips.find(function(t){return t.id===state.tripActive})||state.trips[0]||null}
+function tripSuggestDays(dist,mode){if(!dist)return mode==='flight'?3:4;var perDay=mode==='car'?420:mode==='bike'?300:mode==='train'?700:mode==='bus'?500:900;return Math.max(2,Math.min(21,Math.ceil(dist/perDay)+2))}
+function tripCosts(t){
+  var dist=Number(t.distance)||0,nights=Math.max(0,(Number(t.days)||1)-1),days=Number(t.days)||1,people=Math.max(1,Number(t.people)||1);
+  var fuel=(t.mode==='car'||t.mode==='bike')&&dist&&Number(t.mileage)>0?dist/Number(t.mileage)*(Number(t.fuelPrice)||0)*2:0;
+  var rows=[['Fuel (return)',fuel],['Toll / parking',Number(t.toll)||0],['Stay ('+nights+' nights)',nights*(Number(t.hotel)||0)],['Food ('+days+' days)',days*(Number(t.food)||0)*people],['Activities',Number(t.activities)||0],['Tickets',Number(t.ticketCost)||0]];
+  var sub=rows.reduce(function(a,r){return a+r[1]},0);rows.push(['Buffer 10%',sub*.1]);
+  var total=sub*1.1;return{rows:rows,total:total,perPerson:total/people};
+}
+function tripMaps(t,q){return 'https://www.google.com/maps/search/'+encodeURIComponent(q+' near '+t.to)}
+function renderTrip(){
+  var t=tripActive();
+  var hero='<section class="trip-hero"><p class="eyebrow" style="color:#F3DC96">Trip Planner</p><h1>'+(t?esc(t.from)+' → '+esc(t.to):'Kahan chalein?')+'</h1>'+
+  '<svg class="trip-route-art" viewBox="0 0 640 110" aria-hidden="true"><path class="dash" d="M30 84 C180 20 330 96 470 44 L600 30" fill="none" stroke="#F3DC96" stroke-width="4" stroke-linecap="round"/><circle cx="30" cy="84" r="10" fill="#C9A227"/><path d="M600 8c-13 0-22 9-22 21 0 16 22 37 22 37s22-21 22-37c0-12-9-21-22-21Z" fill="#C9A227"/><circle cx="600" cy="29" r="8" fill="#0F3D2E"/><g class="trip-car"><rect x="52" y="52" width="58" height="20" rx="9" fill="#F3DC96"/><path d="M64 53 Q74 38 90 38 L100 38 Q110 40 112 53Z" fill="#159B6B"/><circle cx="68" cy="74" r="8" fill="#0B2E22"/><circle cx="98" cy="74" r="8" fill="#0B2E22"/></g></svg>'+
+  '<p style="margin:0;font-weight:700">'+(t?esc(t.days)+' days · '+esc(t.mode)+' · '+esc(t.people)+' traveller(s)'+(t.date?' · '+esc(t.date):''):'From, to aur din batao — route, paisa, itinerary, packing, sab Sprout sambhalega.')+'</p></section>';
+  var form='<section class="glass" style="margin-top:1rem"><h2>'+(t?'Trip details':'Apni trip banao')+'</h2><form data-form="trip" class="trip-form">'+
+  '<label>From<input class="field" name="from" required value="'+esc(t?t.from:'')+'" placeholder="Delhi"></label>'+
+  '<label>To<input class="field" name="to" required value="'+esc(t?t.to:'')+'" placeholder="Jaipur"></label>'+
+  '<label>Start date<input class="field" type="date" name="date" value="'+esc(t?t.date:'')+'"></label>'+
+  '<label>Days<input class="field" type="number" min="1" max="60" name="days" value="'+esc(t?t.days:3)+'"></label>'+
+  '<label>Mode<select class="field" name="mode">'+['car','train','bus','flight','bike'].map(function(m){return '<option value="'+m+'"'+(t&&t.mode===m?' selected':'')+'>'+m[0].toUpperCase()+m.slice(1)+'</option>'}).join('')+'</select></label>'+
+  '<label>Travellers<input class="field" type="number" min="1" max="50" name="people" value="'+esc(t?t.people:2)+'"></label>'+
+  '<label>Distance one-way (km)<input class="field" type="number" min="0" name="distance" value="'+esc(t?t.distance:'')+'" placeholder="280"></label>'+
+  '<label>Budget (₹)<input class="field" type="number" min="0" name="budget" value="'+esc(t?t.budget:'')+'" placeholder="15000"></label>'+
+  '<div style="display:flex;gap:.6rem;align-items:end;flex-wrap:wrap"><button class="btn btn-gold" type="submit">'+(t?'Update trip':'Plan my trip')+'</button><button class="btn" type="button" data-trip-suggest>Sprout, days suggest karo</button>'+(t?'<button class="btn" type="button" data-trip-new>New trip</button>':'')+'</div></form>'+
+  (state.trips.length>1?'<p class="small muted">Saved trips: '+state.trips.map(function(x){return '<button type="button" class="chip" data-trip-open="'+x.id+'">'+esc(x.from)+' → '+esc(x.to)+'</button>'}).join(' ')+'</p>':'')+'</section>';
+  if(!t)return hero+form+'<section class="glass" style="margin-top:1rem"><h2>Bol ke bhi plan hoga</h2><p class="muted">Ask Sprout se bolo: “Delhi se Jaipur 3 din car se trip plan karo” — trip yahin ban jayegi.</p></section>';
+  var c=tripCosts(t),budget=Number(t.budget)||0;
+  var cost='<section class="glass"><h2>Paisa — saaf hisaab</h2><p class="big">'+inr(c.total)+' <span style="font-size:1.05rem">estimate · '+inr(c.perPerson)+' per person</span></p>'+
+  (budget?'<p class="muted">'+(c.total<=budget?'✅ Budget ke andar hai — '+inr(budget-c.total)+' bachega.':'⚠️ Budget se '+inr(c.total-budget)+' zyada hai. Hotel ya din ghata kar dekho.')+'</p>':'')+
+  c.rows.map(function(r){var pct=c.total?Math.round(r[1]/c.total*100):0;return '<p style="margin:.55rem 0 .25rem;font-weight:800">'+esc(r[0])+' · '+inr(r[1])+' <span class="muted">('+pct+'%)</span></p><div class="trip-bar"><i style="width:'+pct+'%"></i></div>'}).join('')+
+  '<form data-form="trip-cost" class="trip-form" style="margin-top:1rem">'+
+  '<label>Mileage (km/l)<input class="field" type="number" step="0.1" min="0" name="mileage" value="'+esc(t.mileage||15)+'"></label>'+
+  '<label>Fuel price (₹/l)<input class="field" type="number" step="0.1" min="0" name="fuelPrice" value="'+esc(t.fuelPrice||100)+'"></label>'+
+  '<label>Toll/parking (₹)<input class="field" type="number" min="0" name="toll" value="'+esc(t.toll||0)+'"></label>'+
+  '<label>Hotel/night (₹)<input class="field" type="number" min="0" name="hotel" value="'+esc(t.hotel||2000)+'"></label>'+
+  '<label>Food/day/person (₹)<input class="field" type="number" min="0" name="food" value="'+esc(t.food||800)+'"></label>'+
+  '<label>Activities (₹)<input class="field" type="number" min="0" name="activities" value="'+esc(t.activities||0)+'"></label>'+
+  '<label>Tickets (₹)<input class="field" type="number" min="0" name="ticketCost" value="'+esc(t.ticketCost||0)+'"></label>'+
+  '<div style="display:flex;align-items:end"><button class="btn btn-gold" type="submit">Recalculate</button></div></form><p class="small muted">Estimate hai — fuel price tumhara, hotel/activity tumhare. Asli price booking par check karo.</p></section>';
+  var dir='https://www.google.com/maps/dir/'+encodeURIComponent(t.from)+'/'+encodeURIComponent(t.to);
+  var route='<section class="glass"><h2>Route & stoppages</h2><iframe class="trip-map" title="Route map" loading="lazy" src="https://maps.google.com/maps?saddr='+encodeURIComponent(t.from)+'&daddr='+encodeURIComponent(t.to)+'&output=embed"></iframe>'+
+  '<div class="trip-links" style="margin-top:.8rem"><a class="btn btn-gold" target="_blank" rel="noopener" href="'+dir+'">🧭 Directions</a>'+
+  '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'dhaba cafe')+'">☕ Chai / dhaba stops</a>'+
+  '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'EV charging station')+'">🔌 EV chargers</a>'+
+  '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'petrol pump')+'">⛽ Petrol pumps</a>'+
+  '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'hotels')+'">🏨 Hotels & reviews</a>'+
+  '<a class="btn" target="_blank" rel="noopener" href="'+tripMaps(t,'hospital')+'">🏥 Hospitals</a>'+
+  '<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/search?q='+encodeURIComponent(t.to+' weather')+'">🌦️ Weather</a></div>'+
+  '<p class="small muted">Hotel reviews Google Maps par asli logon ke hain — hum fake rating nahi dikhate.</p></section>';
+  var days='';for(var i=0;i<(Number(t.days)||1);i++){var dv=(t.itinerary&&t.itinerary[i])||(i===0?'Subah: nikalna\nDopahar: raaste me chai break\nShaam: '+t.to+' pahunchna, halki walk':i===(Number(t.days)-1)?'Subah: aakhri nazara, checkout\nDopahar: wapsi shuru\nShaam: ghar, diary me yaadein':'Subah: ghumna\nDopahar: khana + aaram\nShaam: sunset / bazaar');
+    days+='<div class="trip-day"><h3>Day '+(i+1)+'</h3><textarea data-trip-day="'+i+'" aria-label="Day '+(i+1)+' plan">'+esc(dv)+'</textarea></div>';}
+  var itin='<section class="glass" style="margin-top:1rem"><h2>Din-ba-din itinerary</h2><div class="trip-grid">'+days+'</div><p class="small muted">Jo likhoge, auto-save. Sprout template hai, kahani tumhari.</p></section>';
+  var pack=t.packing||[];
+  var packing='<section class="glass"><h2>Packing list</h2><div class="trip-pack">'+pack.map(function(x,i){return '<label><input type="checkbox" data-trip-pack="'+i+'"'+(x.done?' checked':'')+'><span style="'+(x.done?'text-decoration:line-through;opacity:.6':'')+'">'+esc(x.text)+'</span></label>'}).join('')+'</div>'+
+  '<form data-form="trip-pack" class="row" style="margin-top:.8rem"><input class="field grow" name="text" placeholder="Packing me jodo…"><button class="btn btn-gold" type="submit">Add</button></form></section>';
+  var ticket='<section class="glass trip-ticket"><h2>Ticket = reminder</h2>'+(t.ticket?'<p><strong>'+esc(t.ticket.name)+'</strong>'+(t.ticket.when?' · '+esc(t.ticket.when):'')+(t.ticket.pnr?' · PNR '+esc(t.ticket.pnr):'')+'</p>'+(t.ticket.img?'<img src="'+t.ticket.img+'" alt="Uploaded ticket">':'')+'<p><button type="button" class="btn" data-trip-ticket-del>Remove ticket</button></p>':'<p class="muted">Train/flight ticket ki photo lagao — Calendar + Reminder me khud entry ban jayegi.</p>')+
+  '<form data-form="trip-ticket" class="trip-form"><label>Ticket photo<input class="field" type="file" accept="image/*,.pdf" data-trip-ticket-file></label><label>Date & time<input class="field" type="datetime-local" name="when"></label><label>PNR / booking id<input class="field" name="pnr" placeholder="Optional"></label><div style="display:flex;align-items:end"><button class="btn btn-gold" type="submit">Save ticket reminder</button></div></form></section>';
+  return hero+form+'<div class="trip-grid">'+cost+route+'</div>'+itin+'<div class="trip-grid">'+packing+ticket+'</div>';
+}
+function tripDefaultPacking(mode){var base=['Charger + power bank','Paani ki bottle','Dawai / first aid','ID proof','Cash + card','Comfortable shoes','Toiletries','Ek extra kapde set'];if(mode==='car'||mode==='bike')base.push('Gaadi ke papers','Tyre pressure check','Snacks raaste ke liye');if(mode==='train')base.push('Ticket / PNR screenshot','Chadar / jacket','Khana-paani');if(mode==='flight')base.push('Boarding pass','Liquids 100ml se kam','Baggage weight check');return base.map(function(x){return{text:x,done:false}})}
 function renderDots(){
   var diary=load(DIARY_KEY,{}),m=moneyState(),now=new Date(),doneCount=0,cells='';
   for(var i=0;i<365;i++){
@@ -1462,7 +1603,7 @@ function addVisionCard(type,extra){
   Object.assign(v,extra||{});state.vision.push(v);persist();render();
 }
 
-var RENDER={today:renderToday,health:renderHealth,calendar:renderCalendar,goals:renderGoals,money:renderFinances,vision:renderVision,diary:renderDiary,dots:renderDots,settings:renderSettings};
+var RENDER={today:renderToday,health:renderHealth,calendar:renderCalendar,goals:renderGoals,money:renderFinances,vision:renderVision,diary:renderDiary,trip:renderTrip,dots:renderDots,settings:renderSettings};
 function renderMenus(){
   if(!renderMenus.built){
     var html=MENUS.map(function(m){return '<button type="button" data-goto="'+m[0]+'" aria-current="false"><span class="mic" aria-hidden="true">'+m[1]+'</span>'+m[2]+'</button>'}).join('');
@@ -1701,7 +1842,7 @@ function spTimerParse(low,text){
     }
   }
   if(mins==null&&/\b(timer|pomodoro|focus timer)\b/.test(low))mins=25;
-  if(mins!=null&&mins>0)return{action:'timer',minutes:Math.min(600,Math.round(mins*100)/100),fullscreen:/\b(full ?screen|poori screen|puri screen)\b/.test(low)};
+  if(mins!=null&&mins>0)return{action:'timer',minutes:Math.min(600,Math.round(mins*100)/100),fullscreen:/\b(full ?screen|poori screen|puri screen)\b/.test(low),theme:/\b(cycle|saikil)\b/.test(low)?'cycle':/\b(tyre|tire|wheel|pahiya)\b/.test(low)?'tyre':/\b(clock|ghadi)\b/.test(low)?'clock':''};
   return null;
 }
 /* Pure parser: returns an action object. No DOM, no state mutation. */
@@ -1763,8 +1904,19 @@ function sproutParse(raw,ctx){
   if(has(/\b(aaj ka din batao|aaj ka summary|summary|aaj kya hai|mera din kaisa|din batao|aaj ka haal|status batao|progress batao|kitna hua aaj)\b/))return{action:'summary'};
   if(has(/\b(plan my day|din plan karo|aaj ka plan banao|plan banao|din ki planning|planning karo|kya karna chahiye aaj|aaj kya karu|aaj kya karoon)\b/))return{action:'plan'};
   if(has(/\b(thank you|thanks|shukriya|dhanyavaad)\b/)&&!named&&(has(/\b(sprout|tumhe|tumko|aapko|you)\b/)||text.split(/\s+/).length<=2))return{action:'thanks'};
+
+  /* trip planning by voice */
+  var tripM=low.match(/\b(?:trip|yatra|ghumne)\b[^.]*?\b([a-z][a-z ]*?)\s+(?:se|from)\s+([a-z][a-z ]*?)(?:\s+(\d+)\s*(?:din|days?))?(?:\s+(car|train|bus|flight|bike)(?:\s+se)?)?\s*(?:trip\s*)?(?:plan|banao|karna|jana)?\b/);
+  if(!tripM)tripM=low.match(/\b([a-z][a-z ]*?)\s+se\s+([a-z][a-z ]*?)\s+(\d+)\s*(?:din|days?)(?:\s+(car|train|bus|flight|bike)(?:\s+se)?)?\s*(?:trip|yatra|ghumne|plan)/);
+  if(tripM&&/\b(trip|yatra|ghumne)\b/.test(low)){
+    var cap=function(x){return spCap(spClean(x).replace(/\b(plan|banao|karo|karna|trip|yatra|ghumne)\b/g,' '))};
+    return{action:'trip',from:cap(tripM[1]),to:cap(tripM[2]),days:tripM[3]?Number(tripM[3]):3,mode:tripM[4]||'car'};
+  }
+  if(/\bpacking\b/.test(low)&&/\b(jodo|add|daal|likh)\b/.test(low)){
+    return{action:'tripPack',text:spCap(spClean(text.replace(/packing( list)?( mein| me)?/i,' ').replace(/\b(jodo|add karo|daal do|likh do)\b/i,' ')))};
+  }
   /* navigate + theme */
-  var navMap=[['today',/\b(today|aaj wala page|home|daily planner)\b/],['health',/\b(health|sehat|swasthya)\b/],['money',/\b(finances?|paisa wala|money|budget page)\b/],['vision',/\b(vision board|vision)\b/],['goals',/\b(goals?|lakshya)\b/],['calendar',/\b(calendar|calender)\b/],['diary',/\b(diary)\b/],['dots',/\b(year in dots|dots|saal ke dots)\b/],['settings',/\b(settings?|setting)\b/]];
+  var navMap=[['today',/\b(today|aaj wala page|home|daily planner)\b/],['health',/\b(health|sehat|swasthya)\b/],['money',/\b(finances?|paisa wala|money|budget page)\b/],['vision',/\b(vision board|vision)\b/],['goals',/\b(goals?|lakshya)\b/],['calendar',/\b(calendar|calender)\b/],['diary',/\b(diary)\b/],['trip',/\b(trip planner|trip plan|yatra|ghumne ka plan)\b/],['dots',/\b(year in dots|dots|saal ke dots)\b/],['settings',/\b(settings?|setting)\b/]];
   if(has(/\b(kholo|dikhao|open|show|go to|jao|le chalo|page)\b/)){
     for(var ni=0;ni<navMap.length;ni++){if(navMap[ni][1].test(low))return{action:'navigate',page:navMap[ni][0]}}
   }
@@ -1975,6 +2127,8 @@ function sproutExecute(a){
     case 'summary':return{reply:sproutSummary()};
     case 'plan':return{reply:sproutPlan()};
     case 'navigate':goto(a.page);return{reply:'Khul gaya 🌱'};
+    case 'trip':{var nt={id:uid(),from:a.from,to:a.to,days:a.days||3,mode:a.mode||'car',people:2,distance:0,budget:0,date:'',mileage:15,fuelPrice:100,toll:0,hotel:2000,food:800,activities:0,ticketCost:0,itinerary:[],packing:tripDefaultPacking(a.mode||'car'),ticket:null};state.trips.unshift(nt);state.tripActive=nt.id;persist();goto('trip');return{reply:'🧳 Trip ban gayi — '+a.from+' → '+a.to+', '+nt.days+' din, '+nt.mode+'. Route, paisa aur packing Trip Planner me taiyaar hai.',undoable:true};}
+    case 'tripPack':{var at=tripActive();if(!at)return{reply:'Pehle trip banao 🌱 Bolo: "Delhi se Jaipur 3 din car se trip plan karo".'};at.packing=at.packing||[];at.packing.push({text:a.text,done:false});persist();if(page==='trip')render();return{reply:'🎒 Packing me jod diya: '+a.text,undoable:true};}
     case 'theme':document.documentElement.dataset.theme=a.theme;save(THEME_KEY,a.theme);render();return{reply:'Theme '+a.theme+' kar diya 🌱',undoable:true};
     case 'daily':sproutDailyAdd(a.target,a.text);persist();render();
       return{reply:'✓ "'+SPROUT_LABELS[a.target]+'" me likh diya: '+a.text,undoable:true,target:a.target};
@@ -2037,7 +2191,7 @@ function sproutExecute(a){
         return{reply:'🌈 Khushi baantne se badhti hai — mood "great" laga diya aur "I\'m grateful for" me likh diya: '+a.text,undoable:true}}
       var dj=load(DIARY_KEY,{});dj[tk]=(dj[tk]?dj[tk]+' ':'')+a.text;save(DIARY_KEY,dj);persist();render();
       return{reply:(a.feel==='low'?'🤍 Sun liya. Mood meter me "low" laga diya aur ye baat diary me sambhal ke likh di. Ek gehri saans lo — main yahin hoon.':'🌿 Mood "good" laga diya aur diary me likh diya: '+a.text),undoable:true};
-    case 'timer':sproutStartTimer(a.minutes,a.fullscreen);
+    case 'timer':sproutStartTimer(a.minutes,a.fullscreen,a.theme);
       return{reply:'⏳ Focus timer lag gaya — '+sproutTimerLabel(a.minutes)+'. Bas isi par dhyaan do, main samay sambhalta hoon.'};
     case 'timerCancel':if(sproutTimerStop())return{reply:'⏳ Timer band kar diya.'};return{reply:'Koi timer chal nahi raha 🌱 Bolo: "5 minute ka timer lagao".'};
     case 'timerPause':if(sproutTimerPause())return{reply:'⏸️ Timer rok diya. "Resume karo" bolne par phir chalega.'};return{reply:'Koi timer chal nahi raha 🌱'};
@@ -2182,15 +2336,24 @@ function sproutTimerLabel(mins){
   return (Math.round(mins*10)/10)+' minute';
 }
 function spFmtTime(sec){sec=Math.max(0,Math.ceil(sec));var m=Math.floor(sec/60),s=sec%60;return (m<10?'0':'')+m+':'+(s<10?'0':'')+s}
+
+function sproutTimerThemePref(){try{return localStorage.getItem('sproutPlanner.timerTheme')||'auto'}catch(e){return 'auto'}}
+function sproutTimerThemeResolved(mins){var p=sproutTimerThemePref();if(p!=='auto')return p;return mins<=10?'cycle':mins<=30?'clock':'tyre'}
+function sproutTimerArt(theme){
+  if(theme==='cycle')return '<svg viewBox="0 0 100 100" aria-hidden="true"><g class="sp-theme-spin" data-theme-spin><circle cx="30" cy="68" r="17" fill="none" stroke="#0F3D2E" stroke-width="4"/><circle cx="72" cy="68" r="17" fill="none" stroke="#0F3D2E" stroke-width="4"/><path d="M30 68 47 42h18l7 26M47 42l8 26M65 42l-4-9h8" fill="none" stroke="#159B6B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 36h13" stroke="#C9A227" stroke-width="5" stroke-linecap="round"/></g></svg>';
+  if(theme==='tyre')return '<svg viewBox="0 0 100 100" aria-hidden="true"><g class="sp-theme-spin" data-theme-spin><circle cx="50" cy="50" r="42" fill="#10231C"/><circle cx="50" cy="50" r="27" fill="none" stroke="#C9A227" stroke-width="5"/><circle cx="50" cy="50" r="9" fill="#F3DC96"/>'+[0,60,120,180,240,300].map(function(a){return '<path d="M50 50 L'+(50+24*Math.cos(a*Math.PI/180))+' '+(50+24*Math.sin(a*Math.PI/180))+'" stroke="#FBF6EA" stroke-width="5" stroke-linecap="round"/>'}).join('')+'</g></svg>';
+  return '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="52" r="40" fill="rgba(251,246,234,.75)" stroke="#0F3D2E" stroke-width="4"/><path d="M38 8h24M50 8v8" stroke="#C9A227" stroke-width="6" stroke-linecap="round"/>'+[0,30,60,90,120,150,180,210,240,270,300,330].map(function(a){var r1=32,r2=37;return '<path d="M'+(50+r1*Math.sin(a*Math.PI/180))+' '+(52-r1*Math.cos(a*Math.PI/180))+' L'+(50+r2*Math.sin(a*Math.PI/180))+' '+(52-r2*Math.cos(a*Math.PI/180))+'" stroke="#0F3D2E" stroke-width="3" stroke-linecap="round"/>'}).join('')+'<g class="sp-theme-spin" data-theme-spin style="transform-origin:50px 52px"><path d="M50 52 L50 24" stroke="#159B6B" stroke-width="5" stroke-linecap="round"/><path d="M50 52 L68 62" stroke="#C9A227" stroke-width="4" stroke-linecap="round"/></g><circle cx="50" cy="52" r="5" fill="#0F3D2E"/></svg>';
+}
 function sproutTimerHTML(id){
   return '<div class="sp-timer-label">Focus timer</div>'+
   '<div class="sp-timer-ring"><svg width="100%" height="100%" viewBox="0 0 160 160"><defs><linearGradient id="spTimerGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#159B6B"/><stop offset="1" stop-color="#C9A227"/></linearGradient></defs>'+
   '<circle class="track" cx="80" cy="80" r="70"/><circle class="prog" data-timer-prog cx="80" cy="80" r="70" stroke-dasharray="439.8" stroke-dashoffset="0"/></svg>'+
-  '<div class="sp-timer-time" data-timer-time>00:00</div></div>'+
-  '<label class="sp-timer-sound">End sound <select data-timer-sound aria-label="Timer end sound">'+
+   '<div class="sp-timer-theme-art" data-timer-art></div><div class="sp-timer-time" data-timer-time>00:00</div></div>'+
+  '<div class="sp-timer-controls"><label>Timer theme <select data-timer-theme aria-label="Timer theme"><option value="auto">✨ Auto (Sprout chooses)</option><option value="clock">🕰️ Clock</option><option value="tyre">🛞 Tyre / wheel</option><option value="cycle">🚲 Cycle</option></select></label>'+
+  '<label>End sound <select data-timer-sound aria-label="Timer end sound">'+
   '<option value="rotate">🔀 Rotating surprise</option><option value="bell">🚲 Cycle bell ting-ting</option>'+
   '<option value="car">🚗 Car horn</option><option value="truck">🚚 Truck horn</option>'+
-  '<option value="chime">🔔 Gentle chime</option><option value="voice">🗣️ Voice reminder</option></select></label>'+
+  '<option value="chime">🔔 Gentle chime</option><option value="voice">🗣️ Voice reminder</option></select></label></div>'+
   '<div class="sp-timer-btns"><button type="button" class="primary" data-timer-pause>Pause</button>'+
   '<button type="button" data-timer-full>Fullscreen</button>'+
   '<button type="button" data-timer-cancel>Cancel</button></div>';
@@ -2202,6 +2365,7 @@ function sproutTimerDraw(){
   var frac=sproutTimer.total?left/sproutTimer.total:0;
   document.querySelectorAll('[data-timer-time]').forEach(function(el){el.textContent=spFmtTime(left)});
   document.querySelectorAll('[data-timer-prog]').forEach(function(el){el.style.strokeDashoffset=String(439.8*(1-frac))});
+  document.querySelectorAll('[data-theme-spin]').forEach(function(el){el.style.transform='rotate('+Math.round((1-frac)*360)+'deg)'});
   document.querySelectorAll('[data-timer-pause]').forEach(function(b){b.textContent=sproutTimer.paused?'Resume':'Pause'});
   var fab=document.getElementById('sproutFab');
   if(fab){var lab=fab.querySelector('span');if(lab)lab.textContent='Ask Sprout · '+spFmtTime(left)}
@@ -2283,12 +2447,17 @@ function sproutTimerDone(){
   toast('⏳ Focus timer complete — well done!');
   sproutSay('⏳ Focus complete! Samay ho gaya. Ek gehri saans lo, paani piyo — phir bolo, aage kya likhu?');
 }
-function sproutStartTimer(minutes,fullscreen){
+function sproutStartTimer(minutes,fullscreen,theme){
+  if(theme){try{localStorage.setItem('sproutPlanner.timerTheme',theme)}catch(e){}}
+  var resolvedTheme=sproutTimerThemeResolved(minutes);
   sproutBuildUI();
   var panel=document.getElementById('sproutPanel');if(panel)panel.hidden=false;
   var box=document.getElementById('spTimerBox');if(box)box.classList.add('on');
   if(sproutTimer&&sproutTimer.iv)clearInterval(sproutTimer.iv);
-  sproutTimer={total:minutes*60,endsAt:Date.now()+minutes*60*1000,left:minutes*60,paused:false,iv:null};
+  sproutTimer={total:minutes*60,endsAt:Date.now()+minutes*60*1000,left:minutes*60,paused:false,iv:null,theme:resolvedTheme};
+  document.querySelectorAll('[data-timer-art]').forEach(function(el){el.innerHTML=sproutTimerArt(resolvedTheme)});
+  document.querySelectorAll('[data-timer-theme]').forEach(function(sel){sel.value=sproutTimerThemePref()});
+  document.querySelectorAll('[data-timer-sound]').forEach(function(sel){sel.value=sproutTimerSoundPref()});
   sproutTimer.iv=setInterval(function(){
     if(!sproutTimer||sproutTimer.paused)return;
     sproutTimerDraw();
@@ -2321,6 +2490,12 @@ function sproutTimerFullscreen(on){
   sproutTimerDraw();
 }
 document.addEventListener('change',function(e){
+  var th=e.target.closest&&e.target.closest('[data-timer-theme]');
+  if(th){try{localStorage.setItem('sproutPlanner.timerTheme',th.value)}catch(err){}
+    document.querySelectorAll('[data-timer-theme]').forEach(function(x){x.value=th.value});
+    if(sproutTimer){sproutTimer.theme=sproutTimerThemeResolved(sproutTimer.total/60);
+      document.querySelectorAll('[data-timer-art]').forEach(function(el){el.innerHTML=sproutTimerArt(sproutTimer.theme)});sproutTimerDraw();}
+    toast('🎨 Timer theme: '+th.options[th.selectedIndex].textContent);return}
   var sel=e.target.closest&&e.target.closest('[data-timer-sound]');if(!sel)return;
   try{localStorage.setItem('sproutPlanner.timerSound',sel.value)}catch(err){}
   document.querySelectorAll('[data-timer-sound]').forEach(function(s){s.value=sel.value});

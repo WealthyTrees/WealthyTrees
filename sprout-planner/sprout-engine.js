@@ -123,7 +123,7 @@ function spTimerParse(low,text){
     }
   }
   if(mins==null&&/\b(timer|pomodoro|focus timer)\b/.test(low))mins=25;
-  if(mins!=null&&mins>0)return{action:'timer',minutes:Math.min(600,Math.round(mins*100)/100),fullscreen:/\b(full ?screen|poori screen|puri screen)\b/.test(low)};
+  if(mins!=null&&mins>0)return{action:'timer',minutes:Math.min(600,Math.round(mins*100)/100),fullscreen:/\b(full ?screen|poori screen|puri screen)\b/.test(low),theme:/\b(cycle|saikil)\b/.test(low)?'cycle':/\b(tyre|tire|wheel|pahiya)\b/.test(low)?'tyre':/\b(clock|ghadi)\b/.test(low)?'clock':''};
   return null;
 }
 /* Pure parser: returns an action object. No DOM, no state mutation. */
@@ -185,8 +185,18 @@ function sproutParse(raw,ctx){
   if(has(/\b(aaj ka din batao|aaj ka summary|summary|aaj kya hai|mera din kaisa|din batao|aaj ka haal|status batao|progress batao|kitna hua aaj)\b/))return{action:'summary'};
   if(has(/\b(plan my day|din plan karo|aaj ka plan banao|plan banao|din ki planning|planning karo|kya karna chahiye aaj|aaj kya karu|aaj kya karoon)\b/))return{action:'plan'};
   if(has(/\b(thank you|thanks|shukriya|dhanyavaad)\b/)&&!named&&(has(/\b(sprout|tumhe|tumko|aapko|you)\b/)||text.split(/\s+/).length<=2))return{action:'thanks'};
+
+  var tripM=low.match(/\b(?:trip|yatra|ghumne)\b[^.]*?\b([a-z][a-z ]*?)\s+(?:se|from)\s+([a-z][a-z ]*?)(?:\s+(\d+)\s*(?:din|days?))?(?:\s+(car|train|bus|flight|bike)(?:\s+se)?)?\s*(?:trip\s*)?(?:plan|banao|karna|jana)?\b/);
+  if(!tripM)tripM=low.match(/\b([a-z][a-z ]*?)\s+se\s+([a-z][a-z ]*?)\s+(\d+)\s*(?:din|days?)(?:\s+(car|train|bus|flight|bike)(?:\s+se)?)?\s*(?:trip|yatra|ghumne|plan)/);
+  if(tripM&&/\b(trip|yatra|ghumne)\b/.test(low)){
+    var cap=function(x){return spCap(spClean(x).replace(/\b(plan|banao|karo|karna|trip|yatra|ghumne)\b/g,' '))};
+    return{action:'trip',from:cap(tripM[1]),to:cap(tripM[2]),days:tripM[3]?Number(tripM[3]):3,mode:tripM[4]||'car'};
+  }
+  if(/\bpacking\b/.test(low)&&/\b(jodo|add|daal|likh)\b/.test(low)){
+    return{action:'tripPack',text:spCap(spClean(text.replace(/packing( list)?( mein| me)?/i,' ').replace(/\b(jodo|add karo|daal do|likh do)\b/i,' ')))};
+  }
   /* navigate + theme */
-  var navMap=[['today',/\b(today|aaj wala page|home|daily planner)\b/],['health',/\b(health|sehat|swasthya)\b/],['money',/\b(finances?|paisa wala|money|budget page)\b/],['vision',/\b(vision board|vision)\b/],['goals',/\b(goals?|lakshya)\b/],['calendar',/\b(calendar|calender)\b/],['diary',/\b(diary)\b/],['dots',/\b(year in dots|dots|saal ke dots)\b/],['settings',/\b(settings?|setting)\b/]];
+  var navMap=[['today',/\b(today|aaj wala page|home|daily planner)\b/],['health',/\b(health|sehat|swasthya)\b/],['money',/\b(finances?|paisa wala|money|budget page)\b/],['vision',/\b(vision board|vision)\b/],['goals',/\b(goals?|lakshya)\b/],['calendar',/\b(calendar|calender)\b/],['diary',/\b(diary)\b/],['trip',/\b(trip planner|trip plan|yatra|ghumne ka plan)\b/],['dots',/\b(year in dots|dots|saal ke dots)\b/],['settings',/\b(settings?|setting)\b/]];
   if(has(/\b(kholo|dikhao|open|show|go to|jao|le chalo|page)\b/)){
     for(var ni=0;ni<navMap.length;ni++){if(navMap[ni][1].test(low))return{action:'navigate',page:navMap[ni][0]}}
   }

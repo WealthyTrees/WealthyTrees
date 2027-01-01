@@ -229,16 +229,23 @@ const T=[
  ['Timer pause karo','timerPause','',''],
  ['Timer resume karo','timerResume','',''],
  ['Vision board me naya word likho focus','visionNote','word','Focus'],
+ ['Delhi se Jaipur 3 din car se trip plan karo','trip','car',''],
+ ['Trip plan karo Mumbai se Goa 5 din train se','trip','train',''],
+ ['Packing me charger jodo','tripPack','','Charger'],
+ ['Trip planner kholo','navigate','trip',''],
+ ['5 minute ka cycle timer lagao','timer','cycle',''],
+ ['20 minute ka tyre timer lagao','timer','tyre',''],
+ ['15 minute ka clock timer lagao','timer','clock',''],
 ];
 let pass=0,fail=[];
 for(const [phrase,expAction,expField,expText] of T){
   const r=sproutParse(phrase,ctx);
   let ok=r.action===expAction;
   if(ok&&expField!==''&&expField!=null){
-    const vals=[r.target,r.page,r.theme,r.feel,r.type,r.category,r.title,r.reason,r.glasses,r.hours,r.steps,r.goal,r.amount,r.percent,r.offset,r.kind,r.minutes,r.items?r.items.length:null];
+    const vals=[r.target,r.page,r.theme,r.feel,r.type,r.category,r.title,r.reason,r.glasses,r.hours,r.steps,r.goal,r.amount,r.percent,r.offset,r.kind,r.minutes,r.mode,r.theme,r.items?r.items.length:null];
     ok=vals.some(v=>String(v)===String(expField));
   }
-  if(ok&&expText){ok=String(r.text||r.label||r.category||'').toLowerCase().includes(expText.toLowerCase())}
+  if(ok&&expText){ok=String(r.text||r.label||r.category||r.from||'').toLowerCase().includes(expText.toLowerCase())}
   if(ok)pass++;else fail.push([phrase,expAction,expField,JSON.stringify(r)]);
 }
 console.log(`PASS ${pass}/${T.length}`);
