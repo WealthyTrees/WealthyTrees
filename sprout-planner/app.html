@@ -1247,6 +1247,40 @@ box-shadow:3px 2px 0 #e9dfc6,5px 4px 0 #bfb293,7px 6px 0 #08251b,10px 18px 28px 
 html.offscreen-anim .scene *,html.offscreen-anim .fireflies i{animation-play-state:paused!important}
 img{decoding:async}
 </style>
+
+<style>
+/* ===== v45 diary-open motion ===== */
+.desk-book{border:0;cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent;transition:transform .35s cubic-bezier(.34,1.4,.4,1),box-shadow .35s}
+.desk-book:hover,.desk-book:focus-visible{transform:translateX(-72%) translateY(-8px) perspective(900px) rotateX(4deg) rotate(-1deg) scale(1.04);outline:none}
+.desk-book-hint{font-size:10px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#F3DC96;opacity:.9}
+.diaryopen{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:14px;background:rgba(6,20,15,0);backdrop-filter:blur(0);-webkit-backdrop-filter:blur(0);transition:background .5s,backdrop-filter .5s;perspective:1800px}
+.diaryopen.on{background:rgba(6,20,15,.62);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+.diaryopen-book{position:relative;width:min(880px,96vw);height:min(600px,88dvh);transform:translateY(38dvh) scale(.32) rotate(-3deg);opacity:.4;transition:transform .75s cubic-bezier(.22,1.25,.36,1),opacity .45s;transform-style:preserve-3d}
+.diaryopen.on .diaryopen-book{transform:translateY(0) scale(1) rotate(0);opacity:1}
+.diaryopen-spread{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;background:#0F3D2E;border-radius:16px 26px 26px 16px;padding:12px;box-shadow:0 50px 90px -25px rgba(0,0,0,.7),inset 0 0 0 2px rgba(201,162,39,.55)}
+.diaryopen-spread:before{content:"";position:absolute;left:50%;top:8px;bottom:8px;width:30px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(15,61,46,.30),rgba(0,0,0,.35),rgba(15,61,46,.26),transparent);z-index:3;pointer-events:none}
+.diaryopen-page{background:linear-gradient(180deg,#FFFDF6,#FBF6EA 75%,#F6ECD4);color:#14352A;padding:20px 22px;overflow:auto;scrollbar-width:none}
+.diaryopen-page::-webkit-scrollbar{display:none}
+.diaryopen-page.left{border-radius:12px 4px 4px 12px}.diaryopen-page.right{border-radius:4px 12px 12px 4px}
+.diaryopen-page h2{font-family:"Playfair Display",Georgia,serif;color:#0F3D2E;font-size:clamp(1.25rem,3vw,1.8rem);margin:.1rem 0 .2rem}
+.diaryopen-page h3{font-size:.72rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#B08A1E;margin:14px 0 5px}
+.diaryopen-page .dt{font-weight:800;color:#3E5A4E;font-size:.9rem}
+.diaryopen-box{border:1.5px solid rgba(201,162,39,.55);border-radius:12px;padding:8px 12px;background:rgba(255,255,255,.55);min-height:44px}
+.diaryopen-box li{margin:3px 0}.diaryopen-box ul{margin:0;padding-left:18px}
+.diaryopen-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-weight:700;font-size:.92rem}
+.diaryopen-cal b{font-size:.68rem;letter-spacing:.08em;color:#8a6d1a;text-transform:uppercase}
+.diaryopen-cal span{padding:6px 0;border-radius:50%}
+.diaryopen-cal .sun{color:#C0392B}.diaryopen-cal .today{aspect-ratio:1;display:grid;place-items:center;width:38px;margin:0 auto;background:#C9A227;color:#fff;box-shadow:0 0 0 3px rgba(201,162,39,.35)}
+.diaryopen-quote{font-family:Georgia,serif;font-style:italic;color:#3E5A4E;margin-top:16px;line-height:1.5}
+.diaryopen-cover{position:absolute;inset:0;z-index:5;border-radius:16px 26px 26px 16px;transform-origin:left center;transform-style:preserve-3d;transition:transform 1.05s cubic-bezier(.45,.05,.25,1) .55s;background:radial-gradient(120% 90% at 30% 10%,#1d6a4b,#0f3d2e 55%,#08251b);box-shadow:inset 0 0 0 2px rgba(201,162,39,.6),18px 24px 50px rgba(0,0,0,.5);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:34px 20px;text-align:center;backface-visibility:hidden}
+.diaryopen.on .diaryopen-cover{transform:rotateY(-178deg)}
+.diaryopen-cover .g{font-family:"Playfair Display",Georgia,serif;background:linear-gradient(110deg,#a87f18,#f7e29a 40%,#c9a227 55%,#fff0b8 70%,#a87f18);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800;line-height:1.05}
+.diaryopen-cover .b1{font-size:clamp(18px,3vw,26px)}.diaryopen-cover .b2{font-size:clamp(30px,5vw,46px)}.diaryopen-cover .b3{font-size:clamp(64px,11vw,110px)}
+.diaryopen-cover img{width:min(150px,28%)}
+.diaryopen-close{position:absolute;top:-14px;right:-8px;z-index:9;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(15,61,46,.92);color:#F3DC96;font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+@media(max-width:640px){.diaryopen-book{height:min(700px,92dvh)}.diaryopen-spread{grid-template-columns:1fr;grid-template-rows:auto auto;overflow:auto}.diaryopen-page{overflow:visible}.diaryopen-spread:before{display:none}.diaryopen-page.left{border-radius:12px 12px 4px 4px}.diaryopen-page.right{border-radius:4px 4px 12px 12px}.diaryopen-page{padding:16px}}
+@media(prefers-reduced-motion:reduce){.diaryopen,.diaryopen-book,.diaryopen-cover{transition:none}}
+</style>
 </head>
 <body>
 <div class="shell">
@@ -1340,7 +1374,7 @@ function sceneHTML(){
   '<div class="scene-copy"><span class="clockpill"><span data-clock>'+esc(timeStr)+'</span><span aria-hidden="true">·</span><span>'+esc(moodLabel)+(weather&&weather.temp!=null?' · '+Math.round(weather.temp)+'°C':'')+'</span></span>'+
   '<p class="eyebrow">Today</p><h1>'+esc(greet())+(profile.name?', '+esc(profile.name):'')+'</h1>'+
   '<p class="scenedate">'+esc(dateStr)+(state.word?' · Word: <b>'+esc(state.word)+'</b>':'')+'</p></div>'+
-  '<div class="desk-book" aria-hidden="true"><div class="g b1">WealthyTrees</div><img src="assets/logo.svg" alt=""><div class="g b2">My Planner</div><div class="g b3">2027</div></div>'+
+  '<button type="button" class="desk-book" data-desk-diary aria-label="Open my planner diary"><div class="g b1">WealthyTrees</div><img src="assets/logo.svg" alt=""><div class="g b2">My Planner</div><div class="g b3">2027</div><span class="desk-book-hint">Tap to open</span></button>'+
   '<button type="button" class="desk-cup" data-desk-cup aria-label="Switch between chai and coffee"><svg viewBox="0 0 120 130" aria-hidden="true"><path class="st" d="M45 38q-12-14 0-28"/><path class="st" style="animation-delay:1s" d="M60 36q13-15 0-30"/><path class="st" style="animation-delay:2s" d="M74 38q-10-13 1-27"/><ellipse cx="60" cy="116" rx="52" ry="12" fill="rgba(0,0,0,.3)"/><g data-cup-art>'+cupSvg+'</g></svg><span data-cup-name>'+(dp.drink==='coffee'?'Coffee':'Chai')+'</span></button>'+
   '<button type="button" class="desk-gear" data-desk-gear aria-label="Change view and drink">⚙</button>'+choice+'</section>';
 }
@@ -1725,6 +1759,35 @@ function goto(p){page=p;document.body.classList.remove('drawer-open');render(tru
     if(seen&&seen!==curKey){var sp=seen.split('-');var oldM=new Date(Number(sp[0]),Number(sp[1]),1);
       if(oldM<new Date(nowC.getFullYear(),nowC.getMonth(),1)){calCursor=oldM;render(true);setTimeout(function(){calTearTo(new Date(nowC.getFullYear(),nowC.getMonth(),1))},650);return}}
     localStorage.setItem('wt_cal_seen',curKey)}}catch(e){}}}
+
+/* ===== v45 diary-open motion ===== */
+function diaryOpenHTML(){
+ var now=new Date(),d=dailyToday(),feel=state.feelByDay[todayKey()]||'';
+ var feelObj=FEELS.filter(function(f){return f[0]===feel})[0];
+ function box(title,items,empty){var lis=(items||[]).map(function(x){return '<li>'+(x.done?'☑ ':'☐ ')+esc(x.text)+'</li>'}).join('');return '<h3>'+title+'</h3><div class="diaryopen-box">'+(lis?'<ul>'+lis+'</ul>':esc(empty))+'</div>'}
+ var left='<div class="diaryopen-page left"><h2>My Daily Planner</h2><div class="dt">'+esc(now.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'}))+(feelObj?' · Mood '+feelObj[1]+' '+feelObj[2]:'')+'</div>'
+  +box('Schedule list',todosToday(),'Aaj ka schedule yahan likho 🌱')
+  +box('Priority task',d.priority,'Sabse zaroori kaam pehle.')
+  +box('Reminder for the day',d.reminders,'Kuch yaad rakhna hai aaj?')
+  +'<h3>I\'m grateful for</h3><div class="diaryopen-box">'+esc(d.grateful||'Aaj kis cheez ke liye shukriya?')+'</div>'
+  +'<h3>Notes</h3><div class="diaryopen-box">'+esc(d.notes||'Khuli jagah — jo mann kare likho…')+'</div></div>';
+ var y=now.getFullYear(),mo=now.getMonth(),first=new Date(y,mo,1).getDay(),days=new Date(y,mo+1,0).getDate(),cells='<b>Sun</b><b>Mon</b><b>Tue</b><b>Wed</b><b>Thu</b><b>Fri</b><b>Sat</b>';
+ for(var i=0;i<first;i++)cells+='<span></span>';
+ for(var day=1;day<=days;day++){var dow=new Date(y,mo,day).getDay();cells+='<span class="'+(dow===0?'sun ':'')+(day===now.getDate()?'today':'')+'">'+day+'</span>'}
+ var right='<div class="diaryopen-page right"><h2>'+esc(now.toLocaleDateString('en-IN',{month:'long',year:'numeric'}))+'</h2><div class="dt">Calendar</div><div class="diaryopen-cal" style="margin-top:14px">'+cells+'</div><p class="diaryopen-quote">“'+esc(CAL_QUOTES[mo])+'”</p></div>';
+ return '<div class="diaryopen" role="dialog" aria-modal="true" aria-label="My Planner diary"><div class="diaryopen-book"><button type="button" class="diaryopen-close" data-diaryopen-close aria-label="Close diary">✕</button><div class="diaryopen-spread">'+left+right+'</div><div class="diaryopen-cover" aria-hidden="true"><div class="g b1">WealthyTrees</div><img src="assets/logo.svg" alt=""><div class="g b2">My Planner</div><div class="g b3">2027</div></div></div></div>';
+}
+function openDeskDiary(){
+ if(document.querySelector('.diaryopen'))return;
+ var wrap=document.createElement('div');wrap.innerHTML=diaryOpenHTML();var el=wrap.firstChild;document.body.appendChild(el);
+ document.documentElement.style.overflow='hidden';
+ requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.add('on')})});
+ function close(){el.classList.remove('on');document.documentElement.style.overflow='';setTimeout(function(){el.remove()},650);document.removeEventListener('keydown',onKey)}
+ function onKey(e){if(e.key==='Escape')close()}
+ document.addEventListener('keydown',onKey);
+ el.addEventListener('click',function(e){if(e.target===el||e.target.closest('[data-diaryopen-close]'))close()});
+}
+document.addEventListener('click',function(e){if(e.target.closest('[data-desk-diary]'))openDeskDiary()});
 document.addEventListener('click',function(e){if(e.target.closest('[data-drawer-open]'))document.body.classList.add('drawer-open');if(e.target.closest('[data-drawer-close]'))document.body.classList.remove('drawer-open')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.body.classList.remove('drawer-open')});
 document.addEventListener('click',function(e){
