@@ -1171,7 +1171,7 @@ function persist(){save(APP_KEY,state)}
 function daypart(h){return h<5?'night':h<12?'morning':h<17?'afternoon':h<20?'evening':'night'}
 function mood(){if(weather&&weather.kind==='rain')return'rain';if(weather&&weather.kind==='cloudy')return'cloudy';return daypart(new Date().getHours())}
 function greet(){var d=daypart(new Date().getHours());return d==='night'?'Good evening':'Good '+d}
-var MENUS=[['today','<svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="#F3DC96"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19"/></svg>','Today'],['health','<svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.4 3.5 9.6C3.5 6.4 5.9 4 8.8 4c1.4 0 2.6.7 3.2 1.7C12.6 4.7 13.8 4 15.2 4c2.9 0 5.3 2.4 5.3 5.6 0 5.8-8.5 10.9-8.5 10.9Z" fill="#159B6B"/><path d="M5.5 12h4l1.6-3 2.4 5 1.6-2h3.4" fill="none" stroke="#FBF6EA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>','Health'],['money','<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#C9A227"/><circle cx="12" cy="12" r="9" fill="none" stroke="#E8C96A" stroke-width="1.6"/><text x="12" y="16.6" text-anchor="middle" font-size="12" font-weight="800" fill="#FFF8E1" font-family="Georgia,serif">₹</text></svg>','Finances'],['vision','<svg viewBox="0 0 24 24"><path d="M14.5 3.5 20.5 9.5l-2.2.7-3.4 3.4.8 4.6-2.3 2.3-1.9-5.6-5.6-1.9 2.3-2.3 4.6.8 3.4-3.4.7-2.2Z" fill="#C9A227"/><path d="M5.5 18.5 3 21" stroke="#0F3D2E" stroke-width="2.2" stroke-linecap="round"/></svg>','Vision board'],['goals','<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" fill="#FBE3D3"/><circle cx="12" cy="12" r="6" fill="#FBF6EA"/><circle cx="12" cy="12" r="3" fill="#159B6B"/><path d="M12 12 19 5" stroke="#0F3D2E" stroke-width="2" stroke-linecap="round"/><path d="M15.5 5H19v3.5" stroke="#C9A227" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>','Goals'],['calendar','<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="3.5" fill="#DCEBE4"/><path d="M3.5 10h17" stroke="#159B6B" stroke-width="2.4"/><path d="M8 3v4M16 3v4" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round"/><circle cx="8.2" cy="14" r="1.4" fill="#C9A227"/><circle cx="12" cy="14" r="1.4" fill="#159B6B"/><circle cx="15.8" cy="17.4" r="1.4" fill="#C9A227"/></svg>','Calendar'],['diary','<svg viewBox="0 0 24 24"><path d="M6 3.5h12.5A1.5 1.5 0 0 1 20 5v14a1.5 1.5 0 0 1-1.5 1.5H6Z" fill="#F3DC96"/><path d="M6 3.5v17" stroke="#C9A227" stroke-width="2.6"/><path d="M9.5 8.5h6M9.5 12h6M9.5 15.5h4" stroke="#0F3D2E" stroke-width="1.8" stroke-linecap="round"/></svg>','Diary'],['trip','<svg viewBox="0 0 24 24" fill="none" stroke="#0F3D2E" stroke-width="2.1" stroke-linecap="round"><path d="M4 19c5-1 3-6 8-7s3-5 8-6" stroke="#159B6B" stroke-dasharray="3.5 3"/><circle cx="4" cy="19" r="2.4" fill="#C9A227" stroke="none"/><path d="M20 3.5c-2.2 0-3.8 1.6-3.8 3.6 0 2.7 3.8 6.4 3.8 6.4s3.8-3.7 3.8-6.4c0-2-1.6-3.6-3.8-3.6Z" fill="#C9A227" stroke="none"/><circle cx="20" cy="7" r="1.5" fill="#FBF6EA" stroke="none"/></svg>','Trip Planner'],['dots','<svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6" fill="#159B6B"/><circle cx="12" cy="6" r="2.6" fill="#C9A227"/><circle cx="18" cy="6" r="2.6" fill="#B7DFC0"/><circle cx="6" cy="12" r="2.6" fill="#F3DC96"/><circle cx="12" cy="12" r="2.6" fill="#159B6B"/><circle cx="18" cy="12" r="2.6" fill="#E8C96A"/><circle cx="6" cy="18" r="2.6" fill="#B9D8CE"/><circle cx="12" cy="18" r="2.6" fill="#F6CDB4"/><circle cx="18" cy="18" r="2.6" fill="#0F3D2E"/></svg>','Year in dots'],['settings','<svg viewBox="0 0 24 24" fill="none" stroke="#0F3D2E" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="3.4" fill="#F3DC96"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>','Settings']];
+var MENUS=[['today','<svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="#F3DC96"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19"/></svg>','Today'],['health','<svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.4 3.5 9.6C3.5 6.4 5.9 4 8.8 4c1.4 0 2.6.7 3.2 1.7C12.6 4.7 13.8 4 15.2 4c2.9 0 5.3 2.4 5.3 5.6 0 5.8-8.5 10.9-8.5 10.9Z" fill="#2E9B62"/><path d="M5.5 12h4l1.6-3 2.4 5 1.6-2h3.4" fill="none" stroke="#FBF6EA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>','Health'],['money','<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#C9A227"/><circle cx="12" cy="12" r="9" fill="none" stroke="#E8C96A" stroke-width="1.6"/><text x="12" y="16.6" text-anchor="middle" font-size="12" font-weight="800" fill="#FFF8E1" font-family="Georgia,serif">₹</text></svg>','Finances'],['vision','<svg viewBox="0 0 24 24"><path d="M14.5 3.5 20.5 9.5l-2.2.7-3.4 3.4.8 4.6-2.3 2.3-1.9-5.6-5.6-1.9 2.3-2.3 4.6.8 3.4-3.4.7-2.2Z" fill="#C9A227"/><path d="M5.5 18.5 3 21" stroke="#0F3D2E" stroke-width="2.2" stroke-linecap="round"/></svg>','Vision board'],['goals','<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" fill="#FBE3D3"/><circle cx="12" cy="12" r="6" fill="#FBF6EA"/><circle cx="12" cy="12" r="3" fill="#159B6B"/><path d="M12 12 19 5" stroke="#0F3D2E" stroke-width="2" stroke-linecap="round"/><path d="M15.5 5H19v3.5" stroke="#C9A227" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>','Goals'],['calendar','<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="3.5" fill="#DCEBE4"/><path d="M3.5 10h17" stroke="#159B6B" stroke-width="2.4"/><path d="M8 3v4M16 3v4" stroke="#0F3D2E" stroke-width="2.4" stroke-linecap="round"/><circle cx="8.2" cy="14" r="1.4" fill="#C9A227"/><circle cx="12" cy="14" r="1.4" fill="#159B6B"/><circle cx="15.8" cy="17.4" r="1.4" fill="#C9A227"/></svg>','Calendar'],['diary','<svg viewBox="0 0 24 24"><path d="M6 3.5h12.5A1.5 1.5 0 0 1 20 5v14a1.5 1.5 0 0 1-1.5 1.5H6Z" fill="#F3DC96"/><path d="M6 3.5v17" stroke="#C9A227" stroke-width="2.6"/><path d="M9.5 8.5h6M9.5 12h6M9.5 15.5h4" stroke="#0F3D2E" stroke-width="1.8" stroke-linecap="round"/></svg>','Diary'],['trip','<svg viewBox="0 0 24 24" fill="none" stroke="#0F3D2E" stroke-width="2.1" stroke-linecap="round"><path d="M4 19c5-1 3-6 8-7s3-5 8-6" stroke="#159B6B" stroke-dasharray="3.5 3"/><circle cx="4" cy="19" r="2.4" fill="#C9A227" stroke="none"/><path d="M20 3.5c-2.2 0-3.8 1.6-3.8 3.6 0 2.7 3.8 6.4 3.8 6.4s3.8-3.7 3.8-6.4c0-2-1.6-3.6-3.8-3.6Z" fill="#C9A227" stroke="none"/><circle cx="20" cy="7" r="1.5" fill="#FBF6EA" stroke="none"/></svg>','Trip Planner'],['dots','<svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6" fill="#159B6B"/><circle cx="12" cy="6" r="2.6" fill="#C9A227"/><circle cx="18" cy="6" r="2.6" fill="#B7DFC0"/><circle cx="6" cy="12" r="2.6" fill="#F3DC96"/><circle cx="12" cy="12" r="2.6" fill="#159B6B"/><circle cx="18" cy="12" r="2.6" fill="#E8C96A"/><circle cx="6" cy="18" r="2.6" fill="#B9D8CE"/><circle cx="12" cy="18" r="2.6" fill="#F6CDB4"/><circle cx="18" cy="18" r="2.6" fill="#0F3D2E"/></svg>','Year in dots'],['settings','<svg viewBox="0 0 24 24" fill="none" stroke="#0F3D2E" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="3.4" fill="#F3DC96"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>','Settings']];
 var toastTimer=null;
 function toast(msg){var t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove('show')},2600)}
 function addPoints(n){state.points=Math.max(0,state.points+n);persist()}
@@ -2839,27 +2839,34 @@ function moneyHero(){document.querySelectorAll('.page').forEach(function(p){if(p
 
 
 /* v37 focus fixes: bold, lighter gradient, liquid glass, no capsule footer */
-#ftPanel{font-weight:700;background:linear-gradient(165deg,#FFFDF6,#FBF6EA 45%,#EEF3E2)}
-html[data-theme="dark"] #ftPanel{background:linear-gradient(165deg,#2A6B52,#1C5040 55%,#174536);color:#FFF8E8;--ft-ink:#FFF8E8;--ft-muted:#DCE9DC;--ft-line:rgba(240,214,150,.42)}
+#ftPanel{font-weight:700;background:#FBF6EA;color:#0F3D2E;--ft-ink:#0F3D2E;--ft-muted:#58695c;--ft-line:#173e2d29;color-scheme:light}
+html[data-theme="dark"] #ftPanel{background:#FBF6EA;color:#0F3D2E;--ft-ink:#0F3D2E;--ft-muted:#58695c;--ft-line:#173e2d29}
 #ftPanel h2{font-weight:800}
-#ftPanel .ft-heading h2{font-size:clamp(52px,6vw,72px);font-weight:800;letter-spacing:-.02em;line-height:1.02}
+#ftPanel .ft-heading h2{font-size:clamp(52px,6vw,72px);font-weight:800;letter-spacing:-.02em;line-height:1.02;color:#0F3D2E}
 #ftPanel .ft-heading p{font-size:16px;font-weight:700;color:var(--ft-muted)}
 #ftPanel .ft-label,#ftPanel label{font-size:12px;font-weight:800}
-#ftPanel .ft-instrument{color:#0F3D2E;background:radial-gradient(ellipse at 50% 38%,#FFF8E1,#F6EBCB 42%,#DCEBCB 78%,#BFD9B8);border:1px solid rgba(201,162,39,.55);box-shadow:inset 0 1px 0 #fff,0 24px 48px -24px rgba(15,61,46,.45)}
-html[data-theme="dark"] #ftPanel .ft-instrument{color:#FFF8E8;background:radial-gradient(ellipse at 50% 38%,#4E9473,#2E6B52 48%,#1E5340 82%,#174536);border-color:rgba(240,214,150,.5)}
+#ftPanel .ft-instrument{color:#FBF6EA;background:radial-gradient(ellipse at 50% 50%,#2F6B54,#174936 66%,#0F3D2E);border:1px solid rgba(201,162,39,.45);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 24px 48px -24px rgba(15,61,46,.45)}
+html[data-theme="dark"] #ftPanel .ft-instrument{color:#FBF6EA;background:radial-gradient(ellipse at 50% 50%,#2F6B54,#174936 66%,#0F3D2E)}
 #ftPanel .ft-instrument:before{opacity:.14}
-#ftPanel .ft-meta{color:#476354;font-size:12px;font-weight:800}
+#ftPanel .ft-meta{color:#DCE9DC;font-size:12px;font-weight:800}
 html[data-theme="dark"] #ftPanel .ft-meta{color:#EAF3D9}
-#ftPanel .ft-state{border-radius:14px;border:1px solid rgba(15,61,46,.28);background:rgba(255,252,244,.55);font-size:11px;font-weight:800;padding:7px 12px}
-html[data-theme="dark"] #ftPanel .ft-state{background:rgba(255,248,225,.16);border-color:rgba(240,214,150,.5)}
-#ftPanel .ft-readout:before{background:radial-gradient(ellipse,rgba(255,252,244,.72) 42%,transparent 72%)}
-html[data-theme="dark"] #ftPanel .ft-readout:before{background:radial-gradient(ellipse,rgba(23,69,54,.72) 42%,transparent 72%)}
+#ftPanel .ft-state{border-radius:14px;border:1px solid rgba(219,219,175,.45);background:rgba(255,252,244,.12);font-size:11px;font-weight:800;padding:7px 12px}
+html[data-theme="dark"] #ftPanel .ft-state{background:rgba(255,252,244,.12);border-color:rgba(219,219,175,.45)}
+#ftPanel .ft-readout:before{background:radial-gradient(ellipse,rgba(15,61,46,.55) 42%,transparent 72%)}
+html[data-theme="dark"] #ftPanel .ft-readout:before{background:radial-gradient(ellipse,rgba(15,61,46,.55) 42%,transparent 72%)}
 #ftPanel .ft-time{font-weight:800;font-size:clamp(54px,9vh,88px)}
 #ftPanel .ft-cap{font-size:11px;font-weight:800;color:#8A6D14}
-html[data-theme="dark"] #ftPanel .ft-cap{color:#F3DC96}
+#ftPanel .ft-instrument .ft-cap{color:#E3C777}
+html[data-theme="dark"] #ftPanel .ft-cap{color:#8A6D14}
+html[data-theme="dark"] #ftPanel .ft-instrument .ft-cap{color:#E3C777}
 /* liquid glass like planner buttons */
 #ftPanel .ft-glass,#ftPanel .ft-preset,#ftPanel .ft-custom,#ftPanel select{position:relative;overflow:hidden;border-radius:18px;border:1px solid rgba(255,255,255,.75);background:linear-gradient(150deg,rgba(255,252,244,.92),rgba(243,220,150,.5) 55%,rgba(190,222,190,.55));box-shadow:inset 0 1px 0 #fff,inset 0 -8px 16px rgba(201,162,39,.14),0 12px 24px -14px rgba(15,61,46,.55);backdrop-filter:blur(14px) saturate(1.35);-webkit-backdrop-filter:blur(14px) saturate(1.35);font-weight:800;transition:transform .42s cubic-bezier(.34,1.45,.4,1),box-shadow .32s ease,background .32s ease}
-html[data-theme="dark"] #ftPanel .ft-glass,html[data-theme="dark"] #ftPanel .ft-preset,html[data-theme="dark"] #ftPanel .ft-custom,html[data-theme="dark"] #ftPanel select{background:linear-gradient(150deg,rgba(255,248,225,.30),rgba(62,207,142,.22) 55%,rgba(21,155,107,.30));border-color:rgba(240,214,150,.55);color:#FFF8E8}
+html[data-theme="dark"] #ftPanel .ft-glass,html[data-theme="dark"] #ftPanel .ft-preset,html[data-theme="dark"] #ftPanel .ft-custom,html[data-theme="dark"] #ftPanel select{background:linear-gradient(150deg,rgba(255,252,244,.92),rgba(243,220,150,.5) 55%,rgba(190,222,190,.55));border-color:rgba(255,255,255,.75);color:#0F3D2E}
+#ftPanel select{color:#0F3D2E;color-scheme:light}
+#ftPanel select option,#ftPanel select optgroup{color:#0F3D2E;background:#FFFDF6;font-weight:700}
+#ftPanel .ft-custom::placeholder{color:#58695c;opacity:1}
+html[data-theme="dark"] #ftPanel .ft-preset[aria-pressed=true]{background:linear-gradient(150deg,#2E9B62,#159B6B 52%,#0F6B4A);color:#FFFCF4}
+html[data-theme="dark"] #ftPanel .ft-primary:not(:disabled){background:linear-gradient(155deg,#F0C766,#D9B13B 58%,#C9A227);color:#0B2E22}
 #ftPanel .ft-glass:hover,#ftPanel .ft-preset:hover{transform:translateY(-2px) scale(1.035)}
 #ftPanel .ft-glass:active,#ftPanel .ft-preset:active{transform:scale(.95)}
 #ftPanel .ft-preset,#ftPanel .ft-custom,#ftPanel select{height:48px;font-size:15px}
@@ -2886,15 +2893,15 @@ html[data-theme="dark"] #ftPanel .ft-glass,html[data-theme="dark"] #ftPanel .ft-
 <section class="ft-instrument" id="ftStage" aria-label="Timer display">
 <div class="ft-meta"><span id="ftDialName">CLOCK</span><span class="ft-state" role="status"><i class="ft-dot"></i><span id="ftStatus">READY</span></span></div>
 <div class="ft-face"><svg viewBox="0 0 320 320" aria-hidden="true">
-<circle cx="160" cy="160" r="152" fill="none" stroke="rgba(15,61,46,.18)"/>
-<circle cx="160" cy="160" r="145" fill="none" stroke="rgba(15,61,46,.14)" stroke-width="6"/>
+<circle cx="160" cy="160" r="152" fill="none" stroke="rgba(251,246,234,.28)"/>
+<circle cx="160" cy="160" r="145" fill="none" stroke="rgba(251,246,234,.16)" stroke-width="6"/>
 <circle id="ftProgress" cx="160" cy="160" r="145" pathLength="1" fill="none" stroke="#d7b653" stroke-width="5" stroke-linecap="round" stroke-dasharray="1" transform="rotate(-90 160 160)"/>
 <g id="ftTicks"></g><g id="ftRotor"></g>
-<g id="ftHands" stroke-linecap="round"><path id="ftHour" d="M160 163V94" stroke="#0F6B4A" stroke-width="4"/><path id="ftMinute" d="M160 167V63" stroke="#159B6B" stroke-width="2"/><path id="ftSecond" d="M160 175V39" stroke="#C9A227" stroke-width="1.5"/></g>
+<g id="ftHands" stroke-linecap="round"><path id="ftHour" d="M160 163V94" stroke="#D9BD68" stroke-width="4"/><path id="ftMinute" d="M160 167V63" stroke="#E8D9A0" stroke-width="2"/><path id="ftSecond" d="M160 175V39" stroke="#E3C777" stroke-width="1.5"/></g>
 </svg><div class="ft-readout"><span class="ft-time" role="timer" id="ftTime">25:00</span><span class="ft-cap">Time remaining</span></div></div>
 <div class="ft-meta"><span>SESSION</span><span id="ftLength">25 MIN</span></div>
 </section>
-<div class="ft-settings"><section><div class="ft-settingsHead"><label for="ftCustom">Duration</label><span class="ft-cap" style="color:var(--muted)">Minutes</span></div>
+<div class="ft-settings"><section><div class="ft-settingsHead"><label for="ftCustom">Duration</label><span class="ft-cap" style="color:#8A6D14">Minutes</span></div>
 <div class="ft-presets" id="ftPresets"><input class="ft-custom" id="ftCustom" type="number" min="1" max="999" step="1" inputmode="numeric" placeholder="Custom" aria-label="Custom duration in minutes"></div></section>
 <section><div class="ft-settingsHead"><label for="ftTheme">Dial theme</label></div><select id="ftTheme"><option value="auto">Auto · shaant rotation</option><option value="clock">Clock · classic ghadi</option><option value="breathe">Breathe · saans ring</option><option value="sunrise">Sunrise · suraj arc</option><option value="leaf">Leaf · patta growth</option></select></section></div>
 <div class="ft-controls"><button class="ft-glass ft-primary" id="ftStart">Start</button><button class="ft-glass" id="ftPause">Pause</button><button class="ft-glass ft-primary" id="ftResume">Resume</button><button class="ft-glass" id="ftCancel">Cancel</button><button class="ft-glass" id="ftAdd">+1 min</button></div>
@@ -2909,16 +2916,16 @@ const presets=[5,10,15,25,45,60].map(n=>{
  const b=document.createElement('button');b.className='ft-preset';b.textContent=n;b.onclick=()=>setBase(n);$('ftPresets').insertBefore(b,$('ftCustom'));return b;
 });
 function radial(n,draw){return Array.from({length:n},(_,i)=>`<g transform="rotate(${360*i/n} 160 160)">${draw(i)}</g>`).join('')}
-$('ftTicks').innerHTML=radial(60,i=>`<path d="M160 24v${i%5?4:9}" stroke="${i%5?'rgba(15,61,46,.35)':'#C9A227'}" stroke-width="${i%5?1:2}"/>`);
+$('ftTicks').innerHTML=radial(60,i=>`<path d="M160 24v${i%5?4:9}" stroke="${i%5?'rgba(251,246,234,.45)':'#E3C777'}" stroke-width="${i%5?1:2}"/>`);
 function theme(){
  dial=$('ftTheme').value==='auto'?names[session%names.length]:$('ftTheme').value;
  $('ftDialName').textContent=dial.toUpperCase();
  $('ftHands').style.display=dial==='clock'?'':'none';
  $('ftRotor').innerHTML=dial==='clock'?'':dial==='breathe'?
- '<circle id="ftBreath" cx="160" cy="160" r="104" fill="rgba(62,207,142,.14)" stroke="#159B6B" stroke-width="3"/><circle id="ftBreath2" cx="160" cy="160" r="122" fill="none" stroke="rgba(201,162,39,.55)" stroke-width="2" stroke-dasharray="3 9"/>':
+ '<circle id="ftBreath" cx="160" cy="160" r="104" fill="rgba(62,207,142,.16)" stroke="#3ECF8E" stroke-width="3"/><circle id="ftBreath2" cx="160" cy="160" r="122" fill="none" stroke="rgba(201,162,39,.55)" stroke-width="2" stroke-dasharray="3 9"/>':
  dial==='sunrise'?
- '<path d="M38 228 A122 122 0 0 1 282 228" fill="none" stroke="rgba(201,162,39,.5)" stroke-width="3" stroke-dasharray="4 8"/><line x1="30" y1="228" x2="290" y2="228" stroke="#159B6B" stroke-width="4" stroke-linecap="round"/><g id="ftSun"><circle cx="160" cy="228" r="26" fill="#F0C766" stroke="#C9A227" stroke-width="3"/></g>':
- '<path d="M160 268 C160 210 160 160 160 108" fill="none" stroke="#0F6B4A" stroke-width="6" stroke-linecap="round"/><g id="ftLeaves"><path d="M160 190 C118 190 96 164 92 128 C130 130 154 152 160 190Z" fill="#2E9B62"/><path d="M160 150 C202 150 224 124 228 88 C190 90 166 112 160 150Z" fill="#3ECF8E"/><path d="M160 112 C138 88 140 62 160 40 C180 62 182 88 160 112Z" fill="#159B6B"/></g>';
+ '<path d="M38 228 A122 122 0 0 1 282 228" fill="none" stroke="rgba(201,162,39,.5)" stroke-width="3" stroke-dasharray="4 8"/><line x1="30" y1="228" x2="290" y2="228" stroke="#3ECF8E" stroke-width="4" stroke-linecap="round"/><g id="ftSun"><circle cx="160" cy="228" r="26" fill="#F0C766" stroke="#C9A227" stroke-width="3"/></g>':
+ '<path d="M160 268 C160 210 160 160 160 108" fill="none" stroke="#3ECF8E" stroke-width="6" stroke-linecap="round"/><g id="ftLeaves"><path d="M160 190 C118 190 96 164 92 128 C130 130 154 152 160 190Z" fill="#3ECF8E"/><path d="M160 150 C202 150 224 124 228 88 C190 90 166 112 160 150Z" fill="#3ECF8E"/><path d="M160 112 C138 88 140 62 160 40 C180 62 182 88 160 112Z" fill="#159B6B"/></g>';
  paint();
 }
 function sync(){
