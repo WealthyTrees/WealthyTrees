@@ -68,8 +68,11 @@ label{font-weight:700;font-size:.92rem}
 .theme-switch button[aria-pressed="true"]{background:var(--green);color:var(--cream)}
 /* hero mood scene */
 .scene{position:relative;overflow:hidden;border-radius:32px;min-height:560px;box-shadow:var(--shadow);border:1px solid var(--glass-line);margin-bottom:1rem;background:linear-gradient(180deg,#BFE3F2,#FBF6EA 72%)}
-.scene[data-mood="morning"]{background:linear-gradient(180deg,#9ED3EE 0%,#F6DFAC 58%,#FBF6EA 100%)}
-.scene[data-mood="afternoon"]{background:linear-gradient(180deg,#7EC8EE 0%,#CFEEDD 62%,#FBF6EA 100%)}
+.scene[data-mood="morning"]{background:linear-gradient(180deg,rgba(158,211,238,.18),rgba(246,223,172,.10) 58%,rgba(251,246,234,.55)),url("assets/india-morning.svg") center 62%/cover no-repeat,linear-gradient(180deg,#9ED3EE,#FBF6EA)}
+.scene[data-mood="afternoon"]{background:linear-gradient(180deg,rgba(126,200,238,.22),rgba(207,238,221,.12) 62%,rgba(251,246,234,.55)),url("assets/india-morning.svg") center 62%/cover no-repeat,linear-gradient(180deg,#7EC8EE,#FBF6EA)}
+.roadsec{margin-top:1rem}.roadsec svg{width:100%;height:auto;display:block;border-radius:20px;border:2px solid var(--gold)}
+.roadbtns{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}.roadbtns .btn{flex:1 1 0;min-width:140px;min-height:52px;white-space:nowrap}
+.roadsec .field{margin:.8rem 0 0}
 .scene[data-mood="evening"]{background:linear-gradient(180deg,#4A3B78 0%,#C65D3B 52%,#F2B25C 78%,#FBF6EA 100%)}
 .scene[data-mood="night"]{background:linear-gradient(180deg,#07182B 0%,#0F3D2E 70%,#17452F 100%)}
 .scene[data-mood="cloudy"]{background:linear-gradient(180deg,#9FB4BC 0%,#D8DFD2 65%,#FBF6EA 100%)}
@@ -685,6 +688,7 @@ state.health.water=state.health.water||{};state.health.sleep=state.health.sleep|
 state.fin=state.fin||{jarGoal:10000,jarSaved:0,income:[],budget:{},nospend:{}};
 state.fin.income=state.fin.income||[];state.fin.budget=state.fin.budget||{};state.fin.nospend=state.fin.nospend||{};
 state.vision=state.vision||[];state.daily=state.daily||{};state.feelByDay=state.feelByDay||{};
+state.extras=state.extras||{chits:[],chai:{}};state.extras.chits=state.extras.chits||[];state.extras.chai=state.extras.chai||{};
 var sceneCycle=null,sceneCycleTimer=null,workoutType='Walk',workoutDur=30;
 var page='today',calCursor=new Date(2027,0,1),selectedDay=todayKey(),weather=null;
 if(new Date().getFullYear()===2027)calCursor=new Date(new Date().getFullYear(),new Date().getMonth(),1);
@@ -898,6 +902,58 @@ function renderHealth(){
 }
 /* ---- match round: Finances ---- */
 function finMonth(){var n=new Date();return n.getFullYear()===2027?keyOf(n).slice(0,7):'2027-01'}
+
+/* ---- Claude extras, adapted: year road, banyan, chit, chai goal ---- */
+function roadSVG(days){
+  var d=Math.min(365,Math.max(0,days)),x=20+d/365*300,sc=.35+d/365*.75;
+  var months='JFMAMJJASOND'.split('').map(function(m,i){return '<text x="'+(22+i*27.5)+'" y="163" font-size="10" font-family="Inter,sans-serif" fill="#0F3D2E">'+m+'</text>'}).join('');
+  return '<svg viewBox="0 0 360 170" role="img" aria-label="Your year road: '+d+' of 365 boxes done, car and banyan growing">'
+  +'<rect width="360" height="170" fill="#CFE0EE"/><path d="M0 100L60 35L110 85L180 20L250 90L300 45L360 95V110H0Z" fill="#7F97B5"/>'
+  +'<rect y="100" width="360" height="70" fill="#A9B684"/>'
+  +'<g transform="translate(325 112) scale('+sc+')"><path d="M-6 0V-45M6 0V-45M-26 0V-52M26 0V-52" stroke="#5A4232" stroke-width="5" fill="none"/><ellipse cy="-62" rx="46" ry="30" fill="#2F5D3A"/></g>'
+  +'<rect y="118" width="360" height="30" fill="#545C6B"/><path d="M0 133H360" stroke="#F2C84B" stroke-width="2" stroke-dasharray="10 8"/>'
+  +months
+  +'<text x="72" y="114" font-size="12">🎨</text><text x="185" y="114" font-size="12">🌧️</text><text x="268" y="114" font-size="12">🪔</text>'
+  +'<g transform="translate('+x+' 130)"><path d="M-16 4V-4L-9 -6L-5 -13H7L12 -5L17 -3V4Z" fill="#C9A227"/><circle cx="-9" cy="5" r="4" fill="#1C2430"/><circle cx="10" cy="5" r="4" fill="#1C2430"/></g></svg>';
+}
+function roadHTML(){
+  var m=moneyState(),days=m.ticked.length,tk=todayKey();
+  var chit=state.extras.chits.length?state.extras.chits[state.extras.chits.length-1]:null;
+  return '<section class="glass roadsec" aria-label="Your year is the road"><p class="eyebrow">🛣️ My road</p><h2>Your year is the road</h2>'
+  +roadSVG(days)
+  +'<p class="muted" style="margin:.7rem 0 0"><b>'+days+' of 365 boxes done.</b> Car aage badhti hai, banyan badhta hai — har tick ke saath.</p>'
+  +(chit?'<p style="margin:.4rem 0 0">🧾 Last chit: <b>save '+inr(chit)+' today</b></p>':'')
+  +'<div class="roadbtns"><button type="button" class="btn btn-gold" data-chit>🧾 Pull a chit</button>'
+  +'<button type="button" class="btn btn-green" data-road-share>📤 Share my banyan</button></div>'
+  +'<label for="chaiGoal" style="display:block;margin-top:.9rem">☕ Chai check-in — today\'s one-line goal</label>'
+  +'<input class="field" id="chaiGoal" data-chai-goal maxlength="80" placeholder="Aaj ka ek line goal…" value="'+esc(state.extras.chai[tk]||'')+'" autocomplete="off">'
+  +'</section>';
+}
+function pullChit(){
+  var m=moneyState();
+  var doneAmounts=m.ticked.map(function(dd){return 366-dd});
+  var left=[];for(var n=1;n<=365;n++){if(doneAmounts.indexOf(n)===-1&&state.extras.chits.indexOf(n)===-1)left.push(n)}
+  if(!left.length){toast('Saari chits khatm — 365 boxes complete! 🎉');return}
+  var pick=left[Math.floor(Math.random()*left.length)];
+  state.extras.chits.push(pick);persist();render();
+  toast('🧾 Your chit says: save ₹'+pick+' today.');
+}
+function shareRoad(){
+  var days=moneyState().ticked.length;
+  var img=new Image();
+  img.onload=function(){
+    var c=document.createElement('canvas');c.width=720;c.height=420;var g=c.getContext('2d');
+    g.fillStyle='#0F3D2E';g.fillRect(0,0,720,420);g.drawImage(img,0,0,720,340);
+    g.fillStyle='#FBF6EA';g.font='600 28px Inter,sans-serif';g.fillText('Day '+days+': my banyan so far 🌱',24,390);
+    c.toBlob(function(b){
+      if(!b)return;
+      var f=new File([b],'my-banyan.png',{type:'image/png'});
+      if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(function(){})}
+      else{var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f.name;a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000)}
+    });
+  };
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(roadSVG(days).replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" '));
+}
 function renderFinances(){
   var F=state.fin,mo=finMonth(),moLabel=new Date(mo+'-01T00:00:00').toLocaleDateString('en-IN',{month:'long',year:'numeric'});
   var income=F.income.filter(function(i){return i.month===mo});
@@ -929,7 +985,7 @@ function renderFinances(){
   '<section class="glass"><p class="eyebrow">Budget</p><h2>Category bars</h2>'+budgetRows+
   '<form data-form="budget" style="margin-top:1rem"><input class="field" name="label" placeholder="Category — e.g. Khana" required><div class="row"><input class="field grow" name="amount" type="number" min="0" placeholder="Monthly limit ₹ (optional)"><button class="btn btn-gold" type="submit">Add category</button></div></form></section>'+
   '<section class="glass"><details class="expand"><summary>🚫 No-spend days · '+esc(moLabel)+'</summary><div class="minical" style="margin-top:.8rem">'+mini+'</div></details></section>'+
-  '</div>';
+  '</div>'+roadHTML();
 }
 /* ---- match round: Vision board ---- */
 function renderVision(){
@@ -1163,9 +1219,11 @@ document.addEventListener('click',function(e){
     if(t&&!t.done){var r2=td.getBoundingClientRect();setTimeout(function(){popPoints(r2.left+r2.width/2,r2.top,'+10')},60)}}
 },true);
 document.addEventListener('click',function(e){
-  var el=e.target.closest('[data-scene-cycle],[data-water-add],[data-water-undo],[data-sleep-goal],[data-steps],[data-steps-reset],[data-workout-type],[data-workout-dur],[data-workout-log],[data-workout-del],[data-jar-add],[data-jar-out],[data-income-del],[data-budget-spend],[data-budget-del],[data-nospend],[data-vision-add],[data-vision-del],[data-vision-front],[data-vision-shuffle]');
+  var el=e.target.closest('[data-chit],[data-road-share],[data-scene-cycle],[data-water-add],[data-water-undo],[data-sleep-goal],[data-steps],[data-steps-reset],[data-workout-type],[data-workout-dur],[data-workout-log],[data-workout-del],[data-jar-add],[data-jar-out],[data-income-del],[data-budget-spend],[data-budget-del],[data-nospend],[data-vision-add],[data-vision-del],[data-vision-front],[data-vision-shuffle]');
   if(!el)return;
   var d=el.dataset,tk=todayKey(),H=state.health,F=state.fin;
+  if(el.hasAttribute('data-chit')){pullChit();return}
+  if(el.hasAttribute('data-road-share')){shareRoad();return}
   if(el.hasAttribute('data-scene-cycle')){
     var order=['evening','night','morning',null];
     var idx=order.indexOf(sceneCycle);sceneCycle=order[(idx+1)%order.length];
@@ -1206,6 +1264,7 @@ document.addEventListener('submit',function(e){
   persist();render();
 });
 document.addEventListener('input',function(e){
+  var cg=e.target.closest('[data-chai-goal]');if(cg){state.extras.chai[todayKey()]=cg.value;persist();return}
   var ta=e.target.closest('[data-dp-text]');if(ta){dailyToday()[ta.dataset.dpText]=ta.value;persist();var sv=document.querySelector('[data-dp-saved]');if(sv)sv.textContent='Saved ✓ '+new Date().toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'});return}
   var r=e.target.closest('[data-sleep-range]');if(!r)return;
   state.health.sleep[todayKey()]=Number(r.value);persist();
