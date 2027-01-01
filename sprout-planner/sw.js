@@ -1,5 +1,5 @@
 // Sprout Planner service worker — simple offline cache for the app shell.
-var CACHE = 'sprout-planner-v40';
+var CACHE = 'sprout-planner-v41';
 var ASSETS = [
   './app.html', 'app.html', 'manifest.webmanifest', 'assets/logo.svg', 'assets/sprout.png', 'assets/morning.svg', 'assets/evening.svg', 'assets/night.svg'
 ];

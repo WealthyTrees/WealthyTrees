@@ -223,6 +223,45 @@ html[data-theme="dark"] .deskcal-quote{color:#3E5A4E!important}
 .sheet{background:var(--bg);width:min(640px,100%);max-height:92dvh;overflow:auto;border-radius:30px 30px 0 0;padding:1.4rem;box-shadow:var(--shadow)}
 @media(min-width:700px){.sheet{border-radius:30px}}
 .sheet img.heroimg{width:100%;height:180px;object-fit:cover;object-position:center 30%;border-radius:22px;border:3px solid var(--gold)}
+/* ===== First-visit setup popup (v41) ===== */
+.setup-overlay{position:fixed;inset:0;z-index:90;background:rgba(11,46,34,.66);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:end center;padding:0}
+@media(min-width:700px){.setup-overlay{place-items:center;padding:1.2rem}}
+.setup-sheet{background:var(--bg);width:min(680px,100%);max-height:94dvh;overflow-y:auto;scrollbar-width:none;-ms-overflow-style:none;border-radius:32px 32px 0 0;padding:1.5rem 1.4rem 1.6rem;box-shadow:var(--shadow);border:1px solid var(--glass-line);animation:setupIn .55s cubic-bezier(.22,1,.36,1) both;will-change:transform,opacity}
+.setup-sheet::-webkit-scrollbar{display:none;width:0;height:0}
+@media(min-width:700px){.setup-sheet{border-radius:32px;padding:2rem 2.2rem}}
+@keyframes setupIn{from{opacity:0;transform:translateY(36px) scale(.985)}to{opacity:1;transform:none}}
+.setup-head{display:flex;align-items:center;gap:.85rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+.setup-head img{width:52px;height:52px;flex:none}
+.setup-brand{font-family:"Playfair Display",Georgia,serif;font-size:1.45rem;font-weight:700;color:var(--green);line-height:1.05}
+html[data-theme="dark"] .setup-brand{color:var(--cream)}
+.setup-brand small{display:block;font-family:Inter,sans-serif;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-top:.2rem}
+.setup-year{margin-left:auto;font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:clamp(2.6rem,9vw,4rem);line-height:1;color:var(--gold);letter-spacing:.01em}
+.setup-namaste{font-family:"Playfair Display",Georgia,serif;font-size:clamp(1.7rem,5.5vw,2.3rem);font-weight:700;color:var(--green);margin:1.1rem 0 .3rem;line-height:1.15}
+html[data-theme="dark"] .setup-namaste{color:var(--gold-l)}
+.setup-privacy{display:flex;gap:.5rem;align-items:flex-start;color:var(--muted);font-size:.92rem;font-weight:600;margin:0 0 1.1rem}
+.setup-privacy .lock{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:rgba(21,155,107,.14);font-size:.72rem}
+.setup-sheet label{display:block;font-weight:800;font-size:.92rem;margin:.95rem 0 .4rem;color:var(--ink)}
+.setup-sheet .field{margin:0}
+.setup-words{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.55rem}
+.setup-group{background:linear-gradient(160deg,rgba(255,252,244,.62),rgba(255,252,244,.22));border:1px solid var(--glass-line);border-radius:22px;padding:.9rem;box-shadow:inset 0 1px 0 rgba(255,255,255,.65),0 10px 24px -18px rgba(15,61,46,.5);backdrop-filter:blur(10px) saturate(1.5);-webkit-backdrop-filter:blur(10px) saturate(1.5);display:grid;gap:.55rem}
+html[data-theme="dark"] .setup-group{background:linear-gradient(160deg,rgba(255,252,244,.14),rgba(255,252,244,.04))}
+.setup-group .field{background:var(--card);border-radius:999px;padding:.78rem 1.1rem}
+.setup-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.3rem}
+.setup-actions .btn{flex:1 1 0;min-height:54px;font-size:1.02rem}
+.setup-actions .btn-skip{flex:0 1 auto}
+/* Start-my-year loading veil */
+.yearveil{position:fixed;inset:0;z-index:97;display:grid;place-items:center;background:radial-gradient(120% 120% at 50% 30%,#17573F 0%,var(--green) 55%,var(--deep) 100%);color:var(--cream);opacity:0;pointer-events:none;transition:opacity .45s ease}
+.yearveil.on{opacity:1;pointer-events:auto}
+.yearveil .yv-in{text-align:center;padding:1rem;transform:translateY(14px);transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.yearveil.on .yv-in{transform:none}
+.yearveil img{width:76px;height:76px;margin:0 auto .6rem;display:block;animation:yvPulse 1.6s ease-in-out infinite;will-change:transform}
+@keyframes yvPulse{50%{transform:scale(1.08)}}
+.yearveil .yv-year{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:clamp(3.4rem,14vw,5.5rem);line-height:1;color:var(--gold-l)}
+.yearveil .yv-line{font-weight:700;margin-top:.5rem;color:#E9D9A8}
+.yearveil .yv-bar{width:min(260px,70vw);height:6px;border-radius:999px;background:rgba(251,246,234,.22);margin:1.1rem auto 0;overflow:hidden}
+.yearveil .yv-bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--mint),var(--gold-l));transition:width 1.15s cubic-bezier(.22,1,.36,1)}
+.yearveil.on .yv-bar i{width:100%}
+
 #toast{position:fixed;left:50%;bottom:6.2rem;transform:translate(-50%,20px);z-index:95;background:var(--green);color:var(--cream);padding:.8rem 1.2rem;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);max-width:92vw;text-align:center}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 .confetti{position:fixed;inset:0;z-index:94;pointer-events:none;overflow:hidden}
@@ -1786,23 +1825,46 @@ document.addEventListener('change',function(e){
 function showSetup(){
   if(state.setupDone)return;
   var root=document.getElementById('setupRoot');
-  root.innerHTML='<div class="overlay" role="dialog" aria-modal="true" aria-label="Set up your planner"><div class="sheet">'+
-  '<img class="heroimg" src="assets/photo-sprout-morning.webp" srcset="assets/photo-sprout-morning-800.webp 800w, assets/photo-sprout-morning-1400.webp 1400w" sizes="(max-width:600px) 92vw, 640px" decoding="async" alt="Financier Sprout with chai and planner">'+
-  '<p class="eyebrow" style="margin-top:1rem">Sprout Planner Premium</p><h2>Namaste! Make 2027 yours 🌱</h2>'+
-  '<p class="muted">Answer only what you like. Everything stays on this phone — nothing is sent to any server.</p>'+
-  '<form data-setup><label>Your name</label><input class="field" name="name" value="'+esc(profile.name||'')+'" placeholder="Your name" autocomplete="name">'+
-  '<label>One word for 2027</label><input class="field" name="word" placeholder="e.g. Steady, Brave, Calm">'+
-  '<label>Three goals</label><input class="field" name="goal1" placeholder="Goal 1"><input class="field" name="goal2" placeholder="Goal 2"><input class="field" name="goal3" placeholder="Goal 3">'+
-  '<label>Four daily habits</label><input class="field" name="habit1" placeholder="Habit 1"><input class="field" name="habit2" placeholder="Habit 2"><input class="field" name="habit3" placeholder="Habit 3"><input class="field" name="habit4" placeholder="Habit 4">'+
-  '<div class="row" style="flex-wrap:wrap"><button class="btn btn-gold grow" type="submit">Start my year 🌱</button><button class="btn" type="button" data-setup-skip>Skip for now</button></div></form></div></div>';
-  root.querySelector('[data-setup-skip]').addEventListener('click',function(){state.setupDone=true;persist();root.innerHTML='';render()});
+  var words=['Steady','Brave','Calm','Focused','Grateful','Fearless','Patient','Joyful'];
+  root.innerHTML='<div class="setup-overlay" role="dialog" aria-modal="true" aria-label="Set up your planner"><div class="setup-sheet">'+
+  '<div class="setup-head"><img src="assets/logo.svg" alt="WealthyTrees"><div class="setup-brand">My Planner<small>by WealthyTrees</small></div><div class="setup-year">2027</div></div>'+
+  '<h2 class="setup-namaste">Namaste 🙏<br>Make 2027 yours.</h2>'+
+  '<p class="setup-privacy"><span class="lock">🔒</span><span>Everything stays on this phone. Nothing is sent to any server.</span></p>'+
+  '<form data-setup><label for="su-name">Your name</label><input class="field" id="su-name" name="name" value="'+esc(profile.name||'')+'" placeholder="Your name" autocomplete="name">'+
+  '<label for="su-word">One word for 2027</label><input class="field" id="su-word" name="word" placeholder="Pick a word, or write your own">'+
+  '<div class="setup-words">'+words.map(function(w){return '<button type="button" class="chip" data-word-chip="'+w+'" aria-pressed="false">'+w+'</button>'}).join('')+'</div>'+
+  '<label>Three goals</label><div class="setup-group"><input class="field" name="goal1" placeholder="🎯 Goal 1 — e.g. Save my first ₹50,000"><input class="field" name="goal2" placeholder="🎯 Goal 2"><input class="field" name="goal3" placeholder="🎯 Goal 3"></div>'+
+  '<label>Four daily habits</label><div class="setup-group"><input class="field" name="habit1" placeholder="🌱 Habit 1 — e.g. 20-minute walk"><input class="field" name="habit2" placeholder="🌱 Habit 2"><input class="field" name="habit3" placeholder="🌱 Habit 3"><input class="field" name="habit4" placeholder="🌱 Habit 4"></div>'+
+  '<div class="setup-actions"><button class="btn btn-gold" type="submit">Start my year 🌱</button><button class="btn btn-skip" type="button" data-setup-skip>Skip for now</button></div></form></div></div>';
+  var wordInput=root.querySelector('#su-word');
+  root.querySelectorAll('[data-word-chip]').forEach(function(chip){
+    chip.addEventListener('click',function(){
+      var on=chip.getAttribute('aria-pressed')==='true';
+      root.querySelectorAll('[data-word-chip]').forEach(function(c){c.setAttribute('aria-pressed','false')});
+      if(!on){chip.setAttribute('aria-pressed','true');wordInput.value=chip.dataset.wordChip}
+      else wordInput.value='';
+    });
+  });
+  wordInput.addEventListener('input',function(){
+    root.querySelectorAll('[data-word-chip]').forEach(function(c){c.setAttribute('aria-pressed',String(c.dataset.wordChip===wordInput.value.trim()))});
+  });
+  function enterYear(welcome){
+    var veil=document.createElement('div');veil.className='yearveil';
+    veil.innerHTML='<div class="yv-in"><img src="assets/logo.svg" alt=""><div class="yv-year">2027</div><div class="yv-line">'+esc(welcome)+'</div><div class="yv-bar"><i></i></div></div>';
+    document.body.appendChild(veil);
+    requestAnimationFrame(function(){requestAnimationFrame(function(){veil.classList.add('on')})});
+    setTimeout(function(){root.innerHTML='';render()},420);
+    setTimeout(function(){veil.classList.remove('on');setTimeout(function(){veil.remove()},500)},1450);
+  }
+  root.querySelector('[data-setup-skip]').addEventListener('click',function(){state.setupDone=true;persist();enterYear('Welcome to your 2027 🌱')});
   root.querySelector('[data-setup]').addEventListener('submit',function(e){
     e.preventDefault();var fd=new FormData(e.target);
     profile.name=String(fd.get('name')||'').trim();save(PROFILE_KEY,profile);
     state.word=String(fd.get('word')||'').trim();
     [1,2,3].forEach(function(i){var v=String(fd.get('goal'+i)||'').trim();if(v)state.goals.push({id:uid(),title:v,progress:0})});
     [1,2,3,4].forEach(function(i){var v=String(fd.get('habit'+i)||'').trim();if(v)state.habits.push({id:uid(),title:v,done:{}})});
-    state.setupDone=true;persist();root.innerHTML='';render();toast('Welcome to your 2027, '+(profile.name||'planner')+' 🌱');
+    state.setupDone=true;persist();
+    enterYear('Welcome to your 2027'+(profile.name?', '+profile.name:'')+' 🌱');
   });
 }
 /* clock + idle animation rule */
