@@ -1,0 +1,7 @@
+# My Planner by WealthyTrees
+
+> A personal planner web app by WealthyTrees (https://wealthytrees.online): daily planner, health, finances with the 365 Challenge savings habit, vision board, goals, desk calendar, diary, trip planner and Year in dots. Data stays on the user's device. Education only, no tips, not SEBI-registered.
+
+## Pages
+- [My Planner](https://wealthytreesplanner.online/): the planner app
+- [WealthyTrees](https://wealthytrees.online): Indian stock and commodity market news, simplified
