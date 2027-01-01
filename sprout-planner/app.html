@@ -1206,6 +1206,13 @@ html[data-theme="dark"] .trip-note-box{background:linear-gradient(150deg,rgba(31
 .chal-grid button.locked{opacity:.42;cursor:not-allowed}
 @media(max-width:640px){.chal-plans{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.chal-hero,.chal-grid button.open{animation:none}}
+
+.sjar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1rem}
+.sjar{border:1px solid rgba(201,162,39,.45);border-radius:20px;padding:1rem;background:linear-gradient(165deg,rgba(255,252,244,.9),rgba(255,233,163,.35));text-align:center}
+html[data-theme="dark"] .sjar{background:linear-gradient(165deg,rgba(20,70,52,.9),rgba(15,61,46,.7))}
+.sjar .jar{width:120px;height:155px;margin:0 auto}
+.sjar h3{margin:.6rem 0 .2rem;font-family:Playfair Display,serif;font-size:1.3rem}
+.fin-faq details{margin:.5rem 0}
 </style>
 <style>
 /* v39 declutter + trip subnav + challenge + install/notifications */
@@ -1761,20 +1768,27 @@ function renderFinances(){
   var saved365=m.ticked.reduce(function(s,dd){return s+amt(dd)},0);
   var nextBox=null;for(var nb=1;nb<=365;nb++)if(m.ticked.indexOf(nb)===-1){nextBox=nb;break}
   var challenge='<section class="challenge-banner" aria-label="Reverse 365 challenge"><div class="cb-eyebrow">REVERSE 365 CHALLENGE · BY WEALTHYTREES</div><div class="cb-big">'+inr(total365)+'</div><p style="margin:.35rem 0 0">Day 1: ₹365, then one rupee less every day. December is the lightest month. One box a day, a habit for the whole year.</p><div class="cb-bar"><i style="width:'+(total365?Math.round(saved365/total365*100):0)+'%"></i></div><p style="margin:.55rem 0 0;font-weight:800">'+inr(saved365)+' saved · '+m.ticked.length+'/365 boxes'+(nextBox?' · Next: Day '+nextBox+' — '+inr(amt(nextBox)):' · All 365 done 🎉')+'</p><div class="cb-row"><button type="button" class="btn btn-gold" data-goto="challenge">🏆 Open challenge</button><span style="font-weight:700;opacity:.92">Challenge yourself — one box a day, every other box stays locked.</span></div></section>';
-  return '<p class="eyebrow">Finances · '+esc(moLabel)+'</p><div class="finhead"><span class="moneylogo" aria-hidden="true">₹</span><h1 style="margin:0">Money saved is money earned.</h1></div>'+challenge+
-  '<div class="stat3" style="margin-bottom:1rem"><section class="glass"><p class="eyebrow">In</p><div class="big" style="font-size:1.7rem">'+inr(inTotal)+'</div></section><section class="glass"><p class="eyebrow">Out</p><div class="big" style="font-size:1.7rem">'+inr(outTotal)+'</div></section><section class="glass"><p class="eyebrow">Left</p><div class="big" style="font-size:1.7rem">'+inr(inTotal-outTotal)+'</div></section></div>'+
-  '<div class="widgetgrid">'+
-  '<section class="glass"><p class="eyebrow wtitle"><span class="moneylogo" style="width:30px;height:30px;font-size:1rem">₹</span>Savings jar</p><h2>'+inr(F.jarSaved)+' <span class="small muted">of '+inr(F.jarGoal)+'</span></h2><div class="jarwrap"><div class="jar jar2" aria-label="Savings jar '+jarPct+' percent full"><div class="jarfill" style="height:'+Math.max(jarPct,3)+'%"></div><div class="coins">'+coins+'</div><span class="jarshine" aria-hidden="true"></span><span class="jarpct numfont">'+jarPct+'%</span></div></div>'+
-  '<div class="chips" style="justify-content:center"><button class="chip" data-jar-add="10">+₹10</button><button class="chip" data-jar-add="50">+₹50</button><button class="chip" data-jar-add="100">+₹100</button></div>'+
-  '<form data-form="jar" class="row"><input class="field grow" name="amount" type="number" min="1" placeholder="Amount ₹" required><button class="btn btn-gold btn-sm" type="submit">Add</button><button class="btn btn-sm" type="button" data-jar-out>Take out</button></form>'+
-  '<form data-form="jargoal" class="row"><input class="field grow" name="amount" type="number" min="1" placeholder="Jar goal ₹" required><button class="btn btn-sm" type="submit">Set goal</button></form></section>'+
-  '<section class="glass inbudget" aria-label="Income and budget"><div class="inbudget-grid"><div class="inbudget-col"><p class="eyebrow">📥 Income · '+esc(moLabel)+'</p><h2>Aaya kitna?</h2>'+
-  (income.length?income.map(function(i){return '<div class="item"><span class="item-text"><b>'+esc(i.label)+'</b></span><b class="numfont">'+inr(i.amount)+'</b><button type="button" class="iconbtn" data-income-del="'+i.id+'" aria-label="Delete income">×</button></div>'}).join(''):'<p class="muted">No income added yet this month.</p>')+
-  '<form data-form="income"><input class="field" name="label" placeholder="e.g. Pocket money, Salary" required><div class="row"><input class="field grow" name="amount" type="number" min="1" placeholder="Amount ₹" required><button class="btn btn-green" type="submit">Add income</button></div></form>'+
-  '</div><div class="inbudget-col"><p class="eyebrow">Budget</p><h2>Category bars</h2>'+budgetRows+
-  '<form data-form="budget" style="margin-top:1rem"><input class="field" name="label" placeholder="Category — e.g. Khana" required><div class="row"><input class="field grow" name="amount" type="number" min="0" placeholder="Monthly limit ₹ (optional)"><button class="btn btn-gold" type="submit">Add category</button></div></form></div></div></section>'+
-  '<section class="glass"><details class="expand"><summary>🚫 No-spend days · '+esc(moLabel)+'</summary><div class="minical" style="margin-top:.8rem">'+mini+'</div></details></section>'+
-  '</div>';
+  F.jars=F.jars||[];if(!F.jars.length&&(F.jarSaved>0||F.jarGoal)){F.jars=[{id:'legacy',name:'My first goal',goal:F.jarGoal||10000,saved:F.jarSaved||0,log:[]}];}
+  var jarCards=F.jars.map(function(j){var pct=j.goal?Math.min(100,Math.round(j.saved/j.goal*100)):0;var coins='';for(var ci2=0;ci2<Math.min(30,Math.round(pct/100*30));ci2++)coins+='<i class="c'+(ci2%3)+'">₹</i>';
+   return '<div class="sjar"><div class="jar jar2" aria-label="'+esc(j.name)+' jar '+pct+' percent full"><div class="jarfill" style="height:'+Math.max(pct,3)+'%"></div><div class="coins">'+coins+'</div><span class="jarshine"></span><span class="jarpct numfont">'+pct+'%</span></div><h3>'+esc(j.name)+'</h3><p style="font-weight:900;margin:.2rem 0">'+inr(j.saved)+' <span class="muted">of '+inr(j.goal)+'</span></p>'+(pct>=100?'<p style="font-weight:900">🎉 Goal complete!</p>':'<p class="small muted">'+inr(Math.max(0,j.goal-j.saved))+' to go — one rupee saved is one rupee earned.</p>')+'<form data-form="jar-log" data-jar-id="'+j.id+'"><div class="row"><input class="field grow" name="amount" type="number" min="1" placeholder="Log amount ₹" required><button class="btn btn-gold btn-sm" type="submit">Log saving</button></div><input class="field" name="note" placeholder="Note (optional) — SIP, stock, cash…" style="margin-top:.4rem"></form><button type="button" class="chip" data-jar-del="'+j.id+'" style="margin-top:.5rem">Remove jar</button></div>'}).join('');
+  var yearJarTotal=F.jars.reduce(function(x,j){return x+(j.saved||0)},0);
+  var incomeDayCard='<section class="glass" style="margin-top:1rem"><p class="eyebrow">💌 A gentle question</p><h2>When does your income usually arrive?</h2><p class="muted">Bas din bata do — hum sirf usi din ek pyaara sa reminder bhejenge.</p><form data-form="income-day"><div class="row"><input class="field grow" name="day" type="number" min="1" max="31" placeholder="Day of month, e.g. 1 or 7" value="'+(F.incomeDay||'')+'" required><button class="btn btn-green" type="submit">Save income day</button></div></form>'+(F.incomeDay?'<p style="font-weight:800">✅ Har mahine ki '+F.incomeDay+' tareekh ko reminder aayega.</p>':'')+'<details class="fin-faq"><summary><b>Why do we ask your income day?</b></summary><p>Because on income day we will send one gentle notification: <i>“If you want to save something in your jar today, you can.”</i> Your money always stays in your own account, wallet, SIP or stock — you only log it here, so at year end you can see your total saving of the year. We never ask your income amount for this, and nothing leaves this device.</p></details><div class="chips"><button type="button" class="chip" data-jar-remind aria-pressed="'+!!F.jarDailyRemind+'">'+(F.jarDailyRemind?'🔔 Daily jar reminder: ON':'🔕 Daily jar reminder: OFF')+'</button><button type="button" class="chip" data-notif-allow>Allow notifications</button></div></section>';
+  var jarSection='<section class="glass" style="margin-top:1rem"><p class="eyebrow wtitle"><span class="moneylogo" style="width:30px;height:30px;font-size:1rem">🫙</span>Savings Jars — small goals, big motivation</p><h2>One rupee saved is one rupee earned.</h2>'
+  +'<div class="fin-faq"><details open><summary><b>What is this saving jar?</b></summary><p>This jar is for your <b>small goals</b> — a phone, a laptop, a course, a trip, any milestone. Create a jar for the goal, and whenever you save some money for it — daily, weekly, monthly or quarterly, whenever you can — just log it here. Missed a day? Log two days together later. No pressure, no penalty.</p></details>'
+  +'<details><summary><b>Is my money kept here?</b></summary><p><b>No.</b> This jar holds <b>motivation, not money</b>. Your money always stays with you — in your own bank account or wallet. We only keep the record and cheer you on: halfway there, almost there, goal complete 🎉</p></details>'
+  +'<details><summary><b>Terms — simple words</b></summary><p>Education and habit-building only. WealthyTrees never takes, holds or moves your money, and this is not investment advice. Log only what you have actually saved. When a goal completes, we will send you a notification to celebrate.</p></details></div>'
+  +'<form data-form="jar-create" style="margin-top:1rem"><div class="row"><input class="field grow" name="label" placeholder="Small goal — e.g. New phone, Laptop" required><input class="field grow" name="amount" type="number" min="1" placeholder="Goal amount ₹" required><button class="btn btn-gold" type="submit">🫙 Create jar</button></div></form>'
+  +(F.jars.length?'<div class="sjar-grid">'+jarCards+'</div><p style="font-weight:900;margin-top:1rem">All jars together: '+inr(yearJarTotal)+' saved towards your small goals 🌱</p>':'<p class="muted" style="margin-top:1rem">No jars yet — upar apna pehla small goal likho, jar turant ban jayega 🫙</p>')
+  +'</section>';
+  return '<p class="eyebrow">Finances · '+esc(moLabel)+'</p><div class="finhead"><span class="moneylogo" aria-hidden="true">₹</span><h1 style="margin:0">Money saved is money earned.</h1></div>'
+  +'<div class="stat3" style="margin-bottom:1rem"><section class="glass"><p class="eyebrow">In</p><div class="big" style="font-size:1.7rem">'+inr(inTotal)+'</div></section><section class="glass"><p class="eyebrow">Out</p><div class="big" style="font-size:1.7rem">'+inr(outTotal)+'</div></section><section class="glass"><p class="eyebrow">Left</p><div class="big" style="font-size:1.7rem">'+inr(inTotal-outTotal)+'</div></section></div>'
+  +'<section class="glass inbudget" aria-label="Income, budget and spending"><div class="inbudget-grid"><div class="inbudget-col"><p class="eyebrow">📥 Income · '+esc(moLabel)+'</p><h2>Income</h2>'
+  +(income.length?income.map(function(i){return '<div class="item"><span class="item-text"><b>'+esc(i.label)+'</b></span><b class="numfont">'+inr(i.amount)+'</b><button type="button" class="iconbtn" data-income-del="'+i.id+'" aria-label="Delete income">×</button></div>'}).join(''):'<p class="muted">No income added yet this month.</p>')
+  +'<form data-form="income"><input class="field" name="label" placeholder="e.g. Pocket money, Salary" required><div class="row"><input class="field grow" name="amount" type="number" min="1" placeholder="Amount ₹" required><button class="btn btn-green" type="submit">Add income</button></div></form>'
+  +'</div><div class="inbudget-col"><p class="eyebrow">🧾 Budget &amp; spending</p><h2>Category bars</h2>'+budgetRows
+  +'<form data-form="budget" style="margin-top:1rem"><input class="field" name="label" placeholder="Category — e.g. Khana" required><div class="row"><input class="field grow" name="amount" type="number" min="0" placeholder="Monthly limit ₹ (optional)"><button class="btn btn-gold" type="submit">Add category</button></div></form></div></div></section>'
+  +'<section class="glass" style="margin-top:1rem"><details class="expand"><summary>🚫 No-spend days · '+esc(moLabel)+'</summary><div class="minical" style="margin-top:.8rem">'+mini+'</div></details></section>'
+  +challenge+incomeDayCard+jarSection;
 }
 /* ---- match round: Vision board ---- */
 
@@ -2527,7 +2541,7 @@ function sproutExecute(a){
       return{reply:'🧾 '+a.category+' me '+inr(a.amount)+' kharcha likh diya. Is category me ab tak '+inr(F.budget[a.category].spent)+'.',undoable:true};
     case 'budget':if(!F.budget[a.category])F.budget[a.category]={limit:a.amount,spent:0};else F.budget[a.category].limit=a.amount;
       persist();render();return{reply:'🎯 '+a.category+' ka budget '+inr(a.amount)+' set kar diya.',undoable:true};
-    case 'jar':F.jarSaved+=a.amount;persist();render();return{reply:'🪙 Jar me '+inr(a.amount)+' aur — ab '+inr(F.jarSaved)+' ho gaya.',undoable:true};
+    case 'jar':F.jars=F.jars||[];if(!F.jars.length)F.jars.push({id:uid(),name:'My small goal',goal:10000,saved:0,log:[]});F.jars[0].saved+=a.amount;F.jars[0].log=F.jars[0].log||[];F.jars[0].log.push({date:todayKey(),amount:a.amount,note:'voice'});F.jarSaved=F.jars.reduce(function(x,y){return x+y.saved},0);persist();render();return{reply:'🫙 '+F.jars[0].name+' jar me '+inr(a.amount)+' log ho gaya — ab '+inr(F.jars[0].saved)+' of '+inr(F.jars[0].goal)+'. One rupee saved is one rupee earned 🌱',undoable:true};
     case 'savingsBox':var m=moneyState(),next=null;for(var i=1;i<=365;i++)if(m.ticked.indexOf(i)===-1){next=i;break}
       if(!next)return{reply:'🎉 Saare 365 box ho chuke hain!'};
       var cr=chTick(next);if(cr.ok)render();
@@ -2958,7 +2972,7 @@ document.addEventListener('click',function(e){
     if(t&&!t.done){var r2=td.getBoundingClientRect();setTimeout(function(){popPoints(r2.left+r2.width/2,r2.top,'+10')},60)}}
 },true);
 document.addEventListener('click',function(e){
-  var el=e.target.closest('[data-scene-cycle],[data-water-add],[data-water-undo],[data-sleep-goal],[data-steps],[data-steps-reset],[data-workout-type],[data-workout-dur],[data-workout-log],[data-workout-del],[data-jar-add],[data-jar-out],[data-income-del],[data-budget-spend],[data-budget-del],[data-nospend],[data-vision-board-del],[data-vision-guide],[data-copy-prompt],[data-vision-mode],[data-vision-mode-change],[data-vision-add],[data-vision-del],[data-vision-front],[data-vision-shuffle]');
+  var el=e.target.closest('[data-scene-cycle],[data-water-add],[data-water-undo],[data-sleep-goal],[data-steps],[data-steps-reset],[data-workout-type],[data-workout-dur],[data-workout-log],[data-workout-del],[data-jar-del],[data-jar-remind],[data-income-del],[data-budget-spend],[data-budget-del],[data-nospend],[data-vision-board-del],[data-vision-guide],[data-copy-prompt],[data-vision-mode],[data-vision-mode-change],[data-vision-add],[data-vision-del],[data-vision-front],[data-vision-shuffle]');
   if(!el)return;
   var d=el.dataset,tk=todayKey(),H=state.health,F=state.fin;
   if(el.hasAttribute('data-scene-cycle')){
@@ -2978,8 +2992,8 @@ document.addEventListener('click',function(e){
   if(d.workoutDur){workoutDur=Number(d.workoutDur);render();return}
   if(el.hasAttribute('data-workout-log')){H.workouts.push({id:uid(),date:tk,type:workoutType,dur:workoutDur});addPoints(15);persist();render();toast('💪 '+workoutType+' logged. +15 points');return}
   if(d.workoutDel){H.workouts=H.workouts.filter(function(w){return w.id!==d.workoutDel});persist();render();return}
-  if(d.jarAdd){F.jarSaved+=Number(d.jarAdd);persist();render();toast('🪙 Jar mein '+inr(Number(d.jarAdd))+' aur.');return}
-  if(el.hasAttribute('data-jar-out')){var v=prompt('Jar se kitna nikala? ₹');var n=Number(v);if(n>0){F.jarSaved=Math.max(0,F.jarSaved-n);persist();render()}return}
+  if(d.jarDel){if(confirm('Remove this jar? Its record will be deleted from this device.')){F.jars=(F.jars||[]).filter(function(j){return j.id!==d.jarDel});persist();render()}return}
+  if(el.hasAttribute('data-jar-remind')){F.jarDailyRemind=!F.jarDailyRemind;persist();render();toast(F.jarDailyRemind?'🔔 Daily jar reminder on — roz ek pyaara reminder aayega.':'Daily jar reminder off.');if(F.jarDailyRemind&&window.Notification&&Notification.permission==='default')Notification.requestPermission();return}
   if(d.incomeDel){F.income=F.income.filter(function(i){return i.id!==d.incomeDel});persist();render();return}
   if(d.budgetDel){e.stopPropagation();delete F.budget[d.budgetDel];persist();render();return}
   if(d.budgetSpend){var v2=prompt(d.budgetSpend+' mein kitna kharcha? ₹');var n2=Number(v2);if(n2>0){F.budget[d.budgetSpend].spent=(F.budget[d.budgetSpend].spent||0)+n2;persist();render()}return}
@@ -2996,11 +3010,12 @@ document.addEventListener('click',function(e){
 });
 document.addEventListener('submit',function(e){
   var form=e.target.closest('[data-form]');if(!form)return;
-  var kind=form.dataset.form;if(['jar','jargoal','income','budget','steps-set','steps-goal'].indexOf(kind)===-1)return;
+  var kind=form.dataset.form;if(['jar-create','jar-log','income-day','income','budget','steps-set','steps-goal'].indexOf(kind)===-1)return;
   e.preventDefault();var fd=new FormData(form),F=state.fin;
-  var amount=Number(fd.get('amount')),label=String(fd.get('label')||'').trim();
-  if(kind==='jar'&&amount>0)F.jarSaved+=amount;
-  if(kind==='jargoal'&&amount>0)F.jarGoal=amount;
+  var amount=Number(fd.get('amount')||fd.get('day')),label=String(fd.get('label')||'').trim();
+  if(kind==='jar-create'&&label&&amount>0){F.jars=F.jars||[];F.jars.push({id:uid(),name:label,goal:amount,saved:0,log:[]});persist();render();toast('🫙 Jar ban gaya — '+label+' ke liye '+inr(amount)+'. Pehla log kab karoge? 🌱');return}
+  if(kind==='jar-log'&&amount>0){var jj=(F.jars||[]).find(function(x){return x.id===form.dataset.jarId});if(jj){var before=jj.saved;jj.saved+=amount;jj.log=jj.log||[];jj.log.push({date:todayKey(),amount:amount,note:String(fd.get('note')||'')});F.jarSaved=(F.jars||[]).reduce(function(x,y){return x+y.saved},0);persist();render();var pct2=jj.goal?jj.saved/jj.goal:0;var msg=pct2>=1?'🎉 Goal complete — '+jj.name+'! You saved '+inr(jj.saved)+'. Shabash!':pct2>=0.75?'🔥 Almost there — '+jj.name+' '+Math.round(pct2*100)+'% full. Bas '+inr(jj.goal-jj.saved)+' aur!':pct2>=0.5?'🌗 Halfway there — '+jj.name+' aadha bhar gaya. Consistency is the key!':pct2>=0.25?'🌱 '+jj.name+' '+Math.round(pct2*100)+'% full — one rupee saved is one rupee earned.':'🫙 '+inr(amount)+' logged for '+jj.name+'. Har chhoti bachat badi aadat banati hai.';toast(msg);if(pct2>=1&&before<jj.goal)notifyUser('🎉 Jar goal complete!',jj.name+' — '+inr(jj.saved)+' saved. Money saved is money earned.');}return}
+  if(kind==='income-day'&&amount>=1&&amount<=31){F.incomeDay=Math.round(amount);persist();render();toast('💌 Income day save ho gaya — har mahine ki '+F.incomeDay+' ko gentle reminder aayega.');if(window.Notification&&Notification.permission==='default')Notification.requestPermission();return}
   if(kind==='income'&&label&&amount>0)F.income.push({id:uid(),month:finMonth(),label:label,amount:amount});
   if(kind==='budget'&&label&&!F.budget[label])F.budget[label]={limit:amount>0?amount:0,spent:0};
   if(kind==='steps-set'&&amount>=0&&fd.get('amount')!=='')state.health.steps[todayKey()]=Math.round(amount);
@@ -3140,10 +3155,12 @@ function notifyUser(title,body){
 function dailyReminderCheck(){
   try{
     var today=todayKey(),last=localStorage.getItem('wt_daily_remind');
-    if(last===today)return;
     var d=(state.daily&&state.daily[today])||{};
     var hasPlan=(d.schedule&&d.schedule.length)||d.priority||d.reminder;
-    if(new Date().getHours()>=8&&!hasPlan){localStorage.setItem('wt_daily_remind',today);notifyUser('My Planner 🌱','Aaj ka plan abhi khaali hai — 2 minute me din set kar lo.');}
+    if(last!==today&&new Date().getHours()>=8&&!hasPlan){localStorage.setItem('wt_daily_remind',today);notifyUser('My Planner 🌱','Aaj ka plan abhi khaali hai — 2 minute me din set kar lo.');}
+    var F=state.fin||{};
+    if(F.jarDailyRemind&&new Date().getHours()>=9&&localStorage.getItem('wt_jar_remind')!==today){localStorage.setItem('wt_jar_remind',today);notifyUser('Savings Jar 🫙','If you want to save something in your jar today, you can. One rupee saved is one rupee earned.');}
+    if(F.incomeDay&&new Date().getDate()===F.incomeDay&&localStorage.getItem('wt_income_remind')!==today){localStorage.setItem('wt_income_remind',today);notifyUser('Income day 💌','Aaj income ka din hai — if you want to save something in your jar, log it here. Paisa aapke apne account me hi rahega.');}
   }catch(e){}
 }
 document.addEventListener('click',function(e){
